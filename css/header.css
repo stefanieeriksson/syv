@@ -12,7 +12,7 @@
 #tabs a,#btabs a{display:flex;align-items:center;gap:7px;min-height:44px;padding:6px 12px;border-radius:8px;color:#e2ebff;text-decoration:none;font:600 16px/1 'Bricolage Grotesque',sans-serif}
 #tabs a:hover{background:rgba(255,255,255,.12);color:#fff}
 #tabs a[aria-current=page]{background:#fff;color:#1a45c9;box-shadow:0 3px 0 rgba(0,0,0,.18)}
-#profbtn{margin-left:auto;flex:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:5px 8px 5px 12px;border-radius:8px;border:2px solid rgba(255,255,255,.35);background:rgba(0,0,0,.14);color:#fff;font:600 15px/1 'Bricolage Grotesque',sans-serif}
+#profbtn{margin-left:auto;flex:none;display:flex;align-items:center;gap:7px;min-height:40px;padding:5px 8px 5px 12px;border-radius:8px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#e9ecf3;font:600 15px/1 'Bricolage Grotesque',sans-serif;border-width:1.5px;border-color:rgba(255,255,255,.22)}
 #profbtn b{background:var(--yel);color:#2a2000;border-radius:6px;padding:4px 6px;font-size:13px}
 #prof{position:absolute;right:max(2vw,12px);top:66px;z-index:40;width:min(320px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:16px;box-shadow:0 3px 0 var(--shade),0 24px 40px -20px rgba(0,0,0,.5)}
 #prof[hidden]{display:none}
@@ -37,3 +37,8 @@
 @media(min-width:1100px){.shell{grid-template-columns:minmax(0,1fr) 330px}}
 #side{display:none}
 @media(min-width:1100px){#side{display:block;position:sticky;top:84px;align-self:start}}
+@media(max-width:899px){#profbtn span{display:none}}
+#tabs a{color:#c4c8d4}
+#profbtn:hover{border-color:rgba(255,255,255,.5)}
+#tabs a{white-space:nowrap}
+@media(max-width:1099px){#tabs{gap:0}}

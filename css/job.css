@@ -4,7 +4,7 @@
 .jhero::before{content:"";position:absolute;inset:0 auto 0 0;width:min(42%,330px);background:var(--sc) radial-gradient(rgba(255,255,255,.18) 2px,transparent 2.2px) 0 0/16px 16px}
 @media(min-width:720px){.jhero{grid-template-columns:min(38%,300px) minmax(0,1fr)}}
 @media(max-width:719px){.jhero::before{width:auto;right:0;bottom:auto;height:210px}}
-.jart{position:relative;display:grid;place-items:center;height:180px}.jart svg{width:170px;height:170px;filter:drop-shadow(0 8px 0 rgba(0,0,0,.15));animation:bob 4s ease-in-out infinite;transform-origin:50% 80%}
+.jart{position:relative;display:grid;place-items:center;height:180px}.jart svg{width:120px;height:120px;filter:drop-shadow(0 3px 0 rgba(0,0,0,.12));animation:none;transform-origin:50% 80%}
 .jtxt{position:relative}.jtitle{font-size:clamp(42px,7vw,64px);color:var(--sc)}
 .jsub{font:700 19px Figtree,sans-serif;margin-top:2px}
 .chip.sect{background:var(--sc);border-color:var(--sc);color:#fff}
@@ -28,3 +28,22 @@
 .cut .tr{position:relative;overflow:visible}.cut .tr i{background:color-mix(in srgb,#2c62e3 35%,transparent)}
 .cut .tr u{position:absolute;top:-6px;bottom:-6px;width:4px;background:var(--ink);border-radius:2px}
 .cut .in .v{color:var(--mint)}
+.pet.big .petfig{max-width:340px;margin:0 auto}
+.rp .rpdoor p{margin:0;font-size:15.5px}
+.rpaxis span{grid-column:1 / 3}
+.rpax i{position:absolute;transform:translateX(-50%);font-style:normal;white-space:nowrap}
+.rpax i:first-child{transform:none}
+.rpr>summary::-webkit-details-marker{display:none}
+.rpn b{font:700 16px 'Bricolage Grotesque'}
+.rpm b{display:block;font:700 17px 'Bricolage Grotesque'}
+.rpit li{display:grid;grid-template-columns:76px 22px minmax(0,1fr);gap:8px;align-items:center;padding:6px 0;position:relative}
+.rpit li.dest .rl{font-weight:800}
+a.pv:hover{border-color:#2c62e3}
+.pvt b{display:block;font:700 15.5px 'Bricolage Grotesque'}
+.pk1 p{margin:2px 0 0}
+.pkl li{display:flex;gap:6px;align-items:center}
+.grl .g1 a,.grl .g1 span{display:inline-flex;align-items:center;gap:8px;font:700 15.5px 'Bricolage Grotesque';color:var(--ink);text-decoration:none}
+.grl .g2 small{flex-basis:100%;color:var(--mute);font-weight:600;padding-left:26px}
+.brt b{display:block;font:700 17px 'Bricolage Grotesque'}
+.brt p{margin:4px 0;font-size:14.5px}
+.cta.brpick .btn{font-size:16px}

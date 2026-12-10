@@ -1,4 +1,4 @@
-/* css/games.css: the taster mini-games */
+/* css/games.css: the taster mini-games and drag and drop */
 /* mini-games */
 .gact{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-top:14px}.gact.two .btn{flex:1;max-width:220px}
 .gh{font:700 18px 'Bricolage Grotesque',sans-serif;margin:12px 0 8px}
@@ -201,3 +201,35 @@ ul.mini{margin:4px 0 0;padding-left:20px}
 .apiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin-top:12px}
 .pile2{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-height:100px;padding:10px;border-radius:10px;border:3px solid var(--pc);background:color-mix(in srgb,var(--pc) 30%,var(--card));text-align:left;font:700 15px 'Bricolage Grotesque'}
 .minis{display:flex;flex-wrap:wrap;gap:4px}.minis i{width:22px;height:18px;border-radius:2px;background:#fff59d;box-shadow:0 2px 0 rgba(0,0,0,.18)}.minis i.ok{outline:2px solid var(--mint)}.minis i.df{outline:2px solid var(--coral)}
+.tokp:not(.can) i{display:none}
+.bnc.df em{color:#a3231a}
+.sphead span{display:flex;gap:6px;align-items:center}
+.spdoc h4{font-size:20px;margin:0 0 8px;color:#1d1d1d}
+.pki b{font:800 12px Figtree;background:var(--card2);border-radius:999px;padding:0 6px}
+.pkmeter span{position:absolute;inset:0;display:grid;place-items:center;font:800 12.5px Figtree}
+.qyt th,.qyt td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+.qyt th{background:var(--card2);font-weight:800}
+.qyt tr.x td{opacity:.3}
+.qyt tr.m td{font-weight:700}
+.wrg.wr-el .wr .wd{border-radius:3px;background:#c9c2b0}
+.puparent.pop{animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+.pukid b{font:700 17px 'Bricolage Grotesque'}
+.strules ol{margin:0;padding-left:20px;font-size:14.5px}
+.strules li{margin:4px 0}
+.stdoc h4{margin:0 0 6px;color:#1d1d1d;font-size:19px}
+.stdoc ul{margin:0;padding-left:18px}
+.gatop span{display:flex;gap:6px;align-items:center}
+.bksw.on i{left:30px}
+.gnstat span{display:flex;gap:6px;align-items:center}
+.gnh span.dl{color:var(--coral)}
+.gnr .gnc:nth-child(n){grid-row:1}
+.gnt b{font:700 14.5px Figtree}
+.hgt th,.hgt td{padding:6px 8px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+.hgt td input{width:100%}
+.hgt output{font-weight:800;display:block}
+.wgl b{justify-self:end;margin-top:-22px}
+.wgc .mbar i{background:#2c62e3}
+.wgc ul .off{opacity:.25}
+.dsctl input{width:100%}
+@keyframes dndin{0%{transform:scale(.96)}55%{transform:scale(1.035)}100%{transform:none}}
+@keyframes warnp{50%{border-color:transparent}}

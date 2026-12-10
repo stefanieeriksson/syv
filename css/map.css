@@ -1,4 +1,4 @@
-/* css/map.css: the tram map (both versions), stations and workplaces */
+/* css/map.css: the map: tram lines and stops (scenery), workplace buildings, the tooltip, the workplace page */
 /* map */
 .jobpick{display:flex;align-items:center;gap:10px;margin:0 0 10px}.jobpick .lab{margin:0;flex:none}
 .chip.pk{font-size:15px;padding:7px 13px;min-height:40px;box-shadow:0 3px 0 var(--shade);cursor:pointer}
@@ -6,7 +6,7 @@
 .chip.pk small{opacity:.7}
 @media(max-width:600px){.jobpick{flex-direction:column;align-items:stretch}}
 .mapwrap{overflow-x:auto;border-radius:16px;border:2px solid var(--line);background:var(--land);box-shadow:0 3px 0 var(--shade);scrollbar-width:thin}
-.mapwrap svg{display:block;width:100%;min-width:760px;height:auto}
+.mapwrap svg{display:block;width:100%;min-width:0;height:auto;max-height:calc(100vh - 200px)}
 .area{font:700 36px 'Bricolage Grotesque',sans-serif;fill:var(--mute);opacity:.5}.river{font:italic 600 19px Figtree,sans-serif;fill:var(--blue);opacity:.8}
 .ping{animation:ping 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ping{0%{transform:scale(.6);opacity:.6}100%{transform:scale(1.5);opacity:0}}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:var(--mute);font-weight:700}
@@ -18,3 +18,10 @@
 .stc:hover{transform:translateY(-4px) rotate(var(--tilt))}
 .stc .th{width:72px;height:72px;margin-bottom:6px}.stc b{font:700 clamp(18px,4.6vw,22px)/1.1 'Bricolage Grotesque',sans-serif;overflow-wrap:anywhere}.stc.more{background:#e2558f;border-color:#e2558f;color:#fff;justify-content:center;box-shadow:0 2px 0 #8f0f4f}.stc.more span{color:#fff}.stc.more .th{background:rgba(255,255,255,.2)}.stc span{font-size:14px;color:var(--mute);font-weight:700}
 .stc em{position:absolute;top:10px;right:10px;display:flex;align-items:center;gap:3px;font:700 13px Figtree;font-style:normal;background:var(--mint);color:#fff;padding:3px 8px;border-radius:999px}.stc em .ic{width:14px;height:14px}
+.mapwrap.mb{position:relative;overflow:visible}
+.mapwrap.mb svg{border-radius:14px}
+.tph b{display:block;font:700 16px/1.15 'Bricolage Grotesque',sans-serif}
+.tpj li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wlist.wpl li{display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:center}
+.wlist.wpl li a{display:contents}
+.wlist.wpl li span{grid-column:2;color:var(--mute);font-size:13.5px}

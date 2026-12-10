@@ -3,7 +3,7 @@
 .swprog{display:flex;align-items:center;gap:10px;max-width:420px;margin:0 auto;font-weight:800;font-size:14.5px}.swprog .tr{flex:1;height:12px;border-radius:6px;background:var(--line);overflow:hidden}.swprog .tr i{display:block;height:100%;background:var(--pink);border-radius:6px}
 .swarea{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"deck deck" "no yes";gap:16px 12px;max-width:560px;margin:14px auto 0}.swarea .deck{grid-area:deck;width:100%}.swarea .no{grid-area:no;justify-self:end}.swarea .yes{grid-area:yes;justify-self:start}@media(min-width:700px){.swarea{grid-template-columns:auto minmax(0,380px) auto;grid-template-areas:"no deck yes";align-items:center;max-width:720px}.swarea .no,.swarea .yes{justify-self:center;flex-direction:column;min-width:0;width:112px;height:112px;border-radius:50%;font-size:17px}.swarea .btn .ic{width:30px;height:30px}}
 .deck{position:relative;height:540px;max-width:380px;margin:0 auto}
-.card{position:absolute;inset:0;display:flex;flex-direction:column;border-radius:18px;background:var(--card);border:3px solid var(--ink);box-shadow:0 3px 0 var(--ink);overflow:hidden;touch-action:pan-y;user-select:none;cursor:grab}
+.card{position:absolute;inset:0;display:flex;flex-direction:column;border-radius:18px;background:var(--card);border:3px solid var(--ink);box-shadow:0 10px 24px -14px rgba(10,20,60,.45);overflow:hidden;touch-action:pan-y;user-select:none;cursor:grab;border-width:2px}
 .card.under{transform:rotate(-4deg) translateY(10px) scale(.95);opacity:.85;box-shadow:0 3px 0 var(--ink)}
 .cart{position:relative;flex:0 0 250px;display:grid;place-items:center;background:var(--sc) radial-gradient(rgba(255,255,255,.2) 2px,transparent 2.2px) 0 0/16px 16px;border-bottom:3px solid var(--ink)}
 .cart>svg{width:180px;height:180px;filter:drop-shadow(0 8px 0 rgba(0,0,0,.18));animation:bob 3.6s ease-in-out infinite}
@@ -16,7 +16,7 @@
 .cbody .sub{font-weight:800;color:var(--mute)}.cbody p{font-size:16.5px;margin:6px 0 auto;font-weight:600}.cbody .chips{margin-top:10px}
 .stamp2{position:absolute;top:26px;z-index:2;padding:6px 14px;border-radius:7px;border:5px solid;font:700 34px/1 'Bricolage Grotesque';opacity:0;background:rgba(255,255,255,.85)}
 .stamp2.y{right:20px;color:var(--mint);transform:rotate(10deg)}.stamp2.n{left:20px;color:var(--coral);transform:rotate(-10deg)}
-.swside{position:absolute;right:-6px;top:460px;width:120px;pointer-events:none;animation:bob 3s ease-in-out infinite}
+.swside{position:absolute;right:-6px;top:460px;width:120px;pointer-events:none;animation:bob 3s ease-in-out infinite;display:none}
 @media(max-width:620px){.swside{width:76px;right:-4px;top:380px}.deck{height:452px}.cart{flex-basis:186px}.cart>svg{width:132px;height:132px}.cbody{padding:12px 16px}.cbody p{font-size:15.5px}}
 .swarea .btn{min-width:140px}
 .pattern{max-width:620px;margin:22px auto 0;display:flex;gap:12px;align-items:flex-start}
@@ -54,7 +54,7 @@
 .ofit{text-align:right}.ofit b{font:700 24px/1 'Bricolage Grotesque';color:var(--blue)}.ofit .tr{display:block;height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:4px 0}.ofit .tr i{display:block;height:100%;background:var(--blue)}.ofit em{display:block;font-style:normal;font-size:12.5px;color:var(--mute);font-weight:700}.ofit small{font-size:13px;font-weight:700;color:var(--mute)}
 @media(max-width:480px){.orow{grid-template-columns:auto minmax(0,1fr);}.ofit{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left}.ofit em{order:-1}.orow .th{width:52px;height:52px}}
 .pet{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 3px 0 var(--shade)}
-.pet.big{max-width:640px;margin:0 auto}
+.pet.big{max-width:720px;margin:0 auto}
 .petfig{position:relative;border-radius:12px;overflow:hidden;background:linear-gradient(light-dark(#9fd4ff,#2a2f7a),light-dark(#e9f6ff,#5b3cc4));cursor:pointer;padding-top:44px}
 .petfig .gull{display:block;width:100%;height:auto;animation:bob 3.2s ease-in-out infinite}
 .petfig .say{position:absolute;left:10px;top:10px;right:10px;background:#fff;color:#151a3d;border-radius:10px 16px 16px 4px;padding:8px 12px;font-size:14.5px;font-weight:700;box-shadow:0 2px 0 rgba(0,0,0,.15)}
@@ -67,3 +67,10 @@
 .bdg{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;font-size:12.5px;font-weight:800;line-height:1.15}.bdg svg{width:54px;height:54px}.badge.off svg{filter:grayscale(1);opacity:.3}
 .toplist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .toplist a{display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;background:var(--card2);border:1.5px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}.toplist b{flex:1;font:700 16px 'Bricolage Grotesque'}.toplist small{color:var(--mute);font-weight:800}
+#view{width:100%}
+.pp-r{display:grid;gap:14px}
+.ppcard>h3:first-child{margin-top:0}
+.pp .petfig .gull{width:min(100%,440px)}
+.pp .badges{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
+.pp .bdg svg{width:62px;height:62px}
+.pp .toplist{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
