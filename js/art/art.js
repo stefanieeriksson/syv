@@ -1,5 +1,5 @@
 // js/art/art.js: drawings: scene backdrops, icons, the gull, buildings, and A.job (the job stickers, read from content/ into window.STICKERS)
-/* Nästa Hållplats: drawings. Scene backdrops (400x220), icons (24x24), the gull and buildings. Job stickers (100x100) are SVG files in content/professions/. */
+/* Vad passar mig?: drawings. Scene backdrops (400x220), icons (24x24), the gull and buildings. Job stickers (100x100) are SVG files in content/professions/. */
 (function(){
 var A = window.ART = {};
 function star(cx, cy, r, n){

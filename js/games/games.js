@@ -1,5 +1,5 @@
 // js/games/games.js: taster mini-game engines, GAMES[g](el, cfg, ctx, done)
-/* Nästa Hållplats: the taster mini-games. Each engine: GAMES[g](el, cfg, ctx, done).
+/* Vad passar mig?: the taster mini-games. Each engine: GAMES[g](el, cfg, ctx, done).
    ctx: {lang, tx, esc, icon, gull, every, after, say, confetti}. done(summaryHTML) ends the game. */
 (function(){
 var G = window.GAMES = {};

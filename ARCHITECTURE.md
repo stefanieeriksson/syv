@@ -1,4 +1,4 @@
-# How Nästa Hållplats is built
+# How Vad passar mig? is built
 
 A one-page map. If you are about to change something, find it here first.
 

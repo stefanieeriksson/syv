@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""tests/smoke.py: smoke test for Nästa Hållplats. Opens every page and plays every day in a headless browser.
+"""tests/smoke.py: smoke test for Vad passar mig? (the game). Opens every page and plays every day in a headless browser.
 
 Run it before every commit:
     python3 tests/smoke.py            # full run (about a minute)

@@ -1,9 +1,14 @@
-# Notes for Claude working on Nästa Hållplats
+# Notes for Claude working on Vad passar mig?
 
 Read `WORKFLOW.md` first: how changes go from here to the live site.
 Read `ARCHITECTURE.md` next: the map of every file, the data model and recipes.
 
 ## What this is
+
+The game is called **Vad passar mig?** ("What suits me?"; the same name in both languages). It used to be called
+*Nästa Hållplats*: the localStorage keys (`nh.v2`, `nh.lang`) keep the old name's initials on purpose, and the
+window names `NH_CONTENT`, `NH_COVERAGE` too. Never rename the keys. "Nästa hållplats" inside the tram mini-game and in the gull's
+lines means "next stop" and is not the app's name.
 
 A career-exploration game for Swedish 16–19-year-olds, in Swedish with English as the second language.
 It is set on a map of Gothenburg: workplaces are small buildings on the map and jobs live in them. The tram stops
