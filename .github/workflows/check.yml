@@ -1,0 +1,31 @@
+# .github/workflows/check.yml: runs the content check and the smoke test on every pull request and every push to main.
+# It only reads the repo (no deploys, no pushes), so it never touches Netlify.
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    # pinned: Playwright's --with-deps knows the package names of this Ubuntu
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Content check
+        run: node tools/check.js
+      - name: Install Playwright Chromium
+        run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Smoke test (every page, every day)
+        run: python3 tests/smoke.py
