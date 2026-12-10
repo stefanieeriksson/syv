@@ -11,13 +11,9 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const FILES = [
   'content/data.js',
-  'content/data2.js',
   'content/days.js',
-  'content/days2.js',
   'art/art.js',
-  'art/art2.js',
-  'games/games.js',
-  'games/games2.js'
+  'games/games.js'
 ];
 
 // ---------- load ----------
@@ -54,7 +50,6 @@ const riasec = new Set(keys(N.riasec));
 const styles = new Set(keys(N.styleNames));
 const gear = new Set(keys(N.gear));
 const routeTypes = new Set(keys(N.routeTypes));
-const wpTypes = new Set(N.wpTypes);
 const hobbyGroups = new Set(keys(N.hobbyGroups));
 const scenes = new Set(keys(A._S));
 const buildings = new Set(keys(A._T));
@@ -117,8 +112,6 @@ for (const id of dayJobs) {
 (N.lines || []).forEach((l, i) => (l.p || []).forEach(s => stations.has(s) || err(`line ${l.n || i}: unknown station "${s}"`)));
 (N.workplaces || []).forEach(w => {
   const x = `workplace ${w.id}`;
-  // NS.wpTypes is only a reference list (the app draws from ART building types), so this is a warning.
-  if (!wpTypes.has(w.ty)) warn(`${x}: type "${w.ty}" is missing from the NS.wpTypes list`);
   if (!buildings.has(w.ty)) err(`${x}: no building drawing for type "${w.ty}"`);
   if (w.sec && !sectors.has(w.sec)) err(`${x}: unknown sector "${w.sec}"`);
   if ('near' in w) err(`${x}: has "near", but tram stops are only drawn on the map now (remove it)`);

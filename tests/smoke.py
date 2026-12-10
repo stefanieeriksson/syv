@@ -32,7 +32,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDS_JS = r"""
 const fs = require('fs'), path = require('path'), root = process.argv[1];
 global.window = global; global.addEventListener = () => {};
-for (const f of ['content/data.js', 'content/data2.js', 'content/days.js', 'content/days2.js'])
+for (const f of ['content/data.js', 'content/days.js'])
   (0, eval)(fs.readFileSync(path.join(root, 'js', f), 'utf8'));
 const N = global.NS;
 console.log(JSON.stringify({
