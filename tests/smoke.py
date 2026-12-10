@@ -217,6 +217,11 @@ def main():
         browser = pw.chromium.launch()
         ctx = browser.new_context(viewport={'width': 1280, 'height': 800}, reduced_motion='reduce')
         ctx.route('**/*', lambda rt: rt.abort() if 'fonts.g' in rt.request.url else rt.continue_())
+        # Google Analytics only loads on the live site; a stand-in gtag records the page views js/analytics.js sends
+        # (in sessionStorage, so they survive the reloads below) to check that every view, day and taster is tracked.
+        ctx.add_init_script("window.gtag = function (k, n, p) { if (k !== 'event' || n !== 'page_view') return; "
+                            "const a = JSON.parse(sessionStorage.getItem('pv') || '[]'); a.push(new URL(p.page_location).pathname); "
+                            "sessionStorage.setItem('pv', JSON.stringify(a)); };")
         page = ctx.new_page()
         sm = Smoke(page, url)
         sm.first_visit()
@@ -225,6 +230,16 @@ def main():
         days = list(ids['days'].items())
         for did, steps in days[:1] if args.quick else days:
             sm.day(did, steps)
+        seen = set(page.evaluate("JSON.parse(sessionStorage.getItem('pv') || '[]')"))
+        played = days[:1] if args.quick else days
+        want = {'/map', '/swipe', '/hobbies', '/scenarios', '/overview', '/gull'}
+        want |= {'/day/' + d for d, _ in played}
+        want |= {'/taster/' + k.split(':', 1)[1] for _, st in played for k in st if k != 'moment'}
+        missing = sorted(want - seen)
+        if missing:
+            sm.problems.append('analytics: no page view for ' + ', '.join(missing[:10]) + (' …' if len(missing) > 10 else ''))
+        if not any(x.startswith('/job/') for x in seen) or not any(x.startswith('/workplace/') for x in seen):
+            sm.problems.append('analytics: no page view for job or workplace pages')
         browser.close()
     httpd.shutdown()
 

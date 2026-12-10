@@ -40,6 +40,8 @@ js/
   boot.js               Has js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
   content.js            The content loader (browser and node): reads the files, builds window.NS in the shape the
                         app uses and window.STICKERS (sticker id -> SVG); fills in the reverse links.
+  analytics.js          window.pageView(view, id): sends each view, day and taster to Google Analytics as a page view
+                        (/map, /job/<id>, /day/<id>, /taster/<id> …). Does nothing unless gtag is loaded (live site only).
   art/
     art.js              window.ART: job stickers (A.job, from window.STICKERS, with a placeholder for missing ones),
                         sky by clock time, scene backdrops (400x220), icons (24x24), forecast icons, the gull
@@ -98,6 +100,11 @@ order.
 - **Routing** is the URL hash: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
   `#overview`, `#pet`, `#wp-<workplaceId>`, `#job-<jobId>`, `#day-<dayId>`. `route()` in app.js
   picks the view; each view is a function returning HTML (`vMap`, `vJob`, `vDay` …) plus a `bind…` for events.
+- **Analytics:** Google Analytics (`G-KGDQT8Z060`) is loaded by an inline script in `index.html`'s `<head>`, only when
+  the page is not on localhost (so never locally or in the tests). `route()` and `startGame()` in app.js call
+  `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
+  `/scenarios`, `/overview`, `/gull`, `/workplace/<id>`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
+  not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
 - **Settings:** `nh.lang` (sv/en). `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 

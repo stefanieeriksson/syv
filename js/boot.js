@@ -5,6 +5,7 @@
 // to fetch the content files.
 (function () {
   const SCRIPTS = [
+    'analytics.js', // window.pageView: every view, day and taster becomes a Google Analytics page view (live site only)
     'art/art.js', // window.ART: scenes, icons, gull, buildings, and the job stickers from window.STICKERS
     'games/games.js', // window.GAMES: taster engines
     'app.js' // the app itself; starts as soon as it runs

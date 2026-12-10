@@ -189,6 +189,7 @@ function route(){
   if(V === 'day') bindDay(arg);
   document.body.dataset.view = V;
   window.scrollTo(0, 0);
+  if(window.pageView) window.pageView(V, V === 'map' ? '' : arg);
 }
 
 /* ---------- map: workplaces drawn as small buildings on the tram map ---------- */
@@ -433,6 +434,7 @@ function ctxFor(){
   return {lang:LANG, tx:tx, esc:esc, icon:ic, gull:gullSVG, every:(f, ms) => { TIM.push(setInterval(f, ms)); }, after:(f, ms) => { TIM.push(setTimeout(f, ms)); }, say:say, confetti:confetti};
 }
 function startGame(id, tid){
+  if(window.pageView) window.pageView('taster', tid);
   const c = N.tasters[tid], el = $('#game'); el.innerHTML = ''; el._dnd = null;
   GM[c.g](el, c, ctxFor(), sum => {
     const r = $('#gres'); if(!r) return; const D = S.days[id], rated = S.enj[tid];

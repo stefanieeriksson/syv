@@ -30,6 +30,7 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
 - `js/content.js` reads all of it and builds `window.NS` in the shape the app uses (see ARCHITECTURE.md).
 - Drawings (scenes, icons, gull, buildings; SVG written in code): `js/art/art.js`. Stickers are the SVG files above.
 - Mini-game engines: `js/games/`.
+- Google Analytics: page views only, one per view, day and taster, on the live site only (`js/analytics.js`).
 - Everything else (state, views, routing): `js/app.js`.
 
 ## Rules
