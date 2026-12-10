@@ -18,5 +18,3 @@
 .stc:hover{transform:translateY(-4px) rotate(var(--tilt))}
 .stc .th{width:72px;height:72px;margin-bottom:6px}.stc b{font:700 clamp(18px,4.6vw,22px)/1.1 'Bricolage Grotesque',sans-serif;overflow-wrap:anywhere}.stc.more{background:#e2558f;border-color:#e2558f;color:#fff;justify-content:center;box-shadow:0 2px 0 #8f0f4f}.stc.more span{color:#fff}.stc.more .th{background:rgba(255,255,255,.2)}.stc span{font-size:14px;color:var(--mute);font-weight:700}
 .stc em{position:absolute;top:10px;right:10px;display:flex;align-items:center;gap:3px;font:700 13px Figtree;font-style:normal;background:var(--mint);color:#fff;padding:3px 8px;border-radius:999px}.stc em .ic{width:14px;height:14px}
-.emp{columns:2 240px;padding-left:20px;margin:6px 0 0;font-weight:600}.emp li{break-inside:avoid;margin-bottom:5px}
-.chip.line i{width:12px;height:12px;border-radius:50%;background:var(--lc)}

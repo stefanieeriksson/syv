@@ -12,7 +12,7 @@ What it checks
 - no page errors and no console errors anywhere (blocked web fonts are ignored);
 - no "undefined" or "NaN" shows up as text on any page;
 - the first-visit name screen, and every view: the map, swipe (a few swipes), hobbies (a few picks),
-  scenarios (an answer), overview, the gull page, every station, every workplace, every job page (playable jobs and
+  scenarios (an answer), overview, the gull page, every workplace, every job page (playable jobs and
   neighbours), switching to English and back;
 - every day: each moment is answered, each taster's game is started and poked at, and the day ends with a rating
   and a ticket. A taster can't be finished generically, so after poking it the test skips ahead by editing the saved
@@ -36,7 +36,6 @@ for (const f of ['content/data.js', 'content/data2.js', 'content/days.js', 'cont
   (0, eval)(fs.readFileSync(path.join(root, 'js', f), 'utf8'));
 const N = global.NS;
 console.log(JSON.stringify({
-  stations: N.stations.map(s => s.id),
   workplaces: N.workplaces.map(w => w.id),
   jobs: Object.keys(N.jobs),
   more: Object.keys(N.more),
@@ -140,8 +139,6 @@ class Smoke:
         self.go('overview', 200)
         self.click_some('[data-of]', 2)
         self.text_ok()
-        for s in ids['stations']:
-            self.go('st-' + s)
         for w in ids['workplaces']:
             self.go('wp-' + w)
         for j in ids['jobs'] + ids['more']:
@@ -239,7 +236,7 @@ def main():
     if sm.problems:
         print('\n'.join(sm.problems))
         sys.exit(f'FAIL: {len(sm.problems)} problem(s)')
-    print(f'ok: {len(ids["stations"])} stations, {len(ids["workplaces"])} workplaces, '
+    print(f'ok: {len(ids["workplaces"])} workplaces, '
           f'{len(ids["jobs"]) + len(ids["more"])} job pages, '
           f'{1 if args.quick else len(days)} day(s)' + ('' if args.quick else f' with {n_tasters} taster steps'))
 

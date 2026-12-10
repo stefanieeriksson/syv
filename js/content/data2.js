@@ -25,8 +25,6 @@ var J = {
   pay:B('Runt 30 000 kr som tingsnotarie, 36 000–42 000 kr som ny jurist, 55 000–80 000 kr med erfarenhet. Advokater på stora byråer tjänar mer.','About 30,000 kr as a court clerk, 36,000–42,000 kr as a new lawyer, 55,000–80,000 kr with experience. Lawyers at big firms earn more.'),
   hours:B('Kontorstider på myndigheter. På advokatbyråer ofta långa dagar inför en förhandling.','Office hours at agencies. At law firms, often long days before a hearing.'),
   req:B('Grundläggande behörighet plus samhällskunskap. Juristprogrammet har höga antagningspoäng – men högskoleprovet är en lika bra dörr.','Basic eligibility plus social studies. The law programme has high admission scores, but the aptitude test is just as good a door.'),
-  at:['fontells','brunnsparken','vasa','centralen'],
-  emp:[['fontells',B('Göteborgs tingsrätt och Åklagarmyndigheten','Gothenburg District Court and the Prosecution Authority')],['brunnsparken',B('Advokatbyråer, banker och Skatteverket','Law firms, banks and the tax agency')],['vasa',B('Försäkringskassan och Göteborgs universitet','Försäkringskassan and the University of Gothenburg')],['centralen',B('Migrationsverket','Migrationsverket')]],
   routes:[
    {k:'uni',stops:[{y:0,gate:1,l:B('Juristprogrammet (4,5 år, t.ex. Göteborgs universitet)','Law programme (4.5 years, e.g. University of Gothenburg)')},{y:4.5,l:B('Jurist. Många gör sen 2 år som tingsnotarie','Lawyer. Many then spend 2 years as a court clerk')}]},
    {k:'komvux',stops:[{y:0,sc:1,l:B('Komvux: höj ett betyg eller läs in en kurs','Komvux: raise a grade or take a missing course')},{y:1,gate:'b',l:B('Juristprogrammet','Law programme')},{y:5.5,l:B('Jurist','Lawyer')}]},
@@ -39,8 +37,7 @@ var J = {
   pay:B('Runt 27 000 kr som ny, 30 000–32 000 kr med erfarenhet','About 27,000 kr starting, 30,000–32,000 kr with experience'),
   hours:B('Dagtid enligt schema, någonstans mellan 06:30 och 17:30. Inget jobb med hem.','Day shifts on a rota, somewhere between 06:30 and 17:30. No work to take home.'),
   req:B('Barn- och fritidsprogrammet räcker. Annars en barnskötarutbildning på komvux eller folkhögskola.','The child and recreation programme is enough. Otherwise a childcare course at komvux or folkhögskola.'),
-  at:['angered','frolunda','gamlestaden','molndal'],nocalc:1,
-  emp:[['angered',B('Göteborgs Stads förskolor i Nordost','City of Gothenburg preschools in the North-East')],['frolunda',B('Förskolor i Sydväst','Preschools in the South-West')],['gamlestaden',B('Fristående förskolor','Independent preschools')],['molndal',B('Mölndals stad','Mölndal municipality')]],
+  nocalc:1,
   routes:[
    {k:'voc',stops:[{y:0,ty:'work',l:B('Barn- och fritidsprogrammet: sök jobb direkt','Child and recreation programme: apply for jobs straight away')},{y:0.5,l:B('Barnskötare','Childcare worker')}]},
    {k:'komvux',stops:[{y:0,sc:1,l:B('Komvux: barnskötarutbildning (ca 1 år)','Komvux: childcare course (about 1 year)')},{y:1,l:B('Barnskötare','Childcare worker')}]},
@@ -53,8 +50,6 @@ var J = {
   pay:B('Runt 36 000 kr som ny, 50 000–60 000 kr med erfarenhet','About 36,000 kr starting, 50,000–60,000 kr with experience'),
   hours:B('Kontorstider, ofta flexibelt och delvis hemifrån.','Office hours, often flexible and partly remote.'),
   req:B('Grundläggande behörighet plus Matematik 2 eller 3, beroende på program.','Basic eligibility plus Matematik 2 or 3, depending on the programme.'),
-  at:['lindholmen','eriksberg','brunnsparken','torslanda'],
-  emp:[['lindholmen',B('Ericsson, Volvo Group och IT-konsulter','Ericsson, Volvo Group and IT consultancies')],['eriksberg',B('App- och spelstudior','App and game studios')],['brunnsparken',B('Banker, försäkringsbolag och Skatteverket','Banks, insurers and the tax agency')],['torslanda',B('Volvo Cars IT','Volvo Cars IT')]],
   routes:[
    {k:'uni',stops:[{y:0,gate:1,l:B('Systemvetenskapliga programmet (3 år)','Information systems programme (3 years)')},{y:3,l:B('Systemvetare på IT-avdelning eller konsultbolag','Information systems specialist at an IT department or consultancy')}]},
    {k:'yh',stops:[{y:0,l:B('YH: systemutvecklare eller IT-projektledare (2 år)','YH: systems developer or IT project lead (2 years)')},{y:2,l:B('Jobba i IT-team','Work in an IT team')},{y:4,sc:1,l:B('Väx in i systemvetarrollen','Grow into the systems role')}]},
@@ -67,8 +62,6 @@ var J = {
   pay:B('Runt 34 000 kr som ny, 45 000–55 000 kr med erfarenhet','About 34,000 kr starting, 45,000–55,000 kr with experience'),
   hours:B('Kontorstider. Intensivt vid omorganisationer och lönerevision.','Office hours. Intense during reorganisations and pay reviews.'),
   req:B('Grundläggande behörighet plus samhällskunskap. Kolla programmet på antagning.se.','Basic eligibility plus social studies. Check the programme on antagning.se.'),
-  at:['torslanda','gamlestaden','vasa','brunnsparken'],
-  emp:[['torslanda',B('Volvo Cars','Volvo Cars')],['gamlestaden',B('SKF och Arbetsförmedlingen','SKF and Arbetsförmedlingen')],['vasa',B('Göteborgs Stad och regionen','City of Gothenburg and the region')],['brunnsparken',B('Banker och rekryteringsföretag','Banks and recruitment agencies')]],
   routes:[
    {k:'uni',stops:[{y:0,gate:1,l:B('Personalvetarprogrammet (3,5 år)','Human resources programme (3.5 years)')},{y:3.5,l:B('HR-specialist eller rekryterare','HR specialist or recruiter')}]},
    {k:'uni2',stops:[{y:0,gate:1,l:B('Beteendevetare, jurist eller ekonom','Behavioural science, law or business')},{y:3,ty:'work',l:B('Jobba nära HR','Work close to HR')},{y:4,l:B('HR-specialist','HR specialist')}]},
@@ -81,8 +74,6 @@ var J = {
   pay:B('Runt 32 000 kr som ny, 38 000–45 000 kr med erfarenhet','About 32,000 kr starting, 38,000–45,000 kr with experience'),
   hours:B('Kontorstider med flextid, ofta delvis hemifrån.','Office hours with flexitime, often partly from home.'),
   req:B('Ofta en högskoleexamen (samhällsvetenskap, juridik, ekonomi). Vissa myndigheter anställer direkt efter gymnasiet och utbildar själva.','Often a degree (social science, law, business). Some agencies hire straight after upper secondary and train you themselves.'),
-  at:['vasa','centralen','brunnsparken','gamlestaden'],
-  emp:[['vasa',B('Försäkringskassan','Försäkringskassan (social insurance)')],['centralen',B('Migrationsverket','Migrationsverket')],['brunnsparken',B('Skatteverket och Kronofogden','The tax agency and Kronofogden')],['gamlestaden',B('Arbetsförmedlingen och Göteborgs Stad','Arbetsförmedlingen and the City of Gothenburg')]],
   routes:[
    {k:'uni',stops:[{y:0,gate:1,l:B('Samhällsvetenskap, offentlig förvaltning eller juridik (3 år)','Social science, public administration or law (3 years)')},{y:3,l:B('Handläggare på en myndighet','Case officer at an agency')}]},
    {k:'switch',stops:[{y:0,ty:'work',l:B('Kundtjänst på en myndighet – direkt efter studenten','Customer service at an agency, straight after school')},{y:2,sc:1,l:B('Internutbildning på jobbet','Training on the job')},{y:3,l:B('Handläggare','Case officer')}]},
@@ -95,8 +86,6 @@ var J = {
   pay:B('Runt 40 000 kr som ny, 55 000–70 000 kr som maskinchef','About 40,000 kr starting, 55,000–70,000 kr as chief engineer'),
   hours:B('Skift ombord, ofta två veckor på och två veckor helt ledigt.','Shifts on board, often two weeks on and two weeks fully off.'),
   req:B('Grundläggande behörighet plus Matematik 3 och Fysik 1. Sjötid ingår i utbildningen.','Basic eligibility plus Matematik 3 and Fysik 1. Sea time is part of the training.'),
-  at:['skandia','jarntorget','lindholmen'],
-  emp:[['skandia',B('Rederier och Göteborgs Hamn','Shipping companies and the Port of Gothenburg')],['jarntorget',B('Stena Line','Stena Line')],['lindholmen',B('Chalmers (sjöingenjörsprogrammet)','Chalmers (marine engineering)')]],
   routes:[
    {k:'uni',stops:[{y:0,gate:1,l:B('Sjöingenjörsprogrammet, Chalmers (3 år inkl. sjötid)','Marine engineering, Chalmers (3 years incl. sea time)')},{y:3,l:B('Fartygsingenjör, sen maskinchef','Ship engineer, later chief engineer')}]},
    {k:'voc',stops:[{y:0,ty:'work',l:B('Sjöfartsprogrammet: jobba som motorman','Maritime programme: work as a motorman')},{y:2,sc:1,l:B('YH eller Chalmers med sjövana','YH or Chalmers with sea experience')},{y:5,l:B('Sjöingenjör','Marine engineer')}]},
@@ -109,8 +98,7 @@ var J = {
   pay:B('Runt 30 000 kr som lärling-klar, 38 000–45 000 kr med erfarenhet (ofta ackord)','About 30,000 kr once qualified, 38,000–45,000 kr with experience (often piece rates)'),
   hours:B('Dagtid med tidiga morgnar. Ibland jour.','Daytime with early starts. Sometimes on-call.'),
   req:B('El- och energiprogrammet, sen ca 2 år som lärling till yrkesbevis. Sen auktorisation om du vill ha eget.','The electrical programme, then about 2 years as an apprentice to your trade certificate. Then authorisation if you want your own firm.'),
-  at:['gamlestaden','lindholmen','frolunda','centralen'],nocalc:1,
-  emp:[['gamlestaden',B('Elfirmor och SKF','Electrical firms and SKF')],['lindholmen',B('Byggprojekt och laddinfrastruktur','Construction projects and charging infrastructure')],['frolunda',B('Lokala elfirmor','Local electrical firms')],['centralen',B('Göteborg Energi och Västlänken-bygget','Göteborg Energi and the Västlänken rail project')]],
+  nocalc:1,
   routes:[
    {k:'voc',stops:[{y:0,ty:'work',l:B('El- och energiprogrammet: lärling på elfirma','Electrical programme: apprentice at an electrical firm')},{y:2,l:B('Elektriker med yrkesbevis','Electrician with a trade certificate')}]},
    {k:'komvux',stops:[{y:0,sc:1,l:B('Yrkesvux: el (ca 1–1,5 år)','Adult vocational education: electrical (about 1–1.5 years)')},{y:1.5,ty:'work',l:B('Lärling på elfirma','Apprentice at an electrical firm')},{y:3.5,l:B('Elektriker','Electrician')}]},
@@ -123,8 +111,6 @@ var J = {
   pay:B('Runt 38 000 kr som ny, 50 000–65 000 kr med erfarenhet','About 38,000 kr starting, 50,000–65,000 kr with experience'),
   hours:B('Kontorstider plus ute på plats. Intensivt nära deadlines.','Office hours plus time on site. Intense near deadlines.'),
   req:B('Ofta högskola (ingenjör, ekonom, systemvetare) plus erfarenhet. YH i projektledning finns också.','Often a degree (engineering, business, information systems) plus experience. YH courses in project management exist too.'),
-  at:['lindholmen','torslanda','korsvagen','centralen','molndal'],
-  emp:[['lindholmen',B('Volvo Group, Ericsson och konsultbolag','Volvo Group, Ericsson and consultancies')],['torslanda',B('Volvo Cars','Volvo Cars')],['korsvagen',B('Liseberg och Svenska Mässan','Liseberg and the Swedish Exhibition Centre')],['centralen',B('Byggföretag och Västlänken','Construction firms and Västlänken')],['molndal',B('AstraZeneca','AstraZeneca')]],
   routes:[
    {k:'uni',stops:[{y:0,gate:1,l:B('Ingenjör, ekonom eller systemvetare (3–5 år)','Engineer, business or information systems (3–5 years)')},{y:4,ty:'work',l:B('Jobba i projekt och ta mer ansvar','Work in projects and take on more')},{y:6,l:B('Projektledare','Project manager')}]},
    {k:'yh',stops:[{y:0,l:B('YH: projektledning (1,5–2 år)','YH: project management (1.5–2 years)')},{y:2,ty:'work',l:B('Projektkoordinator','Project coordinator')},{y:4,l:B('Projektledare','Project manager')}]},
@@ -136,8 +122,6 @@ var J = {
   pay:B('Runt 34 000 kr som ny, 45 000–60 000 kr med erfarenhet','About 34,000 kr starting, 45,000–60,000 kr with experience'),
   hours:B('Kontorstider, ibland resor till leverantörer.','Office hours, sometimes travel to suppliers.'),
   req:B('YH eller högskola inom ekonomi, logistik eller juridik.','YH or university in business, logistics or law.'),
-  at:['gamlestaden','torslanda','lindholmen','vasa'],
-  emp:[['gamlestaden',B('SKF','SKF')],['torslanda',B('Volvo Cars','Volvo Cars')],['lindholmen',B('Volvo Group','Volvo Group')],['vasa',B('Göteborgs Stads upphandlingsbolag och regionen','City of Gothenburg procurement and the region')]],
   routes:[
    {k:'yh',stops:[{y:0,l:B('YH: inköpare (ca 2 år)','YH: purchaser (about 2 years)')},{y:2,l:B('Inköpare','Purchaser')}]},
    {k:'uni',stops:[{y:0,gate:1,l:B('Ekonomi eller logistik (3 år)','Business or logistics (3 years)')},{y:3,l:B('Upphandlare eller strategisk inköpare','Procurement officer or strategic buyer')}]},
@@ -329,19 +313,19 @@ var add = {
 };
 N.workplaces.forEach(function(w){ (add[w.id] || []).forEach(function(k){ if(w.j.indexOf(k) < 0) w.j.push(k); }); });
 N.workplaces.push(
- {id:'advokat',x:580,y:626,g:1,n:B('Advokatbyrå','Law firm'),ty:'law',sec:'trygg',near:'chalmers',
+ {id:'advokat',x:580,y:626,g:1,n:B('Advokatbyrå','Law firm'),ty:'law',sec:'trygg',
   d:B('Jurister som hjälper företag och privatpersoner – med avtal, tvister och brottmål.','Lawyers who help companies and people with contracts, disputes and criminal cases.'),
   j:['jurist','hr','inkop']},
- {id:'forskola',x:964,y:62,g:1,n:B('Förskola','Preschool'),ty:'preschool',sec:'skola',near:'angered',
+ {id:'forskola',x:964,y:62,g:1,n:B('Förskola','Preschool'),ty:'preschool',sec:'skola',
   d:B('För barn mellan 1 och 5 år. Det finns flera hundra förskolor i Göteborg.','For 1 to 5-year-olds. Gothenburg has several hundred preschools.'),
   j:['barnskot','fritids','spec']},
- {id:'fk',x:464,y:615,n:B('Försäkringskassan','Försäkringskassan'),ty:'agency',sec:'social',near:'sahl',
+ {id:'fk',x:464,y:615,n:B('Försäkringskassan','Försäkringskassan'),ty:'agency',sec:'social',
   d:B('Betalar ut föräldrapenning, sjukpenning och bostadsbidrag – och utreder vem som har rätt till vad.','Pays out parental benefit, sickness benefit and housing allowance, and investigates who is entitled to what.'),
   j:['handlagg','jurist','utredare','systemvet']},
- {id:'migr',x:852,y:548,n:B('Migrationsverket','Migrationsverket'),ty:'agency',sec:'social',near:'ostra',
+ {id:'migr',x:852,y:548,n:B('Migrationsverket','Migrationsverket'),ty:'agency',sec:'social',
   d:B('Prövar ansökningar om uppehållstillstånd och medborgarskap.','Decides on applications for residence permits and citizenship.'),
   j:['handlagg','jurist','tolk']},
- {id:'bygg',x:961,y:319,g:1,n:B('Byggföretag','Construction company'),ty:'site',sec:'teknik',near:'ostra',
+ {id:'bygg',x:961,y:319,g:1,n:B('Byggföretag','Construction company'),ty:'site',sec:'teknik',
   d:B('Bygger hus, broar och tunnlar. Just nu grävs Västlänken under centrala Göteborg.','Builds homes, bridges and tunnels. Right now the Västlänken rail tunnel is being dug under central Gothenburg.'),
   j:['ingenjor','projled','elektriker','inkop']}
 );

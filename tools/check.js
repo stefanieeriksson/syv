@@ -48,6 +48,7 @@ const jobs = new Set(keys(N.jobs));
 const more = new Set(keys(N.more));
 const dayJobs = new Set(keys(N.dayJob));
 const branches = new Set(keys(N.engBranches));
+const wpJobs = new Set((N.workplaces || []).flatMap(w => w.j || []));
 const anyJob = id => jobs.has(id) || more.has(id) || dayJobs.has(id) || branches.has(id);
 const riasec = new Set(keys(N.riasec));
 const styles = new Set(keys(N.styleNames));
@@ -79,14 +80,14 @@ const checkJob = (id, j, kind) => {
   riasecOk(w, j.r);
   (j.s || []).forEach(s => styles.has(s) || err(`${w}: unknown work style "${s}"`));
   if (j.fc != null && !fc.has(j.fc)) err(`${w}: unknown forecast "${j.fc}"`);
-  (j.at || []).forEach(s => stations.has(s) || err(`${w}: unknown station "${s}" in at`));
+  for (const f of ['at', 'emp']) if (f in j) err(`${w}: has "${f}", but jobs are no longer linked to tram stops (list the job in a workplace's j instead)`);
+  if (!wpJobs.has(id)) err(`${w}: no workplace lists this job (add it to a workplace's j in NS.workplaces); the job page needs at least one`);
   if (!stickers.has(j.art || id)) warn(`${w}: no sticker drawn yet (ART job "${j.art || id}"); it shows the engineer's gear`);
 };
 for (const id of jobs) {
   const j = N.jobs[id];
   checkJob(id, j, 'job');
   if (j.gear != null && !gear.has(j.gear)) err(`job ${id}: unknown gear "${j.gear}"`);
-  (j.emp || []).forEach(e => stations.has(e[0]) || err(`job ${id}: unknown station "${e[0]}" in emp`));
   (j.routes || []).forEach(r => routeTypes.has(r.k) || err(`job ${id}: unknown route type "${r.k}"`));
   (j.nb || []).forEach(n => anyJob(n) || err(`job ${id}: neighbour "${n}" in nb is not a job`));
   if (j.piv) (j.piv.p || []).forEach(p => !p.to || anyJob(p.to) || err(`job ${id}: pivot to "${p.to}" is not a job`));
@@ -112,6 +113,7 @@ for (const id of dayJobs) {
 });
 
 // ---------- map: stations, lines, workplaces ----------
+(N.stations || []).forEach(s => 'emp' in s && err(`station ${s.id}: has "emp", but stops are only drawn on the map now (remove it)`));
 (N.lines || []).forEach((l, i) => (l.p || []).forEach(s => stations.has(s) || err(`line ${l.n || i}: unknown station "${s}"`)));
 (N.workplaces || []).forEach(w => {
   const x = `workplace ${w.id}`;
@@ -119,7 +121,7 @@ for (const id of dayJobs) {
   if (!wpTypes.has(w.ty)) warn(`${x}: type "${w.ty}" is missing from the NS.wpTypes list`);
   if (!buildings.has(w.ty)) err(`${x}: no building drawing for type "${w.ty}"`);
   if (w.sec && !sectors.has(w.sec)) err(`${x}: unknown sector "${w.sec}"`);
-  if (w.near && !stations.has(w.near)) err(`${x}: unknown station "${w.near}" in near`);
+  if ('near' in w) err(`${x}: has "near", but tram stops are only drawn on the map now (remove it)`);
   (w.j || []).forEach(k => anyJob(k) || err(`${x}: job "${k}" does not exist`));
 });
 const wpIds = keys(N.workplaces);

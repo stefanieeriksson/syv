@@ -24,7 +24,7 @@ const UI = {
  'map.t':['Kartan','The map'],
  'map.show':['Visa var jobbet finns','Show where a job is'],'map.all':['Alla','All'],
  'map.start':['Börja här','Start here'],'map.swipe':['Börja svepa','Start swiping'],'map.hob':['Lägg till hobbys','Add your hobbies'],'map.play':['Spela en dag','Play a day'],'map.done':['Klar','Done'],'map.more':['{0} jobb till','{0} more jobs'],'map.moreT':['Svep dem alla','Swipe them all'],
- 'st.back':['Kartan','The map'],'st.line':['Linje {0}','Line {0}'],'st.who':['Här jobbar man på','Who works here'],'st.jobs':['Jobb vid hållplatsen','Jobs at this stop'],
+ 'back.map':['Kartan','The map'],
  'j.play':['Spelbar dag','Playable day'],'j.gem':['Dold pärla','Hidden gem'],'j.exL':['Hållplatsen är bara ett exempel. Jobbet finns på många ställen:','The stop is just an example. This job is in many places:'],
  'j.pay':['Lön (ungefär)','Pay (approx.)'],'j.hours':['Arbetstider','Hours'],'j.way':['Vägen in','Way in'],'j.close':['Granne till','Next door to'],'j.closeP':['som du kan spela','which you can play'],
  'j.start':['Spela en dag som {0}','Play a day as {0}'],'j.cont':['Fortsätt dagen','Continue the day'],'j.ticket':['Se din biljett','See your ticket'],'j.showMap':['Visa på kartan','Show on the map'],
@@ -61,7 +61,7 @@ const UI = {
  'map.lB':['Varje byggnad är en arbetsplats. Peka på en för att se vilka jobb som finns där – eller välj ett jobb och se var det finns.','Every building is a workplace. Point at one to see which jobs are there, or pick a job to see where it exists.'],
  'map.lgB1':['Arbetsplats – peka för att se jobben','Workplace – point at it to see the jobs'],'map.lgB3':['Lyser när det passar dig','Lights up when it fits you'],'map.lgB4':['Här finns jobbet','The job is here'],
  'map.noteB':['Byggnaderna är förenklade och placerade ungefär. Riktiga namn är bara för orientering – ingen koppling till företagen. Byggnader utan företagsnamn är exempel på en sorts arbetsplats som finns på många ställen.','Buildings are simplified and roughly placed. Real names are for orientation only, with no affiliation. Buildings without a company name are examples of a kind of workplace found in many places.'],
- 'wp.near':['Nära {0}','Near {0}'],'wp.gen':['Exempel','Example'],'wp.genL':['En sorts arbetsplats – det finns många sådana i stan.','A kind of workplace – there are lots of these around the city.'],'wp.realL':['Namnet är bara för orientering. Ingen koppling till företaget.','The name is for orientation only, with no affiliation.'],
+ 'wp.gen':['Exempel','Example'],'wp.genL':['En sorts arbetsplats – det finns många sådana i stan.','A kind of workplace – there are lots of these around the city.'],'wp.realL':['Namnet är bara för orientering. Ingen koppling till företaget.','The name is for orientation only, with no affiliation.'],
  'wp.more':['+{0} till','+{0} more'],'wp.open':['Klicka för att se alla jobb','Click to see all the jobs'],'wp.tap':['Tryck igen för att öppna','Tap again to open'],'wp.jobs':['Jobb här','Jobs here'],'wp.jobsL':['{0} olika jobb på den här arbetsplatsen. Tryck på ett för att läsa mer.','{0} different jobs at this workplace. Tap one to read more.'],
  'map.startTB':['Svep några jobb först så tänds byggnaderna som passar dig. Eller hoppa rakt in i en dag.','Swipe a few jobs first and the buildings that fit you light up. Or jump straight into a day.'],
  'j.exB':['Till exempel på {0}','For example at {0}'],'j.alsoB':['…men också på','…but also at'],
@@ -173,14 +173,13 @@ function route(){
   const h = (location.hash || '#map').slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
   V = v;
-  document.querySelectorAll('[data-v]').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'map' && (v === 'st' || v === 'wp' || v === 'job' || v === 'day')); if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('[data-v]').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'map' && (v === 'wp' || v === 'job' || v === 'day')); if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const view = $('#view');
   if(v === 'swipe') view.innerHTML = vSwipe();
   else if(v === 'hobbies') view.innerHTML = vHobbies();
   else if(v === 'scenarios') view.innerHTML = vScen();
   else if(v === 'overview') view.innerHTML = vOver();
   else if(v === 'pet') view.innerHTML = sideHTML(true);
-  else if(v === 'st' && stOf(arg)) view.innerHTML = vStation(arg);
   else if(v === 'wp' && wpOf(arg)) view.innerHTML = vWP(arg);
   else if(v === 'job' && ALL[arg]){ S.seen[arg] = 1; save(); view.innerHTML = vJob(arg); }
   else if(v === 'day' && N.days[arg]) view.innerHTML = vDay(arg);
@@ -247,8 +246,8 @@ let TIP = null, PTR = 'mouse', PTRT = 0;
 function tipHTML(w){
   const hl = (location.hash.match(/^#map-(.+)$/) || [])[1];
   let ids = w.j.slice(); if(hl && ids.includes(hl)) ids = [hl].concat(ids.filter(k => k !== hl));
-  const shown = ids.slice(0, 4), more = ids.length - shown.length, st = stOf(w.near);
-  return '<div class="tph">' + A.bld(w.ty, w.sec, 'tpb') + '<div><b>' + esc(tx(w.n)) + '</b><small>' + (w.g ? '<span class="tg">' + t('wp.gen') + '</span>' : '') + t('wp.near', esc(st.name)) + '</small></div></div>' +
+  const shown = ids.slice(0, 4), more = ids.length - shown.length;
+  return '<div class="tph">' + A.bld(w.ty, w.sec, 'tpb') + '<div><b>' + esc(tx(w.n)) + '</b>' + (w.g ? '<small><span class="tg">' + t('wp.gen') + '</span></small>' : '') + '</div></div>' +
     '<ul class="tpj">' + shown.map(k => '<li>' + thumb(k, 'xs') + '<span>' + esc(ALL[k].t) + '</span></li>').join('') + '</ul>' +
     '<div class="tpf">' + (more > 0 ? '<span class="tpm">' + t('wp.more', more) + '</span>' : '<span></span>') + '<span class="tpo">' + (PTR === 'touch' ? t('wp.tap') : t('wp.open')) + '</span></div>';
 }
@@ -278,28 +277,17 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => { const g = e.target.closest && e.target.closest('.wp[data-wp]'); if(g && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); location.hash = '#wp-' + g.dataset.wp; } if(e.key === 'Escape') hideTip(); });
 /* workplace page */
 function vWP(id){
-  const w = wpOf(id), s = N.sectors[w.sec], st = stOf(w.near), lines = N.lines.filter(L => L.p.includes(w.near));
-  let h = '<a class="back" href="#map">' + ic('back') + t('st.back') + '</a>';
-  h += '<section class="jhero wph" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart wpart">' + A.bld(w.ty, w.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (w.g ? ' <span class="chip gen">' + t('wp.gen') + '</span>' : '') + '<h2 class="jtitle">' + esc(tx(w.n)) + '</h2><p class="lede">' + esc(tx(w.d)) + '</p><div class="chips"><span class="chip">' + ic('pin') + t('wp.near', esc(st.name)) + '</span>' + lines.map(L => '<span class="chip line" style="--lc:' + L.c + '"><i></i>' + t('st.line', L.n) + '</span>').join('') + '</div><p class="small muted">' + (w.g ? t('wp.genL') : t('wp.realL')) + '</p></div></section>';
+  const w = wpOf(id), s = N.sectors[w.sec];
+  let h = '<a class="back" href="#map">' + ic('back') + t('back.map') + '</a>';
+  h += '<section class="jhero wph" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart wpart">' + A.bld(w.ty, w.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (w.g ? ' <span class="chip gen">' + t('wp.gen') + '</span>' : '') + '<h2 class="jtitle">' + esc(tx(w.n)) + '</h2><p class="lede">' + esc(tx(w.d)) + '</p><p class="small muted">' + (w.g ? t('wp.genL') : t('wp.realL')) + '</p></div></section>';
   h += '<section class="sec"><h2 class="h2">' + t('wp.jobs') + '</h2><p class="muted">' + t('wp.jobsL', w.j.length) + '</p><div class="grid">' + w.j.map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
-  return h;
-}
-
-/* station */
-const jobsAt = id => Object.keys(ALL).filter(k => ALL[k].at.includes(id)).sort((a, b) => (ALL[b].at[0] === id) - (ALL[a].at[0] === id));
-function vStation(id){
-  const st = stOf(id), lines = N.lines.filter(L => L.p.includes(id));
-  let h = '<a class="back" href="#map">' + ic('back') + t('st.back') + '</a>';
-  h += ptitle(esc(st.name), '', '<div class="chips">' + lines.map(L => '<span class="chip line" style="--lc:' + L.c + '"><i></i>' + t('st.line', L.n) + '</span>').join('') + '</div>');
-  h += '<section class="sec"><h3 class="h3">' + t('st.who') + '</h3><ul class="emp">' + tx(st.emp).map(e => '<li>' + esc(e) + '</li>').join('') + '</ul></section>';
-  h += '<section class="sec"><h3 class="h3">' + t('st.jobs') + '</h3><div class="grid">' + jobsAt(id).map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
   return h;
 }
 
 /* job */
 function vJob(id){
-  const j = ALL[id], anchor = N.jobs[id], s = sec(j), st = stOf(j.at[0]);
-  let h = '<a class="back" href="#map-' + id + '">' + ic('back') + t('st.back') + '</a>';
+  const j = ALL[id], anchor = N.jobs[id], s = sec(j);
+  let h = '<a class="back" href="#map-' + id + '">' + ic('back') + t('back.map') + '</a>';
   h += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + (j.gem ? gemChip() : '') + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) h += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
@@ -307,7 +295,7 @@ function vJob(id){
   h += '</div></section>';
   const ws = wpsFor(id), w0 = ws[0];
   h += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.exB', '<a href="#wp-' + w0.id + '">' + esc(tx(w0.n)) + '</a>') + '</b>' + (ws.length > 1 ? ' ' + t('j.alsoB') + ' ' + ws.slice(1).map(w => '<a href="#wp-' + w.id + '">' + esc(tx(w.n)) + '</a>').join(', ') + '.' : '') + '</div><a class="btn sm" href="#map-' + id + '">' + ic('map') + t('j.showMap') + '</a></div>';
-  h += '<ul class="wlist wpl">' + ws.map(w => '<li><a href="#wp-' + w.id + '">' + A.bld(w.ty, w.sec, 'wli') + '<b>' + esc(tx(w.n)) + '</b></a><span>' + (w.g ? t('wp.gen') + ' · ' : '') + t('wp.near', esc(stOf(w.near).name)) + '</span></li>').join('') + '</ul>';
+  h += '<ul class="wlist wpl">' + ws.map(w => '<li><a href="#wp-' + w.id + '">' + A.bld(w.ty, w.sec, 'wli') + '<b>' + esc(tx(w.n)) + '</b></a><span>' + (w.g ? t('wp.gen') : '') + '</span></li>').join('') + '</ul>';
   h += '</section>';
   h += '<div class="facts">';
   if(anchor) h += '<div class="fact f1">' + ic('chart') + '<b>' + t('j.pay') + '</b>' + esc(tx(j.pay)) + '<small>' + t('j.payN') + '</small></div><div class="fact f2">' + ic('clock') + '<b>' + t('j.hours') + '</b>' + esc(tx(j.hours)) + '</div><div class="fact f3">' + ic('doc') + '<b>' + t('j.need') + '</b>' + esc(tx(j.req)) + '</div>';
@@ -505,7 +493,7 @@ function ticket(id){
   h += '<div class="rline"><span>' + t('d.lines') + '</span><span>' + [...new Set(j.routes.map(r => tx(N.routeTypes[r.k].n)))].join(', ') + '</span></div><div class="rline"><span>' + t('d.out') + '</span><span>' + t('fc.' + j.fc) + '</span></div><div class="rline"><span>' + t('d.gear') + '</span><span>' + esc(tx(N.gear[j.gear].n)) + '</span></div>';
   h += '<div class="rline big"><span>' + t('d.rating') + '</span><span>' + (S.rate[id] ? S.rate[id] + '/5 · ' + t('d.r' + S.rate[id]) : '–') + '</span></div>';
   h += '<p class="tkmsg">' + t(liked >= 2 ? 'd.l2' : liked === 1 ? 'd.l1' : 'd.l0') + '</p>' + (j.grow ? '<p class="tkmsg grow">' + ic('next') + esc(tx(j.grow.rx)) + '</p>' : '') + '<div class="barcode"></div><span class="stamp"><b>' + t('d.stamp') + '</b><small>' + ds + '</small></span></div></div>';
-  h += '<div class="cta center"><a class="btn pri" href="#job-' + dayBase(id) + '">' + t('d.seeLines') + '</a><a class="btn" href="#map">' + ic('map') + t('st.back') + '</a><button type="button" class="btn" id="again">' + ic('undo') + t('d.again') + '</button></div>';
+  h += '<div class="cta center"><a class="btn pri" href="#job-' + dayBase(id) + '">' + t('d.seeLines') + '</a><a class="btn" href="#map">' + ic('map') + t('back.map') + '</a><button type="button" class="btn" id="again">' + ic('undo') + t('d.again') + '</button></div>';
   return h;
 }
 function bindTicket(id){ setTimeout(() => { const a = $('#again'); if(a) a.onclick = () => { S.days[id] = {i:0, m:{p:0,h:0,s:0}, e:100, pk:{}, done:1}; delete S.rate[id]; save(); route(); }; }, 0); }
@@ -514,8 +502,8 @@ function bindTicket(id){ setTimeout(() => { const a = $('#again'); if(a) a.oncli
 const DECK = (() => { const r = Object.keys(ALL); let s = 2026; for(let i = r.length - 1; i > 0; i--){ s = s * 16807 % 2147483647; const k = s % (i + 1); [r[i], r[k]] = [r[k], r[i]]; } return r; })();
 const nextCard = () => DECK.find(id => S.sw[id] == null);
 function cardHTML(id, under){
-  const j = ALL[id], s = sec(j);
-  return '<div class="card' + (under ? ' under' : '') + '" data-id="' + id + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + (under ? '' : '<span class="stamp2 y">' + t('sw.y') + '</span><span class="stamp2 n">' + t('sw.n') + '</span>') + '<div class="cart"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (j.gem ? '<span class="gemst">' + ic('star') + t('j.gem') + '</span>' : '') + A.job(j.art, j.sec) + '</div><div class="cbody"><h3>' + esc(j.t) + '</h3><div class="sub">' + esc(tx(j.sub)) + '</div><p>' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + '<span class="chip">' + ic('pin') + esc(stOf(j.at[0]).name) + (j.at.length > 1 ? ' +' + (j.at.length - 1) : '') + '</span></div></div></div>';
+  const j = ALL[id], s = sec(j), ws = wpsFor(id);
+  return '<div class="card' + (under ? ' under' : '') + '" data-id="' + id + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + (under ? '' : '<span class="stamp2 y">' + t('sw.y') + '</span><span class="stamp2 n">' + t('sw.n') + '</span>') + '<div class="cart"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (j.gem ? '<span class="gemst">' + ic('star') + t('j.gem') + '</span>' : '') + A.job(j.art, j.sec) + '</div><div class="cbody"><h3>' + esc(j.t) + '</h3><div class="sub">' + esc(tx(j.sub)) + '</div><p>' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + '<span class="chip">' + ic('pin') + esc(tx(ws[0].n)) + (ws.length > 1 ? ' +' + (ws.length - 1) : '') + '</span></div></div></div>';
 }
 function pattern(){
   const n = Object.keys(S.sw).length; if(n < 12) return null;
