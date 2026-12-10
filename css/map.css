@@ -1,0 +1,27 @@
+/* css/map.css: the tram map (both versions), stations and workplaces */
+/* map */
+.jobpick{display:flex;align-items:center;gap:10px;margin:0 0 10px}.jobpick .lab{margin:0;flex:none}
+.chip.pk{font-size:15px;padding:7px 13px;min-height:40px;box-shadow:0 3px 0 var(--shade);cursor:pointer}
+.chip.pk.on{background:var(--sc,#2c62e3);border-color:var(--sc,#2c62e3);color:#fff}
+.chip.pk small{opacity:.7}
+@media(max-width:600px){.jobpick{flex-direction:column;align-items:stretch}}
+.mapwrap{overflow-x:auto;border-radius:16px;border:2px solid var(--line);background:var(--land);box-shadow:0 3px 0 var(--shade);scrollbar-width:thin}
+.mapwrap svg{display:block;width:100%;min-width:760px;height:auto}
+.st{cursor:pointer}.st.dim{opacity:.38}
+.st text{font:600 22px 'Bricolage Grotesque',sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:7px;stroke-linejoin:round}
+.st .jt{font-size:20px;fill:var(--blue);font-weight:700}
+.st:hover .dot{stroke:var(--blue)}.st:focus{outline:none}.st:focus-visible .dot{stroke:var(--yel);stroke-width:8}
+.area{font:700 36px 'Bricolage Grotesque',sans-serif;fill:var(--mute);opacity:.5}.river{font:italic 600 19px Figtree,sans-serif;fill:var(--blue);opacity:.8}
+.ping{animation:ping 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ping{0%{transform:scale(.6);opacity:.6}100%{transform:scale(1.5);opacity:0}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:var(--mute);font-weight:700}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.lg{display:inline-block;width:14px;height:14px;border-radius:50%;border:3px solid var(--ink);background:var(--stop)}
+.lg.an{width:19px;height:19px;border-width:4px}.lg.lit{box-shadow:0 0 0 5px rgba(255,210,63,.8)}
+.hlcard{margin-top:12px;max-width:560px}
+.starter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}@media(min-width:700px){.starter{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stc{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px;border-radius:13px;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);box-shadow:0 2px 0 var(--shade);transition:transform .18s cubic-bezier(.3,1.6,.5,1)}
+.stc:hover{transform:translateY(-4px) rotate(var(--tilt))}
+.stc .th{width:72px;height:72px;margin-bottom:6px}.stc b{font:700 clamp(18px,4.6vw,22px)/1.1 'Bricolage Grotesque',sans-serif;overflow-wrap:anywhere}.stc.more{background:#e2558f;border-color:#e2558f;color:#fff;justify-content:center;box-shadow:0 2px 0 #8f0f4f}.stc.more span{color:#fff}.stc.more .th{background:rgba(255,255,255,.2)}.stc span{font-size:14px;color:var(--mute);font-weight:700}
+.stc em{position:absolute;top:10px;right:10px;display:flex;align-items:center;gap:3px;font:700 13px Figtree;font-style:normal;background:var(--mint);color:#fff;padding:3px 8px;border-radius:999px}.stc em .ic{width:14px;height:14px}
+.emp{columns:2 240px;padding-left:20px;margin:6px 0 0;font-weight:600}.emp li{break-inside:avoid;margin-bottom:5px}
+.chip.line i{width:12px;height:12px;border-radius:50%;background:var(--lc)}
