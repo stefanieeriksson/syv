@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Lots",
+  "sec": "hav",
+  "r": "R",
+  "s": ["outdoor", "moving"],
+  "fc": "sun",
+  "gem": 1,
+  "sub": {"sv": "Styr in jättefartyg", "en": "Maritime pilot"},
+  "does": {
+    "sv": "Kliv ombord på enorma fartyg ute till havs och styr in dem säkert i hamnen.",
+    "en": "Climb aboard huge ships at sea and steer them safely into the harbour."
+  },
+  "route": {"sv": "Sjökaptenserfarenhet först", "en": "Sea captain experience first"},
+  "workplaces": ["hamn"],
+  "hobbies": ["sleep"],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Tolk",
+  "sec": "kultur",
+  "r": "SA",
+  "s": ["people"],
+  "fc": "sun",
+  "gem": 1,
+  "sub": {"sv": "Rösten mellan två språk", "en": "Interpreter"},
+  "does": {
+    "sv": "Var rösten mellan två personer i rätten, på sjukhuset eller hos polisen. Ditt hemspråk är verktyget.",
+    "en": "Be the voice between two people in court, hospital or police. Your home language is the tool."
+  },
+  "route": {"sv": "Tolkutbildning, sen auktorisation", "en": "Interpreter training, then authorisation"},
+  "workplaces": ["tingsratt", "migr", "polisen", "sahlgrenska", "vardcentral"],
+  "hobbies": ["translate"],
+  "sticker": "sticker.svg"
+}

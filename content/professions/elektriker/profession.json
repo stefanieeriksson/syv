@@ -1,0 +1,132 @@
+{
+  "playable": true,
+  "t": "Elektriker",
+  "sec": "teknik",
+  "art": "elektriker",
+  "sub": {"sv": "Ström överallt", "en": "Electrician"},
+  "r": "RCI",
+  "s": ["things", "moving"],
+  "gear": "hardhat",
+  "fc": "sun",
+  "gem": 1,
+  "does": {
+    "sv": "Dra el i nya hus, laddstolpar, sjukhus och fabriker. Läsa ritningar, felsöka och se till att inget börjar brinna. Eget bolag om du vill.",
+    "en": "Wire new homes, EV chargers, hospitals and factories. Read drawings, find faults and make sure nothing catches fire. Your own company if you want."
+  },
+  "pay": {
+    "sv": "Runt 30 000 kr som lärling-klar, 38 000–45 000 kr med erfarenhet (ofta ackord)",
+    "en": "About 30,000 kr once qualified, 38,000–45,000 kr with experience (often piece rates)"
+  },
+  "hours": {
+    "sv": "Dagtid med tidiga morgnar. Ibland jour.",
+    "en": "Daytime with early starts. Sometimes on-call."
+  },
+  "req": {
+    "sv": "El- och energiprogrammet, sen ca 2 år som lärling till yrkesbevis. Sen auktorisation om du vill ha eget.",
+    "en": "The electrical programme, then about 2 years as an apprentice to your trade certificate. Then authorisation if you want your own firm."
+  },
+  "nocalc": 1,
+  "routes": [
+    {
+      "k": "voc",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {
+            "sv": "El- och energiprogrammet: lärling på elfirma",
+            "en": "Electrical programme: apprentice at an electrical firm"
+          }
+        },
+        {"y": 2, "l": {"sv": "Elektriker med yrkesbevis", "en": "Electrician with a trade certificate"}}
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Yrkesvux: el (ca 1–1,5 år)",
+            "en": "Adult vocational education: electrical (about 1–1.5 years)"
+          }
+        },
+        {"y": 1.5, "ty": "work", "l": {"sv": "Lärling på elfirma", "en": "Apprentice at an electrical firm"}},
+        {"y": 3.5, "l": {"sv": "Elektriker", "en": "Electrician"}}
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: elinstallation eller elkraft (ca 2 år)",
+            "en": "YH: electrical installation or power (about 2 years)"
+          }
+        },
+        {"y": 2, "l": {"sv": "Elektriker eller elkonstruktör", "en": "Electrician or electrical designer"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {"sv": "Jobba som montör eller på lager", "en": "Work as an assembler or in a warehouse"}
+        },
+        {"y": 2, "sc": 1, "l": {"sv": "Yrkesvux: el", "en": "Adult vocational education: electrical"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Lärling", "en": "Apprentice"}},
+        {"y": 5, "l": {"sv": "Elektriker", "en": "Electrician"}}
+      ]
+    }
+  ],
+  "nb": ["automation", "drift", "vind", "ingenjor"],
+  "cut": null,
+  "piv": {
+    "edu": {"sv": "elutbildningen", "en": "electrical training"},
+    "p": [
+      {
+        "to": null,
+        "t": {"sv": "Larm- och säkerhetstekniker", "en": "Alarm and security technician"},
+        "e": 1,
+        "x": {"sv": "Kort kurs", "en": "A short course"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Elkonstruktör", "en": "Electrical designer"},
+        "e": 2,
+        "x": {"sv": "YH, ca 2 år", "en": "YH, about 2 years"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Solcellsinstallatör", "en": "Solar panel installer"},
+        "e": 1,
+        "x": {"sv": "Kort kurs", "en": "A short course"}
+      },
+      {
+        "to": "vind",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "Certifiering för höjdarbete", "en": "Certificate for working at height"}
+      },
+      {
+        "to": "yrkeslar",
+        "t": null,
+        "e": 2,
+        "x": {"sv": "Yrkeslärarprogrammet, 1,5 år", "en": "Vocational teacher programme, 1.5 years"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Eget elföretag", "en": "Your own electrical firm"},
+        "e": 1,
+        "x": {"sv": "Auktorisation", "en": "Authorisation"}
+      }
+    ]
+  },
+  "workplaces": ["gbgenergi", "liseberg", "skf", "volvocars", "bygg", "teknikkonsult"],
+  "hobbies": ["fix"],
+  "sticker": "sticker.svg"
+}

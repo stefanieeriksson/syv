@@ -1,0 +1,32 @@
+{
+  "R": {
+    "n": {"sv": "Praktisk", "en": "Hands-on"},
+    "d": {"sv": "bygga, laga, röra på dig", "en": "building, fixing, moving"},
+    "c": "#ff8a1f"
+  },
+  "I": {
+    "n": {"sv": "Utforskande", "en": "Investigative"},
+    "d": {"sv": "lista ut hur saker funkar", "en": "figuring out how things work"},
+    "c": "#2f6bff"
+  },
+  "A": {
+    "n": {"sv": "Kreativ", "en": "Creative"},
+    "d": {"sv": "skapa och uttrycka", "en": "making and expressing"},
+    "c": "#ff4fa3"
+  },
+  "S": {
+    "n": {"sv": "Social", "en": "Social"},
+    "d": {"sv": "hjälpa, lära ut, ta hand om", "en": "helping, teaching, caring"},
+    "c": "#14b37d"
+  },
+  "E": {
+    "n": {"sv": "Driven", "en": "Enterprising"},
+    "d": {"sv": "leda, övertyga, bestämma", "en": "leading, persuading, deciding"},
+    "c": "#f5a300"
+  },
+  "C": {
+    "n": {"sv": "Strukturerad", "en": "Organising"},
+    "d": {"sv": "ordning, system, få det rätt", "en": "order, systems, getting it right"},
+    "c": "#8b4dff"
+  }
+}

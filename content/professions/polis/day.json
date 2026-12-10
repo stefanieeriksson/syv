@@ -1,0 +1,169 @@
+{
+  "who": {
+    "sv": "Polisinspektör, ingripandeverksamhet, centrala Göteborg",
+    "en": "Police officer, patrol, central Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "14:00",
+      "sc": "office",
+      "x": {
+        "sv": "Kvällspasset börjar. Genomgång: en serie mobilrån runt Nordstan.",
+        "en": "Evening shift starts. Briefing: a series of phone robberies near Nordstan."
+      },
+      "pet": {
+        "sv": "Kvällspass. Jag är nattdjur nu tydligen.",
+        "en": "Evening shift. I'm nocturnal now apparently."
+      },
+      "c": [
+        [
+          {"sv": "Plugga signalementen noga", "en": "Study the suspect descriptions carefully"},
+          "eye",
+          {"s": 2, "e": -2},
+          "I",
+          {
+            "sv": "Du memorerar tre ansikten. Ett känner du igen 22:00.",
+            "en": "You memorise three faces. You'll recognise one at 22:00."
+          }
+        ],
+        [
+          {"sv": "Kolla bilen och utrustningen", "en": "Check the car and kit"},
+          "car",
+          {"h": 2, "e": -2},
+          "R",
+          {
+            "sv": "Radiobatteriet är dött. Tur att du kollade.",
+            "en": "The radio battery is dead. Good thing you checked."
+          }
+        ]
+      ]
+    },
+    {"tsr": "p1"},
+    {
+      "tm": "16:30",
+      "sc": "street",
+      "x": {
+        "sv": "En butik har tagit en 14-åring som snattat. Han är rädd och gråter.",
+        "en": "A shop has caught a 14-year-old shoplifting. He's scared and crying."
+      },
+      "pet": {"sv": "Han är en bebis. Ta det lugnt.", "en": "He's a baby. Go easy."},
+      "c": [
+        [
+          {
+            "sv": "Prata lugnt med honom och ring föräldrarna",
+            "en": "Talk to him calmly and call his parents"
+          },
+          "talk",
+          {"p": 3, "e": -4},
+          "S",
+          {
+            "sv": "Mamman kommer. En orosanmälan skrivs. Han är inte \"en kriminell\", han är 14.",
+            "en": "His mum arrives. A report to social services gets written. He's not \"a criminal\", he's 14."
+          }
+        ],
+        [
+          {"sv": "Följ rutinen, snabbt", "en": "Do it by the book, quickly"},
+          "list",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Korrekt och effektivt – och han gråter fortfarande när ni går.",
+            "en": "Correct, efficient, and he's still crying when you leave."
+          }
+        ]
+      ]
+    },
+    {"tsr": "p2"},
+    {
+      "tm": "19:00",
+      "sc": "car",
+      "x": {
+        "sv": "Matrast. Två timmar rapporter från eftermiddagen väntar.",
+        "en": "Dinner break. Two hours of reports from the afternoon are waiting."
+      },
+      "pet": {
+        "sv": "Rapporter? Jag trodde jobbet var biljakter.",
+        "en": "Reports? I thought this job was car chases."
+      },
+      "c": [
+        [
+          {"sv": "Skriv rapporterna nu", "en": "Write the reports now"},
+          "laptop",
+          {"s": 3, "e": -4},
+          "C",
+          {
+            "sv": "Polisjobbet är ungefär 30 procent skrivande. Åklagaren behöver varje detalj.",
+            "en": "Policing is about 30% writing. Prosecutors need every detail."
+          }
+        ],
+        [
+          {"sv": "Ät först, ordentligt", "en": "Eat first, properly"},
+          "food",
+          {"e": 4},
+          "S",
+          {"sv": "Smart. Långa pass kräver bränsle.", "en": "Smart. Long shifts need fuel."}
+        ]
+      ]
+    },
+    {"tsr": "p3"},
+    {
+      "tm": "22:30",
+      "sc": "street",
+      "x": {
+        "sv": "Du ser någon som matchar ett rånsignalement vid Drottningtorget.",
+        "en": "You spot someone matching a robbery description near Drottningtorget."
+      },
+      "pet": {"sv": "Det är HAN. Kanske. Typ.", "en": "It's HIM. Probably. Maybe."},
+      "c": [
+        [
+          {"sv": "Gå fram lugnt med din kollega", "en": "Approach calmly with your partner"},
+          "people",
+          {"p": 3, "h": 1, "e": -6},
+          "E",
+          {
+            "sv": "Det är han. Han springer inte. Lugnt gripande, ingen dramatik.",
+            "en": "It's him. He doesn't run. Clean arrest, no drama."
+          }
+        ],
+        [
+          {"sv": "Rapportera in och följ på avstånd", "en": "Call it in and follow at a distance"},
+          "phone",
+          {"p": 1, "e": -3},
+          "C",
+          {
+            "sv": "Förstärkning kommer. Han grips två kvarter bort.",
+            "en": "Backup arrives. He's arrested two streets later."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "00:00",
+      "sc": "car",
+      "x": {
+        "sv": "Passet är slut. Kroppen tror att det är mitt på dagen.",
+        "en": "Shift ends. Your body thinks it's noon."
+      },
+      "pet": {"sv": "Jag sover på vagntaket ikväll.", "en": "I'm sleeping on the tram roof tonight."},
+      "c": [
+        [
+          {"sv": "Prata av dig med din kollega", "en": "Debrief with your partner"},
+          "talk",
+          {"p": 2, "e": 1},
+          "S",
+          {
+            "sv": "Ni skrattar åt grejen med elsparkcykeln. Att hantera jobbet är en lagsport.",
+            "en": "You both laugh about the scooter thing. Coping is a team sport."
+          }
+        ],
+        [
+          {"sv": "Åk raka vägen hem", "en": "Go straight home"},
+          "home",
+          {"e": 2},
+          "R",
+          {"sv": "Du somnar 02:00. Skiftliv.", "en": "Sleep comes at 02:00. Shift life."}
+        ]
+      ]
+    }
+  ]
+}

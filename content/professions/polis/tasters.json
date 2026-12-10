@@ -1,0 +1,161 @@
+{
+  "p1": {
+    "g": "observe",
+    "n": {"sv": "Vittnet", "en": "The witness"},
+    "conn": {
+      "sv": "…ska berätta exakt vad som hände på festen – och alla minns olika.",
+      "en": "…try to tell exactly what happened at the party, and everyone remembers it differently."
+    },
+    "how": {
+      "sv": "Du får se en bild i åtta sekunder. Kolla noga. Sen kommer frågorna.",
+      "en": "You see a picture for eight seconds. Look closely. Then the questions come."
+    },
+    "secs": 8,
+    "qs": [
+      {
+        "q": {"sv": "Vilken färg hade jackan?", "en": "What colour was the jacket?"},
+        "o": [{"sv": "Röd", "en": "Red"}, {"sv": "Blå", "en": "Blue"}, {"sv": "Grön", "en": "Green"}],
+        "a": 0
+      },
+      {
+        "q": {"sv": "Vad bar personen på?", "en": "What was the person carrying?"},
+        "o": [
+          {"sv": "En ryggsäck", "en": "A backpack"},
+          {"sv": "En sportbag", "en": "A sports bag"},
+          {"sv": "Ingenting", "en": "Nothing"}
+        ],
+        "a": 0
+      },
+      {
+        "q": {"sv": "Vilket nummer hade spårvagnen?", "en": "What number was the tram?"},
+        "o": [{"sv": "3", "en": "3"}, {"sv": "6", "en": "6"}, {"sv": "11", "en": "11"}],
+        "a": 1
+      },
+      {
+        "q": {"sv": "Vad var klockan?", "en": "What time was it?"},
+        "o": [{"sv": "21:40", "en": "21:40"}, {"sv": "22:15", "en": "22:15"}, {"sv": "20:50", "en": "20:50"}],
+        "a": 0
+      },
+      {
+        "q": {"sv": "Åt vilket håll sprang personen?", "en": "Which way did the person run?"},
+        "o": [
+          {"sv": "Vänster", "en": "Left"},
+          {"sv": "Höger", "en": "Right"},
+          {"sv": "Rakt fram", "en": "Straight ahead"}
+        ],
+        "a": 0
+      }
+    ],
+    "pro": {
+      "sv": "Vittnen minns ofta mindre än de tror – och säkert är inte samma sak som rätt. Därför frågar poliser flera vittnen och letar efter det som stämmer överens.",
+      "en": "Witnesses often remember less than they think, and being sure isn't the same as being right. That's why police ask several witnesses and look for what matches."
+    }
+  },
+  "p2": {
+    "g": "lanes",
+    "n": {"sv": "Radion går varm", "en": "The radio is busy"},
+    "theme": "radio",
+    "conn": {
+      "sv": "…får fem notiser samtidigt och måste välja vilken du svarar på först.",
+      "en": "…get five notifications at once and have to choose which to answer first."
+    },
+    "how": {
+      "sv": "Larm kommer in på radion. Tryck på ett larm och sen på hur bråttom det är.",
+      "en": "Calls come in over the radio. Tap a call, then how urgent it is."
+    },
+    "every": 3000,
+    "lanes": [
+      {"id": "r", "c": "#2f6bff", "n": {"sv": "Blåljus nu", "en": "Blue lights now"}},
+      {"id": "o", "c": "#00a6b8", "n": {"sv": "Åk när ni kan", "en": "Go when you can"}},
+      {"id": "y", "c": "#8b4dff", "n": {"sv": "Någon annan tar det", "en": "Someone else handles it"}},
+      {"id": "g", "c": "#6b7a8c", "n": {"sv": "Kan vänta", "en": "Can wait"}}
+    ],
+    "items": [
+      {
+        "t": {"sv": "Bråk med kniv utanför en bar", "en": "Fight with a knife outside a bar"},
+        "a": "r",
+        "k": {"sv": "Liv i fara. Alla tillgängliga bilar.", "en": "Lives at risk. Every available car."}
+      },
+      {
+        "t": {"sv": "Granne klagar på hög musik kl 23", "en": "Neighbour complains about loud music at 23:00"},
+        "a": "g",
+        "k": {
+          "sv": "Får vänta – om det inte visar sig vara något annat.",
+          "en": "Can wait, unless it turns out to be something else."
+        }
+      },
+      {
+        "t": {"sv": "Bilolycka, en person fastklämd", "en": "Car crash, one person trapped"},
+        "a": "r",
+        "k": {
+          "sv": "Polis, ambulans och räddningstjänst åker samtidigt.",
+          "en": "Police, ambulance and fire service all go."
+        }
+      },
+      {
+        "t": {"sv": "Inbrottslarm i en stängd butik", "en": "Burglar alarm at a closed shop"},
+        "a": "o",
+        "k": {
+          "sv": "Viktigt, men ingen person är i fara just nu.",
+          "en": "Important, but nobody is in danger right now."
+        }
+      },
+      {
+        "t": {"sv": "Någon har hittat en plånbok", "en": "Someone found a wallet"},
+        "a": "y",
+        "k": {
+          "sv": "Kan lämnas som hittegods. Ingen bil behövs.",
+          "en": "Can be handed in as lost property. No car needed."
+        }
+      },
+      {
+        "t": {
+          "sv": "Förvirrad äldre man på en hållplats, minusgrader",
+          "en": "Confused older man at a tram stop, below freezing"
+        },
+        "a": "o",
+        "k": {
+          "sv": "Snart – och kanske ambulans om han är nedkyld.",
+          "en": "Soon, and maybe an ambulance if he's cold."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Poliser prioriterar efter fara för liv först. Mycket av det som kommer in hanteras av någon annan än en polisbil.",
+      "en": "Police prioritise danger to life first. Much of what comes in is handled by someone other than a patrol car."
+    }
+  },
+  "p3": {
+    "g": "timeline",
+    "n": {"sv": "Skriv rapporten", "en": "Write the report"},
+    "conn": {
+      "sv": "…berättar för en kompis vad som hände på festen – i rätt ordning, utan att hoppa.",
+      "en": "…tell a friend what happened at the party, in the right order, without jumping around."
+    },
+    "how": {
+      "sv": "Anteckningarna är huller om buller. Tryck på dem i den ordning de hände. Leta efter tidsledtrådarna.",
+      "en": "Your notes are all over the place. Tap them in the order things happened. Look for the time clues."
+    },
+    "ev": [
+      {
+        "sv": "21:40 – larm: en cykel stulen i Brunnsparken",
+        "en": "21:40: call, a bike stolen in Brunnsparken"
+      },
+      {"sv": "Kvart i tio: ni pratar med cykelägaren", "en": "Quarter to ten: you talk to the bike owner"},
+      {"sv": "21:52 – ett vittne pekar mot Nordstan", "en": "21:52: a witness points towards Nordstan"},
+      {
+        "sv": "Fem i tio: ni ser en röd jacka vid Drottningtorget",
+        "en": "Five to ten: you see a red jacket at Drottningtorget"
+      },
+      {
+        "sv": "22:05 – personen stoppas, cykeln hittas",
+        "en": "22:05: the person is stopped, the bike is found"
+      },
+      {"sv": "Tio över tio: ni ringer ägaren", "en": "Ten past ten: you call the owner"}
+    ],
+    "pro": {
+      "sv": "En rapport i rätt ordning, med tider, är det åklagaren bygger hela fallet på. Poliser skriver mycket – ungefär en tredjedel av tiden.",
+      "en": "A report in the right order, with times, is what the prosecutor builds the whole case on. Police write a lot: roughly a third of their time."
+    }
+  }
+}

@@ -28,19 +28,15 @@ from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# Read the ids to visit straight from the content files (same loading as tools/check.js).
+# Read the ids to visit straight from the content files (same loading as tools/check.js, via tools/load.js).
 IDS_JS = r"""
-const fs = require('fs'), path = require('path'), root = process.argv[1];
-global.window = global; global.addEventListener = () => {};
-for (const f of ['content/data.js', 'content/days.js'])
-  (0, eval)(fs.readFileSync(path.join(root, 'js', f), 'utf8'));
-const N = global.NS;
-console.log(JSON.stringify({
+const root = process.argv[1];
+require(require('path').join(root, 'tools', 'load.js')).load(root).then(({ NS: N }) => console.log(JSON.stringify({
   workplaces: N.workplaces.map(w => w.id),
   jobs: Object.keys(N.jobs),
   more: Object.keys(N.more),
   days: Object.fromEntries(Object.entries(N.days).map(([id, d]) => [id, d.steps.map(s => s.tsr ? 'taster:' + s.tsr : 'moment')]))
-}));
+})));
 """
 
 

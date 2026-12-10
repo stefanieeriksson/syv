@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Controller",
+  "sec": "pengar",
+  "p": "ekonom",
+  "r": "CE",
+  "s": ["data", "people", "desk"],
+  "fc": "sun",
+  "sub": {"sv": "Förklarar siffrorna", "en": "Business controller"},
+  "does": {
+    "sv": "Berätta för chefer vad siffrorna betyder innan de fattar ett dåligt beslut.",
+    "en": "Tell managers what the numbers mean before they make a bad decision."
+  },
+  "route": {"sv": "Ekonom eller YH plus erfarenhet", "en": "Ekonom or YH plus experience"},
+  "workplaces": ["bank", "volvocars", "skf", "volvogroup", "revision"],
+  "hobbies": ["discord", "fantasy", "job", "fashion"],
+  "sticker": "sticker.svg"
+}

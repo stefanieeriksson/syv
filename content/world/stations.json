@@ -1,0 +1,19 @@
+[
+  {"id": "skandia", "name": "Skandiahamnen", "x": 95, "y": 250, "lx": -14, "ly": -20, "ta": "start"},
+  {"id": "torslanda", "name": "Torslanda", "x": 160, "y": 140, "lx": 0, "ly": -22},
+  {"id": "eriksberg", "name": "Eriksberg", "x": 300, "y": 248, "lx": 14, "ly": -22},
+  {"id": "lindholmen", "name": "Lindholmen", "x": 440, "y": 250, "lx": 0, "ly": -24},
+  {"id": "angered", "name": "Angered Centrum", "x": 925, "y": 115, "lx": -24, "ly": 6, "ta": "end"},
+  {"id": "gamlestaden", "name": "Gamlestaden", "x": 800, "y": 300, "lx": 18, "ly": 24, "ta": "start"},
+  {"id": "centralen", "name": "Centralen", "x": 655, "y": 330, "lx": 14, "ly": 28, "ta": "start"},
+  {"id": "brunnsparken", "name": "Brunnsparken", "x": 575, "y": 362, "lx": -22, "ly": 4, "ta": "end"},
+  {"id": "fontells", "name": "Ernst Fontells plats", "x": 735, "y": 405, "lx": 40, "ly": -6, "ta": "start"},
+  {"id": "jarntorget", "name": "Järntorget", "x": 420, "y": 425, "lx": -16, "ly": -8, "ta": "end"},
+  {"id": "vasa", "name": "Vasaplatsen", "x": 540, "y": 445, "lx": 14, "ly": 28, "ta": "start"},
+  {"id": "korsvagen", "name": "Korsvägen", "x": 712, "y": 492, "lx": 18, "ly": 32, "ta": "start"},
+  {"id": "chalmers", "name": "Chalmers", "x": 612, "y": 535, "lx": 16, "ly": 30, "ta": "start"},
+  {"id": "sahl", "name": "Sahlgrenska", "x": 465, "y": 548, "lx": -6, "ly": 30},
+  {"id": "ostra", "name": "Östra sjukhuset", "x": 905, "y": 470, "lx": -6, "ly": 30},
+  {"id": "molndal", "name": "Mölndal", "x": 790, "y": 640, "lx": 18, "ly": 7, "ta": "start"},
+  {"id": "frolunda", "name": "Frölunda Torg", "x": 170, "y": 590, "lx": 0, "ly": 30}
+]

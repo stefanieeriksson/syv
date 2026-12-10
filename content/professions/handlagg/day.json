@@ -1,0 +1,194 @@
+{
+  "who": {
+    "sv": "Handläggare på Försäkringskassan i Göteborg – bostadsbidrag och föräldrapenning",
+    "en": "Case officer at Försäkringskassan in Gothenburg: housing allowance and parental benefit"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "43 nya ärenden i kön. Ett är märkt: ”Brådskande – familjen riskerar att bli vräkt.”",
+        "en": "43 new cases in the queue. One is marked: \"Urgent: the family risks eviction.\""
+      },
+      "pet": {"sv": "43. Jag kan räkna till fyra.", "en": "43. I can count to four."},
+      "c": [
+        [
+          {"sv": "Ta det brådskande först", "en": "Take the urgent one first"},
+          "flag",
+          {"s": 2, "e": -3},
+          "E",
+          {
+            "sv": "Rätt. Ärenden där någon riskerar att fara illa går först.",
+            "en": "Right. Cases where someone could be harmed go first."
+          }
+        ],
+        [
+          {
+            "sv": "Ta dem i ordning – alla ska behandlas lika",
+            "en": "Take them in order: everyone should be treated equally"
+          },
+          "list",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Rättvist i princip, men det brådskande ärendet hade behövts idag.",
+            "en": "Fair in principle, but the urgent case needed handling today."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ha1"},
+    {
+      "tm": "10:00",
+      "sc": "office",
+      "x": {
+        "sv": "Telefontid. En pappa är arg: pengarna har inte kommit och hyran ska betalas på fredag.",
+        "en": "Phone hour. A dad is angry: the money hasn't come and rent is due on Friday."
+      },
+      "pet": {
+        "sv": "Han låter som jag när någon tar min macka.",
+        "en": "He sounds like me when someone takes my sandwich."
+      },
+      "c": [
+        [
+          {"sv": "Låt honom prata klart, kolla sen ärendet", "en": "Let him finish, then check the case"},
+          "phone",
+          {"p": 3, "e": -3},
+          "S",
+          {
+            "sv": "Han lugnar sig när han märker att du tar honom på allvar.",
+            "en": "He calms down when he realises you're taking him seriously."
+          }
+        ],
+        [
+          {"sv": "Förklara direkt vad som saknas", "en": "Explain straight away what's missing"},
+          "doc",
+          {"p": 1, "s": 1, "e": -2},
+          "C",
+          {
+            "sv": "Hyresavtalet saknades. Han skickar det inom en timme.",
+            "en": "The rental contract was missing. He sends it within the hour."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att du inte kan påverka utbetalningsdagen",
+            "en": "Say you can't change the payment date"
+          },
+          "x",
+          {"p": 1, "e": -1},
+          "C",
+          {
+            "sv": "Sant, men han lägger på arg. Det fanns ett vänligare sätt att säga det.",
+            "en": "True, but he hangs up angry. There was a kinder way to put it."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ha2"},
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. En kollega har fått ett hotfullt mejl efter ett avslag.",
+        "en": "Lunch. A colleague has received a threatening email after a rejection."
+      },
+      "pet": {"sv": "Hot? Jag hackar på honom. Med näbben.", "en": "Threats? I'll peck him. With my beak."},
+      "c": [
+        [
+          {"sv": "Hjälp henne att anmäla det till chefen", "en": "Help her report it to the manager"},
+          "flag",
+          {"p": 2, "e": -2},
+          "E",
+          {
+            "sv": "Myndigheter har rutiner för det här. Ingen ska stå ensam.",
+            "en": "Agencies have routines for this. Nobody should be alone with it."
+          }
+        ],
+        [
+          {"sv": "Lyssna och ta en promenad med henne", "en": "Listen and go for a walk with her"},
+          "heart",
+          {"p": 2, "e": 1},
+          "S",
+          {
+            "sv": "Hon behöver prata. Ni anmäler efteråt, tillsammans.",
+            "en": "She needs to talk. You report it afterwards, together."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "14:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med en jurist: i ett ärende säger lagen en sak, men det känns orättvist.",
+        "en": "Meeting with a lawyer: in one case the law says one thing, but it feels unfair."
+      },
+      "pet": {
+        "sv": "Orättvist. Som att måsar inte får komma in på Nordstan.",
+        "en": "Unfair. Like gulls not being allowed into Nordstan."
+      },
+      "c": [
+        [
+          {
+            "sv": "Följ lagen och förklara beslutet noga",
+            "en": "Follow the law and explain the decision carefully"
+          },
+          "doc",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Myndigheter måste följa lagen – men familjen kan överklaga, och du skriver hur.",
+            "en": "Agencies must follow the law, but the family can appeal, and you explain how."
+          }
+        ],
+        [
+          {"sv": "Undersök om det finns ett undantag", "en": "Check whether there's an exception"},
+          "eye",
+          {"s": 2, "e": -3},
+          "I",
+          {
+            "sv": "Det finns! Ett särskilt skäl som ingen hade sett. Juristen nickar.",
+            "en": "There is! A special circumstance nobody had spotted. The lawyer nods."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ha3"},
+    {
+      "tm": "16:00",
+      "sc": "home",
+      "x": {
+        "sv": "Du jobbar hemifrån sista timmen. Fem beslut ska skrivas.",
+        "en": "You work from home for the last hour. Five decisions to write."
+      },
+      "pet": {
+        "sv": "Hemifrån. Jag sitter på ditt tangentbord nu.",
+        "en": "Working from home. I'm sitting on your keyboard now."
+      },
+      "c": [
+        [
+          {"sv": "Skriv alla fem, kort och tydligt", "en": "Write all five, short and clear"},
+          "pen",
+          {"s": 3, "e": -4},
+          "C",
+          {
+            "sv": "Klart 17:00. En familj får besked i morgon i stället för om en vecka.",
+            "en": "Done at 17:00. A family gets an answer tomorrow instead of next week."
+          }
+        ],
+        [
+          {"sv": "Skriv tre ordentligt, resten i morgon", "en": "Write three properly, the rest tomorrow"},
+          "clock",
+          {"s": 2, "e": -1},
+          "C",
+          {
+            "sv": "Kvalitet före fart. Båda funkar – det beror på dagen.",
+            "en": "Quality before speed. Both work: it depends on the day."
+          }
+        ]
+      ]
+    }
+  ]
+}

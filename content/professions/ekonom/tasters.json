@@ -1,0 +1,193 @@
+{
+  "k1": {
+    "g": "cafe",
+    "n": {"sv": "Bullförsäljningen", "en": "The bun sale"},
+    "conn": {
+      "sv": "…och kompisarna säljer något för att samla in till klassresan.",
+      "en": "…and your friends sell something to raise money for the class trip."
+    },
+    "how": {
+      "sv": "Klassen säljer kanelbullar på lunchen. Ingredienserna kostar 6 kr per bulle. Dra i reglagen och se vad som händer.",
+      "en": "The class sells cinnamon buns at lunch. Ingredients cost 6 kr per bun. Move the sliders and watch what happens."
+    },
+    "pro": {
+      "sv": "Högt pris ger mer per bulle men färre köpare. Bakar ni för mycket blir det svinn. Ekonomer letar efter balansen – och kollar alltid kostnaderna, inte bara intäkterna.",
+      "en": "A high price earns more per bun but fewer people buy. Bake too many and you waste. Economists look for the balance, and always check costs, not just income."
+    }
+  },
+  "k2": {
+    "g": "receipts",
+    "n": {"sv": "Kvittokollen", "en": "The receipt check"},
+    "conn": {
+      "sv": "…delar notan efter middagen och någon \"glömt\" att de tog en extra drink.",
+      "en": "…split the bill after dinner and someone \"forgot\" they had an extra drink."
+    },
+    "how": {
+      "sv": "En chef har lämnat in kvitton. Godkänn eller ifrågasätt, ett i taget.",
+      "en": "A manager handed in receipts. Approve or question them, one at a time."
+    },
+    "rc": [
+      {
+        "t": {"sv": "Tåg Göteborg–Stockholm, 2 klass", "en": "Train Gothenburg–Stockholm, 2nd class"},
+        "a": 690,
+        "ok": 1,
+        "k": {"sv": "Rimligt.", "en": "Reasonable."}
+      },
+      {
+        "t": {"sv": "Taxi, inget kvitto", "en": "Taxi, no receipt"},
+        "a": 4900,
+        "ok": 0,
+        "k": {
+          "sv": "Alldeles för mycket för en taxi, och inget kvitto. Fråga först.",
+          "en": "Far too much for a taxi, and no receipt. Ask first."
+        }
+      },
+      {
+        "t": {"sv": "Hotell, 1 natt", "en": "Hotel, 1 night"},
+        "a": 1450,
+        "ok": 1,
+        "k": {"sv": "Normalt.", "en": "Normal."}
+      },
+      {
+        "t": {
+          "sv": "Kundmiddag för 12 personer, ingen kund angiven",
+          "en": "Client dinner for 12, no client named"
+        },
+        "a": 8600,
+        "ok": 0,
+        "k": {
+          "sv": "Vem var kunden? Utan namn går det inte att godkänna.",
+          "en": "Who was the client? Without a name it can't be approved."
+        }
+      },
+      {
+        "t": {"sv": "Laddare till jobbdatorn", "en": "Charger for the work laptop"},
+        "a": 349,
+        "ok": 1,
+        "k": {"sv": "Helt okej.", "en": "Totally fine."}
+      },
+      {
+        "t": {"sv": "Hotell, samma natt igen", "en": "Hotel, the same night again"},
+        "a": 1450,
+        "ok": 0,
+        "k": {
+          "sv": "Dubbelbokat? Samma natt två gånger är värt en fråga.",
+          "en": "Booked twice? The same night twice deserves a question."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Revisorer och ekonomer letar efter det som sticker ut: belopp som inte passar, saknade kvitton, dubbletter. Att fråga är inte att anklaga.",
+      "en": "Auditors and economists look for what stands out: amounts that don't fit, missing receipts, duplicates. Asking isn't accusing."
+    }
+  },
+  "k3": {
+    "g": "dialog",
+    "n": {"sv": "Förhandla om tröjorna", "en": "Negotiate the hoodies"},
+    "conn": {
+      "sv": "…prutar på Blocket eller kommer överens om vem som betalar vad.",
+      "en": "…haggle on a second-hand app, or agree on who pays for what."
+    },
+    "how": {
+      "sv": "Avgångsklassen vill ha 120 studenttröjor. Leverantören börjar på 349 kr styck. Välj dina drag.",
+      "en": "The graduating class wants 120 hoodies. The supplier starts at 349 kr each. Choose your moves."
+    },
+    "meter": {
+      "n": {"sv": "Pris per tröja", "en": "Price per hoodie"},
+      "start": 349,
+      "unit": " kr",
+      "min": 200,
+      "max": 400,
+      "price": 1
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "\"349 kr styck. Det är vårt bästa pris.\"",
+          "en": "\"349 kr each. That's our best price.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "\"Vi har fått 290 kr från en annan leverantör.\"",
+              "en": "\"Another supplier offered us 290 kr.\""
+            },
+            "d": -35,
+            "r": {"sv": "\"Hm. Vi kan gå ner till 315 kr.\"", "en": "\"Hm. We can go down to 315 kr.\""}
+          },
+          {
+            "t": {"sv": "\"Okej, vi tar det.\"", "en": "\"Okay, we'll take it.\""},
+            "d": 0,
+            "r": {"sv": "\"Toppen! Faktura kommer.\"", "en": "\"Great! Invoice is on its way.\""},
+            "end": 1
+          },
+          {
+            "t": {"sv": "\"Vad kostar det om vi beställer 200?\"", "en": "\"What if we order 200?\""},
+            "d": -25,
+            "r": {"sv": "\"För 200 kan vi göra 324 kr.\"", "en": "\"For 200 we can do 324 kr.\""}
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "\"Mer än så kan vi inte gå ner. Tyget har blivit dyrare.\"",
+          "en": "\"We can't go lower than that. Fabric got more expensive.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "\"Kan vi skippa trycket på ryggen?\"",
+              "en": "\"Can we drop the print on the back?\""
+            },
+            "d": -30,
+            "r": {
+              "sv": "\"Utan ryggtryck blir det billigare, ja.\"",
+              "en": "\"Without the back print it's cheaper, yes.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "\"Vi betalar direkt i stället för om 30 dagar.\"",
+              "en": "\"We pay now instead of in 30 days.\""
+            },
+            "d": -15,
+            "r": {"sv": "\"Det gillar vår ekonomiavdelning.\"", "en": "\"Our finance team likes that.\""}
+          },
+          {
+            "t": {"sv": "\"Då går vi någon annanstans.\"", "en": "\"Then we'll go elsewhere.\""},
+            "d": -10,
+            "r": {"sv": "\"...Vänta. Vi kan mötas lite.\"", "en": "\"...Wait. We can meet you a bit.\""}
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "\"Okej, sista budet. Har vi en deal?\"",
+          "en": "\"Okay, last offer. Do we have a deal?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "\"Deal, om ni levererar före studenten.\"",
+              "en": "\"Deal, if you deliver before graduation.\""
+            },
+            "d": 0,
+            "r": {"sv": "\"Det fixar vi. Deal!\"", "en": "\"We'll make that work. Deal!\""}
+          },
+          {
+            "t": {
+              "sv": "\"Tio kronor till så är det klart.\"",
+              "en": "\"Ten more kronor off and it's done.\""
+            },
+            "d": -10,
+            "r": {"sv": "\"...Okej. Deal.\"", "en": "\"...Fine. Deal.\""}
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Inköpare förhandlar med fakta: andra offerter, volym, betalningsvillkor. Bästa affären är ofta den där båda vill göra affärer igen.",
+      "en": "Purchasers negotiate with facts: other quotes, volume, payment terms. The best deal is often one where both sides want to do business again."
+    }
+  }
+}

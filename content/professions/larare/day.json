@@ -1,0 +1,215 @@
+{
+  "who": {
+    "sv": "Gymnasielärare i samhällskunskap och svenska, Angered",
+    "en": "Upper secondary teacher of social studies and Swedish, Angered"
+  },
+  "steps": [
+    {
+      "tm": "07:20",
+      "sc": "staff",
+      "x": {
+        "sv": "Kaffemaskinen i personalrummet är trasig. Du har tre mejl från föräldrar och lektion 08:15.",
+        "en": "The staff-room coffee machine is broken. You have three emails from parents and a lesson at 08:15."
+      },
+      "pet": {"sv": "Inget kaffe. Det här är en brottsplats.", "en": "No coffee. This is a crime scene."},
+      "c": [
+        [
+          {"sv": "Svara på föräldramejlen nu", "en": "Answer the parent emails now"},
+          "mail",
+          {"s": 2, "e": -5},
+          "C",
+          {
+            "sv": "Klart. En undrar varför barnet fick E. Det kräver ett längre svar senare.",
+            "en": "Done. One wants to know why their kid got an E. That needs a longer answer later."
+          }
+        ],
+        [
+          {"sv": "Fixa klassrummet och testa projektorn", "en": "Set up the classroom and test the projector"},
+          "tool",
+          {"h": 2, "e": -3},
+          "R",
+          {
+            "sv": "Bra drag: HDMI-sladden var borta. Kris avvärjd.",
+            "en": "Good call: the HDMI cable was missing. Crisis avoided."
+          }
+        ],
+        [
+          {
+            "sv": "Fråga en kollega om en elev du oroar dig för",
+            "en": "Ask a colleague about a student you're worried about"
+          },
+          "talk",
+          {"p": 2, "e": -3},
+          "S",
+          {
+            "sv": "Hon hade eleven förra året. Du får viktig bakgrund.",
+            "en": "She taught the student last year. You get useful context."
+          }
+        ]
+      ]
+    },
+    {"tsr": "l1"},
+    {
+      "tm": "10:00",
+      "sc": "class",
+      "x": {
+        "sv": "Sara har inte lämnat in något på tre veckor. Hon är smart. Något är fel.",
+        "en": "Sara hasn't handed anything in for three weeks. She's smart. Something's up."
+      },
+      "pet": {"sv": "Klassiker.", "en": "Classic."},
+      "c": [
+        [
+          {"sv": "Prata med henne enskilt efter lektionen", "en": "Talk to her privately after class"},
+          "talk",
+          {"p": 3, "e": -5},
+          "S",
+          {
+            "sv": "Hon jobbar kvällar i sin farbrors butik. Nu vet du vad det handlar om.",
+            "en": "She works evenings at her uncle's shop. Now you know what you're dealing with."
+          }
+        ],
+        [
+          {"sv": "Mejla mentor och föräldrar", "en": "Email her mentor and parents"},
+          "mail",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Rimligt, men hon får veta det av sin mamma och blir sur att du inte frågade henne först.",
+            "en": "Fair, but she hears it from her mum and is annoyed you didn't ask her first."
+          }
+        ],
+        [
+          {
+            "sv": "Ge henne en ny deadline inför klassen",
+            "en": "Give her a new deadline in front of the class"
+          },
+          "flag",
+          {"p": 1, "e": -2},
+          "E",
+          {
+            "sv": "Hon nickar. Du ser att hon inte kommer klara den.",
+            "en": "She nods. You can tell she won't make it."
+          }
+        ]
+      ]
+    },
+    {"tsr": "l2"},
+    {
+      "tm": "12:10",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunchvakt i matsalen. 300 elever, två micros och ett bråk om en stol.",
+        "en": "Lunch duty in the canteen. 300 students, two microwaves and one argument about a chair."
+      },
+      "pet": {
+        "sv": "Jag hade städat här på fyra minuter. Bara så du vet.",
+        "en": "I could clean this place up in four minutes. Just saying."
+      },
+      "c": [
+        [
+          {"sv": "Lös stolbråket", "en": "Sort out the chair argument"},
+          "people",
+          {"p": 3, "e": -6},
+          "S",
+          {
+            "sv": "Löst med ett skämt. Läraryrket är 40 procent standup.",
+            "en": "Solved with a joke. Teaching is 40% stand-up."
+          }
+        ],
+        [
+          {"sv": "Ät snabbt och förbered eftermiddagen", "en": "Eat fast and prep the afternoon"},
+          "food",
+          {"s": 1, "e": -2},
+          "C",
+          {
+            "sv": "En macka på 90 sekunder. Professionell skicklighet.",
+            "en": "A sandwich in 90 seconds. Professional skill."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "14:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Arbetslagsmöte om nästa termins schema. 50 minuter har gått. Inget är bestämt.",
+        "en": "Team meeting about next term's timetable. 50 minutes in. Nothing decided."
+      },
+      "pet": {"sv": "zzz", "en": "zzz"},
+      "c": [
+        [
+          {"sv": "Föreslå en omröstning så alla kan gå", "en": "Suggest a vote so everyone can leave"},
+          "flag",
+          {"p": 2, "e": -3},
+          "E",
+          {
+            "sv": "Det funkar. Kollegorna ser på dig med tacksamhet och lite rädsla.",
+            "en": "It works. Colleagues look at you with gratitude and slight fear."
+          }
+        ],
+        [
+          {"sv": "Rätta förhör diskret under bordet", "en": "Mark quizzes quietly under the table"},
+          "pen",
+          {"s": 1, "e": -2},
+          "C",
+          {"sv": "Tolv klara. Ingen märkte. Förmodligen.", "en": "Twelve done. Nobody noticed. Probably."}
+        ],
+        [
+          {
+            "sv": "Säg vad du faktiskt tycker om schemat",
+            "en": "Say what you really think about the timetable"
+          },
+          "talk",
+          {"p": 2, "e": -5},
+          "S",
+          {
+            "sv": "Ärligt. 15 minuter till, men en bättre plan.",
+            "en": "Honest. Another 15 minutes, but a better plan."
+          }
+        ]
+      ]
+    },
+    {"tsr": "l3"},
+    {
+      "tm": "16:30",
+      "sc": "home",
+      "x": {
+        "sv": "28 uppsatser ska rättas till fredag. Varje tar runt 15 minuter.",
+        "en": "28 essays to mark by Friday. Each takes about 15 minutes."
+      },
+      "pet": {"sv": "Sju timmar. Läsning. Om åsikter.", "en": "Seven hours. Of reading. About opinions."},
+      "c": [
+        [
+          {"sv": "Gör alla ikväll och få det gjort", "en": "Do them all tonight and get it done"},
+          "pen",
+          {"s": 3, "e": -10},
+          "C",
+          {
+            "sv": "Klar 23:00. Morgondagens du är tacksam. Kvällens du är det inte.",
+            "en": "Done at 23:00. Tomorrow-you is grateful. Tonight-you is not."
+          }
+        ],
+        [
+          {"sv": "Sprid ut dem över veckan", "en": "Spread them over the week"},
+          "clock",
+          {"s": 2, "e": -4},
+          "C",
+          {
+            "sv": "Hållbart. Fyra om dagen, plus kaffe när maskinen är lagad.",
+            "en": "Sustainable. Four a day, plus coffee once the machine is fixed."
+          }
+        ],
+        [
+          {"sv": "Ge feedback som röstmemon", "en": "Give feedback as voice notes"},
+          "phone",
+          {"s": 2, "e": -5},
+          "A",
+          {
+            "sv": "Snabbare för dig, och eleverna lyssnar faktiskt.",
+            "en": "Faster for you, and students actually listen to them."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Medicinteknisk ingenjör",
+  "sec": "teknik",
+  "p": "lakare",
+  "r": "RIC",
+  "s": ["things", "moving"],
+  "fc": "sun",
+  "sub": {"sv": "Sjukhusets maskiner", "en": "Medical device engineer"},
+  "does": {
+    "sv": "Håller sjukhusets maskiner vid liv: respiratorer, röntgen, pumpar.",
+    "en": "Keep the hospital's machines alive: ventilators, scanners, pumps."
+  },
+  "route": {"sv": "Högskoleingenjör (3 år) eller YH", "en": "Bachelor of engineering (3 years) or YH"},
+  "workplaces": ["molndalsjh", "sahlgrenska", "teknikkonsult"],
+  "hobbies": ["fix"],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,160 @@
+{
+  "who": {
+    "sv": "Controller på ett industriföretag, Göteborg",
+    "en": "Controller at an industrial company, Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "Månadsskifte. En avdelning har dragit över budgeten med 3 miljoner.",
+        "en": "Month-end. One department is 3 million over budget."
+      },
+      "pet": {
+        "sv": "3 miljoner. I räkmackor är det... mycket.",
+        "en": "3 million. In prawn sandwiches that's... a lot."
+      },
+      "c": [
+        [
+          {"sv": "Gräv i siffrorna själv", "en": "Dig into the numbers yourself"},
+          "chart",
+          {"s": 3, "e": -4},
+          "I",
+          {
+            "sv": "Hittat: en stor order var bokad två gånger. Ingen katastrof, ett slarvfel.",
+            "en": "Found it: a big order was booked twice. Not a disaster, a typo."
+          }
+        ],
+        [
+          {"sv": "Ring avdelningschefen direkt", "en": "Call the department head straight away"},
+          "phone",
+          {"p": 2, "e": -3},
+          "E",
+          {
+            "sv": "Hon går i försvar. Du borde ha kollat först.",
+            "en": "She gets defensive. You should have checked first."
+          }
+        ]
+      ]
+    },
+    {"tsr": "k1"},
+    {
+      "tm": "10:00",
+      "sc": "factory",
+      "x": {
+        "sv": "Möte med fabrikschefen. Han vill ha en ny maskin för 12 miljoner.",
+        "en": "Meeting with the factory manager. He wants a new machine: 12 million."
+      },
+      "pet": {"sv": "Fråga om den gör ost. Nej? Då nej.", "en": "Ask if it makes cheese. No? Then no."},
+      "c": [
+        [
+          {"sv": "Fråga hur den betalar sig", "en": "Ask how it pays for itself"},
+          "chart",
+          {"p": 2, "e": -3},
+          "E",
+          {
+            "sv": "Sju år, säger han. Ni bygger kalkylen ihop.",
+            "en": "Seven years, he says. You agree to build the business case together."
+          }
+        ],
+        [
+          {"sv": "Be om siffrorna skriftligt", "en": "Ask for the numbers in writing"},
+          "doc",
+          {"s": 2, "e": -2},
+          "C",
+          {"sv": "Okej, men han känner sig misstrodd.", "en": "Fine, but he feels like you don't trust him."}
+        ]
+      ]
+    },
+    {"tsr": "k2"},
+    {
+      "tm": "13:00",
+      "sc": "office",
+      "x": {
+        "sv": "Prognos i Excel. Det är lugnt. Hörlurar på.",
+        "en": "Building the forecast in Excel. It's quiet. Headphones on."
+      },
+      "pet": {"sv": "Kalkylark. Rutnätet. Min ärkefiende.", "en": "Spreadsheet. The grid. My nemesis."},
+      "c": [
+        [
+          {"sv": "Bygg en smart modell med scenarier", "en": "Build a smart model with scenarios"},
+          "chart",
+          {"s": 3, "e": -3},
+          "I",
+          {
+            "sv": "Bästa fall, sämsta fall, troligast. Ekonomichefen kommer älska den.",
+            "en": "Best case, worst case, likely. The finance director will love it."
+          }
+        ],
+        [
+          {"sv": "Kopiera förra årets och justera", "en": "Copy last year's and adjust"},
+          "doc",
+          {"s": 2, "e": -1},
+          "C",
+          {
+            "sv": "Snabbt, men du missar att stålpriset gått upp 20 procent.",
+            "en": "Quick, but you miss that steel prices went up 20%."
+          }
+        ]
+      ]
+    },
+    {"tsr": "k3"},
+    {
+      "tm": "15:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Du presenterar prognosen för ledningsgruppen.",
+        "en": "You present the forecast to the management team."
+      },
+      "pet": {"sv": "Stå rakt. Burra fjädrarna.", "en": "Stand tall. Puff your feathers."},
+      "c": [
+        [
+          {"sv": "Berätta historien bakom siffrorna", "en": "Tell the story behind the numbers"},
+          "talk",
+          {"p": 3, "e": -4},
+          "E",
+          {
+            "sv": "De lyssnar faktiskt. Siffror plus en historia flyttar beslut.",
+            "en": "They actually listen. Numbers plus a story move decisions."
+          }
+        ],
+        [
+          {"sv": "Visa varje detalj", "en": "Show every detail"},
+          "chart",
+          {"s": 2, "e": -4},
+          "C",
+          {"sv": "Bild 34. Någon kollar mobilen.", "en": "Slide 34. Someone is checking their phone."}
+        ]
+      ]
+    },
+    {
+      "tm": "17:00",
+      "sc": "street",
+      "x": {"sv": "Klart för dagen.", "en": "Done for the day."},
+      "pet": {
+        "sv": "Tjänade vi pengar? Finns det fikapengar?",
+        "en": "Did we make money? Is there fika money?"
+      },
+      "c": [
+        [
+          {"sv": "Afterwork med kollegorna vid Avenyn", "en": "After-work with colleagues near Avenyn"},
+          "people",
+          {"p": 2, "e": 1},
+          "S",
+          {"sv": "Nätverkande, fast med pommes.", "en": "Networking, but with fries."}
+        ],
+        [
+          {"sv": "Åk hem", "en": "Head home"},
+          "home",
+          {"e": 3},
+          "C",
+          {
+            "sv": "Tidig kväll inför morgondagens bokslut.",
+            "en": "Early night before tomorrow's year-end work."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "playable": true,
+  "t": "Ingenjör",
+  "sec": "teknik",
+  "art": "ingenjor",
+  "sub": {"sv": "Civil- eller högskoleingenjör", "en": "Engineer (civil- or högskoleingenjör)"},
+  "r": "IRC",
+  "s": ["things", "ideas", "desk"],
+  "gear": "hardhat",
+  "fc": "sun",
+  "does": {
+    "sv": "Konstruera, testa och förbättra saker – från bilmjukvara till kullager och elnät. Mest problemlösning i team, ibland ute i fabriken.",
+    "en": "Design, test and improve things, from car software to bearings to power grids. Mostly problem-solving in a team, some time on the factory floor."
+  },
+  "pay": {
+    "sv": "Runt 38 000 kr som ny, 55 000–65 000 kr med erfarenhet",
+    "en": "About 38,000 kr starting, 55,000–65,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Kontorstider, ofta flexibelt och delvis hemifrån. Mer att göra innan lanseringar.",
+    "en": "Office hours, often flexible and partly remote. Crunch before launches."
+  },
+  "req": {
+    "sv": "Civilingenjör: grundläggande behörighet plus Fysik 2, Kemi 1 och Matematik 4.",
+    "en": "Civilingenjör: basic eligibility plus Fysik 2, Kemi 1 and Matematik 4."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Civilingenjör (5 år, t.ex. Chalmers)",
+            "en": "Master of engineering (5 years, e.g. Chalmers)"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Jobb på Volvo, SKF, Ericsson eller konsultbolag",
+            "en": "Jobs at Volvo, SKF, Ericsson or consultancies"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {"y": 0, "gate": 1, "l": {"sv": "Högskoleingenjör (3 år)", "en": "Bachelor of engineering (3 years)"}},
+        {
+          "y": 3,
+          "l": {"sv": "Ingenjör. Kan bygga på med master senare", "en": "Engineer. Can add a master later"}
+        }
+      ]
+    },
+    {
+      "k": "bas",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Tekniskt basår: fixar matte och fysik (1 år)",
+            "en": "Technical foundation year: fixes maths and physics (1 year)"
+          }
+        },
+        {"y": 1, "gate": "b", "l": {"sv": "Valfritt ingenjörsprogram", "en": "Any engineering programme"}},
+        {"y": 4, "l": {"sv": "Ingenjör", "en": "Engineer"}}
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {"sv": "YH: automation eller konstruktion (2 år)", "en": "YH: automation or design (2 years)"}
+        },
+        {"y": 2, "l": {"sv": "Tekniker på t.ex. Volvo Cars", "en": "Technician at e.g. Volvo Cars"}},
+        {
+          "y": 5,
+          "sc": 1,
+          "l": {"sv": "Plugga vidare till ingenjör om du vill", "en": "Study on to engineer if you want"}
+        }
+      ],
+      "endB": {"y": 8, "l": {"sv": "Ingenjör", "en": "Engineer"}}
+    }
+  ],
+  "nb": ["automation", "kvalitet", "drift", "cad", "sjoing"],
+  "cut": {"n": {"sv": "Civilingenjör (exempel)", "en": "Engineering (example)"}, "v": 19.5},
+  "branchNote": {
+    "sv": "Dagen nedan är en maskiningenjör i produktionen. Byggingenjör och kemiingenjör har egna dagar.",
+    "en": "The day below is a mechanical engineer in production. Civil and chemical engineers have their own days."
+  },
+  "piv": {
+    "edu": {"sv": "ingenjörsutbildningen", "en": "engineering"},
+    "p": [
+      {
+        "to": "projled",
+        "t": null,
+        "e": 0,
+        "x": {
+          "sv": "Inget extra – ingenjörer blir ofta projektledare",
+          "en": "Nothing extra: engineers often become project managers"
+        }
+      },
+      {
+        "to": "datasci",
+        "t": null,
+        "e": 1,
+        "x": {
+          "sv": "Kurser i statistik och maskininlärning",
+          "en": "Courses in statistics and machine learning"
+        }
+      },
+      {
+        "to": "inkop",
+        "t": {"sv": "Teknisk inköpare", "en": "Technical buyer"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": "larare",
+        "t": {"sv": "Lärare i matte och teknik", "en": "Maths and technology teacher"},
+        "e": 2,
+        "x": {"sv": "KPU, 1,5 år", "en": "KPU, 1.5 years"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Patentingenjör", "en": "Patent engineer"},
+        "e": 1,
+        "x": {"sv": "Utbildning på jobbet", "en": "Training on the job"}
+      },
+      {"to": "trafik", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}}
+    ]
+  },
+  "workplaces": [
+    "volvocars",
+    "volvogroup",
+    "skf",
+    "ericsson",
+    "chalmers",
+    "azn",
+    "gbgenergi",
+    "teknikkonsult",
+    "bygg",
+    "stadsbygg"
+  ],
+  "hobbies": [],
+  "sticker": "sticker.svg",
+  "branches": [
+    {
+      "id": "ingmaskin",
+      "t": {"sv": "Maskiningenjör", "en": "Mechanical engineer"},
+      "sub": {"sv": "Maskin och produktion", "en": "Mechanical and production"},
+      "sec": "teknik",
+      "art": "ingmaskin",
+      "day": "ingenjor",
+      "does": {
+        "sv": "Konstruera och förbättra allt som rör sig – och fabrikerna som bygger det: robotar, kullager, motorer.",
+        "en": "Design and improve everything that moves, and the factories that build it: robots, bearings, engines."
+      },
+      "emp": {"sv": "Volvo Cars, SKF, teknikkonsulter", "en": "Volvo Cars, SKF, tech consultancies"},
+      "len": {"sv": "Civ 5 år · Hög 3 år", "en": "Master 5 yrs · Bachelor 3 yrs"},
+      "sticker": "sticker-ingmaskin.svg"
+    },
+    {
+      "id": "ingbygg",
+      "t": {"sv": "Byggingenjör", "en": "Civil engineer"},
+      "sub": {"sv": "Väg och vatten", "en": "Roads, bridges, buildings"},
+      "sec": "teknik",
+      "art": "ingbygg",
+      "day": "ingbygg",
+      "does": {
+        "sv": "Räkna på och planera broar, tunnlar, hus och spårvägar. Västlänken under centrala Göteborg är ett jätteprojekt just nu.",
+        "en": "Calculate and plan bridges, tunnels, homes and tram lines. The Västlänken rail tunnel under central Gothenburg is a huge project right now."
+      },
+      "emp": {
+        "sv": "Byggföretag, Trafikverket, stadsbyggnadskontoret",
+        "en": "Construction firms, the Transport Administration, city planning"
+      },
+      "len": {"sv": "Civ 5 år · Hög 3 år", "en": "Master 5 yrs · Bachelor 3 yrs"},
+      "sticker": "sticker-ingbygg.svg"
+    },
+    {
+      "id": "ingkemi",
+      "t": {"sv": "Kemi- och bioteknikingenjör", "en": "Chemical and biotech engineer"},
+      "sub": {"sv": "Labb och läkemedel", "en": "Labs and medicines"},
+      "sec": "forsk",
+      "art": "ingkemi",
+      "day": "ingkemi",
+      "does": {
+        "sv": "Ta fram nya läkemedel, material och renare processer – från provröret i labbet till stora tankar i fabriken.",
+        "en": "Develop new medicines, materials and cleaner processes, from the test tube in the lab to big tanks in the plant."
+      },
+      "emp": {
+        "sv": "AstraZeneca i Mölndal, kemiindustrin i Stenungsund",
+        "en": "AstraZeneca in Mölndal, the chemical industry in Stenungsund"
+      },
+      "len": {"sv": "Civ 5 år · Hög 3 år", "en": "Master 5 yrs · Bachelor 3 yrs"},
+      "sticker": "sticker-ingkemi.svg"
+    },
+    {
+      "id": "ingel",
+      "t": {"sv": "Elektroingenjör", "en": "Electrical engineer"},
+      "sub": {"sv": "Allt som går på ström", "en": "Everything that runs on electricity"},
+      "sec": "teknik",
+      "art": "ingel",
+      "does": {
+        "sv": "Elsystem, sensorer, laddning och mobilnät – från chip till kraftnät.",
+        "en": "Power systems, sensors, charging and mobile networks, from chips to the grid."
+      },
+      "emp": {"sv": "Ericsson, Göteborg Energi, Volvo", "en": "Ericsson, Göteborg Energi, Volvo"},
+      "len": {"sv": "Civ 5 år · Hög 3 år", "en": "Master 5 yrs · Bachelor 3 yrs"},
+      "sticker": "sticker-ingel.svg"
+    },
+    {
+      "id": "ingdata",
+      "t": {"sv": "Data- och mjukvaruingenjör", "en": "Software engineer"},
+      "sub": {"sv": "Koden i allt", "en": "The code in everything"},
+      "sec": "teknik",
+      "art": "ingdata",
+      "does": {
+        "sv": "Skriv koden i allt från bilar till appar – och testa den så att den inte kraschar på motorvägen.",
+        "en": "Write the code in everything from cars to apps, and test it so it doesn't crash on the motorway."
+      },
+      "emp": {"sv": "Zenseact, Ericsson, spelstudior", "en": "Zenseact, Ericsson, game studios"},
+      "len": {"sv": "Civ 5 år · Hög 3 år", "en": "Master 5 yrs · Bachelor 3 yrs"},
+      "sticker": "sticker-ingdata.svg"
+    },
+    {
+      "id": "indek",
+      "t": {"sv": "Industriell ekonomi", "en": "Industrial engineering and management"},
+      "sub": {"sv": "Teknik plus affärer", "en": "Tech plus business"},
+      "sec": "pengar",
+      "art": "indek",
+      "does": {
+        "sv": "Optimera fabriker, leda projekt och räkna på om en ny idé lönar sig.",
+        "en": "Optimise factories, lead projects and work out whether a new idea will pay."
+      },
+      "emp": {"sv": "Volvo Group, SKF, banker och konsulter", "en": "Volvo Group, SKF, banks and consultants"},
+      "len": {"sv": "Civ 5 år", "en": "Master 5 yrs"},
+      "sticker": "sticker-indek.svg"
+    },
+    {
+      "id": "ingenergi",
+      "t": {"sv": "Energi- och miljöingenjör", "en": "Energy and environment engineer"},
+      "sub": {"sv": "Energi utan att planeten betalar", "en": "Energy without the planet paying"},
+      "sec": "hav",
+      "art": "ingenergi",
+      "does": {
+        "sv": "Fjärrvärme, sol, vind och vätgas – se till att staden har energi utan att klimatet får ta smällen.",
+        "en": "District heating, solar, wind and hydrogen: keep the city powered without the climate taking the hit."
+      },
+      "emp": {
+        "sv": "Göteborg Energi, hamnen, vindkraftsbolag",
+        "en": "Göteborg Energi, the port, wind power companies"
+      },
+      "len": {"sv": "Civ 5 år · Hög 3 år", "en": "Master 5 yrs · Bachelor 3 yrs"},
+      "sticker": "sticker-ingenergi.svg"
+    },
+    {
+      "id": "medtek",
+      "job": "medtek",
+      "emp": {"sv": "Sahlgrenska, Mölnlycke Health Care", "en": "Sahlgrenska, Mölnlycke Health Care"},
+      "len": {"sv": "Hög 3 år eller YH", "en": "Bachelor 3 yrs or YH"}
+    },
+    {
+      "id": "sjoing",
+      "job": "sjoing",
+      "emp": {"sv": "Stena Line, rederier", "en": "Stena Line, shipping companies"},
+      "len": {"sv": "Chalmers, 3 år", "en": "Chalmers, 3 yrs"}
+    }
+  ],
+  "branchDays": {
+    "ingbygg": {
+      "t": "Byggingenjör",
+      "art": "ingbygg",
+      "sub": {"sv": "Väg och vatten", "en": "Civil engineer"},
+      "gear": "hardhat",
+      "r": "RIE"
+    },
+    "ingkemi": {
+      "t": "Kemiingenjör",
+      "art": "ingkemi",
+      "sub": {"sv": "Kemi och bioteknik", "en": "Chemical and biotech engineer"},
+      "gear": "goggles",
+      "r": "IRC"
+    }
+  }
+}

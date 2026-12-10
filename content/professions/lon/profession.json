@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Lönespecialist",
+  "sec": "pengar",
+  "p": "ekonom",
+  "r": "C",
+  "s": ["data", "desk"],
+  "fc": "sun",
+  "sub": {"sv": "Lön den 25:e", "en": "Payroll specialist"},
+  "does": {
+    "sv": "Se till att 5 000 personer får rätt lön den 25:e.",
+    "en": "Make sure 5,000 people get paid the right amount on the 25th."
+  },
+  "route": {"sv": "YH, ca 1,5 år", "en": "YH, about 1.5 years"},
+  "workplaces": ["bank", "skatteverket", "revision"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

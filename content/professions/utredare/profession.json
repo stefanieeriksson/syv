@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Utredare",
+  "sec": "forsk",
+  "p": "beteende",
+  "r": "IC",
+  "s": ["data", "desk", "ideas"],
+  "fc": "cloud",
+  "sub": {"sv": "Svaret politikerna behöver", "en": "Policy analyst"},
+  "does": {
+    "sv": "Gräv i en fråga åt staden eller en myndighet och skriv rapporten som avgör vad som händer.",
+    "en": "Dig into a question for the city or an agency and write the report that decides what happens."
+  },
+  "route": {"sv": "Samhällsvetenskaplig examen", "en": "Social science degree"},
+  "workplaces": ["tingsratt", "skatteverket", "fk", "gu", "polisen", "utredning", "stadsbygg"],
+  "hobbies": ["debate"],
+  "sticker": "sticker.svg"
+}

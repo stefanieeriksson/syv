@@ -1,0 +1,197 @@
+{
+  "who": {
+    "sv": "HR-specialist på ett industriföretag i Gamlestaden",
+    "en": "HR specialist at an industrial company in Gamlestaden"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "En chef ringer: två i hans team vägrar prata med varandra. Samtidigt ska en platsannons ut idag.",
+        "en": "A manager calls: two people in his team refuse to talk to each other. A job ad also has to go out today."
+      },
+      "pet": {
+        "sv": "Två vuxna som inte pratar? Jag och måsen på taket. Bara så du vet.",
+        "en": "Two adults not talking? Me and the gull on the roof. Just so you know."
+      },
+      "c": [
+        [
+          {"sv": "Boka ett möte med chefen först", "en": "Book a meeting with the manager first"},
+          "talk",
+          {"p": 2, "e": -2},
+          "S",
+          {
+            "sv": "Han behöver stöd för att ta samtalet själv. Så funkar HR bäst.",
+            "en": "He needs support to have the conversation himself. That's how HR works best."
+          }
+        ],
+        [
+          {"sv": "Gör klart annonsen – den har deadline", "en": "Finish the ad: it has a deadline"},
+          "pen",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Ute klockan 10. Men chefen ringer igen klockan 11.",
+            "en": "Out at 10. But the manager calls again at 11."
+          }
+        ]
+      ]
+    },
+    {"tsr": "hr2"},
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Intervju för ett jobb som montör. Kandidaten är nervös och svarar kort.",
+        "en": "Interview for an assembler job. The candidate is nervous and gives short answers."
+      },
+      "pet": {
+        "sv": "Nervös? Jag skulle också vara nervös om en mås intervjuade mig.",
+        "en": "Nervous? I'd be nervous too if a gull interviewed me."
+      },
+      "c": [
+        [
+          {
+            "sv": "Börja lätt: ”Berätta om något du fixat som du är stolt över”",
+            "en": "Start easy: \"Tell me about something you fixed that you're proud of\""
+          },
+          "talk",
+          {"p": 3, "e": -2},
+          "S",
+          {
+            "sv": "Han berättar om sin moped. Plötsligt flyter samtalet.",
+            "en": "He talks about his moped. Suddenly the conversation flows."
+          }
+        ],
+        [
+          {
+            "sv": "Följ mallen: samma frågor till alla",
+            "en": "Follow the template: same questions for everyone"
+          },
+          "list",
+          {"s": 1, "p": 1, "e": -2},
+          "C",
+          {
+            "sv": "Rättvist och jämförbart – det är faktiskt viktigt för att undvika diskriminering.",
+            "en": "Fair and comparable, which actually matters for avoiding discrimination."
+          }
+        ],
+        [
+          {
+            "sv": "Ge honom ett praktiskt test i verkstaden",
+            "en": "Give him a practical test in the workshop"
+          },
+          "tool",
+          {"h": 2, "e": -3},
+          "R",
+          {
+            "sv": "Han är grym med händerna. Intervjuer visar inte allt.",
+            "en": "He's brilliant with his hands. Interviews don't show everything."
+          }
+        ]
+      ]
+    },
+    {"tsr": "hr1"},
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. En anställd frågar dig i smyg om hennes lön är rättvis.",
+        "en": "Lunch. An employee quietly asks you whether her pay is fair."
+      },
+      "pet": {"sv": "Lön. Jag får betalt i räkmackor.", "en": "Pay. I get paid in prawn sandwiches."},
+      "c": [
+        [
+          {"sv": "Boka ett eget samtal – inte här", "en": "Book a proper meeting, not here"},
+          "clock",
+          {"p": 2, "e": -1},
+          "C",
+          {
+            "sv": "Löner pratar man inte om över köttbullarna. Hon uppskattar att du tar det på allvar.",
+            "en": "Pay isn't a meatball-table topic. She appreciates you taking it seriously."
+          }
+        ],
+        [
+          {
+            "sv": "Förklara hur lönesättningen funkar, allmänt",
+            "en": "Explain how pay setting works, in general"
+          },
+          "talk",
+          {"p": 2, "e": -2},
+          "S",
+          {
+            "sv": "Hon förstår mer – och vet att hon kan ta upp det på lönesamtalet.",
+            "en": "She understands more, and knows she can raise it at her pay review."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "14:00",
+      "sc": "factory",
+      "x": {
+        "sv": "Skyddsrond i fabriken med skyddsombudet. Ett lyft på linje 3 är tungt, och folk har ont i ryggen.",
+        "en": "Safety walk in the factory with the safety rep. A lift on line 3 is heavy and people have back pain."
+      },
+      "pet": {"sv": "Tunga lyft. Jag lyfter bara pommes.", "en": "Heavy lifting. I only lift chips."},
+      "c": [
+        [
+          {"sv": "Skriv upp det och kräv en lyfthjälp", "en": "Write it up and demand a lifting aid"},
+          "flag",
+          {"p": 1, "h": 1, "e": -3},
+          "E",
+          {
+            "sv": "Arbetsmiljölagen är på din sida. Lyftet beställs inom en månad.",
+            "en": "Work environment law is on your side. The lift aid is ordered within a month."
+          }
+        ],
+        [
+          {"sv": "Prata med de som jobbar där", "en": "Talk to the people who work there"},
+          "people",
+          {"p": 3, "e": -3},
+          "S",
+          {
+            "sv": "De har redan en idé: vänd lådorna. Gratis och genialt.",
+            "en": "They already have an idea: turn the boxes round. Free and genius."
+          }
+        ]
+      ]
+    },
+    {"tsr": "hr3"},
+    {
+      "tm": "16:30",
+      "sc": "office",
+      "x": {
+        "sv": "En anställd har sagt upp sig. Du ska hålla avslutningssamtalet.",
+        "en": "An employee has resigned. You're holding the exit interview."
+      },
+      "pet": {
+        "sv": "Avsked. Som när jag lämnade Brunnsparken. Tungt.",
+        "en": "Goodbyes. Like when I left Brunnsparken. Heavy."
+      },
+      "c": [
+        [
+          {"sv": "Fråga ärligt vad som fick henne att sluta", "en": "Ask honestly what made her leave"},
+          "talk",
+          {"p": 2, "e": -2},
+          "I",
+          {
+            "sv": "”Ingen frågade nånsin hur jag mådde.” Det tar du med till ledningen.",
+            "en": "\"Nobody ever asked how I was doing.\" You take that to management."
+          }
+        ],
+        [
+          {"sv": "Tacka och önska lycka till", "en": "Thank her and wish her luck"},
+          "heart",
+          {"p": 1, "e": 1},
+          "S",
+          {
+            "sv": "Fint, men ni missar chansen att lära er något.",
+            "en": "Nice, but you miss the chance to learn something."
+          }
+        ]
+      ]
+    }
+  ]
+}

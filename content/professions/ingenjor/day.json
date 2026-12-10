@@ -1,0 +1,166 @@
+{
+  "who": {
+    "sv": "Maskiningenjör i produktionen, bilfabriken på Torslanda",
+    "en": "Mechanical engineer in production, the car plant at Torslanda"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "factory",
+      "x": {
+        "sv": "Morgonmöte vid linjen. Robotcell 4 har stannat tre gånger sedan i går – din ändring skulle ha fixat det.",
+        "en": "Morning meeting by the line. Robot cell 4 has stopped three times since yesterday, and your change was supposed to fix it."
+      },
+      "pet": {"sv": "Robotar. Mina konkurrenter.", "en": "Robots. My competition."},
+      "c": [
+        [
+          {"sv": "Säg att du har fastnat och be om hjälp", "en": "Admit you're stuck and ask for help"},
+          "people",
+          {"p": 2, "e": -2},
+          "S",
+          {
+            "sv": "En tekniker såg samma sak förra året. Tio minuter sparade dig två dagar.",
+            "en": "A technician saw the same thing last year. Ten minutes saved you two days."
+          }
+        ],
+        [
+          {"sv": "Säg ”nästan klar” och fortsätt gräva", "en": "Say \"almost done\" and keep digging"},
+          "laptop",
+          {"s": 2, "e": -5},
+          "I",
+          {
+            "sv": "Du hittar det 15:00. En sensor satt två millimeter fel.",
+            "en": "You find it at 15:00. A sensor was two millimetres out."
+          }
+        ]
+      ]
+    },
+    {"tsr": "e1"},
+    {
+      "tm": "10:00",
+      "sc": "testhall",
+      "x": {
+        "sv": "Test av en ny fästanordning i testhallen. Kallt, högljutt och faktiskt kul.",
+        "en": "Testing a new mounting bracket in the test hall. Cold, loud, and actually fun."
+      },
+      "pet": {
+        "sv": "Får jag sitta i förarsätet? Nej? Otrevligt.",
+        "en": "Can I sit in the driver's seat? No? Rude."
+      },
+      "c": [
+        [
+          {"sv": "Kör testet själv", "en": "Run the test yourself"},
+          "car",
+          {"h": 3, "e": -3},
+          "R",
+          {
+            "sv": "Du känner det: fästet vibrerar vid 80 km/h. Nu vet du vad som ska fixas.",
+            "en": "You feel it: the bracket vibrates at 80 km/h. Now you know what to fix."
+          }
+        ],
+        [
+          {"sv": "Följ mätdatan på laptopen", "en": "Watch the data on your laptop"},
+          "chart",
+          {"s": 3, "e": -2},
+          "I",
+          {
+            "sv": "Du ser vibrationen i kurvorna. Mindre kul, samma svar.",
+            "en": "You spot the vibration in the curves. Less fun, same answer."
+          }
+        ]
+      ]
+    },
+    {"tsr": "e2"},
+    {
+      "tm": "13:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med teamet i Kina. Annan tidszon, andra antaganden.",
+        "en": "Meeting with the team in China. Different time zone, different assumptions."
+      },
+      "pet": {"sv": "Ni hao. Det är allt jag har.", "en": "Ni hao. That's all I've got."},
+      "c": [
+        [
+          {
+            "sv": "Rita ett diagram så alla ser samma sak",
+            "en": "Draw a diagram so everyone sees the same thing"
+          },
+          "pen",
+          {"p": 2, "s": 1, "e": -3},
+          "A",
+          {
+            "sv": "Bilder slår engelska som gemensamt språk.",
+            "en": "Pictures beat English as a common language."
+          }
+        ],
+        [
+          {"sv": "Skriv ett tydligt mejl efteråt", "en": "Write a clear follow-up email"},
+          "mail",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Tråkigt och avgörande. Halva ingenjörsjobbet är kommunikation.",
+            "en": "Boring and crucial. Half of engineering is communication."
+          }
+        ]
+      ]
+    },
+    {"tsr": "e3"},
+    {
+      "tm": "15:30",
+      "sc": "office",
+      "x": {
+        "sv": "Ritningsgranskning. En ny kollegas 3D-modell funkar, men den är svår att tillverka.",
+        "en": "Drawing review. A new colleague's 3D model works, but it's hard to manufacture."
+      },
+      "pet": {"sv": "Var snäll. Den är liten.", "en": "Be nice. They're small."},
+      "c": [
+        [
+          {"sv": "Sätt er tillsammans och gå igenom den", "en": "Sit down together and go through it"},
+          "people",
+          {"p": 3, "e": -4},
+          "S",
+          {"sv": "Långsammare idag, smidigare för alltid.", "en": "Slower today, smoother forever."}
+        ],
+        [
+          {"sv": "Lämna tydliga kommentarer i modellen", "en": "Leave clear comments in the model"},
+          "doc",
+          {"s": 2, "e": -2},
+          "C",
+          {"sv": "Hen fixar det till i morgon.", "en": "They fix it by tomorrow."}
+        ]
+      ]
+    },
+    {
+      "tm": "17:00",
+      "sc": "street",
+      "x": {
+        "sv": "Klart för dagen. Kontoret töms. Några stannar för brädspelsklubben.",
+        "en": "Done. The office empties. Some people stay for the board game club."
+      },
+      "pet": {
+        "sv": "Brädspel. Äntligen ett möte jag förstår.",
+        "en": "Board games. Finally a meeting I understand."
+      },
+      "c": [
+        [
+          {"sv": "Stanna för spelen", "en": "Stay for the games"},
+          "game",
+          {"p": 2, "e": 2},
+          "S",
+          {
+            "sv": "Du vinner Ticket to Ride. Väldigt ingenjör.",
+            "en": "You win Ticket to Ride. Very engineer."
+          }
+        ],
+        [
+          {"sv": "Cykla hem längs älven", "en": "Cycle home along the river"},
+          "run",
+          {"e": 4},
+          "R",
+          {"sv": "Hisingsbron i solnedgång. Inte illa.", "en": "Hisingsbron at sunset. Not bad."}
+        ]
+      ]
+    }
+  ]
+}

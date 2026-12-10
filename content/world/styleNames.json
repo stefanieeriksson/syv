@@ -1,0 +1,9 @@
+{
+  "people": {"sv": "människor", "en": "people"},
+  "things": {"sv": "saker du kan ta i", "en": "things you can touch"},
+  "data": {"sv": "siffror och data", "en": "numbers and data"},
+  "ideas": {"sv": "idéer", "en": "ideas"},
+  "outdoor": {"sv": "att vara ute", "en": "being outside"},
+  "moving": {"sv": "att vara i rörelse", "en": "being on the move"},
+  "desk": {"sv": "skrivbordet", "en": "a desk"}
+}

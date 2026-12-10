@@ -1,0 +1,124 @@
+{
+  "playable": true,
+  "t": "Barnskötare",
+  "sec": "skola",
+  "art": "barnskot",
+  "sub": {"sv": "På förskolan", "en": "At preschool"},
+  "r": "SRA",
+  "s": ["people", "moving", "outdoor"],
+  "gear": "crayon",
+  "fc": "sun",
+  "does": {
+    "sv": "Ta hand om barn mellan 1 och 5 år: leka, trösta, byta blöjor, gå till skogen och märka när någon behöver lite extra. Ingen dag är den andra lik.",
+    "en": "Look after 1 to 5-year-olds: play, comfort, change nappies, go to the woods and notice when someone needs a bit extra. No two days are the same."
+  },
+  "pay": {
+    "sv": "Runt 27 000 kr som ny, 30 000–32 000 kr med erfarenhet",
+    "en": "About 27,000 kr starting, 30,000–32,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Dagtid enligt schema, någonstans mellan 06:30 och 17:30. Inget jobb med hem.",
+    "en": "Day shifts on a rota, somewhere between 06:30 and 17:30. No work to take home."
+  },
+  "req": {
+    "sv": "Barn- och fritidsprogrammet räcker. Annars en barnskötarutbildning på komvux eller folkhögskola.",
+    "en": "The child and recreation programme is enough. Otherwise a childcare course at komvux or folkhögskola."
+  },
+  "nocalc": 1,
+  "routes": [
+    {
+      "k": "voc",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {
+            "sv": "Barn- och fritidsprogrammet: sök jobb direkt",
+            "en": "Child and recreation programme: apply for jobs straight away"
+          }
+        },
+        {"y": 0.5, "l": {"sv": "Barnskötare", "en": "Childcare worker"}}
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Komvux: barnskötarutbildning (ca 1 år)",
+            "en": "Komvux: childcare course (about 1 year)"
+          }
+        },
+        {"y": 1, "l": {"sv": "Barnskötare", "en": "Childcare worker"}}
+      ]
+    },
+    {
+      "k": "folk",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {"sv": "Folkhögskola: barnskötare (1 år)", "en": "Folkhögskola: childcare (1 year)"}
+        },
+        {"y": 1, "l": {"sv": "Barnskötare", "en": "Childcare worker"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {"sv": "Jobba med något annat, t.ex. i butik", "en": "Work at something else, e.g. retail"}
+        },
+        {
+          "y": 2,
+          "sc": 1,
+          "l": {"sv": "Komvux på kvällar eller distans", "en": "Komvux in the evenings or online"}
+        },
+        {"y": 3, "l": {"sv": "Barnskötare", "en": "Childcare worker"}}
+      ]
+    }
+  ],
+  "nb": ["fritids", "spec", "larare", "behandl"],
+  "cut": null,
+  "piv": {
+    "edu": {"sv": "barnskötarutbildningen", "en": "childcare training"},
+    "p": [
+      {
+        "to": null,
+        "t": {"sv": "Förskollärare", "en": "Preschool teacher"},
+        "e": 2,
+        "x": {
+          "sv": "Förskollärarprogrammet, går att läsa på deltid",
+          "en": "The preschool teacher programme, can be done part-time"
+        }
+      },
+      {
+        "to": null,
+        "t": {"sv": "Elevassistent", "en": "Teaching assistant"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {"to": "fritids", "t": null, "e": 2, "x": {"sv": "Högskola, 3 år", "en": "University, 3 years"}},
+      {"to": "behandl", "t": null, "e": 1, "x": {"sv": "YH, ca 2 år", "en": "YH, about 2 years"}},
+      {
+        "to": null,
+        "t": {"sv": "Undersköterska", "en": "Assistant nurse"},
+        "e": 1,
+        "x": {"sv": "Komvux, ca 1,5 år", "en": "Komvux, about 1.5 years"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Dagbarnvårdare eller eget", "en": "Childminder or your own business"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      }
+    ]
+  },
+  "workplaces": ["forskola"],
+  "hobbies": ["siblings", "coach"],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "CAD-konstruktör",
+  "sec": "teknik",
+  "p": "ingenjor",
+  "r": "RAI",
+  "s": ["things", "desk", "ideas"],
+  "fc": "cloud",
+  "sub": {"sv": "Ritar i 3D", "en": "CAD designer"},
+  "does": {
+    "sv": "Rita delar i 3D på skärmen och se dem bli verkliga.",
+    "en": "Design parts in 3D on screen, then see them made for real."
+  },
+  "route": {"sv": "YH, ca 1,5–2 år", "en": "YH, about 1.5–2 years"},
+  "workplaces": ["volvogroup", "volvocars", "teknikkonsult"],
+  "hobbies": ["draw"],
+  "sticker": "sticker.svg"
+}

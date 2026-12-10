@@ -1,0 +1,320 @@
+{
+  "bs3": {
+    "g": "pack",
+    "n": {"sv": "Packa utflykten", "en": "Pack for the trip"},
+    "conn": {
+      "sv": "…packar inför en heldag på Liseberg och inte vill bära på onödiga grejer.",
+      "en": "…pack for a day at Liseberg without lugging useless stuff around."
+    },
+    "how": {
+      "sv": "Ni ska till skogen med åtta barn i tre timmar, och det kan börja regna. Dra det som behövs till ryggsäcken. Den rymmer 20 enheter.",
+      "en": "You're going to the woods with eight kids for three hours, and it might rain. Drag what's needed into the backpack. It holds 20 units."
+    },
+    "cap": 20,
+    "unit": {"sv": "enheter", "en": "units"},
+    "bag": {"sv": "Ryggsäcken", "en": "The backpack"},
+    "btn": {"sv": "Packa klart", "en": "Done packing"},
+    "items": [
+      {
+        "t": {"sv": "Plåster och första hjälpen", "en": "Plasters and first aid"},
+        "w": 3,
+        "ic": "heart",
+        "need": 1
+      },
+      {"t": {"sv": "Frukt till alla", "en": "Fruit for everyone"}, "w": 4, "ic": "apple", "need": 1},
+      {"t": {"sv": "Vattenflaskor", "en": "Water bottles"}, "w": 3, "ic": "drop", "need": 1},
+      {
+        "t": {"sv": "Telefon med föräldrarnas nummer", "en": "Phone with the parents' numbers"},
+        "w": 1,
+        "ic": "phone",
+        "need": 1,
+        "k": {
+          "sv": "Om något händer måste du nå föräldrar direkt.",
+          "en": "If anything happens you need to reach parents straight away."
+        }
+      },
+      {
+        "t": {"sv": "Extra blöjor och våtservetter", "en": "Spare nappies and wet wipes"},
+        "w": 3,
+        "ic": "list",
+        "need": 1
+      },
+      {
+        "t": {"sv": "Extra vantar och strumpor", "en": "Spare mittens and socks"},
+        "w": 3,
+        "ic": "sun",
+        "need": 1,
+        "k": {"sv": "Blöta barn blir kalla barn.", "en": "Wet kids become cold kids."}
+      },
+      {
+        "t": {"sv": "Glass till alla", "en": "Ice cream for everyone"},
+        "w": 4,
+        "ic": "cookie",
+        "junk": 1,
+        "k": {
+          "sv": "Smälter och kladdar. Spara till sommaren.",
+          "en": "Melts and gets sticky. Save it for summer."
+        }
+      },
+      {
+        "t": {"sv": "Bluetooth-högtalare", "en": "Bluetooth speaker"},
+        "w": 2,
+        "ic": "game",
+        "junk": 1,
+        "k": {"sv": "Skogen låter bättre än Spotify.", "en": "The woods sound better than Spotify."}
+      },
+      {"t": {"sv": "Förstoringsglas", "en": "Magnifying glass"}, "w": 1, "ic": "eye"},
+      {"t": {"sv": "Sittunderlag", "en": "Sit mats"}, "w": 2, "ic": "grid"},
+      {
+        "t": {"sv": "Stor filt", "en": "Big blanket"},
+        "w": 5,
+        "ic": "home",
+        "junk": 1,
+        "k": {
+          "sv": "Sittunderlag gör samma jobb och väger mindre.",
+          "en": "Sit mats do the same job and weigh less."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Barnskötare tänker säkerhet först (första hjälpen, telefon, vatten), sen värme och mat – och sist kul grejer. Packlistan sitter ofta på kylskåpet så att alla gör likadant.",
+      "en": "Childcare workers think safety first (first aid, phone, water), then warmth and food, and fun stuff last. The packing list is often on the fridge so everyone does the same."
+    }
+  },
+  "bs2": {
+    "g": "dialog",
+    "n": {"sv": "Utbrottet", "en": "The meltdown"},
+    "conn": {
+      "sv": "…lugnar en kompis som är rasande efter en förlorad match – utan att säga ”lugna ner dig”.",
+      "en": "…calm down a friend who's furious after losing a match, without saying \"calm down\"."
+    },
+    "how": {
+      "sv": "Elsa, 4, skriker för att hennes strumpa är ”fel”. Hela matsalen tittar. Välj vad du säger. Mätaren visar hur lugn hon är.",
+      "en": "Elsa, 4, is screaming because her sock is \"wrong\". The whole dining room is watching. Choose what to say. The meter shows how calm she is."
+    },
+    "meter": {
+      "n": {"sv": "Elsas lugn", "en": "Elsa's calm"},
+      "start": 15,
+      "lo": {"sv": "Rasande", "en": "Furious"},
+      "hi": {"sv": "Lugn", "en": "Calm"}
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Elsa: ”STRUMPAN ÄR FEEEL!” (ligger på golvet)",
+          "en": "Elsa: \"THE SOCK IS WROOONG!\" (lying on the floor)"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Sätt dig på hennes nivå: ”Strumpan känns fel.”",
+              "en": "Get down to her level: \"The sock feels wrong.\""
+            },
+            "r": {"sv": "Hon tittar upp. Skriker lite mindre.", "en": "She looks up. Screams a bit less."},
+            "d": 25
+          },
+          {
+            "t": {"sv": "”Elsa, det är bara en strumpa.”", "en": "\"Elsa, it's just a sock.\""},
+            "r": {"sv": "”DEN ÄR INTE BARA!” Värre nu.", "en": "\"IT'S NOT JUST!\" Worse now."},
+            "d": -10
+          },
+          {
+            "t": {"sv": "”Om du slutar får du glass.”", "en": "\"If you stop, you get ice cream.\""},
+            "r": {
+              "sv": "Hon slutar. Och lär sig att skrik ger glass. Oj.",
+              "en": "She stops. And learns that screaming gets ice cream. Oops."
+            },
+            "d": 10
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Elsa: ”Den kliar och den har en söm och den är DUM.”",
+          "en": "Elsa: \"It's itchy and it has a seam and it's STUPID.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Vill du ta av den och gå barfota en stund?”",
+              "en": "\"Want to take it off and go barefoot for a bit?\""
+            },
+            "r": {"sv": "”…Ja.” Hon drar av strumpan.", "en": "\"…Yes.\" She pulls the sock off."},
+            "d": 25
+          },
+          {
+            "t": {"sv": "”Alla andra har strumpor på sig.”", "en": "\"Everyone else is wearing socks.\""},
+            "r": {"sv": "”JAG BRYR MIG INTE OM ALLA!”", "en": "\"I DON'T CARE ABOUT EVERYONE!\""},
+            "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Vi kan vända den ut och in så att sömmen inte kliar.”",
+              "en": "\"We could turn it inside out so the seam doesn't itch.\""
+            },
+            "r": {
+              "sv": "Hon funderar. Det är ett vetenskapligt experiment nu.",
+              "en": "She considers it. It's a science experiment now."
+            },
+            "d": 20
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Elsa (snörvlar): ”Får jag sitta i ditt knä?”",
+          "en": "Elsa (sniffling): \"Can I sit on your lap?\""
+        },
+        "o": [
+          {
+            "t": {"sv": "”Klart du får.”", "en": "\"Of course you can.\""},
+            "r": {
+              "sv": "Hon kryper upp. Två minuter senare äter hon fiskpinnar som om inget hänt.",
+              "en": "She climbs up. Two minutes later she's eating fish fingers as if nothing happened."
+            },
+            "d": 30
+          },
+          {
+            "t": {"sv": "”Nej, du är för stor för det.”", "en": "\"No, you're too big for that.\""},
+            "r": {"sv": "Hon börjar gråta igen.", "en": "She starts crying again."},
+            "d": -15
+          },
+          {
+            "t": {"sv": "”Efter maten, okej?”", "en": "\"After lunch, okay?\""},
+            "r": {"sv": "Hon nickar. Deal.", "en": "She nods. Deal."},
+            "d": 12
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Ett utbrott handlar sällan om strumpan. Barnskötare möter känslan först (”den känns fel”), ger val och lugn – och skäller inte. Hjärnan måste lugna sig innan den kan lyssna.",
+      "en": "A meltdown is rarely about the sock. Childcare workers meet the feeling first (\"it feels wrong\"), offer choices and calm, and don't tell off. The brain has to calm down before it can listen."
+    }
+  },
+  "bs1": {
+    "g": "pickup",
+    "n": {"sv": "Hämtningen", "en": "Pick-up time"},
+    "conn": {
+      "sv": "…håller koll på vem som ska åka med vem efter träningen – och vem som glömt sin vattenflaska.",
+      "en": "…keep track of who's getting a lift with whom after practice, and who forgot their water bottle."
+    },
+    "how": {
+      "sv": "Klockan är 15:30 och föräldrarna kommer en i taget. Dra rätt barn till dörren. Har du ett besked att lämna, välj rätt.",
+      "en": "It's 15:30 and parents arrive one at a time. Drag the right child to the door. If there's a message to pass on, choose the right one."
+    },
+    "every": 6500,
+    "kids": [
+      {
+        "id": "noor",
+        "n": "Noor",
+        "look": {"sv": "gula stövlar, flätor", "en": "yellow wellies, plaits"},
+        "c": "#f5c842"
+      },
+      {
+        "id": "ahmed",
+        "n": "Ahmed",
+        "look": {"sv": "dinosaurietröja", "en": "dinosaur jumper"},
+        "c": "#14b37d"
+      },
+      {
+        "id": "elsa",
+        "n": "Elsa",
+        "look": {"sv": "barfota (!), rosa overall", "en": "barefoot (!), pink overalls"},
+        "c": "#ff4fa3"
+      },
+      {
+        "id": "liam",
+        "n": "Liam",
+        "look": {"sv": "glasögon, blå mössa", "en": "glasses, blue hat"},
+        "c": "#2f6bff"
+      },
+      {
+        "id": "sara",
+        "n": "Sara",
+        "look": {"sv": "glasögon, röd mössa", "en": "glasses, red hat"},
+        "c": "#ef5f50"
+      },
+      {
+        "id": "omar",
+        "n": "Omar",
+        "look": {"sv": "brandbilströja", "en": "fire engine jumper"},
+        "c": "#ff8a1f"
+      }
+    ],
+    "parents": [
+      {
+        "say": {"sv": "Hej! Jag hämtar Ahmed.", "en": "Hi! I'm here for Ahmed."},
+        "kid": "ahmed",
+        "c": "#14b37d"
+      },
+      {
+        "say": {
+          "sv": "Hej, jag är Noors mormor. Hon har gula stövlar.",
+          "en": "Hi, I'm Noor's grandma. She has yellow wellies."
+        },
+        "kid": "noor",
+        "c": "#f5c842",
+        "note": {
+          "sv": "Noor åt nästan ingen lunch – hon kan vara hungrig.",
+          "en": "Noor hardly ate any lunch, so she might be hungry."
+        },
+        "wrong": [
+          {"sv": "Noor har varit jättegullig idag!", "en": "Noor's been lovely today!"},
+          {"sv": "Glöm inte att det är fotodag i morgon.", "en": "Don't forget it's photo day tomorrow."}
+        ]
+      },
+      {
+        "say": {
+          "sv": "Jag ska hämta min dotter – hon har glasögon och röd mössa.",
+          "en": "I'm here for my daughter: glasses and a red hat."
+        },
+        "kid": "sara",
+        "c": "#ef5f50"
+      },
+      {
+        "say": {"sv": "Hej! Elsas pappa. Hur har dagen varit?", "en": "Hi! Elsa's dad. How was the day?"},
+        "kid": "elsa",
+        "c": "#ff4fa3",
+        "note": {
+          "sv": "Elsa hade ett utbrott vid lunch men lugnade sig fint. Strumpan ligger i hennes fack.",
+          "en": "Elsa had a meltdown at lunch but calmed down nicely. The sock is in her cubby."
+        },
+        "wrong": [
+          {"sv": "Elsa har varit sjuk idag.", "en": "Elsa has been ill today."},
+          {"sv": "Inget särskilt har hänt.", "en": "Nothing special happened."}
+        ]
+      },
+      {
+        "say": {"sv": "Hämtar Liam, han med blå mössa.", "en": "Here for Liam, the one in the blue hat."},
+        "kid": "liam",
+        "c": "#2f6bff",
+        "note": {
+          "sv": "Liam slog i knät i skogen – det har ett plåster, men titta på det ikväll.",
+          "en": "Liam bumped his knee in the woods. It has a plaster, but have a look tonight."
+        },
+        "wrong": [
+          {"sv": "Liam har lånat hem en bok.", "en": "Liam has borrowed a book."},
+          {"sv": "Liam har varit ute hela dagen.", "en": "Liam was outside all day."}
+        ]
+      },
+      {
+        "say": {"sv": "Hej, Omars mamma!", "en": "Hi, Omar's mum!"},
+        "kid": "omar",
+        "c": "#ff8a1f",
+        "note": {
+          "sv": "Omar var lite varm efter vilan – håll koll ikväll.",
+          "en": "Omar felt a bit warm after nap time, so keep an eye on him tonight."
+        },
+        "wrong": [
+          {"sv": "Omar vill bli brandman.", "en": "Omar wants to be a firefighter."},
+          {"sv": "Omar har ätit jättebra.", "en": "Omar has eaten really well."}
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Barnskötare lämnar bara över barn till den som står på hämtlistan, och ser till att det viktiga – mat, skador, känslor – når hem. Det låter litet, men det är det föräldrar minns.",
+      "en": "Childcare workers only hand children to people on the pick-up list, and make sure the important things (food, bumps, feelings) get home. It sounds small, but it's what parents remember."
+    }
+  }
+}

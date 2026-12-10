@@ -1,0 +1,146 @@
+{
+  "playable": true,
+  "t": "Läkare",
+  "sec": "vard",
+  "art": "lakare",
+  "sub": {"sv": "Doktor", "en": "Doctor"},
+  "r": "ISR",
+  "s": ["people", "ideas", "moving"],
+  "gear": "stetho",
+  "fc": "sun",
+  "does": {
+    "sv": "Undersöka patienter, lista ut vad som är fel, bestämma behandling och förklara så att folk fattar. Sen dokumentera allt.",
+    "en": "Examine patients, work out what is wrong, decide on treatment, and explain it so people understand. Then document everything."
+  },
+  "pay": {
+    "sv": "Runt 40 000 kr som ny, runt 55 000 kr under ST, 75 000–90 000 kr som specialist",
+    "en": "About 40,000 kr starting, about 55,000 kr in specialist training, 75,000–90,000 kr as a specialist"
+  },
+  "hours": {
+    "sv": "Dagtid plus jour: nätter, helger och helgdagar enligt schema.",
+    "en": "Day work plus on-call: nights, weekends and holidays on a rota."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Biologi 2, Fysik 2, Kemi 2 och Matematik 4.",
+    "en": "Basic eligibility plus Biologi 2, Fysik 2, Kemi 2 and Matematik 4."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Läkarprogrammet (6 år, t.ex. Sahlgrenska akademin)",
+            "en": "Medical programme (6 years, e.g. Sahlgrenska Academy)"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Legitimation. Sen ca 5 år till specialist",
+            "en": "Licence. Then about 5 years to specialist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "bas",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Saknar Fysik 2 eller Kemi 2? Komvux eller basår",
+            "en": "Missing Fysik 2 or Kemi 2? Komvux or a foundation year"
+          }
+        },
+        {"y": 1, "gate": 1, "l": {"sv": "Läkarprogrammet", "en": "Medical programme"}},
+        {"y": 7, "l": {"sv": "Legitimerad läkare", "en": "Licensed doctor"}}
+      ]
+    },
+    {
+      "k": "abroad",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Plugga medicin utomlands, t.ex. i Polen",
+            "en": "Study medicine abroad, e.g. in Poland"
+          }
+        },
+        {
+          "y": 6,
+          "sc": 1,
+          "l": {"sv": "Få legitimationen godkänd i Sverige", "en": "Get your licence recognised in Sweden"}
+        },
+        {"y": 7, "l": {"sv": "Jobba som läkare här", "en": "Work as a doctor here"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {"sv": "Sjuksköterskeprogrammet (3 år)", "en": "Nursing programme (3 years)"}
+        },
+        {"y": 3, "l": {"sv": "Jobba som sjuksköterska", "en": "Work as a nurse"}},
+        {
+          "y": 5,
+          "sc": 1,
+          "gate": 1,
+          "l": {"sv": "Läkarprogrammet, med vårderfarenhet", "en": "Medical programme, with care experience"}
+        }
+      ],
+      "endB": {"y": 11, "l": {"sv": "Legitimerad läkare", "en": "Licensed doctor"}}
+    }
+  ],
+  "nb": ["bma", "rontgen", "audionom", "ambulans", "medtek"],
+  "cut": {"n": {"sv": "Läkarprogrammet (exempel)", "en": "Medicine (example)"}, "v": 22.2},
+  "piv": {
+    "edu": {"sv": "läkarprogrammet", "en": "the medical programme"},
+    "p": [
+      {
+        "to": null,
+        "t": {"sv": "Forskare", "en": "Researcher"},
+        "e": 2,
+        "x": {"sv": "Doktorsexamen, ofta parallellt", "en": "A PhD, often alongside work"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Läkare på AstraZeneca", "en": "Doctor at AstraZeneca"},
+        "e": 0,
+        "x": {"sv": "Inget extra – de anställer läkare", "en": "Nothing extra: they hire doctors"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Rättsläkare", "en": "Forensic doctor"},
+        "e": 2,
+        "x": {"sv": "Specialistutbildning", "en": "Specialist training"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Skolläkare", "en": "School doctor"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Läkare i katastrofområden", "en": "Doctor in disaster zones"},
+        "e": 1,
+        "x": {"sv": "Några års erfarenhet först", "en": "A few years of experience first"}
+      },
+      {
+        "to": "medtek",
+        "t": {"sv": "Medicinteknik och e-hälsa", "en": "Medical tech and e-health"},
+        "e": 1,
+        "x": {"sv": "En kurs i programmering", "en": "A programming course"}
+      }
+    ]
+  },
+  "workplaces": ["sahlgrenska", "ostra", "molndalsjh", "vardcentral"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

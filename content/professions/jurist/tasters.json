@@ -1,0 +1,300 @@
+{
+  "ju1": {
+    "g": "spot",
+    "n": {"sv": "Det finstilta", "en": "The small print"},
+    "conn": {
+      "sv": "…skummar villkoren innan du trycker ”Godkänn” – fast nu läser du på riktigt.",
+      "en": "…skim the terms before tapping \"Accept\", except now you read them for real."
+    },
+    "how": {
+      "sv": "Ett mobilavtal. Tryck på meningarna som kan bli dyra eller orättvisa för kunden. Fyra stycken gömmer sig.",
+      "en": "A phone contract. Tap the sentences that could be costly or unfair for the customer. Four are hiding."
+    },
+    "title": {"sv": "Avtal: Surfa Mer Max 5G", "en": "Contract: Surf More Max 5G"},
+    "paper": "contract",
+    "doc": [
+      {
+        "t": {
+          "sv": "Avtalet gäller från dagen du skriver under.",
+          "en": "The contract applies from the day you sign."
+        }
+      },
+      {"t": {"sv": "Månadsavgiften är 199 kr.", "en": "The monthly fee is 199 kr."}},
+      {
+        "t": {"sv": "Bindningstiden är 36 månader.", "en": "The minimum term is 36 months."},
+        "bad": 1,
+        "why": {
+          "sv": "Tre år! För privatpersoner får bindningstiden vara högst 24 månader.",
+          "en": "Three years! For consumers, the minimum term can be at most 24 months."
+        }
+      },
+      {"t": {"sv": "Du får 50 GB surf per månad.", "en": "You get 50 GB of data a month."}},
+      {
+        "t": {
+          "sv": "Operatören får höja priset när som helst utan att meddela dig.",
+          "en": "The operator may raise the price at any time without telling you."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Prishöjningar ska meddelas i förväg – och då ska du kunna säga upp avtalet.",
+          "en": "Price rises must be announced in advance, and you should be able to cancel."
+        }
+      },
+      {
+        "t": {
+          "sv": "Fakturan kommer den 25:e varje månad.",
+          "en": "The invoice arrives on the 25th of each month."
+        }
+      },
+      {
+        "t": {
+          "sv": "Säger du upp avtalet i förtid betalar du alla återstående månader plus 2 000 kr.",
+          "en": "If you cancel early you pay all remaining months plus 2,000 kr."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "En extra straffavgift ovanpå resten av bindningstiden är orimlig.",
+          "en": "An extra penalty on top of the remaining term is unreasonable."
+        }
+      },
+      {"t": {"sv": "Kundtjänst har öppet vardagar 08–20.", "en": "Customer service is open weekdays 08–20."}},
+      {
+        "t": {
+          "sv": "När du skriver under godkänner du att dina uppgifter säljs till samarbetspartner.",
+          "en": "By signing, you agree that your data may be sold to partners."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Sånt kräver ett eget, frivilligt samtycke enligt GDPR – inte en rad i avtalet.",
+          "en": "Under GDPR that needs separate, freely given consent, not a line in the contract."
+        }
+      },
+      {
+        "t": {
+          "sv": "Du kan byta till ett större paket när du vill.",
+          "en": "You can upgrade to a bigger plan whenever you like."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Jurister läser avtal mening för mening och frågar: vad händer om något går fel? Konsumentlagar skyddar dig – men bara om någon märker problemet.",
+      "en": "Lawyers read contracts sentence by sentence and ask: what happens if something goes wrong? Consumer law protects you, but only if someone spots the problem."
+    }
+  },
+  "ju2": {
+    "g": "bins",
+    "n": {"sv": "Bevisen", "en": "The evidence"},
+    "conn": {
+      "sv": "…listar ut vem som ljuger när två kompisar berättar olika versioner av samma fest.",
+      "en": "…work out who is lying when two friends tell different versions of the same party."
+    },
+    "how": {
+      "sv": "Leo säger att han fick låna mopeden. Sortera bevisen: stöder de Leo, talar de emot honom – eller spelar de ingen roll?",
+      "en": "Leo says he was allowed to borrow the moped. Sort the evidence: does it support Leo, count against him, or not matter?"
+    },
+    "bins": [
+      {"id": "for", "n": {"sv": "Stöder Leo", "en": "Supports Leo"}, "c": "#14b37d"},
+      {"id": "mot", "n": {"sv": "Talar emot Leo", "en": "Counts against Leo"}, "c": "#ef5f50"},
+      {"id": "nej", "n": {"sv": "Spelar ingen roll", "en": "Doesn't matter"}, "c": "#9aa3b8"}
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Sms från grannen i maj: ”Ta mopeden när du vill 👍”",
+          "en": "Text from the neighbour in May: \"Take the moped whenever 👍\""
+        },
+        "a": "for",
+        "k": {
+          "sv": "Visar att han fått lov – åtminstone tidigare.",
+          "en": "Shows he had permission, at least before."
+        }
+      },
+      {
+        "t": {
+          "sv": "Grannen polisanmälde direkt när mopeden var borta",
+          "en": "The neighbour called the police as soon as the moped was gone"
+        },
+        "a": "mot",
+        "k": {
+          "sv": "Tyder på att grannen inte trodde att Leo hade lov just då.",
+          "en": "Suggests the neighbour didn't think Leo had permission that day."
+        }
+      },
+      {
+        "t": {
+          "sv": "Leo lämnade tillbaka mopeden samma kväll, tankad",
+          "en": "Leo returned the moped the same evening, with a full tank"
+        },
+        "a": "for",
+        "k": {
+          "sv": "Så beter sig någon som lånat – inte stulit.",
+          "en": "That's how someone who borrowed it behaves, not someone who stole it."
+        }
+      },
+      {
+        "t": {"sv": "Leo har en röd jacka", "en": "Leo owns a red jacket"},
+        "a": "nej",
+        "k": {
+          "sv": "Ingen bestrider att det var Leo. Jackan visar inget nytt.",
+          "en": "Nobody disputes it was Leo. The jacket adds nothing."
+        }
+      },
+      {
+        "t": {
+          "sv": "Grannen och Leos pappa har varit osams sedan i somras",
+          "en": "The neighbour and Leo's dad have been feuding since summer"
+        },
+        "a": "for",
+        "k": {
+          "sv": "Kan förklara varför grannen anmälde – det gör anmälan mindre tung.",
+          "en": "Could explain why the neighbour reported it, which makes the report weigh less."
+        }
+      },
+      {
+        "t": {
+          "sv": "Mopeden var låst, och Leo använde en reservnyckel från grannens garage",
+          "en": "The moped was locked and Leo used a spare key from the neighbour's garage"
+        },
+        "a": "mot",
+        "k": {
+          "sv": "Varför ta en gömd nyckel om man har lov? Det talar emot honom.",
+          "en": "Why take a hidden key if you have permission? That counts against him."
+        }
+      },
+      {"t": {"sv": "Mopeden är blå", "en": "The moped is blue"}, "a": "nej"},
+      {
+        "t": {
+          "sv": "Ett vittne såg Leo köra lugnt mot Frölunda Torg klockan 18",
+          "en": "A witness saw Leo riding calmly towards Frölunda Torg at 18:00"
+        },
+        "a": "nej",
+        "k": {
+          "sv": "Bekräftar bara det som alla redan är överens om.",
+          "en": "Only confirms what everyone already agrees on."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Domstolen bedömer varje bevis för sig: vad visar det, och hur säkert är det? Ett sms kan väga tyngre än tio vittnen som bara såg en jacka.",
+      "en": "The court weighs each piece of evidence: what does it show, and how reliable is it? One text can outweigh ten witnesses who only saw a jacket."
+    }
+  },
+  "ju3": {
+    "g": "dialog",
+    "n": {"sv": "Förhöret", "en": "The cross-examination"},
+    "conn": {
+      "sv": "…frågar ut lillebror om vem som åt sista glassen – utan att han slutar prata.",
+      "en": "…question your little brother about who ate the last ice cream, without him clamming up."
+    },
+    "how": {
+      "sv": "Ett vittne säger sig ha sett Leo ta mopeden. Välj dina frågor. Mätaren visar hur stark er sida står i rättens ögon.",
+      "en": "A witness claims to have seen Leo take the moped. Choose your questions. The meter shows how strong your side looks to the court."
+    },
+    "meter": {
+      "n": {"sv": "Ert läge i rätten", "en": "Your standing in court"},
+      "start": 45,
+      "lo": {"sv": "Svagt", "en": "Weak"},
+      "hi": {"sv": "Starkt", "en": "Strong"}
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Vittnet: ”Jag såg honom ta mopeden. Klart och tydligt.”",
+          "en": "Witness: \"I saw him take the moped. Clear as day.\""
+        },
+        "o": [
+          {
+            "t": {"sv": "Hur långt ifrån stod du?", "en": "How far away were you?"},
+            "r": {
+              "sv": "”Typ… femtio meter. Jag var på balkongen.”",
+              "en": "\"Like… fifty metres. I was on the balcony.\""
+            },
+            "d": 15
+          },
+          {
+            "t": {"sv": "Du ljuger, eller hur?", "en": "You're lying, aren't you?"},
+            "r": {
+              "sv": "”Nej! Jag vet vad jag såg.” Domaren ser irriterad ut.",
+              "en": "\"No! I know what I saw.\" The judge looks annoyed."
+            },
+            "d": -15
+          },
+          {
+            "t": {"sv": "Vad gjorde du den kvällen?", "en": "What were you doing that evening?"},
+            "r": {
+              "sv": "”Jag grillade och kollade på matchen.”",
+              "en": "\"I was barbecuing and watching the match.\""
+            },
+            "d": 5
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Vittnet: ”Han såg stressad ut när han körde iväg.”",
+          "en": "Witness: \"He looked stressed when he rode off.\""
+        },
+        "o": [
+          {
+            "t": {"sv": "Var det mörkt ute?", "en": "Was it dark?"},
+            "r": {"sv": "”Det skymde väl lite.”", "en": "\"It was getting a bit dark, I suppose.\""},
+            "d": 10
+          },
+          {
+            "t": {
+              "sv": "Kan du se någons ansiktsuttryck på femtio meter?",
+              "en": "Can you see someone's expression at fifty metres?"
+            },
+            "r": {"sv": "”Eh… alltså, det kändes stressat.”", "en": "\"Er… well, it felt stressed.\""},
+            "d": 18
+          },
+          {
+            "t": {"sv": "Varför skulle han vara stressad?", "en": "Why would he be stressed?"},
+            "r": {
+              "sv": "”Han hade ju stulit den!” Det där hjälpte inte er.",
+              "en": "\"Because he'd stolen it!\" That didn't help you."
+            },
+            "d": -12
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Vittnet: ”Grannen har sagt att ingen får låna mopeden.”",
+          "en": "Witness: \"The neighbour has said nobody can borrow the moped.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Hörde du grannen säga det själv?",
+              "en": "Did you hear the neighbour say that yourself?"
+            },
+            "r": {"sv": "”Nej… hans fru sa det till mig.”", "en": "\"No… his wife told me.\""},
+            "d": 16
+          },
+          {
+            "t": {
+              "sv": "Men grannen sms:ade ju Leo att han fick låna den!",
+              "en": "But the neighbour texted Leo that he could borrow it!"
+            },
+            "r": {
+              "sv": "”Det visste jag inte.” Rätten antecknar.",
+              "en": "\"I didn't know that.\" The court takes note."
+            },
+            "d": 10
+          },
+          {
+            "t": {"sv": "Inga fler frågor.", "en": "No further questions."},
+            "r": {"sv": "Du sätter dig. Lite tidigt kanske.", "en": "You sit down. A bit early, maybe."},
+            "d": 0,
+            "end": 1
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "En bra förhörsfråga är kort och exakt, och leder rätten till slutsatsen utan att du säger den själv. Att anklaga vittnet för att ljuga funkar nästan aldrig.",
+      "en": "A good cross-examination question is short and precise, and leads the court to the conclusion without you saying it. Accusing the witness of lying almost never works."
+    }
+  }
+}

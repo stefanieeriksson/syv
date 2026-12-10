@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Trafikplanerare",
+  "sec": "teknik",
+  "r": "IC",
+  "s": ["data", "ideas", "desk"],
+  "fc": "cloud",
+  "gem": 1,
+  "sub": {"sv": "Någon planerade din spårvagn", "en": "Transport planner"},
+  "does": {
+    "sv": "Bestäm var spårvagnar och bussar går, och hur ofta. Någon planerade din väg till skolan.",
+    "en": "Decide where the trams and buses go, and how often. Someone planned your commute."
+  },
+  "route": {"sv": "Samhällsplanering eller ingenjör", "en": "Urban planning or engineering"},
+  "workplaces": ["vasttrafik", "stadsbygg"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

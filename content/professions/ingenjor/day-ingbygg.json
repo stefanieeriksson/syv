@@ -1,0 +1,178 @@
+{
+  "who": {
+    "sv": "Byggingenjör (väg och vatten) på ett tunnelbygge under centrala Göteborg",
+    "en": "Civil engineer on a tunnel project under central Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "07:00",
+      "sc": "site",
+      "x": {
+        "sv": "Morgonmöte i byggboden vid Centralen. Grundvattnet i tunneln har stigit under natten.",
+        "en": "Morning meeting in the site hut by the Central Station. Groundwater in the tunnel rose overnight."
+      },
+      "pet": {"sv": "Vatten i en tunnel? Jag kan simma. Ni?", "en": "Water in a tunnel? I can swim. Can you?"},
+      "c": [
+        [
+          {"sv": "Kolla mätdatan från sensorerna", "en": "Check the sensor data"},
+          "chart",
+          {"s": 2, "e": -2},
+          "I",
+          {
+            "sv": "Nivån stiger två centimeter i timmen. Inte akut, men den måste följas.",
+            "en": "The level is rising two centimetres an hour. Not urgent, but it needs watching."
+          }
+        ],
+        [
+          {"sv": "Gå ner i tunneln och titta själv", "en": "Go down into the tunnel and look"},
+          "eye",
+          {"h": 2, "e": -3},
+          "R",
+          {
+            "sv": "Leran, ljudet, lukten. Du förstår mer på fem minuter än på en timme vid skärmen.",
+            "en": "The clay, the noise, the smell. You understand more in five minutes than in an hour at a screen."
+          }
+        ]
+      ]
+    },
+    {"tsr": "gb1"},
+    {
+      "tm": "10:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med geoteknikern: leran under Göteborg är som gröt.",
+        "en": "Meeting with the geotechnical engineer: the clay under Gothenburg is like porridge."
+      },
+      "pet": {
+        "sv": "Gröt. Jag gillar gröt. Inte att bygga på, dock.",
+        "en": "Porridge. I like porridge. Not for building on, though."
+      },
+      "c": [
+        [
+          {"sv": "Fråga hur djupt ni måste påla", "en": "Ask how deep the piles need to go"},
+          "talk",
+          {"p": 2, "e": -2},
+          "I",
+          {
+            "sv": "Fyrtio meter ner till berget. Stora delar av Göteborg står på pålar.",
+            "en": "Forty metres down to bedrock. Large parts of Gothenburg stand on piles."
+          }
+        ],
+        [
+          {"sv": "Räkna själv på lasten", "en": "Do the load calculations yourself"},
+          "laptop",
+          {"s": 3, "e": -3},
+          "I",
+          {
+            "sv": "Du och geoteknikern landar i samma svar. Skönt.",
+            "en": "You and the geotech land on the same answer. Nice."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch i byggboden med svetsare, betongarbetare och en arkitekt.",
+        "en": "Lunch in the site hut with welders, concrete workers and an architect."
+      },
+      "pet": {
+        "sv": "Arkitekter ritar fint. Ni får det att stå.",
+        "en": "Architects draw nicely. You make it stand up."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga svetsaren hur det går med armeringen",
+            "en": "Ask the welder how the reinforcement is going"
+          },
+          "people",
+          {"p": 2, "e": 1},
+          "S",
+          {
+            "sv": "Hon säger att en detalj på ritningen är omöjlig att svetsa. Bra att veta nu.",
+            "en": "She says one detail on the drawing is impossible to weld. Good to know now."
+          }
+        ],
+        [
+          {"sv": "Ät med datorn öppen", "en": "Eat with your laptop open"},
+          "laptop",
+          {"s": 1, "e": -1},
+          "C",
+          {
+            "sv": "Effektivt. Men du missar vad som händer på riktigt.",
+            "en": "Efficient. But you miss what's really happening."
+          }
+        ]
+      ]
+    },
+    {"tsr": "gb2"},
+    {
+      "tm": "14:00",
+      "sc": "street",
+      "x": {
+        "sv": "En granne till bygget klagar på bullret.",
+        "en": "A neighbour of the site complains about the noise."
+      },
+      "pet": {
+        "sv": "Buller. Jag skriker också. Ingen klagar på mig.",
+        "en": "Noise. I scream too. Nobody complains about me."
+      },
+      "c": [
+        [
+          {"sv": "Lyssna och förklara när det blir tystare", "en": "Listen and explain when it'll be quieter"},
+          "talk",
+          {"p": 3, "e": -2},
+          "S",
+          {
+            "sv": "Hon får ett schema över de bullriga dagarna. Det hjälper faktiskt.",
+            "en": "She gets a schedule of the noisy days. It actually helps."
+          }
+        ],
+        [
+          {"sv": "Hänvisa till kommunikationsavdelningen", "en": "Refer her to the communications team"},
+          "mail",
+          {"s": 1, "e": -1},
+          "C",
+          {
+            "sv": "Rätt kanal – men ett vänligt ord på plats gör mycket.",
+            "en": "Right channel, but a kind word on the spot goes a long way."
+          }
+        ]
+      ]
+    },
+    {"tsr": "gb3"},
+    {
+      "tm": "17:00",
+      "sc": "office",
+      "x": {
+        "sv": "Du ska godkänna en ritning innan den går ut till bygget.",
+        "en": "You need to sign off a drawing before it goes out to the site."
+      },
+      "pet": {"sv": "Signera. Som en kändis.", "en": "Sign it. Like a celebrity."},
+      "c": [
+        [
+          {"sv": "Granska en gång till, långsamt", "en": "Check it once more, slowly"},
+          "eye",
+          {"s": 2, "e": -3},
+          "C",
+          {
+            "sv": "Du hittar ett mått som är fel. Någon slipper riva en vägg.",
+            "en": "You find a wrong measurement. Someone won't have to knock down a wall."
+          }
+        ],
+        [
+          {"sv": "Lita på kollegans kontroll", "en": "Trust your colleague's check"},
+          "check",
+          {"s": 1, "e": 1},
+          "S",
+          {
+            "sv": "Ofta funkar det – det är därför man har två par ögon. Men du är det andra paret.",
+            "en": "It usually works: that's why there are two pairs of eyes. But you are the second pair."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "playable": false,
+  "t": "Kriminaltekniker",
+  "sec": "trygg",
+  "p": "polis",
+  "r": "IR",
+  "s": ["things", "data"],
+  "fc": "crowded",
+  "sub": {"sv": "Spåren på brottsplatsen", "en": "Crime scene investigator"},
+  "does": {
+    "sv": "Säkra och analysera spår på brottsplatser. Långsamt, noggrant, viktigt.",
+    "en": "Collect and analyse traces at crime scenes. Slow, careful, important."
+  },
+  "route": {
+    "sv": "Naturvetenskaplig examen eller polis plus specialistutbildning",
+    "en": "Science degree or police plus specialist training"
+  },
+  "workplaces": ["polisen"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

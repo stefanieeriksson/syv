@@ -1,0 +1,156 @@
+[
+  {
+    "q": {
+      "sv": "Klassresa till Marstrand. Färjan är inställd och 28 personer stirrar på dig.",
+      "en": "Class trip to Marstrand. The ferry is cancelled and 28 people are staring at you."
+    },
+    "ic": "ferry",
+    "o": [
+      [
+        {"sv": "Kolla tidtabeller och hitta en annan väg", "en": "Check timetables and find another route"},
+        "C",
+        "clock"
+      ],
+      [{"sv": "Starta en lek så ingen tappar det", "en": "Start a game so nobody loses it"}, "S", "people"],
+      [
+        {"sv": "Gå och fråga besättningen vad som gick sönder", "en": "Ask the crew what actually broke"},
+        "R",
+        "tool"
+      ],
+      [
+        {
+          "sv": "Ring ett bussbolag och förhandla grupppris",
+          "en": "Call a bus company and haggle a group price"
+        },
+        "E",
+        "phone"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "sv": "Kompisens mobilskärm har precis spruckit.",
+      "en": "Your friend's phone screen just shattered."
+    },
+    "ic": "phone",
+    "o": [
+      [
+        {"sv": "Beställ ett reparationskit, du fixar det", "en": "Order a repair kit, you're fixing it"},
+        "R",
+        "tool"
+      ],
+      [{"sv": "Sitt med hen, det är en dålig dag", "en": "Sit with them, it's a bad day"}, "S", "heart"],
+      [{"sv": "Jämför tre verkstäder på pris", "en": "Compare three repair shops on price"}, "C", "chart"],
+      [
+        {
+          "sv": "Googla varför just den modellen alltid spricker",
+          "en": "Look up why that model always cracks"
+        },
+        "I",
+        "eye"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "sv": "Grupparbete, ska in fredag. Ingen har börjat. Det är tisdag.",
+      "en": "Group project, due Friday. Nobody has started. It's Tuesday."
+    },
+    "ic": "clock",
+    "o": [
+      [{"sv": "Gör en gemensam plan: vem gör vad", "en": "Make a shared plan: who does what"}, "C", "list"],
+      [{"sv": "Ta befälet och dela ut uppgifter", "en": "Take charge and hand out tasks"}, "E", "flag"],
+      [
+        {"sv": "Gör presentationen snyggast i klassen", "en": "Make the slides the best-looking in class"},
+        "A",
+        "pen"
+      ],
+      [{"sv": "Gå på djupet i researchen", "en": "Go deep on the research"}, "I", "eye"]
+    ]
+  },
+  {
+    "q": {"sv": "En helt ledig lördag. Inga planer.", "en": "A whole free Saturday. No plans."},
+    "ic": "sun",
+    "o": [
+      [{"sv": "Bygg eller laga något", "en": "Build or fix something"}, "R", "tool"],
+      [
+        {"sv": "Skapa något: musik, video, teckning", "en": "Make something: music, video, drawing"},
+        "A",
+        "pen"
+      ],
+      [{"sv": "Hjälp någon eller häng med folk", "en": "Help someone out or hang with people"}, "S", "people"],
+      [{"sv": "Fastna i en dokumentär", "en": "Fall into a documentary"}, "I", "eye"]
+    ]
+  },
+  {
+    "q": {
+      "sv": "Skolcaféet går med förlust. Rektorn frågar dig.",
+      "en": "The school café is losing money. The principal asks you."
+    },
+    "ic": "cup",
+    "o": [
+      [
+        {"sv": "Kalkylark med varje kostnad – hitta läckan", "en": "Spreadsheet every cost and find the leak"},
+        "C",
+        "chart"
+      ],
+      [{"sv": "Kör en kampanj för fler kunder", "en": "Run a campaign for more customers"}, "E", "flag"],
+      [{"sv": "Gör om menyn och looken", "en": "Redesign the menu and the look"}, "A", "pen"],
+      [
+        {
+          "sv": "Fråga eleverna vad de faktiskt skulle köpa",
+          "en": "Ask students what they would actually buy"
+        },
+        "S",
+        "talk"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "sv": "En ny elev börjar som knappt kan svenska än.",
+      "en": "A new student joins who barely speaks Swedish yet."
+    },
+    "ic": "people",
+    "o": [
+      [{"sv": "Visa runt hen själv", "en": "Show them around yourself"}, "S", "people"],
+      [{"sv": "Rita en bildguide över skolan", "en": "Draw a picture guide of the school"}, "A", "pen"],
+      [{"sv": "Gör en ordlista med skolbasics", "en": "Make a word list of school basics"}, "C", "list"],
+      [
+        {"sv": "Testa vilken översättningsapp som funkar bäst", "en": "Test which translation app works best"},
+        "I",
+        "eye"
+      ]
+    ]
+  },
+  {
+    "q": {"sv": "Cykeln låter konstigt. Klick-klick-klick.", "en": "Your bike makes a weird clicking noise."},
+    "ic": "tool",
+    "o": [
+      [{"sv": "Skruva isär den", "en": "Take it apart"}, "R", "tool"],
+      [
+        {
+          "sv": "Läs forum tills du vet exakt vad det är",
+          "en": "Read forums until you know exactly what it is"
+        },
+        "I",
+        "eye"
+      ],
+      [{"sv": "Lämna in den och pruta", "en": "Take it to a shop and haggle"}, "E", "phone"],
+      [{"sv": "Strunta i ljudet men lacka om den", "en": "Ignore it but give it a new paint job"}, "A", "pen"]
+    ]
+  },
+  {
+    "q": {
+      "sv": "Någon sprider ett elakt rykte om en klasskompis.",
+      "en": "Someone spreads a nasty rumour about a classmate."
+    },
+    "ic": "talk",
+    "o": [
+      [{"sv": "Kolla hur klasskompisen mår", "en": "Check in on the classmate"}, "S", "heart"],
+      [{"sv": "Anmäl och få det borttaget", "en": "Report it and get it taken down"}, "C", "flag"],
+      [{"sv": "Säg åt den som postade att ta bort det", "en": "Tell the poster to delete it"}, "E", "talk"],
+      [{"sv": "Ta reda på vem som började och varför", "en": "Work out who started it and why"}, "I", "eye"]
+    ]
+  }
+]

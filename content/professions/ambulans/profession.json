@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Ambulanssjuksköterska",
+  "sec": "vard",
+  "p": "lakare",
+  "r": "SRE",
+  "s": ["people", "moving", "outdoor"],
+  "fc": "sun",
+  "sub": {"sv": "Först på plats", "en": "Ambulance nurse"},
+  "does": {
+    "sv": "Den första vårdpersonen på plats, i ett fordon i rörelse, klockan tre på natten.",
+    "en": "First medical person on the scene, in a moving vehicle, at 3 am."
+  },
+  "route": {"sv": "Sjuksköterska (3 år) plus 1 år specialist", "en": "Nurse (3 years) plus 1 year specialist"},
+  "workplaces": ["raddning", "sahlgrenska", "ostra"],
+  "hobbies": ["gym", "football", "sleep"],
+  "sticker": "sticker.svg"
+}

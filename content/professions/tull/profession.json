@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Tulltjänsteman",
+  "sec": "trygg",
+  "p": "polis",
+  "r": "RCE",
+  "s": ["people", "things", "outdoor"],
+  "fc": "cloud",
+  "sub": {"sv": "Koll i hamnen", "en": "Customs officer"},
+  "does": {
+    "sv": "Kontrollera varor och resenärer i hamnen. Hundar, scanners och näsa för historier som inte går ihop.",
+    "en": "Check goods and travellers at the port. Dogs, scanners and a nose for stories that don't add up."
+  },
+  "route": {"sv": "Tullverkets egen betalda utbildning", "en": "Customs' own paid training"},
+  "workplaces": ["tullverket"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

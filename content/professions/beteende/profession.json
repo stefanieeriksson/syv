@@ -1,0 +1,145 @@
+{
+  "playable": true,
+  "t": "Beteendevetare",
+  "sec": "forsk",
+  "art": "beteende",
+  "sub": {"sv": "Expert på hur människor funkar", "en": "Behavioural scientist"},
+  "r": "ISA",
+  "s": ["people", "ideas", "desk"],
+  "gear": "notebook",
+  "fc": "cloud",
+  "does": {
+    "sv": "Ta reda på varför folk gör som de gör och använda det: intervjuer, enkäter, analys – och bättre tjänster och arbetsplatser.",
+    "en": "Study why people do what they do, then use it: interviews, surveys, analysis, and better services and workplaces."
+  },
+  "pay": {
+    "sv": "Runt 33 000 kr som ny, 42 000–48 000 kr med erfarenhet",
+    "en": "About 33,000 kr starting, 42,000–48,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Kontorstider, ofta flexibelt. Projekt med deadlines.",
+    "en": "Office hours, often flexible. Projects with deadlines."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus oftast samhällskunskap. Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus usually social studies. Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {"sv": "Beteendevetenskapligt program (3 år)", "en": "Behavioural science programme (3 years)"}
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Kommun, region, myndighet eller techbolag",
+            "en": "Municipality, region, agency or tech company"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Beteende- eller kognitionsvetenskap (3 år)",
+            "en": "Behavioural or cognitive science (3 years)"
+          }
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Master i t.ex. UX eller folkhälsa (2 år)",
+            "en": "Master in e.g. UX or public health (2 years)"
+          }
+        },
+        {"y": 5, "l": {"sv": "Specialistroller", "en": "Specialist roles"}}
+      ]
+    },
+    {
+      "k": "folk",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Folkhögskola: behörighet och självförtroende",
+            "en": "Folkhögskola: eligibility and confidence"
+          }
+        },
+        {
+          "y": 2,
+          "gate": 1,
+          "l": {"sv": "Beteendevetenskapligt program", "en": "Behavioural science programme"}
+        },
+        {"y": 5, "l": {"sv": "Beteendevetare", "en": "Behavioural scientist"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Jobba i vården, i butik eller med unga",
+            "en": "Work in care, retail or with young people"
+          }
+        },
+        {"y": 2, "l": {"sv": "Lägg märke till hur folk funkar", "en": "Notice how people work"}},
+        {"y": 3, "sc": 1, "gate": 1, "l": {"sv": "Plugga det", "en": "Study it"}}
+      ],
+      "endB": {"y": 6, "l": {"sv": "Beteendevetare", "en": "Behavioural scientist"}}
+    }
+  ],
+  "nb": ["ux", "utredare", "folkh", "psykolog"],
+  "cut": {"n": {"sv": "Beteendevetare (exempel)", "en": "Behavioural science (example)"}, "v": 16.5},
+  "piv": {
+    "edu": {"sv": "beteendevetarprogrammet", "en": "behavioural science"},
+    "p": [
+      {
+        "to": "ux",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "En kurs i UX eller interaktionsdesign", "en": "A course in UX or interaction design"}
+      },
+      {
+        "to": "hr",
+        "t": null,
+        "e": 0,
+        "x": {
+          "sv": "Inget extra – många beteendevetare jobbar med HR",
+          "en": "Nothing extra: many behavioural scientists work in HR"
+        }
+      },
+      {"to": "utredare", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {
+        "to": "folkh",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "Master i folkhälsa hjälper", "en": "A master in public health helps"}
+      },
+      {
+        "to": "syv",
+        "t": null,
+        "e": 2,
+        "x": {"sv": "Påbyggnad till studie- och yrkesvägledare", "en": "Top-up to careers adviser"}
+      },
+      {
+        "to": "psykolog",
+        "t": null,
+        "e": 2,
+        "x": {"sv": "Psykologprogrammet, 5 år", "en": "The psychology programme, 5 years"}
+      }
+    ]
+  },
+  "workplaces": ["gu", "vasttrafik", "appstudio", "utredning"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Behandlingspedagog",
+  "sec": "social",
+  "p": "socionom",
+  "r": "SR",
+  "s": ["people", "moving"],
+  "fc": "cloud",
+  "sub": {"sv": "Varje dag, nära", "en": "Treatment worker"},
+  "does": {
+    "sv": "Jobba varje dag med unga eller vuxna på behandlingshem.",
+    "en": "Work day-to-day with young people or adults in treatment homes."
+  },
+  "route": {"sv": "YH, ca 2 år", "en": "YH, about 2 years"},
+  "workplaces": ["kriminalvarden", "social"],
+  "hobbies": ["community"],
+  "sticker": "sticker.svg"
+}

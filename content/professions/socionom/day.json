@@ -1,0 +1,166 @@
+{
+  "who": {
+    "sv": "Socialsekreterare, barn och familj, Frölunda",
+    "en": "Social worker, children and families, Frölunda"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "Inkorgen har 31 nya mejl. Ett är från en skola och märkt brådskande.",
+        "en": "Your inbox has 31 new messages. One is from a school, marked urgent."
+      },
+      "pet": {"sv": "31? Jag blir stressad av tre måsar.", "en": "31? I get stressed by three gulls."},
+      "c": [
+        [
+          {"sv": "Öppna det brådskande först", "en": "Open the urgent one first"},
+          "mail",
+          {"s": 1, "e": -3},
+          "C",
+          {
+            "sv": "En elev har sagt något oroande till sin lärare. Det här är nu din förmiddag.",
+            "en": "A pupil said something worrying to their teacher. This is now your morning."
+          }
+        ],
+        [
+          {"sv": "Ta med en kollega och läs det tillsammans", "en": "Grab a colleague and read it together"},
+          "people",
+          {"p": 2, "e": -3},
+          "S",
+          {
+            "sv": "Två hjärnor, och ni bestämmer nästa steg tillsammans. Så gör man här.",
+            "en": "Two heads, and you decide the next step together. That's how it's done here."
+          }
+        ]
+      ]
+    },
+    {"tsr": "s1"},
+    {
+      "tm": "09:30",
+      "sc": "office",
+      "x": {
+        "sv": "Du ringer skolan. Läraren är skakad. Barnet sitter i klassrummet just nu.",
+        "en": "You call the school. The teacher is shaken. The child is in class right now."
+      },
+      "pet": {"sv": "Andas. Du fixar det här.", "en": "Deep breath. You've got this."},
+      "c": [
+        [
+          {
+            "sv": "Boka ett samtal med barnet på skolan idag",
+            "en": "Arrange to talk to the child at school today"
+          },
+          "talk",
+          {"p": 3, "e": -6},
+          "S",
+          {
+            "sv": "Du och en kollega åker dit 11. Ni planerar varsamt vad ni ska fråga.",
+            "en": "You and a colleague go at 11. You plan what to ask, gently."
+          }
+        ],
+        [
+          {"sv": "Ring föräldrarna först", "en": "Call the parents first"},
+          "phone",
+          {"p": 2, "e": -4},
+          "E",
+          {
+            "sv": "Varning: ibland måste man prata med barnet först. Din chef vill diskutera det.",
+            "en": "Careful: in some cases you talk to the child first. Your boss wants to discuss it."
+          }
+        ]
+      ]
+    },
+    {"tsr": "s2"},
+    {
+      "tm": "13:00",
+      "sc": "office",
+      "x": {
+        "sv": "Dokumentation. Allt du gjort i förmiddags ska skrivas ner, korrekt, enligt lag.",
+        "en": "Documentation. Everything you did this morning must be written down, correctly, by law."
+      },
+      "pet": {"sv": "Skriva. Med vingar. Inte optimalt.", "en": "Typing. With wings. Not ideal."},
+      "c": [
+        [
+          {"sv": "Skriv allt nu medan det är färskt", "en": "Write it all now while it's fresh"},
+          "laptop",
+          {"s": 3, "e": -5},
+          "C",
+          {
+            "sv": "Tar 90 minuter. Tråkigt – och det som skyddar barnet om det går till domstol.",
+            "en": "Takes 90 minutes. Boring, and also the thing that protects the child if it goes to court."
+          }
+        ],
+        [
+          {"sv": "Gör minimum och fixa resten ikväll", "en": "Do the minimum and finish tonight"},
+          "sleep",
+          {"s": 1, "e": -3},
+          "C",
+          {"sv": "Du kommer ångra det här klockan 21.", "en": "You'll regret this at 21:00."}
+        ]
+      ]
+    },
+    {"tsr": "s3"},
+    {
+      "tm": "15:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Handledning med teamet. Ni pratar om det svåra ärendet och hur det kändes.",
+        "en": "Supervision with your team. You talk about the hard case and how it felt."
+      },
+      "pet": {"sv": "Känslomöte. Jag tillåter det.", "en": "Feelings meeting. I'll allow it."},
+      "c": [
+        [
+          {"sv": "Var ärlig med att det tog på dig", "en": "Be honest that it got to you"},
+          "heart",
+          {"p": 3, "e": 4},
+          "S",
+          {
+            "sv": "Alla nickar. Jobbet funkar bara om man pratar om det.",
+            "en": "Everyone nods. This job only works if you talk about it."
+          }
+        ],
+        [
+          {"sv": "Håll det kort och professionellt", "en": "Keep it short and professional"},
+          "list",
+          {"p": 1, "e": -2},
+          "C",
+          {
+            "sv": "Okej, men det sitter kvar i huvudet på spårvagnen hem.",
+            "en": "Fine, but it's still in your head on the tram home."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "16:30",
+      "sc": "tram",
+      "x": {"sv": "Spårvagnen hem förbi Järntorget.", "en": "On the tram home past Järntorget."},
+      "pet": {
+        "sv": "Du gjorde något som spelade roll idag. Dessutom är jag hungrig.",
+        "en": "You did something that mattered today. Also, I'm hungry."
+      },
+      "c": [
+        [
+          {"sv": "Lägg undan mobilen och koppla av", "en": "Put the phone away and switch off"},
+          "sun",
+          {"e": 5},
+          "S",
+          {
+            "sv": "Den svåraste färdigheten i jobbet: att lämna det på jobbet.",
+            "en": "The hardest skill in this job: leaving it at work."
+          }
+        ],
+        [
+          {"sv": "Läs igenom dagens anteckningar igen", "en": "Re-read today's notes"},
+          "doc",
+          {"s": 1, "e": -3},
+          "C",
+          {
+            "sv": "Akta dig. Utbrändhet är på riktigt i det här yrket.",
+            "en": "Careful. Burnout is real in this field."
+          }
+        ]
+      ]
+    }
+  ]
+}

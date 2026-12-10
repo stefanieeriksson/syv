@@ -196,7 +196,7 @@ function centerMap(){ const w = $('#mapwrap'); if(w && w.scrollWidth > w.clientW
 
 const WPS = N.workplaces || [];
 const wpOf = id => WPS.find(w => w.id === id);
-const wpsFor = id => WPS.filter(w => w.j.includes(id)).sort((a, b) => ((a.g ? 1 : 0) - (b.g ? 1 : 0)) || (a.j.indexOf(id) - b.j.indexOf(id)));
+const wpsFor = id => ((ALL[id] && ALL[id].workplaces) || []).map(wpOf).filter(Boolean); /* in the order profession.json lists them; the first is the main one */
 (function checkCoverage(){
   const bad = []; WPS.forEach(w => w.j.forEach(k => { if(!ALL[k]) bad.push(w.id + ':' + k); }));
   const unc = Object.keys(ALL).filter(k => !WPS.some(w => w.j.includes(k)));

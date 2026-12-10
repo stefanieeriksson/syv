@@ -1,0 +1,203 @@
+{
+  "pl1": {
+    "g": "gantt",
+    "n": {"sv": "Tidsplanen", "en": "The schedule"},
+    "conn": {
+      "sv": "…planerar ett grupparbete baklänges från inlämningsdagen.",
+      "en": "…plan a group project backwards from the deadline."
+    },
+    "how": {
+      "sv": "Idrottshallen ska vara klar vecka 10. Dra varje uppgift till en startvecka – men vissa saker måste vara klara innan andra kan börja.",
+      "en": "The sports hall must be finished in week 10. Drag each task to a start week, but some things must be done before others can begin."
+    },
+    "weeks": 12,
+    "deadline": 10,
+    "tasks": [
+      {"id": "grund", "n": {"sv": "Gjuta grunden", "en": "Pour the foundation"}, "len": 2, "c": "#8b98a3"},
+      {
+        "id": "stomme",
+        "n": {"sv": "Resa stommen", "en": "Raise the frame"},
+        "len": 3,
+        "dep": ["grund"],
+        "c": "#ff8a1f"
+      },
+      {
+        "id": "tak",
+        "n": {"sv": "Lägga taket", "en": "Put on the roof"},
+        "len": 2,
+        "dep": ["stomme"],
+        "c": "#ef5f50"
+      },
+      {"id": "el", "n": {"sv": "Dra el", "en": "Do the wiring"}, "len": 2, "dep": ["stomme"], "c": "#f5c842"},
+      {
+        "id": "golv",
+        "n": {"sv": "Lägga golv", "en": "Lay the floor"},
+        "len": 2,
+        "dep": ["tak"],
+        "c": "#14b37d"
+      },
+      {
+        "id": "mal",
+        "n": {"sv": "Måla och sätta upp korgar", "en": "Paint and put up the hoops"},
+        "len": 1,
+        "dep": ["el", "golv"],
+        "c": "#8b4dff"
+      }
+    ],
+    "pro": {
+      "sv": "Det här kallas den kritiska linjen: uppgifterna som inte får bli sena utan att hela projektet blir sent. Elen kunde gå parallellt med taket – att hitta sådant är projektledarens superkraft.",
+      "en": "This is called the critical path: the tasks that can't slip without the whole project slipping. The wiring could run alongside the roof, and spotting that is the project manager's superpower."
+    }
+  },
+  "pl2": {
+    "g": "lanes",
+    "n": {"sv": "Kaosmorgonen", "en": "The chaos morning"},
+    "qn": {"sv": "Inkommande problem", "en": "Incoming problems"},
+    "theme": "pm",
+    "conn": {
+      "sv": "…har tre läxor, en match och en kompis som behöver hjälp – samma kväll.",
+      "en": "…have three assignments, a match and a friend who needs help, all on the same evening."
+    },
+    "how": {
+      "sv": "Problemen dyker upp ett i taget. Bestäm: fixar du det själv, delegerar du, tar du det till ledningen – eller kan det vänta? Tryck eller dra.",
+      "en": "Problems pop up one at a time. Decide: fix it yourself, delegate, escalate to management, or can it wait? Tap or drag."
+    },
+    "every": 3000,
+    "lanes": [
+      {"id": "sj", "c": "#14b37d", "n": {"sv": "Fixa själv, nu", "en": "Fix it yourself, now"}},
+      {"id": "de", "c": "#2f6bff", "n": {"sv": "Delegera", "en": "Delegate"}},
+      {"id": "up", "c": "#ef5f50", "n": {"sv": "Till ledningen", "en": "Escalate"}},
+      {"id": "va", "c": "#9aa3b8", "n": {"sv": "Kan vänta", "en": "Can wait"}}
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Elektrikern hittar inte nyckeln till elrummet",
+          "en": "The electrician can't find the key to the electrical room"
+        },
+        "a": "de",
+        "k": {
+          "sv": "Arbetsledaren vet var den är. Två minuter.",
+          "en": "The supervisor knows where it is. Two minutes."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kommunen vill flytta invigningen två veckor tidigare",
+          "en": "The council wants the opening two weeks earlier"
+        },
+        "a": "up",
+        "k": {
+          "sv": "Påverkar budget och kontrakt – det beslutar beställaren och ledningen.",
+          "en": "It affects budget and contracts: the client and management decide."
+        }
+      },
+      {
+        "t": {"sv": "En lastbil står i vägen för betongbilen", "en": "A lorry is blocking the concrete truck"},
+        "a": "sj",
+        "k": {"sv": "Ett samtal, klart på en minut.", "en": "One call, sorted in a minute."}
+      },
+      {
+        "t": {"sv": "Någon har klottrat på byggstaketet", "en": "Someone has graffitied the site fence"},
+        "a": "va",
+        "k": {
+          "sv": "Tråkigt men inte bråttom. Ta det på fredag.",
+          "en": "Annoying but not urgent. Deal with it Friday."
+        }
+      },
+      {
+        "t": {"sv": "Ett skyddsräcke har lossnat", "en": "A safety railing has come loose"},
+        "a": "sj",
+        "k": {
+          "sv": "Säkerhet går först – du ser till att arbetet där stoppas direkt.",
+          "en": "Safety first: you make sure work there stops right away."
+        }
+      },
+      {
+        "t": {
+          "sv": "Fönsterbudgeten har spruckit med 400 000 kr",
+          "en": "The window budget is 400,000 kr over"
+        },
+        "a": "up",
+        "k": {
+          "sv": "Så stora pengar beslutar inte projektledaren ensam.",
+          "en": "That much money isn't the project manager's call alone."
+        }
+      },
+      {
+        "t": {"sv": "Snickarna vill ha en ny kaffebryggare", "en": "The carpenters want a new coffee machine"},
+        "a": "de",
+        "k": {
+          "sv": "Arbetsledaren kan köpa en. Viktigt för stämningen, faktiskt.",
+          "en": "The supervisor can buy one. Good for morale, honestly."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Projektledare kan inte göra allt själva. De vet vad som måste upp till beställaren, vad laget klarar själva och vad som kan vänta – och tar det farliga först.",
+      "en": "Project managers can't do everything themselves. They know what goes up to the client, what the team can handle and what can wait, and they deal with danger first."
+    }
+  },
+  "pl3": {
+    "g": "bins",
+    "n": {"sv": "Vem gör vad?", "en": "Who does what?"},
+    "conn": {
+      "sv": "…delar upp ett grupparbete så att ingen gör allt och ingen gör inget.",
+      "en": "…split up a group project so nobody does everything and nobody does nothing."
+    },
+    "how": {
+      "sv": "Sex uppgifter, tre i teamet. Dra varje uppgift till den som passar bäst – men ingen får fler än två.",
+      "en": "Six tasks, three people. Drag each task to the best person, but nobody gets more than two."
+    },
+    "bins": [
+      {
+        "id": "sa",
+        "n": {"sv": "Sara, ingenjör", "en": "Sara, engineer"},
+        "c": "#2f6bff",
+        "cap": 2,
+        "d": {"sv": "Räknar, ritar, noggrann", "en": "Calculates, draws, careful"}
+      },
+      {
+        "id": "mo",
+        "n": {"sv": "Mohammed, arbetsledare", "en": "Mohammed, site supervisor"},
+        "c": "#ff8a1f",
+        "cap": 2,
+        "d": {"sv": "Känner alla på bygget", "en": "Knows everyone on site"}
+      },
+      {
+        "id": "jo",
+        "n": {"sv": "Johanna, inköpare", "en": "Johanna, buyer"},
+        "c": "#14b37d",
+        "cap": 2,
+        "d": {"sv": "Förhandlar, koll på leverantörer", "en": "Negotiates, knows the suppliers"}
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Räkna på om taket klarar solcellerna",
+          "en": "Work out whether the roof can carry solar panels"
+        },
+        "a": "sa"
+      },
+      {
+        "t": {"sv": "Köpa solcellerna till ett bra pris", "en": "Buy the solar panels at a good price"},
+        "a": "jo"
+      },
+      {"t": {"sv": "Planera vem som jobbar i helgen", "en": "Plan who works this weekend"}, "a": "mo"},
+      {"t": {"sv": "Uppdatera ritningen för elen", "en": "Update the electrical drawing"}, "a": "sa"},
+      {
+        "t": {
+          "sv": "Få snickarna att börja använda hjälm igen",
+          "en": "Get the carpenters wearing helmets again"
+        },
+        "a": "mo"
+      },
+      {"t": {"sv": "Jämföra tre offerter på fönster", "en": "Compare three quotes for windows"}, "a": "jo"}
+    ],
+    "pro": {
+      "sv": "Att fördela rätt är halva projektledarjobbet: rätt person på rätt uppgift, och ingen som drunknar. Bra projektledare frågar också vad folk vill lära sig.",
+      "en": "Sharing out work well is half the job: the right person on the right task, and nobody drowning. Good project managers also ask what people want to learn."
+    }
+  }
+}

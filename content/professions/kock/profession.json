@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Kock",
+  "sec": "kultur",
+  "r": "RA",
+  "s": ["things", "moving", "people"],
+  "fc": "sun",
+  "gem": 1,
+  "sub": {"sv": "Fredagsrusch i köket", "en": "Chef"},
+  "does": {
+    "sv": "Laga 200 portioner på en kväll med ett team som pratar i korta rop.",
+    "en": "Cook 200 plates in one evening with a team that talks in short shouts."
+  },
+  "route": {"sv": "Restaurang- och livsmedelsprogrammet eller YH", "en": "Restaurant programme or YH"},
+  "workplaces": ["stena", "liseberg", "restaurang"],
+  "hobbies": ["cook"],
+  "sticker": "sticker.svg"
+}

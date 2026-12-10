@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Fältsekreterare",
+  "sec": "social",
+  "p": "socionom",
+  "r": "SE",
+  "s": ["people", "outdoor", "moving"],
+  "fc": "cloud",
+  "sub": {"sv": "Ute där unga är", "en": "Street-level youth worker"},
+  "does": {
+    "sv": "Var ute där unga är på kvällarna, innan små problem växer.",
+    "en": "Be out where young people are in the evenings, before small problems grow."
+  },
+  "route": {"sv": "Socionom", "en": "Social work degree"},
+  "workplaces": ["fritidsgard", "social"],
+  "hobbies": ["discord", "friends"],
+  "sticker": "sticker.svg"
+}

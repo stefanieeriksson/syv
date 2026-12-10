@@ -1,0 +1,11 @@
+{
+  "uni": {"c": "#2f6bff", "n": {"sv": "Högskolelinjen", "en": "University line"}},
+  "uni2": {"c": "#00a6b8", "n": {"sv": "Högskolelinjen, variant", "en": "University line, variant"}},
+  "bas": {"c": "#8b4dff", "n": {"sv": "Basårslinjen", "en": "Foundation-year line"}},
+  "yh": {"c": "#14b37d", "n": {"sv": "YH-linjen", "en": "Yrkeshögskola line"}},
+  "voc": {"c": "#ff8a1f", "n": {"sv": "Yrkeslinjen", "en": "Vocational line"}},
+  "folk": {"c": "#a35cff", "n": {"sv": "Folkhögskolelinjen", "en": "Folkhögskola line"}},
+  "komvux": {"c": "#ff5a4e", "n": {"sv": "Komvuxlinjen", "en": "Komvux line"}},
+  "abroad": {"c": "#ff4fa3", "n": {"sv": "Utlandslinjen", "en": "Abroad-and-back line"}},
+  "switch": {"c": "#6b7a8c", "n": {"sv": "Byt spår senare", "en": "Switch-later line"}}
+}

@@ -1,0 +1,245 @@
+{
+  "ha1": {
+    "g": "stamp",
+    "n": {"sv": "Bostadsbidraget", "en": "Housing allowance"},
+    "conn": {
+      "sv": "…kollar att alla uppfyller reglerna för att få vara med i laget innan matchen.",
+      "en": "…check everyone meets the rules to play before the match."
+    },
+    "how": {
+      "sv": "Läs reglerna till vänster. Bevilja, avslå eller begär komplettering – en ansökan i taget. (Reglerna är påhittade och förenklade.)",
+      "en": "Read the rules on the left. Approve, reject or ask for more information, one application at a time. (The rules are made up and simplified.)"
+    },
+    "rules": [
+      {"sv": "Den som söker måste bo i lägenheten.", "en": "The applicant must live in the flat."},
+      {"sv": "Hyresavtalet måste vara bifogat.", "en": "The rental contract must be attached."},
+      {
+        "sv": "Hushållets inkomst får vara högst 25 000 kr i månaden.",
+        "en": "Household income can be at most 25,000 kr a month."
+      },
+      {
+        "sv": "Barnfamiljer och unga under 29 kan få bidrag.",
+        "en": "Families with children and people under 29 can apply."
+      }
+    ],
+    "btns": [
+      {"id": "yes", "n": {"sv": "Bevilja", "en": "Approve"}, "c": "#14b37d"},
+      {"id": "more", "n": {"sv": "Komplettera", "en": "Ask for more"}, "c": "#f5a300"},
+      {"id": "no", "n": {"sv": "Avslå", "en": "Reject"}, "c": "#ef5f50"}
+    ],
+    "cases": [
+      {
+        "t": {"sv": "Amira, 24, studerar", "en": "Amira, 24, student"},
+        "lines": [
+          {"sv": "Bor själv i Angered", "en": "Lives alone in Angered"},
+          {"sv": "Hyresavtal: bifogat", "en": "Rental contract: attached"},
+          {"sv": "Inkomst: 9 000 kr/mån", "en": "Income: 9,000 kr/month"}
+        ],
+        "a": "yes",
+        "k": {
+          "sv": "Under 29, bor där, låg inkomst och avtalet finns.",
+          "en": "Under 29, lives there, low income and the contract is there."
+        }
+      },
+      {
+        "t": {"sv": "Familjen Holm, två barn", "en": "The Holm family, two children"},
+        "lines": [
+          {"sv": "Bor i Frölunda", "en": "Live in Frölunda"},
+          {"sv": "Hyresavtal: saknas", "en": "Rental contract: missing"},
+          {"sv": "Inkomst: 21 000 kr/mån", "en": "Income: 21,000 kr/month"}
+        ],
+        "a": "more",
+        "k": {
+          "sv": "Allt ser rätt ut – men avtalet saknas. Be om det i stället för att avslå.",
+          "en": "Everything looks right, but the contract is missing. Ask for it instead of rejecting."
+        }
+      },
+      {
+        "t": {"sv": "Peter, 45, inga barn", "en": "Peter, 45, no children"},
+        "lines": [
+          {"sv": "Bor i Majorna", "en": "Lives in Majorna"},
+          {"sv": "Hyresavtal: bifogat", "en": "Rental contract: attached"},
+          {"sv": "Inkomst: 18 000 kr/mån", "en": "Income: 18,000 kr/month"}
+        ],
+        "a": "no",
+        "k": {
+          "sv": "Varken barnfamilj eller under 29 – då uppfyller han inte grundvillkoret.",
+          "en": "Neither a family with children nor under 29, so he doesn't meet the basic condition."
+        }
+      },
+      {
+        "t": {"sv": "Sofia, 27, och dottern Ella", "en": "Sofia, 27, and her daughter Ella"},
+        "lines": [
+          {"sv": "Bor i Gamlestaden", "en": "Live in Gamlestaden"},
+          {"sv": "Hyresavtal: bifogat", "en": "Rental contract: attached"},
+          {"sv": "Inkomst: 31 000 kr/mån", "en": "Income: 31,000 kr/month"}
+        ],
+        "a": "no",
+        "k": {
+          "sv": "Inkomsten är över gränsen i de här reglerna.",
+          "en": "The income is above the limit in these rules."
+        }
+      },
+      {
+        "t": {"sv": "Yusuf, 22", "en": "Yusuf, 22"},
+        "lines": [
+          {
+            "sv": "Söker för lägenheten där hans bror bor",
+            "en": "Applying for the flat where his brother lives"
+          },
+          {
+            "sv": "Hyresavtal: bifogat (broderns namn)",
+            "en": "Rental contract: attached (his brother's name)"
+          },
+          {"sv": "Inkomst: 12 000 kr/mån", "en": "Income: 12,000 kr/month"}
+        ],
+        "a": "no",
+        "k": {
+          "sv": "Han bor inte själv i lägenheten – då kan han inte få bidrag för den.",
+          "en": "He doesn't live in the flat himself, so he can't get support for it."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Handläggare fattar beslut efter lagen, med samma regler för alla. ”Komplettera” är ofta rätt svar: hellre be om ett papper än avslå någon som har rätt till stöd.",
+      "en": "Case officers decide by the law, with the same rules for everyone. \"Ask for more\" is often the right answer: better to request a document than reject someone who is entitled to support."
+    }
+  },
+  "ha2": {
+    "g": "survey",
+    "n": {"sv": "Klarspråk", "en": "Plain language"},
+    "conn": {
+      "sv": "…förklarar för mormor hur man swishar – utan ett enda krångligt ord.",
+      "en": "…explain to your grandma how to use a payment app, without a single complicated word."
+    },
+    "how": {
+      "sv": "Ett beslut är skrivet på myndighetsspråk. Tryck på de krångliga meningarna och välj en tydligare version. En mening är redan okej.",
+      "en": "A decision is written in bureaucratese. Tap the confusing sentences and pick a clearer version. One sentence is already fine."
+    },
+    "meterN": {"sv": "Begriplighet", "en": "Clarity"},
+    "okT": {
+      "sv": "Den här är faktiskt tydlig – den kan stå kvar.",
+      "en": "This one is actually clear: it can stay."
+    },
+    "badT": {"sv": "Fortfarande krångligt. Testa en annan.", "en": "Still confusing. Try another."},
+    "qs": [
+      {
+        "t": {
+          "sv": "Försäkringskassan har fattat beslut i ditt ärende.",
+          "en": "Försäkringskassan has made a decision on your case."
+        }
+      },
+      {
+        "t": {
+          "sv": "Med anledning av att erforderliga handlingar ej inkommit inom föreskriven tid avslås ansökan.",
+          "en": "Owing to the fact that requisite documentation was not received within the prescribed period, the application is hereby denied."
+        },
+        "bad": {"sv": "Långt, passivt och fullt av krångelord.", "en": "Long, passive and full of jargon."},
+        "fix": [
+          {
+            "sv": "Ansökan avslås då erforderliga handlingar ej inkommit.",
+            "en": "The application is denied as requisite documents were not received."
+          },
+          {
+            "sv": "Du får inget bostadsbidrag, eftersom vi inte fick ditt hyresavtal i tid.",
+            "en": "You won't get housing allowance, because we didn't get your rental contract in time."
+          },
+          {"sv": "Ansökan har avslagits.", "en": "The application has been denied."}
+        ],
+        "ok": 1
+      },
+      {
+        "t": {
+          "sv": "Beslutet kan överklagas skriftligen inom två månader från den dag då beslutet delgavs den enskilde.",
+          "en": "The decision may be appealed in writing within two months of the date on which the decision was served upon the individual."
+        },
+        "bad": {"sv": "”Den enskilde” är du – skriv det.", "en": "\"The individual\" is you, so say so."},
+        "fix": [
+          {"sv": "Den enskilde kan överklaga beslutet.", "en": "The individual may appeal the decision."},
+          {
+            "sv": "Om du inte håller med kan du överklaga. Skriv till oss inom två månader från att du fick beslutet.",
+            "en": "If you disagree, you can appeal. Write to us within two months of getting this decision."
+          },
+          {"sv": "Överklagande kan ske.", "en": "Appeal may occur."}
+        ],
+        "ok": 1
+      },
+      {
+        "t": {"sv": "Retroaktiv utbetalning sker ej.", "en": "Retroactive disbursement shall not occur."},
+        "bad": {
+          "sv": "Säger vad som inte händer, men inte vad det betyder för dig.",
+          "en": "Says what won't happen, but not what it means for you."
+        },
+        "fix": [
+          {
+            "sv": "Vi betalar inte ut pengar för tiden innan du skickade in ansökan.",
+            "en": "We don't pay for the time before you sent in your application."
+          },
+          {"sv": "Retroaktivitet föreligger ej.", "en": "Retroactivity is not applicable."},
+          {"sv": "Ingen utbetalning bakåt i tiden sker.", "en": "No backdated payment takes place."}
+        ],
+        "ok": 0
+      }
+    ],
+    "pro": {
+      "sv": "Enligt språklagen ska språket i offentlig verksamhet vara vårdat, enkelt och begripligt. Handläggare skriver beslut som alla ska förstå – även den som är stressad, har svenska som andraspråk eller är 19 och aldrig fått ett beslut förut.",
+      "en": "Swedish law says public bodies must use language that is careful, simple and understandable. Case officers write decisions everyone should understand, including someone who is stressed, has Swedish as a second language, or is 19 and has never had one before."
+    }
+  },
+  "ha3": {
+    "g": "query",
+    "n": {"sv": "Vilka ska få brev?", "en": "Who gets a letter?"},
+    "conn": {
+      "sv": "…letar i gruppchatten efter exakt de som sa att de kommer på festen.",
+      "en": "…search the group chat for exactly the people who said they're coming to the party."
+    },
+    "how": {
+      "sv": "En regel har ändrats: barnfamiljer i Göteborg som fått avslag på grund av inkomsten ska få sina ärenden prövade igen. Filtrera tills exakt rätt hushåll är kvar.",
+      "en": "A rule has changed: families with children in Gothenburg who were rejected because of income should have their cases reviewed. Filter until exactly the right households are left."
+    },
+    "goal": {
+      "sv": "Barnfamiljer i Göteborg med avslag på grund av inkomst.",
+      "en": "Families with children in Gothenburg rejected because of income."
+    },
+    "nameCol": {"sv": "Hushåll", "en": "Household"},
+    "fields": [
+      {
+        "k": "barn",
+        "n": {"sv": "Barn", "en": "Children"},
+        "opts": [{"v": "ja", "n": {"sv": "Ja", "en": "Yes"}}, {"v": "nej", "n": {"sv": "Nej", "en": "No"}}]
+      },
+      {
+        "k": "kom",
+        "n": {"sv": "Kommun", "en": "Municipality"},
+        "opts": [{"v": "gbg", "n": "Göteborg"}, {"v": "mol", "n": "Mölndal"}]
+      },
+      {
+        "k": "skal",
+        "n": {"sv": "Beslut", "en": "Decision"},
+        "opts": [
+          {"v": "ink", "n": {"sv": "Avslag: inkomst", "en": "Rejected: income"}},
+          {"v": "dok", "n": {"sv": "Avslag: papper saknades", "en": "Rejected: missing papers"}},
+          {"v": "bor", "n": {"sv": "Avslag: bor inte där", "en": "Rejected: doesn't live there"}},
+          {"v": "ok", "n": {"sv": "Beviljat", "en": "Approved"}}
+        ]
+      }
+    ],
+    "rows": [
+      {"n": "Holm", "f": {"barn": "ja", "kom": "gbg", "skal": "dok"}},
+      {"n": "Ali", "f": {"barn": "ja", "kom": "gbg", "skal": "ink"}},
+      {"n": "Berg", "f": {"barn": "nej", "kom": "gbg", "skal": "ink"}},
+      {"n": "Svensson", "f": {"barn": "ja", "kom": "mol", "skal": "ink"}},
+      {"n": "Nguyen", "f": {"barn": "ja", "kom": "gbg", "skal": "ink"}},
+      {"n": "Karlsson", "f": {"barn": "nej", "kom": "mol", "skal": "ok"}},
+      {"n": "Ahmadi", "f": {"barn": "ja", "kom": "gbg", "skal": "ok"}},
+      {"n": "Lind", "f": {"barn": "ja", "kom": "gbg", "skal": "bor"}},
+      {"n": "Osman", "f": {"barn": "ja", "kom": "gbg", "skal": "ink"}},
+      {"n": "Ek", "f": {"barn": "nej", "kom": "gbg", "skal": "dok"}}
+    ],
+    "ans": ["Ali", "Nguyen", "Osman"],
+    "pro": {
+      "sv": "Fel urval betyder att någon som har rätt till pengar aldrig får ett brev. Därför dubbelkollar handläggare alltid listan – ofta tillsammans med någon från IT.",
+      "en": "The wrong list means someone entitled to money never gets a letter. That's why case officers always double-check, often together with someone from IT."
+    }
+  }
+}

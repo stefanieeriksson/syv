@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Folkhälsovetare",
+  "sec": "forsk",
+  "p": "beteende",
+  "r": "SI",
+  "s": ["people", "ideas"],
+  "fc": "cloud",
+  "sub": {"sv": "Friskare stadsdelar", "en": "Public health specialist"},
+  "does": {
+    "sv": "Driv projekt som gör en hel stadsdel friskare: mindre rökning, mer sömn, tryggare gator.",
+    "en": "Run projects that make a whole area healthier: less smoking, more sleep, safer streets."
+  },
+  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
+  "workplaces": ["gu", "utredning"],
+  "hobbies": ["tiktok", "memes", "gym", "community"],
+  "sticker": "sticker.svg"
+}

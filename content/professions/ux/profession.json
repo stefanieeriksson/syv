@@ -1,0 +1,21 @@
+{
+  "playable": false,
+  "t": "UX-researcher",
+  "sec": "forsk",
+  "p": "beteende",
+  "r": "IAS",
+  "s": ["people", "ideas", "desk"],
+  "fc": "cloud",
+  "sub": {"sv": "Varför fastnar folk i appen?", "en": "User experience researcher"},
+  "does": {
+    "sv": "Titta på när folk använder en app, hitta var de fastnar och övertyga teamet att fixa det.",
+    "en": "Watch people use an app, find where they get stuck, and convince the team to fix it."
+  },
+  "route": {
+    "sv": "Beteendevetare, kognitionsvetenskap eller design",
+    "en": "Behavioural science, cognitive science or design"
+  },
+  "workplaces": ["ericsson", "vasttrafik", "volvogroup", "appstudio", "spelstudio"],
+  "hobbies": ["youtube", "tiktok", "gaming", "memes", "draw", "video"],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,132 @@
+{
+  "el1": {
+    "g": "wire",
+    "n": {"sv": "Koppla uttaget", "en": "Wire the socket"},
+    "conn": {
+      "sv": "…kopplar in en ny spelkonsol: rätt sladd i rätt uttag, annars händer inget.",
+      "en": "…plug in a new games console: right cable in the right port, or nothing happens."
+    },
+    "how": {
+      "sv": "Ett nytt eluttag i vardagsrummet. Dra varje ledare till rätt plint. Strömmen är bruten – du har mätt två gånger. (Bara behöriga får göra det här på riktigt.)",
+      "en": "A new socket in the living room. Drag each wire to the right terminal. The power is off and you've tested twice. (Only qualified electricians do this for real.)"
+    },
+    "theme": "el",
+    "mid": {"sv": "⚡", "en": "⚡"},
+    "btn": {"sv": "Slå på strömmen", "en": "Switch the power on"},
+    "left": [
+      {"id": "brun", "n": {"sv": "Brun ledare", "en": "Brown wire"}, "c": "#8a5a34"},
+      {"id": "bla", "n": {"sv": "Blå ledare", "en": "Blue wire"}, "c": "#2f6bff"},
+      {"id": "gg", "n": {"sv": "Gulgrön ledare", "en": "Green-yellow wire"}, "c": "#9acd32"}
+    ],
+    "right": [
+      {"id": "L", "n": {"sv": "L – fas", "en": "L – live"}},
+      {"id": "N", "n": {"sv": "N – neutral", "en": "N – neutral"}},
+      {"id": "PE", "n": {"sv": "⏚ Skyddsjord", "en": "⏚ Earth"}}
+    ],
+    "ans": {"brun": "L", "bla": "N", "gg": "PE"},
+    "k": {
+      "brun": {
+        "sv": "Brun är fasen – den som har spänning.",
+        "en": "Brown is live: the one carrying voltage."
+      },
+      "bla": {
+        "sv": "Blå är neutral – strömmen går tillbaka här.",
+        "en": "Blue is neutral: the current returns here."
+      },
+      "gg": {
+        "sv": "Gulgrön är alltid skyddsjord. Den räddar liv om något går fel.",
+        "en": "Green-yellow is always earth. It saves lives if something goes wrong."
+      }
+    },
+    "pro": {
+      "sv": "Ledarna har fasta färger, och gulgrönt får aldrig användas till något annat än jord. Elektriker mäter alltid att det är spänningslöst innan de rör något – varje gång.",
+      "en": "Wires have fixed colours, and green-yellow may only ever be used for earth. Electricians always test that the circuit is dead before touching anything, every single time."
+    }
+  },
+  "el3": {
+    "g": "pack",
+    "n": {"sv": "Packa servicebilen", "en": "Load the van"},
+    "conn": {
+      "sv": "…packar gympapåsen och vet exakt vad du kommer att behöva idag.",
+      "en": "…pack your PE bag knowing exactly what you'll need today."
+    },
+    "how": {
+      "sv": "I eftermiddag: en propp som går i Majorna och tre nya uttag i Frölunda. Bilen har plats för 18 enheter. Dra det du behöver.",
+      "en": "This afternoon: a blowing fuse in Majorna and three new sockets in Frölunda. The van holds 18 units. Drag in what you need."
+    },
+    "cap": 18,
+    "unit": {"sv": "enheter", "en": "units"},
+    "bag": {"sv": "Servicebilen", "en": "The van"},
+    "btn": {"sv": "Kör iväg", "en": "Drive off"},
+    "items": [
+      {
+        "t": {"sv": "Spänningsprovare", "en": "Voltage tester"},
+        "w": 1,
+        "ic": "bolt",
+        "need": 1,
+        "k": {"sv": "Utan den rör du ingenting. Aldrig.", "en": "Without it you touch nothing. Ever."}
+      },
+      {"t": {"sv": "Nya säkringar", "en": "New fuses"}, "w": 2, "ic": "grid", "need": 1},
+      {"t": {"sv": "Uttag och dosor", "en": "Sockets and boxes"}, "w": 3, "ic": "home", "need": 1},
+      {"t": {"sv": "Kabel, 50 meter", "en": "Cable, 50 metres"}, "w": 4, "ic": "list", "need": 1},
+      {"t": {"sv": "Skruvdragare och bits", "en": "Drill-driver and bits"}, "w": 3, "ic": "tool", "need": 1},
+      {
+        "t": {"sv": "Skyddsglasögon och hörselskydd", "en": "Safety glasses and ear defenders"},
+        "w": 2,
+        "ic": "eye",
+        "need": 1
+      },
+      {"t": {"sv": "Stege", "en": "Ladder"}, "w": 3, "ic": "flag"},
+      {"t": {"sv": "Kaffetermos", "en": "Coffee flask"}, "w": 1, "ic": "cup"},
+      {
+        "t": {"sv": "Svetsaggregat", "en": "Welding machine"},
+        "w": 6,
+        "ic": "sun",
+        "junk": 1,
+        "k": {
+          "sv": "Elektriker svetsar inte – det är ett annat yrke.",
+          "en": "Electricians don't weld: that's a different trade."
+        }
+      },
+      {
+        "t": {"sv": "Gräsklippare", "en": "Lawnmower"},
+        "w": 5,
+        "ic": "leaf",
+        "junk": 1,
+        "k": {"sv": "Hm. Nej.", "en": "Hm. No."}
+      }
+    ],
+    "pro": {
+      "sv": "Planering sparar körtid. En elektriker som glömmer spänningsprovaren får åka tillbaka – utan att mäta får man inte jobba.",
+      "en": "Planning saves driving time. An electrician who forgets the voltage tester has to go back: without testing, you can't work."
+    }
+  },
+  "el2": {
+    "g": "breakers",
+    "n": {"sv": "Elcentralen", "en": "The fuse box"},
+    "conn": {
+      "sv": "…listar ut vilken fjärrkontroll som hör till vilken grej genom att testa en i taget.",
+      "en": "…work out which remote goes with which gadget by testing one at a time."
+    },
+    "how": {
+      "sv": "Ingen säkring i kundens gamla elcentral är märkt. Slå av en säkring i taget och se vilket rum som blir mörkt. Dra sen rätt rum till varje säkring.",
+      "en": "None of the fuses in the customer's old box are labelled. Switch one off at a time and see which room goes dark. Then drag the right room to each fuse."
+    },
+    "nb": 5,
+    "rooms": [
+      {"n": {"sv": "Kök", "en": "Kitchen"}, "b": 2, "ic": "food"},
+      {"n": {"sv": "Vardagsrum", "en": "Living room"}, "b": 0, "ic": "home"},
+      {"n": {"sv": "Badrum", "en": "Bathroom"}, "b": 4, "ic": "drop"},
+      {"n": {"sv": "Sovrum", "en": "Bedroom"}, "b": 1, "ic": "sleep"},
+      {"n": {"sv": "Tvättstuga", "en": "Laundry"}, "b": 3, "ic": "cup"}
+    ],
+    "hint": {
+      "sv": "Tryck på en brytare för att slå av eller på den. Dra sen ett rum till en säkring för att märka den.",
+      "en": "Tap a switch to turn it off or on. Then drag a room onto a fuse to label it."
+    },
+    "pro": {
+      "sv": "En märkt elcentral sparar tid och kan rädda liv – vid en brand måste man snabbt veta vad som ska stängas av. Elektriker märker alltid upp efter sig.",
+      "en": "A labelled fuse box saves time and can save lives: in a fire you need to know fast what to switch off. Electricians always label up after themselves."
+    }
+  }
+}

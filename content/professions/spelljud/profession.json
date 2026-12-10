@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Spelljuddesigner",
+  "sec": "kultur",
+  "r": "AR",
+  "s": ["ideas", "desk"],
+  "fc": "crowded",
+  "gem": 1,
+  "sub": {"sv": "Ljudet i spelet", "en": "Game sound designer"},
+  "does": {
+    "sv": "Gör fotstegen, explosionerna och musiken som får ett spel att kännas levande.",
+    "en": "Make the footsteps, explosions and music that make a game feel alive."
+  },
+  "route": {"sv": "Ljud- eller speldesign, YH eller högskola", "en": "Sound or game design, YH or university"},
+  "workplaces": ["spelstudio"],
+  "hobbies": ["youtube", "gaming", "stream", "playlist", "video", "music"],
+  "sticker": "sticker.svg"
+}

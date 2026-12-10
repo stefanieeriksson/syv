@@ -1,0 +1,15 @@
+{
+  "vard": {"c": "#ff5a4e", "d": "#a3231a", "n": {"sv": "Vård och hälsa", "en": "Health and care"}},
+  "teknik": {"c": "#2f6bff", "d": "#12318f", "n": {"sv": "Teknik", "en": "Tech and engineering"}},
+  "social": {"c": "#14b37d", "d": "#06613f", "n": {"sv": "Människor och stöd", "en": "People and support"}},
+  "trygg": {"c": "#3a3f9e", "d": "#171a5c", "n": {"sv": "Trygghet och lag", "en": "Safety and law"}},
+  "pengar": {"c": "#f5a300", "d": "#7a4f00", "n": {"sv": "Pengar och affärer", "en": "Money and business"}},
+  "skola": {"c": "#ff8a1f", "d": "#8f4300", "n": {"sv": "Skola och lärande", "en": "School and learning"}},
+  "forsk": {
+    "c": "#8b4dff",
+    "d": "#3f1a8f",
+    "n": {"sv": "Beteende och forskning", "en": "Behaviour and research"}
+  },
+  "hav": {"c": "#00a6b8", "d": "#00525c", "n": {"sv": "Hav och natur", "en": "Sea and nature"}},
+  "kultur": {"c": "#ff4fa3", "d": "#8f0f4f", "n": {"sv": "Kultur och skapande", "en": "Culture and creating"}}
+}

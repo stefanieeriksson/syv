@@ -1,0 +1,347 @@
+[
+  {
+    "id": "youtube",
+    "g": "screen",
+    "n": {"sv": "Kolla på YouTube", "en": "Watching YouTube"},
+    "sk": {"sv": ["Lära dig själv", "Se vad som funkar"], "en": ["Teaching yourself", "Spotting what works"]},
+    "up": {
+      "sv": "Nästa nivå: lägg märke till hur bra videor är byggda – första 10 sekunderna, klippen, rösten. Sen gör en egen.",
+      "en": "Level up: notice how good videos are built: the first 10 seconds, the cuts, the voice. Then make one yourself."
+    },
+    "r": "AI"
+  },
+  {
+    "id": "tiktok",
+    "g": "screen",
+    "n": {"sv": "Scrolla TikTok", "en": "Scrolling TikTok"},
+    "sk": {
+      "sv": ["Känsla för trender", "Snabb läsning av publik"],
+      "en": ["A feel for trends", "Reading an audience fast"]
+    },
+    "up": {
+      "sv": "Nästa nivå: varför fastnar du på vissa klipp? Skriv ner tre mönster. Det är exakt vad en UX-researcher gör.",
+      "en": "Level up: why do you stop on some clips? Write down three patterns. That is exactly what a UX researcher does."
+    },
+    "r": "AE"
+  },
+  {
+    "id": "gaming",
+    "g": "screen",
+    "n": {"sv": "Gaming", "en": "Gaming"},
+    "sk": {
+      "sv": ["Snabba beslut", "Lagtaktik", "Lära dig system snabbt"],
+      "en": ["Fast decisions", "Team tactics", "Learning systems quickly"]
+    },
+    "up": {
+      "sv": "Nästa nivå: testa en modd eller en enkel spelmotor. Eller börja analysera varför du förlorar – det är data.",
+      "en": "Level up: try a mod or a simple game engine. Or start analysing why you lose: that is data."
+    },
+    "r": "IR",
+    "gear": "headset"
+  },
+  {
+    "id": "discord",
+    "g": "screen",
+    "n": {"sv": "Driva en Discord", "en": "Running a Discord"},
+    "sk": {
+      "sv": ["Moderera", "Bygga en community", "Regler som funkar"],
+      "en": ["Moderating", "Building a community", "Rules that work"]
+    },
+    "up": {
+      "sv": "Nästa nivå: fixa ett event på servern från start till mål. Grattis, du är eventkoordinator.",
+      "en": "Level up: run one event on the server from start to finish. Congrats, you are an event coordinator."
+    },
+    "r": "ES"
+  },
+  {
+    "id": "stream",
+    "g": "screen",
+    "n": {"sv": "Streama", "en": "Streaming"},
+    "sk": {
+      "sv": ["Prata inför publik", "Hålla igång en grupp"],
+      "en": ["Talking to an audience", "Keeping a group engaged"]
+    },
+    "up": {
+      "sv": "Nästa nivå: planera en stream som en lektion – start, höjdpunkt, avslut. Lärare gör det varje dag.",
+      "en": "Level up: plan a stream like a lesson: opening, highlight, ending. Teachers do that every day."
+    },
+    "r": "AE"
+  },
+  {
+    "id": "memes",
+    "g": "screen",
+    "n": {"sv": "Göra memes", "en": "Making memes"},
+    "sk": {"sv": ["Timing", "Säga mycket med lite"], "en": ["Timing", "Saying a lot with little"]},
+    "up": {
+      "sv": "Nästa nivå: gör en meme som förklarar något svårt från skolan. Det är kommunikation på riktigt.",
+      "en": "Level up: make a meme that explains something hard from school. That is real communication."
+    },
+    "r": "A"
+  },
+  {
+    "id": "playlist",
+    "g": "screen",
+    "n": {"sv": "Bygga spellistor", "en": "Building playlists"},
+    "sk": {"sv": ["Läsa av stämningar", "Ordning och flöde"], "en": ["Reading moods", "Order and flow"]},
+    "up": {
+      "sv": "Nästa nivå: gör spellistan för ett riktigt event, t.ex. skolfesten. Eller lär dig mixa.",
+      "en": "Level up: make the playlist for a real event, like the school party. Or learn to mix."
+    },
+    "r": "AC"
+  },
+  {
+    "id": "gym",
+    "g": "body",
+    "n": {"sv": "Gymma", "en": "Going to the gym"},
+    "sk": {"sv": ["Disciplin", "Mäta framsteg"], "en": ["Discipline", "Measuring progress"]},
+    "up": {
+      "sv": "Nästa nivå: lär dig varför ett program funkar, inte bara vad. Det är början på folkhälsa och fysiologi.",
+      "en": "Level up: learn why a programme works, not just what. That is the start of public health and physiology."
+    },
+    "r": "RI"
+  },
+  {
+    "id": "football",
+    "g": "body",
+    "n": {"sv": "Fotboll eller annan lagsport", "en": "Football or another team sport"},
+    "sk": {"sv": ["Lagarbete", "Lugn när det gäller"], "en": ["Teamwork", "Calm when it counts"]},
+    "up": {
+      "sv": "Nästa nivå: bli assisterande tränare för ett yngre lag. Ledarskap syns på ett CV.",
+      "en": "Level up: assistant-coach a younger team. Leadership shows on a CV."
+    },
+    "r": "RS",
+    "gear": "scarf"
+  },
+  {
+    "id": "fantasy",
+    "g": "body",
+    "n": {"sv": "Fantasy football", "en": "Fantasy football"},
+    "sk": {"sv": ["Statistik", "Riskbedömning"], "en": ["Statistics", "Weighing risk"]},
+    "up": {
+      "sv": "Nästa nivå: bygg ett eget kalkylark som slår appens tips. Hej, data scientist.",
+      "en": "Level up: build your own spreadsheet that beats the app's tips. Hello, data scientist."
+    },
+    "r": "IC"
+  },
+  {
+    "id": "friends",
+    "g": "people",
+    "n": {"sv": "Hänga med kompisar", "en": "Hanging out with friends"},
+    "sk": {"sv": ["Läsa av folk", "Medla när det skaver"], "en": ["Reading people", "Smoothing things over"]},
+    "up": {
+      "sv": "Nästa nivå: bli den som ser till att alla kommer med. Det är halva jobbet för en kurator.",
+      "en": "Level up: be the one who makes sure nobody is left out. That is half the job of a counsellor."
+    },
+    "r": "S"
+  },
+  {
+    "id": "siblings",
+    "g": "people",
+    "n": {"sv": "Ta hand om syskon", "en": "Looking after siblings"},
+    "sk": {
+      "sv": ["Ansvar", "Lugn i kaos", "Göra flera saker samtidigt"],
+      "en": ["Responsibility", "Calm in chaos", "Multitasking"]
+    },
+    "up": {
+      "sv": "Nästa nivå: barnvakta för andra eller jobba på fritids på loven. Det är riktig erfarenhet.",
+      "en": "Level up: babysit for others or work at an after-school club in the holidays. That is real experience."
+    },
+    "r": "S",
+    "gear": "whistle"
+  },
+  {
+    "id": "translate",
+    "g": "people",
+    "n": {"sv": "Tolka åt mina föräldrar", "en": "Translating for my parents"},
+    "sk": {
+      "sv": ["Översätta mening, inte bara ord", "Ta ansvar i vuxensamtal"],
+      "en": ["Translating meaning, not just words", "Handling adult conversations"]
+    },
+    "up": {
+      "sv": "Nästa nivå: det här är ett yrke. Kolla tolkutbildningar – ditt språk är efterfrågat.",
+      "en": "Level up: this is a profession. Look up interpreter training: your language is in demand."
+    },
+    "r": "SC"
+  },
+  {
+    "id": "community",
+    "g": "people",
+    "n": {"sv": "Förening, moské, kyrka eller annat", "en": "Club, mosque, church or other community"},
+    "sk": {"sv": ["Organisera folk", "Ställa upp"], "en": ["Organising people", "Showing up"]},
+    "up": {
+      "sv": "Nästa nivå: ta en roll i styrelsen eller ansvara för en aktivitet. Det är projektledning.",
+      "en": "Level up: take a board role or run an activity. That is project management."
+    },
+    "r": "SE"
+  },
+  {
+    "id": "job",
+    "g": "people",
+    "n": {"sv": "Extrajobb", "en": "Part-time job"},
+    "sk": {
+      "sv": ["Kundbemötande", "Hantera stress", "Pålitlighet"],
+      "en": ["Customer service", "Handling stress", "Reliability"]
+    },
+    "up": {
+      "sv": "Nästa nivå: fråga chefen hur butiken räknar på svinn och lönsamhet. Där börjar ekonomi.",
+      "en": "Level up: ask the manager how the shop counts waste and profit. That is where business starts."
+    },
+    "r": "EC"
+  },
+  {
+    "id": "coach",
+    "g": "people",
+    "n": {"sv": "Träna yngre barn", "en": "Coaching younger kids"},
+    "sk": {"sv": ["Lära ut", "Tålamod", "Ledarskap"], "en": ["Teaching", "Patience", "Leadership"]},
+    "up": {
+      "sv": "Nästa nivå: gå en ledarutbildning i föreningen. Lärare och fritidspedagoger börjar ofta här.",
+      "en": "Level up: take your club's leader course. Teachers and after-school staff often start here."
+    },
+    "r": "SE",
+    "gear": "whistle"
+  },
+  {
+    "id": "cook",
+    "g": "make",
+    "n": {"sv": "Laga mat", "en": "Cooking"},
+    "sk": {
+      "sv": ["Planering och timing", "Följa och ändra ett recept"],
+      "en": ["Planning and timing", "Following and adapting a method"]
+    },
+    "up": {
+      "sv": "Nästa nivå: laga för tio personer. Allt som funkar för tio funkar i ett kök – eller ett labb.",
+      "en": "Level up: cook for ten people. Everything that works for ten works in a kitchen, or a lab."
+    },
+    "r": "RA"
+  },
+  {
+    "id": "makeup",
+    "g": "make",
+    "n": {"sv": "Smink och hudvård", "en": "Makeup and skincare"},
+    "sk": {
+      "sv": ["Precision med händerna", "Koll på ingredienser"],
+      "en": ["Precise hands", "Knowing ingredients"]
+    },
+    "up": {
+      "sv": "Nästa nivå: vad gör ingredienserna egentligen? Den frågan leder till kemi och läkemedelsforskning.",
+      "en": "Level up: what do the ingredients actually do? That question leads to chemistry and drug research."
+    },
+    "r": "AI"
+  },
+  {
+    "id": "fashion",
+    "g": "make",
+    "n": {"sv": "Sneakers och mode", "en": "Sneakers and fashion"},
+    "sk": {"sv": ["Koll på värde", "Stil och detaljer"], "en": ["Knowing value", "Style and detail"]},
+    "up": {
+      "sv": "Nästa nivå: köp och sälj smart – räkna på marginalen. Det är exakt vad en inköpare gör.",
+      "en": "Level up: buy and sell smart and count the margin. That is exactly what a purchaser does."
+    },
+    "r": "EA"
+  },
+  {
+    "id": "draw",
+    "g": "make",
+    "n": {"sv": "Rita eller anime/manga", "en": "Drawing or anime/manga"},
+    "sk": {
+      "sv": ["Visuellt tänkande", "Skissa idéer snabbt"],
+      "en": ["Visual thinking", "Sketching ideas fast"]
+    },
+    "up": {
+      "sv": "Nästa nivå: rita något som ska användas – en karta, en skylt, en app-skiss.",
+      "en": "Level up: draw something meant to be used: a map, a sign, an app sketch."
+    },
+    "r": "A"
+  },
+  {
+    "id": "video",
+    "g": "make",
+    "n": {"sv": "Klippa video", "en": "Editing videos"},
+    "sk": {"sv": ["Berätta i bild", "Öga för detaljer"], "en": ["Visual storytelling", "Eye for detail"]},
+    "up": {
+      "sv": "Nästa nivå: gör en film åt någon annan med en riktig deadline.",
+      "en": "Level up: make a film for someone else, with a real deadline."
+    },
+    "r": "A"
+  },
+  {
+    "id": "music",
+    "g": "make",
+    "n": {"sv": "Göra musik", "en": "Making music"},
+    "sk": {"sv": ["Öva disciplinerat", "Lyssna noga"], "en": ["Practice discipline", "Listening closely"]},
+    "up": {
+      "sv": "Nästa nivå: gör ljudet till ett kort klipp eller ett spel. Spelljud är ett jobb.",
+      "en": "Level up: make the sound for a short clip or game. Game sound is a job."
+    },
+    "r": "A"
+  },
+  {
+    "id": "fix",
+    "g": "make",
+    "n": {"sv": "Meka med cykel, moped eller bil", "en": "Fixing bikes, mopeds or cars"},
+    "sk": {
+      "sv": ["Felsöka", "Jobba med händerna", "Inte ge upp"],
+      "en": ["Troubleshooting", "Working with your hands", "Not giving up"]
+    },
+    "up": {
+      "sv": "Nästa nivå: lär dig läsa ett kopplingsschema. Då är du halvvägs till automationstekniker.",
+      "en": "Level up: learn to read a wiring diagram. Then you are halfway to automation technician."
+    },
+    "r": "R",
+    "gear": "wrench"
+  },
+  {
+    "id": "code",
+    "g": "make",
+    "n": {"sv": "Koda eller pilla med tech", "en": "Coding or tech tinkering"},
+    "sk": {
+      "sv": ["Logik", "Felsökning", "Lära dig själv"],
+      "en": ["Logic", "Debugging", "Learning on your own"]
+    },
+    "up": {
+      "sv": "Nästa nivå: bygg något som en annan person använder på riktigt, även om det är litet.",
+      "en": "Level up: build something one other person actually uses, even something tiny."
+    },
+    "r": "IC"
+  },
+  {
+    "id": "debate",
+    "g": "misc",
+    "n": {"sv": "Läsa, diskutera, ha åsikter", "en": "Reading, debating, having opinions"},
+    "sk": {
+      "sv": ["Argumentera", "Skriva tydligt", "Se svaga argument"],
+      "en": ["Making a case", "Writing clearly", "Spotting weak arguments"]
+    },
+    "up": {
+      "sv": "Nästa nivå: skriv en insändare eller gå med i elevrådet. Utredare och jurister tränar exakt så.",
+      "en": "Level up: write a letter to the paper or join the student council. Analysts and lawyers train exactly that way."
+    },
+    "r": "IE"
+  },
+  {
+    "id": "animals",
+    "g": "misc",
+    "n": {"sv": "Djur", "en": "Animals"},
+    "sk": {
+      "sv": ["Tålamod", "Läsa av signaler utan ord"],
+      "en": ["Patience", "Reading signals without words"]
+    },
+    "up": {
+      "sv": "Nästa nivå: praktisera på ett stall, en djuraffär eller Universeum.",
+      "en": "Level up: get work experience at a stable, pet shop or Universeum."
+    },
+    "r": "RS"
+  },
+  {
+    "id": "sleep",
+    "g": "misc",
+    "n": {"sv": "Sova länge", "en": "Sleeping in"},
+    "sk": {"sv": ["Återhämtning (på riktigt viktigt)"], "en": ["Recovery (genuinely important)"]},
+    "up": {
+      "sv": "Nästa nivå: nattskift. Polis, läkare och lotsar jobbar när andra sover – och sover när andra jobbar.",
+      "en": "Level up: night shifts. Police, doctors and pilots work while others sleep, and sleep while others work."
+    },
+    "r": "R",
+    "joke": 1
+  }
+]

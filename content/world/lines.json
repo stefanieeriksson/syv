@@ -1,0 +1,12 @@
+[
+  {
+    "c": "#ff5a4e",
+    "n": "1",
+    "p": ["torslanda", "eriksberg", "lindholmen", "brunnsparken", "centralen", "gamlestaden", "angered"]
+  },
+  {"c": "#14b37d", "n": "2", "p": ["frolunda", "jarntorget", "brunnsparken", "fontells", "ostra"]},
+  {"c": "#2f6bff", "n": "3", "p": ["frolunda", "sahl", "chalmers", "korsvagen", "molndal"]},
+  {"c": "#f5a300", "n": "4", "p": ["sahl", "vasa", "brunnsparken", "centralen"]},
+  {"c": "#8b4dff", "n": "5", "p": ["skandia", "eriksberg"]},
+  {"c": "#ff4fa3", "n": "6", "p": ["korsvagen", "fontells", "gamlestaden"]}
+]

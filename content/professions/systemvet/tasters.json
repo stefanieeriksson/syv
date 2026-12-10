@@ -1,0 +1,196 @@
+{
+  "sv1": {
+    "g": "bins",
+    "n": {"sv": "Önskelistan", "en": "The wish list"},
+    "conn": {
+      "sv": "…bestämmer vad som verkligen ska med i packningen när väskan redan är full.",
+      "en": "…decide what really goes in when your bag is already full."
+    },
+    "how": {
+      "sv": "Elever och lärare har tio önskemål om skolans nya app. Sortera: måste med nu, senare, eller inte alls. Bara fyra får plats i första versionen.",
+      "en": "Students and teachers have ten wishes for the new school app. Sort them: must have now, later, or not at all. Only four fit in the first version."
+    },
+    "bins": [
+      {"id": "nu", "n": {"sv": "Måste med nu", "en": "Must have now"}, "c": "#14b37d", "cap": 4},
+      {"id": "sen", "n": {"sv": "Senare", "en": "Later"}, "c": "#f5c842"},
+      {"id": "nej", "n": {"sv": "Inte alls", "en": "Not at all"}, "c": "#9aa3b8"}
+    ],
+    "items": [
+      {
+        "t": {"sv": "Sjukanmälan med två klick", "en": "Sick reporting in two taps"},
+        "a": "nu",
+        "k": {
+          "sv": "Det var ju hela poängen med projektet.",
+          "en": "That was the whole point of the project."
+        }
+      },
+      {
+        "t": {"sv": "Säker inloggning med skolkontot", "en": "Secure login with the school account"},
+        "a": "nu",
+        "k": {
+          "sv": "Utan säker inloggning funkar inget annat.",
+          "en": "Without secure login nothing else works."
+        }
+      },
+      {"t": {"sv": "Dagens schema", "en": "Today's timetable"}, "a": "nu"},
+      {
+        "t": {
+          "sv": "Frånvaron syns för föräldrar (elever under 18)",
+          "en": "Absences visible to parents (students under 18)"
+        },
+        "a": "nu",
+        "k": {
+          "sv": "Skolornas viktigaste önskan, och det finns krav på att vårdnadshavare informeras.",
+          "en": "The schools' top wish, and guardians have to be informed."
+        }
+      },
+      {
+        "t": {"sv": "Mörkt läge", "en": "Dark mode"},
+        "a": "sen",
+        "k": {
+          "sv": "Uppskattat, men ingen far illa utan det.",
+          "en": "Appreciated, but nobody suffers without it."
+        }
+      },
+      {"t": {"sv": "Matsedeln med bilder", "en": "The lunch menu with photos"}, "a": "sen"},
+      {
+        "t": {"sv": "Chatt mellan elever", "en": "Chat between students"},
+        "a": "nej",
+        "k": {
+          "sv": "Kräver moderering och dataskydd. Skolan har redan andra kanaler.",
+          "en": "Needs moderation and data protection. The school already has other channels."
+        }
+      },
+      {
+        "t": {"sv": "Betyg i realtid efter varje prov", "en": "Live grades after every test"},
+        "a": "nej",
+        "k": {
+          "sv": "Betyg sätts när kursen är slut – det skulle skapa förvirring.",
+          "en": "Grades are set at the end of a course; this would cause confusion."
+        }
+      },
+      {
+        "t": {"sv": "Notis när en lektion är inställd", "en": "Notification when a lesson is cancelled"},
+        "a": "sen"
+      },
+      {
+        "t": {"sv": "Ett spel där man samlar närvaropoäng", "en": "A game for collecting attendance points"},
+        "a": "nej",
+        "k": {
+          "sv": "Kul idé, men frånvaro har ibland allvarliga skäl. Risk att någon skäms.",
+          "en": "Fun idea, but absence sometimes has serious reasons. Someone could be shamed."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Systemvetare prioriterar hela tiden, ofta med en metod som heter MoSCoW: must, should, could, won't. Första versionen ska vara liten men funka. Resten kommer i nästa släpp.",
+      "en": "Information systems people prioritise constantly, often with a method called MoSCoW: must, should, could, won't. The first version should be small but work. The rest comes in the next release."
+    }
+  },
+  "sv2": {
+    "g": "query",
+    "n": {"sv": "Hitta rätt elever", "en": "Find the right students"},
+    "conn": {
+      "sv": "…filtrerar Vinted på storlek, pris och märke tills bara det du vill ha är kvar.",
+      "en": "…filter Vinted by size, price and brand until only what you want is left."
+    },
+    "how": {
+      "sv": "Ett testregister med tio påhittade elever. Hitta exakt de som ska få ett sms om en inställd skolbuss: årskurs 1 som åker skolbuss från Angered. Klicka på filtren.",
+      "en": "A test register with ten made-up students. Find exactly the ones who should get a text about a cancelled school bus: year 1, taking the school bus from Angered. Click the filters."
+    },
+    "goal": {
+      "sv": "Sms om inställd skolbuss: åk 1, skolbuss, Angered.",
+      "en": "Text about the cancelled school bus: year 1, school bus, Angered."
+    },
+    "nameCol": {"sv": "Elev", "en": "Student"},
+    "fields": [
+      {
+        "k": "ak",
+        "n": {"sv": "Årskurs", "en": "Year"},
+        "opts": [{"v": "1", "n": "1"}, {"v": "2", "n": "2"}, {"v": "3", "n": "3"}]
+      },
+      {
+        "k": "res",
+        "n": {"sv": "Färdsätt", "en": "Travel"},
+        "opts": [
+          {"v": "buss", "n": {"sv": "Skolbuss", "en": "School bus"}},
+          {"v": "cykel", "n": {"sv": "Cykel", "en": "Bike"}},
+          {"v": "sparv", "n": {"sv": "Spårvagn", "en": "Tram"}}
+        ]
+      },
+      {
+        "k": "omr",
+        "n": {"sv": "Område", "en": "Area"},
+        "opts": [
+          {"v": "ang", "n": "Angered"},
+          {"v": "fro", "n": "Frölunda"},
+          {"v": "cen", "n": {"sv": "Centrum", "en": "City centre"}}
+        ]
+      }
+    ],
+    "rows": [
+      {"n": "Alva", "f": {"ak": "1", "res": "buss", "omr": "ang"}},
+      {"n": "Bilal", "f": {"ak": "1", "res": "buss", "omr": "ang"}},
+      {"n": "Cleo", "f": {"ak": "2", "res": "buss", "omr": "ang"}},
+      {"n": "Dani", "f": {"ak": "1", "res": "cykel", "omr": "ang"}},
+      {"n": "Emir", "f": {"ak": "1", "res": "buss", "omr": "fro"}},
+      {"n": "Frida", "f": {"ak": "3", "res": "sparv", "omr": "cen"}},
+      {"n": "Gustav", "f": {"ak": "1", "res": "buss", "omr": "ang"}},
+      {"n": "Hiba", "f": {"ak": "2", "res": "cykel", "omr": "fro"}},
+      {"n": "Isak", "f": {"ak": "1", "res": "sparv", "omr": "ang"}},
+      {"n": "Juni", "f": {"ak": "3", "res": "buss", "omr": "ang"}}
+    ],
+    "ans": ["Alva", "Bilal", "Gustav"],
+    "pro": {
+      "sv": "Det här är en databasfråga – precis vad systemvetare gör för att få rätt information till rätt person. Ett filter för lite och Juni i trean får ett sms hon inte behöver. Ett för mycket, och någon står ensam vid hållplatsen.",
+      "en": "This is a database query: exactly what information systems people do to get the right information to the right person. One filter too few and Juni in year 3 gets a text she doesn't need. One too many, and someone is left alone at the bus stop."
+    }
+  },
+  "sv3": {
+    "g": "wire",
+    "n": {"sv": "Koppla ihop systemen", "en": "Connect the systems"},
+    "conn": {
+      "sv": "…kopplar ihop mobilen med högtalaren, klockan och bilen – och undrar varför inget pratar med något.",
+      "en": "…pair your phone with the speaker, the watch and the car, and wonder why nothing talks to anything."
+    },
+    "how": {
+      "sv": "Appen måste hämta data från skolans andra system. Dra en linje från varje funktion till systemet som har informationen. Ett system behövs inte alls.",
+      "en": "The app has to fetch data from the school's other systems. Drag a line from each feature to the system that holds the information. One system isn't needed at all."
+    },
+    "left": [
+      {"id": "sjuk", "n": {"sv": "Sjukanmälan", "en": "Sick reporting"}, "c": "#ef5f50"},
+      {"id": "schema", "n": {"sv": "Dagens schema", "en": "Today's timetable"}, "c": "#2f6bff"},
+      {"id": "mat", "n": {"sv": "Matsedel", "en": "Lunch menu"}, "c": "#14b37d"},
+      {"id": "login", "n": {"sv": "Inloggning", "en": "Login"}, "c": "#8b4dff"}
+    ],
+    "right": [
+      {"id": "adm", "n": {"sv": "Elevregistret (vem går var)", "en": "Student register (who is where)"}},
+      {"id": "skema", "n": {"sv": "Schemasystemet", "en": "Timetable system"}},
+      {"id": "eko", "n": {"sv": "Ekonomisystemet", "en": "Finance system"}},
+      {"id": "kok", "n": {"sv": "Köket (matsedelsfil)", "en": "Kitchen (menu file)"}},
+      {"id": "id", "n": {"sv": "Skolans kontotjänst", "en": "School account service"}}
+    ],
+    "ans": {"sjuk": "adm", "schema": "skema", "mat": "kok", "login": "id"},
+    "mid": {"sv": "⇄", "en": "⇄"},
+    "btn": {"sv": "Testa kopplingarna", "en": "Test the connections"},
+    "k": {
+      "sjuk": {
+        "sv": "Frånvaro sparas mot rätt elev i elevregistret.",
+        "en": "Absence is saved against the right student in the register."
+      },
+      "schema": {
+        "sv": "Schemat finns redan – appen ska bara visa det.",
+        "en": "The timetable already exists; the app just shows it."
+      },
+      "mat": {"sv": "Köket publicerar en fil varje vecka.", "en": "The kitchen publishes a file each week."},
+      "login": {
+        "sv": "En säker kontotjänst, så ingen behöver ett nytt lösenord.",
+        "en": "A secure account service, so nobody needs a new password."
+      }
+    },
+    "pro": {
+      "sv": "En karta över vilka system som pratar med vilka är ett av systemvetarens viktigaste verktyg. Ekonomisystemet behövdes inte – och varje koppling man låter bli minskar risken för läckor.",
+      "en": "A map of which systems talk to which is one of the most important tools in this job. The finance system wasn't needed, and every connection you skip lowers the risk of leaks."
+    }
+  }
+}

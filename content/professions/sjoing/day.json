@@ -1,0 +1,166 @@
+{
+  "who": {
+    "sv": "Andreingenjör på en färja mellan Göteborg och Kiel",
+    "en": "Second engineer on a ferry between Gothenburg and Kiel"
+  },
+  "steps": [
+    {
+      "tm": "06:00",
+      "sc": "engine",
+      "x": {
+        "sv": "Morgonrond i maskinrummet. 45 grader, hörselskydd, och ett larm blinkar för smörjolja.",
+        "en": "Morning round in the engine room. 45 degrees, ear defenders, and an alarm flashing for lube oil."
+      },
+      "pet": {
+        "sv": "Det är varmt här. Jag vill inte bli en grillad mås.",
+        "en": "It's hot in here. I don't want to be a grilled gull."
+      },
+      "c": [
+        [
+          {"sv": "Kolla larmet direkt", "en": "Check the alarm straight away"},
+          "eye",
+          {"h": 2, "e": -2},
+          "I",
+          {
+            "sv": "Det var sensorn som var smutsig, inte oljan. Du rengör den.",
+            "en": "It was a dirty sensor, not the oil. You clean it."
+          }
+        ],
+        [
+          {"sv": "Gör hela ronden först, larmet sist", "en": "Do the whole round first, alarm last"},
+          "list",
+          {"h": 2, "s": 1, "e": -3},
+          "C",
+          {
+            "sv": "Systematiskt – men larm tar man oftast först. Den här gången gick det bra.",
+            "en": "Systematic, but alarms usually come first. It was fine this time."
+          }
+        ]
+      ]
+    },
+    {"tsr": "sj1"},
+    {
+      "tm": "09:00",
+      "sc": "deck",
+      "x": {
+        "sv": "Färjan lägger till i Kiel. Ni ska bunkra bränsle och ta ombord reservdelar.",
+        "en": "The ferry docks in Kiel. You're taking on fuel and loading spare parts."
+      },
+      "pet": {"sv": "Kiel. Tyska måsar. Så ordningsamma.", "en": "Kiel. German gulls. So orderly."},
+      "c": [
+        [
+          {"sv": "Övervaka bunkringen noga – inget spill", "en": "Watch the fuelling closely: no spills"},
+          "drop",
+          {"h": 2, "e": -3},
+          "C",
+          {
+            "sv": "Ett spill i hamnen är dyrt, farligt och hamnar i tidningen. Ni har noll.",
+            "en": "A spill in port is expensive, dangerous and ends up in the news. You have zero."
+          }
+        ],
+        [
+          {"sv": "Hjälp till att bära reservdelarna", "en": "Help carry the spare parts"},
+          "tool",
+          {"h": 3, "e": -4},
+          "R",
+          {
+            "sv": "Tunga lådor. Ryggen tackar inte, men teamet gör det.",
+            "en": "Heavy boxes. Your back isn't grateful, but the team is."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Mässen. Hela besättningen äter tillsammans: kockar, städare, styrmän och maskinfolk.",
+        "en": "The mess. The whole crew eats together: cooks, cleaners, officers and engine crew."
+      },
+      "pet": {"sv": "Fiskbullar. Jag är förtjust.", "en": "Fish balls. I'm delighted."},
+      "c": [
+        [
+          {"sv": "Sätt dig med folk du inte känner", "en": "Sit with people you don't know"},
+          "people",
+          {"p": 2, "e": 1},
+          "S",
+          {
+            "sv": "Ni är 70 personer på samma båt i två veckor. Alla känner alla till slut.",
+            "en": "You're 70 people on one ship for two weeks. Everyone knows everyone eventually."
+          }
+        ],
+        [
+          {"sv": "Ät snabbt och sov en timme", "en": "Eat fast and sleep an hour"},
+          "sleep",
+          {"e": 4},
+          "C",
+          {"sv": "Skiftjobb: man sover när man kan.", "en": "Shift work: you sleep when you can."}
+        ]
+      ]
+    },
+    {"tsr": "sj2"},
+    {
+      "tm": "15:00",
+      "sc": "engine",
+      "x": {
+        "sv": "Övning: brand i maskinrummet. Alla har sina roller.",
+        "en": "Drill: fire in the engine room. Everyone has a role."
+      },
+      "pet": {"sv": "Brand? Jag flyger. Det är min roll.", "en": "Fire? I fly away. That's my role."},
+      "c": [
+        [
+          {"sv": "Ta din roll: stäng bränsletillförseln", "en": "Take your role: shut off the fuel supply"},
+          "bolt",
+          {"h": 2, "p": 1, "e": -3},
+          "R",
+          {
+            "sv": "Rätt ventil på 20 sekunder. Befälhavaren nickar.",
+            "en": "Right valve in 20 seconds. The captain nods."
+          }
+        ],
+        [
+          {"sv": "Hjälp de nya att hitta sina platser", "en": "Help the new crew find their places"},
+          "people",
+          {"p": 3, "e": -3},
+          "S",
+          {
+            "sv": "Två nyanställda var helt vilse. Nu vet de.",
+            "en": "Two new starters were totally lost. Now they know."
+          }
+        ]
+      ]
+    },
+    {"tsr": "sj3"},
+    {
+      "tm": "20:00",
+      "sc": "deck",
+      "x": {
+        "sv": "Skiftet är slut. Solen går ner över Kattegatt.",
+        "en": "Your shift is over. The sun sets over the Kattegat."
+      },
+      "pet": {"sv": "Kattegatt. Snart hemma.", "en": "The Kattegat. Nearly home."},
+      "c": [
+        [
+          {"sv": "Ring hem från däck", "en": "Call home from the deck"},
+          "phone",
+          {"p": 2, "e": 3},
+          "S",
+          {
+            "sv": "Ni pratar en halvtimme. Tio dagar kvar, sen två veckor helt ledig.",
+            "en": "You talk for half an hour. Ten days to go, then two weeks completely off."
+          }
+        ],
+        [
+          {"sv": "Plugga till nästa behörighet i hytten", "en": "Study for your next licence in your cabin"},
+          "doc",
+          {"s": 2, "e": -2},
+          "I",
+          {
+            "sv": "Nästa steg: förste fartygsingenjör. Mer ansvar, mer lön.",
+            "en": "Next step: first engineer. More responsibility, more pay."
+          }
+        ]
+      ]
+    }
+  ]
+}

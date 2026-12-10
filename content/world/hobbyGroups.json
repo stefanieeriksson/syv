@@ -1,0 +1,7 @@
+[
+  {"id": "screen", "n": {"sv": "Skärmtid", "en": "Screen time"}},
+  {"id": "body", "n": {"sv": "Kropp och rörelse", "en": "Body and moving"}},
+  {"id": "people", "n": {"sv": "Folk och ansvar", "en": "People and responsibility"}},
+  {"id": "make", "n": {"sv": "Skapa och fixa", "en": "Making and fixing"}},
+  {"id": "misc", "n": {"sv": "Annat", "en": "Other stuff"}}
+]

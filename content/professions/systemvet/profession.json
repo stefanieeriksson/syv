@@ -1,0 +1,152 @@
+{
+  "playable": true,
+  "t": "Systemvetare",
+  "sec": "teknik",
+  "art": "systemvet",
+  "sub": {"sv": "Bron mellan folk och IT", "en": "The bridge between people and IT"},
+  "r": "ICE",
+  "s": ["data", "desk", "people"],
+  "gear": "headset",
+  "fc": "sun",
+  "does": {
+    "sv": "Ta reda på vad en verksamhet behöver och se till att IT-systemen faktiskt gör det. Krav, tester, workshops – och lite kod.",
+    "en": "Work out what an organisation needs and make sure the IT systems actually do it. Requirements, testing, workshops, and a bit of code."
+  },
+  "pay": {
+    "sv": "Runt 36 000 kr som ny, 50 000–60 000 kr med erfarenhet",
+    "en": "About 36,000 kr starting, 50,000–60,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Kontorstider, ofta flexibelt och delvis hemifrån.",
+    "en": "Office hours, often flexible and partly remote."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Matematik 2 eller 3, beroende på program.",
+    "en": "Basic eligibility plus Matematik 2 or 3, depending on the programme."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Systemvetenskapliga programmet (3 år)",
+            "en": "Information systems programme (3 years)"
+          }
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Systemvetare på IT-avdelning eller konsultbolag",
+            "en": "Information systems specialist at an IT department or consultancy"
+          }
+        }
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: systemutvecklare eller IT-projektledare (2 år)",
+            "en": "YH: systems developer or IT project lead (2 years)"
+          }
+        },
+        {"y": 2, "l": {"sv": "Jobba i IT-team", "en": "Work in an IT team"}},
+        {"y": 4, "sc": 1, "l": {"sv": "Väx in i systemvetarrollen", "en": "Grow into the systems role"}}
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {"y": 0, "sc": 1, "l": {"sv": "Komvux: läs Matematik 3", "en": "Komvux: take Matematik 3"}},
+        {
+          "y": 1,
+          "gate": "b",
+          "l": {"sv": "Systemvetenskapliga programmet", "en": "Information systems programme"}
+        },
+        {"y": 4, "l": {"sv": "Systemvetare", "en": "Information systems specialist"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {"sv": "Jobba i IT-support eller kundtjänst", "en": "Work in IT support or customer service"}
+        },
+        {
+          "y": 2,
+          "sc": 1,
+          "gate": 1,
+          "l": {
+            "sv": "Plugga med koll på hur folk faktiskt använder IT",
+            "en": "Study knowing how people really use IT"
+          }
+        },
+        {"y": 5, "l": {"sv": "Systemvetare", "en": "Information systems specialist"}}
+      ]
+    }
+  ],
+  "nb": ["ux", "datasci", "itforens", "ingenjor"],
+  "cut": {"n": {"sv": "Systemvetenskap (exempel)", "en": "Information systems (example)"}, "v": 16},
+  "piv": {
+    "edu": {"sv": "systemvetenskap", "en": "information systems"},
+    "p": [
+      {
+        "to": "projled",
+        "t": {"sv": "IT-projektledare", "en": "IT project manager"},
+        "e": 1,
+        "x": {"sv": "Några års erfarenhet", "en": "A few years of experience"}
+      },
+      {
+        "to": "ux",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "En kurs i UX räcker ofta", "en": "A UX course is often enough"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Affärsanalytiker", "en": "Business analyst"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": "itforens",
+        "t": {"sv": "IT-säkerhet", "en": "IT security"},
+        "e": 1,
+        "x": {"sv": "Certifikat eller kurser", "en": "Certificates or courses"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Testare", "en": "Software tester"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Produktägare", "en": "Product owner"},
+        "e": 1,
+        "x": {"sv": "Erfarenhet från team", "en": "Team experience"}
+      }
+    ]
+  },
+  "workplaces": [
+    "fk",
+    "ericsson",
+    "vasttrafik",
+    "bank",
+    "skatteverket",
+    "volvogroup",
+    "sahlgrenska",
+    "volvocars",
+    "appstudio",
+    "teknikkonsult"
+  ],
+  "hobbies": ["gaming", "discord", "code"],
+  "sticker": "sticker.svg"
+}

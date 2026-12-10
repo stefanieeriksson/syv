@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Psykolog",
+  "sec": "forsk",
+  "p": "beteende",
+  "r": "SI",
+  "s": ["people", "ideas"],
+  "fc": "sun",
+  "sub": {"sv": "Samtal som hjälper", "en": "Psychologist"},
+  "does": {
+    "sv": "Bedöm och behandla psykisk ohälsa genom samtal och metod.",
+    "en": "Assess and treat mental health problems through conversation and method."
+  },
+  "route": {"sv": "5 år plus 1 år PTP", "en": "5 years plus 1 year of supervised practice"},
+  "workplaces": ["gu", "kriminalvarden", "polisen", "ostra", "sahlgrenska", "vardcentral", "ungdomsmott"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

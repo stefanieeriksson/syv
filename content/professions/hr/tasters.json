@@ -1,0 +1,265 @@
+{
+  "hr2": {
+    "g": "spot",
+    "n": {"sv": "Den skeva annonsen", "en": "The biased job ad"},
+    "conn": {
+      "sv": "…märker när en gruppchatt råkar stänga ute någon – fast ingen menade något.",
+      "en": "…notice when a group chat accidentally leaves someone out, even though nobody meant to."
+    },
+    "how": {
+      "sv": "En chef har skrivit en platsannons. Hitta formuleringarna som kan diskriminera eller skrämma bort bra sökande.",
+      "en": "A manager wrote a job ad. Find the phrases that could discriminate or scare off good applicants."
+    },
+    "title": {
+      "sv": "Vi söker: lagerarbetare till Gamlestaden",
+      "en": "We're hiring: warehouse worker in Gamlestaden"
+    },
+    "paper": "ad",
+    "doc": [
+      {
+        "t": {
+          "sv": "Vi är ett växande företag med 300 anställda.",
+          "en": "We're a growing company with 300 staff."
+        }
+      },
+      {
+        "t": {"sv": "Du är ung och hungrig,", "en": "You're young and hungry,"},
+        "bad": 1,
+        "why": {
+          "sv": "Ålder får inte vara ett krav. Det är åldersdiskriminering.",
+          "en": "Age can't be a requirement. That's age discrimination."
+        }
+      },
+      {
+        "t": {
+          "sv": "har truckkort eller vill ta det hos oss,",
+          "en": "have a forklift licence or want to get one with us,"
+        }
+      },
+      {
+        "t": {"sv": "och har svenska som modersmål.", "en": "and are a native Swedish speaker."},
+        "bad": 1,
+        "why": {
+          "sv": "Man får kräva de språkkunskaper jobbet behöver – inte vilket språk man pratade som barn.",
+          "en": "You can require the language skills the job needs, not which language someone spoke as a child."
+        }
+      },
+      {"t": {"sv": "Arbetstiderna är 07–16 måndag till fredag.", "en": "Hours are 07–16 Monday to Friday."}},
+      {
+        "t": {
+          "sv": "Vi söker en lagerkille som tål ett hårt klimat.",
+          "en": "We're looking for a warehouse guy who can handle a tough atmosphere."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "”Kille” stänger ute alla andra. Och ”hårt klimat” låter som ett arbetsmiljöproblem.",
+          "en": "\"Guy\" shuts everyone else out. And \"tough atmosphere\" sounds like a workplace problem."
+        }
+      },
+      {"t": {"sv": "Lön enligt kollektivavtal.", "en": "Pay according to the collective agreement."}},
+      {
+        "t": {
+          "sv": "Skicka cv med foto, ålder och civilstånd.",
+          "en": "Send your CV with a photo, age and marital status."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Det behövs inte för att bedöma om någon kan jobbet – och öppnar för diskriminering.",
+          "en": "None of that is needed to judge whether someone can do the job, and it opens the door to discrimination."
+        }
+      },
+      {"t": {"sv": "Välkommen med din ansökan senast 15 maj!", "en": "Apply by 15 May!"}}
+    ],
+    "pro": {
+      "sv": "Diskrimineringslagen skyddar sökande på sju grunder, bland annat kön, ålder och etnisk tillhörighet. HR läser annonser för att hitta det chefen inte tänkte på – och för att fler bra människor ska söka.",
+      "en": "Swedish discrimination law protects applicants on seven grounds, including sex, age and ethnicity. HR reads ads to catch what the manager didn't think of, so that more good people apply."
+    }
+  },
+  "hr1": {
+    "g": "bins",
+    "n": {"sv": "Rätt person, rätt plats", "en": "Right person, right place"},
+    "conn": {
+      "sv": "…väljer lag i idrotten så att alla får spela där de är bäst.",
+      "en": "…pick teams in PE so everyone plays where they're best."
+    },
+    "how": {
+      "sv": "Fyra sökande, fyra jobb. Dra varje person till det jobb där hen passar bäst.",
+      "en": "Four applicants, four jobs. Drag each person to the job they fit best."
+    },
+    "bins": [
+      {
+        "id": "tr",
+        "n": {"sv": "Truckförare", "en": "Forklift driver"},
+        "c": "#ff8a1f",
+        "cap": 1,
+        "d": {"sv": "Noggrann, i rörelse", "en": "Careful, always moving"}
+      },
+      {
+        "id": "kv",
+        "n": {"sv": "Kvalitetskontrollant", "en": "Quality inspector"},
+        "c": "#2f6bff",
+        "cap": 1,
+        "d": {"sv": "Ser detaljer, gillar att mäta", "en": "Spots details, likes measuring"}
+      },
+      {
+        "id": "ku",
+        "n": {"sv": "Kundtjänst", "en": "Customer service"},
+        "c": "#14b37d",
+        "cap": 1,
+        "d": {"sv": "Lugn i telefon, gärna flera språk", "en": "Calm on the phone, ideally several languages"}
+      },
+      {
+        "id": "pl",
+        "n": {"sv": "Produktionsplanerare", "en": "Production planner"},
+        "c": "#8b4dff",
+        "cap": 1,
+        "d": {"sv": "Excel, logik, planering", "en": "Spreadsheets, logic, planning"}
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Mira: körde truck på sommarjobbet, vill inte sitta still",
+          "en": "Mira: drove a forklift at her summer job, can't sit still"
+        },
+        "a": "tr"
+      },
+      {
+        "t": {
+          "sv": "Samir: pratar svenska, arabiska och engelska, gillar att hjälpa folk",
+          "en": "Samir: speaks Swedish, Arabic and English, loves helping people"
+        },
+        "a": "ku"
+      },
+      {
+        "t": {
+          "sv": "Lina: bygger egna scheman i Excel för sitt fotbollslag",
+          "en": "Lina: builds her own spreadsheets for her football team's schedule"
+        },
+        "a": "pl"
+      },
+      {
+        "t": {
+          "sv": "Theo: hittar alltid felet i lillebrors legobygge",
+          "en": "Theo: always finds the mistake in his little brother's Lego build"
+        },
+        "a": "kv"
+      }
+    ],
+    "pro": {
+      "sv": "Bra rekrytering börjar med vad jobbet faktiskt kräver – inte med magkänsla. HR jämför kraven med vad personen visat att den kan, ofta i sådant som inte står i cv:t.",
+      "en": "Good recruiting starts with what the job really needs, not gut feeling. HR compares the requirements with what a person has shown they can do, often in things that aren't on the CV."
+    }
+  },
+  "hr3": {
+    "g": "dialog",
+    "n": {"sv": "Det svåra samtalet", "en": "The difficult conversation"},
+    "conn": {
+      "sv": "…säger till en kompis att det inte är okej att alltid komma sent – utan att ni blir osams.",
+      "en": "…tell a friend it's not okay to always be late, without falling out."
+    },
+    "how": {
+      "sv": "Ali har kommit för sent sju gånger den här månaden. Du är med på samtalet. Välj vad du säger. Mätaren visar förtroendet.",
+      "en": "Ali has been late seven times this month. You're in the meeting. Choose what to say. The meter shows trust."
+    },
+    "meter": {
+      "n": {"sv": "Förtroende", "en": "Trust"},
+      "start": 50,
+      "lo": {"sv": "Stängd", "en": "Closed"},
+      "hi": {"sv": "Öppen", "en": "Open"}
+    },
+    "rounds": [
+      {
+        "say": {"sv": "Ali: ”Är jag i trubbel nu, eller?”", "en": "Ali: \"Am I in trouble, then?\""},
+        "o": [
+          {
+            "t": {
+              "sv": "”Vi har märkt att du kommit sent flera gånger. Hur har du det?”",
+              "en": "\"We've noticed you've been late several times. How are things?\""
+            },
+            "r": {"sv": "”…Det har varit stökigt hemma.”", "en": "\"…Things have been messy at home.\""},
+            "d": 20
+          },
+          {
+            "t": {"sv": "”Ja. Sju gånger. Det håller inte.”", "en": "\"Yes. Seven times. That won't do.\""},
+            "r": {"sv": "Han korsar armarna. ”Okej.”", "en": "He folds his arms. \"Okay.\""},
+            "d": -15
+          },
+          {
+            "t": {"sv": "”Nej då, vi ville bara snacka lite.”", "en": "\"Oh no, we just wanted a chat.\""},
+            "r": {
+              "sv": "Han ser förvirrad ut. Ni är otydliga.",
+              "en": "He looks confused. You're being unclear."
+            },
+            "d": -5
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Ali: ”Mamma är sjuk, och jag lämnar lillasyster på förskolan innan jobbet.”",
+          "en": "Ali: \"Mum is ill, and I drop my little sister at preschool before work.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Tack för att du berättar. Skulle det hjälpa att börja 08 i stället för 07?”",
+              "en": "\"Thanks for telling us. Would starting at 08 instead of 07 help?\""
+            },
+            "r": {"sv": "”Seriöst? Det skulle lösa allt.”", "en": "\"Seriously? That would fix everything.\""},
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Tråkigt, men reglerna gäller alla.”",
+              "en": "\"Sorry to hear it, but the rules apply to everyone.\""
+            },
+            "r": {"sv": "”Mm.” Han tittar ner.", "en": "\"Mm.\" He looks down."},
+            "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Du borde ha sagt till tidigare.”",
+              "en": "\"You should have said something earlier.\""
+            },
+            "r": {"sv": "”Jag visste inte att man fick.”", "en": "\"I didn't know I could.\""},
+            "d": -5
+          }
+        ]
+      },
+      {
+        "say": {"sv": "Ali: ”Vad händer nu?”", "en": "Ali: \"So what happens now?\""},
+        "o": [
+          {
+            "t": {
+              "sv": "”Vi skriver ner det vi kommit överens om och ses igen om en månad.”",
+              "en": "\"We'll write down what we've agreed and meet again in a month.\""
+            },
+            "r": {"sv": "”Okej. Bra. Tack.”", "en": "\"Okay. Good. Thanks.\""},
+            "d": 15
+          },
+          {
+            "t": {"sv": "”Inget, glöm det.”", "en": "\"Nothing, forget it.\""},
+            "r": {
+              "sv": "Ingen vet vad som gäller. Om en månad sitter ni här igen.",
+              "en": "Nobody knows what was agreed. In a month you're back here."
+            },
+            "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Kommer du sent igen blir det en varning.”",
+              "en": "\"If you're late again, you'll get a warning.\""
+            },
+            "r": {"sv": "”…Okej.” Tydligt, men kallt.", "en": "\"…Okay.\" Clear, but cold."},
+            "d": 0
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Ett bra svårt samtal är tydligt om problemet och nyfiket på orsaken. HR hjälper chefen att hitta en lösning – och att skriva ner den, så att alla vet vad som gäller.",
+      "en": "A good difficult conversation is clear about the problem and curious about the cause. HR helps the manager find a solution and write it down, so everyone knows what was agreed."
+    }
+  }
+}

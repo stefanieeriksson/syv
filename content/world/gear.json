@@ -1,0 +1,23 @@
+{
+  "hardhat": {"slot": "head", "n": {"sv": "Bygghjälm", "en": "Hard hat"}},
+  "cap": {"slot": "head", "n": {"sv": "Polismössa", "en": "Police cap"}},
+  "headset": {"slot": "head", "n": {"sv": "Gamingheadset", "en": "Gaming headset"}},
+  "beanie": {"slot": "head", "n": {"sv": "Hamnmössa", "en": "Harbour beanie"}},
+  "glasses": {"slot": "face", "n": {"sv": "Lärarglasögon", "en": "Teacher glasses"}},
+  "shades": {"slot": "face", "n": {"sv": "Solglasögon", "en": "Sunglasses"}},
+  "stetho": {"slot": "neck", "n": {"sv": "Stetoskop", "en": "Stethoscope"}},
+  "lanyard": {"slot": "neck", "n": {"sv": "Passerkort", "en": "Staff badge"}},
+  "tie": {"slot": "neck", "n": {"sv": "Slips", "en": "Tie"}},
+  "scarf": {"slot": "neck", "n": {"sv": "Supporterhalsduk", "en": "Supporter scarf"}},
+  "whistle": {"slot": "neck", "n": {"sv": "Visselpipa", "en": "Coach whistle"}},
+  "wrench": {"slot": "hold", "n": {"sv": "Skiftnyckel", "en": "Wrench"}},
+  "notebook": {"slot": "hold", "n": {"sv": "Anteckningsblock", "en": "Notebook"}},
+  "rakmacka": {"slot": "hold", "n": {"sv": "Snodd räkmacka", "en": "Stolen prawn sandwich"}},
+  "gavel": {"slot": "hold", "n": {"sv": "Domarklubba", "en": "Gavel"}},
+  "crayon": {"slot": "hold", "n": {"sv": "Kritor", "en": "Crayons"}},
+  "clipboard": {"slot": "hold", "n": {"sv": "Projektpärm", "en": "Clipboard"}},
+  "earmuffs": {"slot": "head", "n": {"sv": "Hörselskydd", "en": "Ear defenders"}},
+  "stamp": {"slot": "hold", "n": {"sv": "Stämpel", "en": "Rubber stamp"}},
+  "calc": {"slot": "hold", "n": {"sv": "Miniräknare", "en": "Calculator"}},
+  "goggles": {"slot": "face", "n": {"sv": "Skyddsglasögon", "en": "Safety goggles"}}
+}

@@ -1,0 +1,125 @@
+{
+  "playable": true,
+  "t": "Socionom",
+  "sec": "social",
+  "art": "socionom",
+  "sub": {"sv": "Socialsekreterare och mycket mer", "en": "Social worker and much more"},
+  "r": "SEC",
+  "s": ["people", "desk", "ideas"],
+  "gear": "lanyard",
+  "fc": "sun",
+  "does": {
+    "sv": "Träffa människor i tuffa lägen, ta reda på vilket stöd de behöver och fatta beslut som ändrar liv. Mycket prat, mycket skrivande.",
+    "en": "Meet people in tough situations, work out what support they need, and make decisions that change lives. Lots of talking, lots of writing it down."
+  },
+  "pay": {
+    "sv": "Runt 34 000 kr som ny, 42 000–46 000 kr med erfarenhet",
+    "en": "About 34,000 kr starting, 42,000–46,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Mest kontorstider. Vissa tjänster har kvällar eller jour.",
+    "en": "Office hours mostly; some roles have evening or on-call shifts."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus vissa kurser, bland annat samhällskunskap. Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus some courses, including social studies. Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {"sv": "Socionomprogrammet (3,5 år)", "en": "Social work programme (3.5 years)"}
+        },
+        {
+          "y": 3.5,
+          "l": {
+            "sv": "Jobb i socialtjänst, skola eller vård",
+            "en": "Jobs in social services, schools or healthcare"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Jobba som t.ex. fritidsledare eller undersköterska",
+            "en": "Work as e.g. youth leader or assistant nurse"
+          }
+        },
+        {
+          "y": 2,
+          "sc": 1,
+          "gate": 1,
+          "l": {
+            "sv": "Socionomprogrammet, med erfarenhet i bagaget",
+            "en": "Social work programme, with experience behind you"
+          }
+        },
+        {"y": 5.5, "l": {"sv": "Socionom", "en": "Social worker"}}
+      ]
+    },
+    {
+      "k": "folk",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Folkhögskola: bli behörig i lugnare takt",
+            "en": "Folkhögskola: get eligible at a calmer pace"
+          }
+        },
+        {"y": 2, "gate": 1, "l": {"sv": "Socionomprogrammet", "en": "Social work programme"}},
+        {"y": 5.5, "l": {"sv": "Socionom", "en": "Social worker"}}
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {"y": 0, "l": {"sv": "YH: behandlingspedagog (2 år)", "en": "YH: treatment worker (2 years)"}},
+        {"y": 2, "l": {"sv": "Jobba nära människor direkt", "en": "Work with people straight away"}},
+        {
+          "y": 4,
+          "sc": 1,
+          "l": {"sv": "Bygg på till socionom om du vill", "en": "Top up to social worker if you want"}
+        }
+      ],
+      "endB": {"y": 7.5, "l": {"sv": "Socionom", "en": "Social worker"}}
+    }
+  ],
+  "nb": ["kurator", "behandl", "falt", "bistand"],
+  "cut": {"n": {"sv": "Socionomprogrammet (exempel)", "en": "Social work (example)"}, "v": 17},
+  "piv": {
+    "edu": {"sv": "socionomprogrammet", "en": "the social work programme"},
+    "p": [
+      {"to": "kurator", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {"to": "falt", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {"to": "bistand", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {
+        "to": "kriminalvard",
+        "t": {"sv": "Frivården", "en": "Probation service"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {"to": "hr", "t": null, "e": 1, "x": {"sv": "En kurs i arbetsrätt", "en": "A course in employment law"}},
+      {
+        "to": null,
+        "t": {"sv": "Psykoterapeut", "en": "Psychotherapist"},
+        "e": 2,
+        "x": {
+          "sv": "Steg 1 och sen psykoterapeututbildning",
+          "en": "Basic therapy training, then psychotherapy training"
+        }
+      }
+    ]
+  },
+  "workplaces": ["kriminalvarden", "social", "fritidsgard", "ungdomsmott", "utredning"],
+  "hobbies": ["friends", "siblings", "community", "debate"],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,523 @@
+[
+  {
+    "id": "sahlgrenska",
+    "x": 422,
+    "y": 516,
+    "n": {"sv": "Sahlgrenska Universitetssjukhuset", "en": "Sahlgrenska University Hospital"},
+    "ty": "hospital",
+    "sec": "vard",
+    "d": {
+      "sv": "Ett av Nordens största sjukhus, med akuten, forskning och nästan alla specialiteter.",
+      "en": "One of the biggest hospitals in the Nordics, with the emergency department, research and almost every specialty."
+    }
+  },
+  {
+    "id": "ostra",
+    "x": 901,
+    "y": 428,
+    "n": {"sv": "Östra sjukhuset", "en": "Östra Hospital"},
+    "ty": "hospital",
+    "sec": "vard",
+    "d": {
+      "sv": "Stort sjukhus i östra Göteborg, med förlossning, barnsjukvård och psykiatri.",
+      "en": "Big hospital in eastern Gothenburg, with maternity, children's care and psychiatry."
+    }
+  },
+  {
+    "id": "molndalsjh",
+    "x": 754,
+    "y": 661,
+    "n": {"sv": "Mölndals sjukhus", "en": "Mölndal Hospital"},
+    "ty": "hospital",
+    "sec": "vard",
+    "d": {
+      "sv": "Sjukhus söder om stan, känt för ortopedi – trasiga knän och höfter.",
+      "en": "Hospital south of the city, known for orthopaedics: broken knees and hips."
+    }
+  },
+  {
+    "id": "vardcentral",
+    "x": 285,
+    "y": 184,
+    "g": 1,
+    "n": {"sv": "Vårdcentral", "en": "Health centre"},
+    "ty": "clinic",
+    "sec": "vard",
+    "d": {
+      "sv": "Dit man går först när man är sjuk. Det finns ett trettiotal vårdcentraler i Göteborg.",
+      "en": "Where you go first when you are ill. Gothenburg has around thirty of them."
+    }
+  },
+  {
+    "id": "tandvard",
+    "x": 961,
+    "y": 112,
+    "g": 1,
+    "n": {"sv": "Tandvårdsklinik", "en": "Dental clinic"},
+    "ty": "dental",
+    "sec": "vard",
+    "d": {
+      "sv": "Tandläkare, tandhygienister och undersköterskor. Finns i nästan varje stadsdel.",
+      "en": "Dentists, dental hygienists and assistants. There is one in almost every district."
+    }
+  },
+  {
+    "id": "ungdomsmott",
+    "x": 348,
+    "y": 371,
+    "g": 1,
+    "n": {"sv": "Ungdomsmottagning", "en": "Youth health clinic"},
+    "ty": "youth",
+    "sec": "social",
+    "d": {
+      "sv": "Gratis för dig mellan 13 och 22: frågor om kropp, sex, relationer och hur man mår.",
+      "en": "Free for 13 to 22-year-olds: questions about your body, sex, relationships and how you feel."
+    }
+  },
+  {
+    "id": "volvocars",
+    "x": 151,
+    "y": 181,
+    "n": {"sv": "Volvo Cars", "en": "Volvo Cars"},
+    "ty": "factory",
+    "sec": "teknik",
+    "d": {
+      "sv": "Bilfabriken och utvecklingscentret på Torslanda – tusentals jobb från robot till kalkyl.",
+      "en": "The car plant and R&D centre at Torslanda: thousands of jobs, from robots to spreadsheets."
+    }
+  },
+  {
+    "id": "volvogroup",
+    "x": 429,
+    "y": 185,
+    "n": {"sv": "Volvo Group", "en": "Volvo Group"},
+    "ty": "glass",
+    "sec": "teknik",
+    "d": {
+      "sv": "Lastbilar, bussar och motorer. Huvudkontoret ligger i Göteborg.",
+      "en": "Trucks, buses and engines. The head office is in Gothenburg."
+    }
+  },
+  {
+    "id": "skf",
+    "x": 857,
+    "y": 280,
+    "n": {"sv": "SKF", "en": "SKF"},
+    "ty": "factory",
+    "sec": "teknik",
+    "d": {
+      "sv": "Kullager som sitter i allt från vindkraftverk till cyklar. Fabrik i Gamlestaden sedan 1907.",
+      "en": "Bearings that sit in everything from wind turbines to bikes. A factory in Gamlestaden since 1907."
+    }
+  },
+  {
+    "id": "azn",
+    "x": 812,
+    "y": 604,
+    "n": {"sv": "AstraZeneca", "en": "AstraZeneca"},
+    "ty": "lab",
+    "sec": "forsk",
+    "d": {
+      "sv": "Ett av företagets största forskningscenter i världen, där nya läkemedel tas fram.",
+      "en": "One of the company's biggest research centres in the world, where new medicines are developed."
+    }
+  },
+  {
+    "id": "ericsson",
+    "x": 506,
+    "y": 257,
+    "n": {"sv": "Ericsson", "en": "Ericsson"},
+    "ty": "glass",
+    "sec": "teknik",
+    "d": {
+      "sv": "Mobilnät och 5G. Mycket mjukvara, test och säkerhet.",
+      "en": "Mobile networks and 5G. Lots of software, testing and security."
+    }
+  },
+  {
+    "id": "teknikkonsult",
+    "x": 480,
+    "y": 183,
+    "g": 1,
+    "n": {"sv": "Teknikkonsultbolag", "en": "Engineering consultancy"},
+    "ty": "office",
+    "sec": "teknik",
+    "d": {
+      "sv": "Företag som hyr ut ingenjörer till andra. Du hinner jobba med många olika projekt.",
+      "en": "Companies that hire engineers out to others. You get to work on lots of different projects."
+    }
+  },
+  {
+    "id": "spelstudio",
+    "x": 336,
+    "y": 186,
+    "g": 1,
+    "n": {"sv": "Spelstudio", "en": "Game studio"},
+    "ty": "studio",
+    "sec": "kultur",
+    "d": {
+      "sv": "Små och stora studior som gör spel. Göteborg har en växande spelscen.",
+      "en": "Small and large studios making games. Gothenburg has a growing games scene."
+    }
+  },
+  {
+    "id": "appstudio",
+    "x": 306,
+    "y": 134,
+    "g": 1,
+    "n": {"sv": "Appstudio", "en": "App studio"},
+    "ty": "studio",
+    "sec": "forsk",
+    "d": {
+      "sv": "Byråer som bygger appar och webbtjänster åt andra företag.",
+      "en": "Agencies that build apps and web services for other companies."
+    }
+  },
+  {
+    "id": "gbgenergi",
+    "x": 912,
+    "y": 199,
+    "n": {"sv": "Göteborg Energi", "en": "Göteborg Energi"},
+    "ty": "power",
+    "sec": "hav",
+    "d": {
+      "sv": "Värmer upp stora delar av stan med fjärrvärme och bygger ut el och vindkraft.",
+      "en": "Heats large parts of the city with district heating and builds out power and wind."
+    }
+  },
+  {
+    "id": "vasttrafik",
+    "x": 655,
+    "y": 594,
+    "n": {"sv": "Västtrafik", "en": "Västtrafik"},
+    "ty": "transit",
+    "sec": "teknik",
+    "d": {
+      "sv": "Kollektivtrafiken i hela Västra Götaland – spårvagnar, bussar och båtar.",
+      "en": "Public transport in the whole region: trams, buses and boats."
+    }
+  },
+  {
+    "id": "stadsbygg",
+    "x": 907,
+    "y": 253,
+    "g": 1,
+    "n": {"sv": "Kommunens stadsbyggnadskontor", "en": "City planning office"},
+    "ty": "plan",
+    "sec": "hav",
+    "d": {
+      "sv": "Här planeras nya bostadsområden, parker och gator.",
+      "en": "Where new housing areas, parks and streets are planned."
+    }
+  },
+  {
+    "id": "hamn",
+    "x": 93,
+    "y": 190,
+    "n": {"sv": "Göteborgs Hamn", "en": "Port of Gothenburg"},
+    "ty": "port",
+    "sec": "hav",
+    "d": {
+      "sv": "Skandinaviens största hamn. Fartyg, containrar och lotsar dygnet runt.",
+      "en": "The biggest port in Scandinavia. Ships, containers and pilots around the clock."
+    }
+  },
+  {
+    "id": "tullverket",
+    "x": 75,
+    "y": 138,
+    "n": {"sv": "Tullverket", "en": "Swedish Customs"},
+    "ty": "agency",
+    "sec": "trygg",
+    "d": {
+      "sv": "Kollar vad som kommer in och går ut ur landet – i hamnen, på flyget och på vägen.",
+      "en": "Checks what comes into and leaves the country, at the port, airport and on the roads."
+    }
+  },
+  {
+    "id": "stena",
+    "x": 438,
+    "y": 463,
+    "n": {"sv": "Stena Line", "en": "Stena Line"},
+    "ty": "ferry",
+    "sec": "hav",
+    "d": {
+      "sv": "Färjor till Danmark och Tyskland. Ett fartyg är som en liten flytande stad.",
+      "en": "Ferries to Denmark and Germany. A ship is like a small floating town."
+    }
+  },
+  {
+    "id": "polisen",
+    "x": 689,
+    "y": 433,
+    "n": {"sv": "Polisen Region Väst", "en": "Police Region West"},
+    "ty": "police",
+    "sec": "trygg",
+    "d": {
+      "sv": "Polishuset vid Ernst Fontells plats. Härifrån styrs polisen i hela västra Sverige.",
+      "en": "The police headquarters at Ernst Fontells plats, running policing for all of western Sweden."
+    }
+  },
+  {
+    "id": "kriminalvarden",
+    "x": 767,
+    "y": 456,
+    "n": {"sv": "Kriminalvården", "en": "Prison and Probation Service"},
+    "ty": "prison",
+    "sec": "trygg",
+    "d": {
+      "sv": "Häktet i Göteborg och frivården – att hålla folk inlåsta och hjälpa dem att inte komma tillbaka.",
+      "en": "The Gothenburg remand prison and probation: keeping people locked up and helping them not come back."
+    }
+  },
+  {
+    "id": "tingsratt",
+    "x": 826,
+    "y": 359,
+    "n": {"sv": "Göteborgs tingsrätt", "en": "Gothenburg District Court"},
+    "ty": "court",
+    "sec": "trygg",
+    "d": {
+      "sv": "Domstolen där brottmål och tvister avgörs. Tolkar behövs nästan varje dag.",
+      "en": "The court where criminal cases and disputes are decided. Interpreters are needed almost every day."
+    }
+  },
+  {
+    "id": "raddning",
+    "x": 876,
+    "y": 353,
+    "n": {"sv": "Räddningstjänsten Storgöteborg", "en": "Greater Gothenburg Fire and Rescue"},
+    "ty": "fire",
+    "sec": "trygg",
+    "d": {
+      "sv": "Brandstationer över hela stan. Bränder, trafikolyckor och att förebygga dem.",
+      "en": "Fire stations all over the city. Fires, road accidents and preventing them."
+    }
+  },
+  {
+    "id": "bank",
+    "x": 604,
+    "y": 408,
+    "n": {"sv": "Handelsbanken", "en": "Handelsbanken"},
+    "ty": "bank",
+    "sec": "pengar",
+    "d": {
+      "sv": "En av de stora bankerna, med kontor och regionledning mitt i stan.",
+      "en": "One of the big banks, with offices and regional management in the city centre."
+    }
+  },
+  {
+    "id": "revision",
+    "x": 401,
+    "y": 374,
+    "g": 1,
+    "n": {"sv": "Revisionsbyrå", "en": "Audit firm"},
+    "ty": "office",
+    "sec": "pengar",
+    "d": {
+      "sv": "Granskar att företagens siffror stämmer. De stora byråerna har kontor i Göteborg.",
+      "en": "Checks that companies' numbers add up. The big firms all have offices in Gothenburg."
+    }
+  },
+  {
+    "id": "skatteverket",
+    "x": 514,
+    "y": 607,
+    "n": {"sv": "Skatteverket", "en": "Swedish Tax Agency"},
+    "ty": "agency",
+    "sec": "pengar",
+    "d": {
+      "sv": "Skatt, folkbokföring och ID-kort. Många ekonomer och utredare jobbar här.",
+      "en": "Tax, population registration and ID cards. Lots of economists and investigators work here."
+    }
+  },
+  {
+    "id": "gymnasieskola",
+    "x": 905,
+    "y": 78,
+    "g": 1,
+    "n": {"sv": "Gymnasieskola", "en": "Upper secondary school"},
+    "ty": "school",
+    "sec": "skola",
+    "d": {
+      "sv": "Som din egen skola. Lärare, specialpedagoger, kuratorer och studievägledare.",
+      "en": "Like your own school. Teachers, special needs teachers, counsellors and careers advisers."
+    }
+  },
+  {
+    "id": "grundskola",
+    "x": 131,
+    "y": 576,
+    "g": 1,
+    "n": {"sv": "Grundskola", "en": "Compulsory school"},
+    "ty": "school",
+    "sec": "skola",
+    "d": {
+      "sv": "Från förskoleklass till nian, med fritidshem efter skolan.",
+      "en": "From pre-school class to year 9, with after-school care."
+    }
+  },
+  {
+    "id": "gu",
+    "x": 498,
+    "y": 442,
+    "n": {"sv": "Göteborgs universitet", "en": "University of Gothenburg"},
+    "ty": "campus",
+    "sec": "forsk",
+    "d": {
+      "sv": "Ett av Sveriges största universitet. Här utbildas lärare, psykologer och beteendevetare.",
+      "en": "One of Sweden's biggest universities, training teachers, psychologists and behavioural scientists."
+    }
+  },
+  {
+    "id": "chalmers",
+    "x": 600,
+    "y": 575,
+    "n": {"sv": "Chalmers", "en": "Chalmers"},
+    "ty": "campus",
+    "sec": "teknik",
+    "d": {
+      "sv": "Tekniska högskolan där många ingenjörer och arkitekter pluggar och forskar.",
+      "en": "The technical university where many engineers and architects study and do research."
+    }
+  },
+  {
+    "id": "social",
+    "x": 372,
+    "y": 501,
+    "g": 1,
+    "n": {"sv": "Socialtjänsten", "en": "Social services"},
+    "ty": "social",
+    "sec": "social",
+    "d": {
+      "sv": "Stöd till barn, familjer, äldre och den som har det tufft. Finns i varje stadsområde.",
+      "en": "Support for children, families, older people and anyone having a hard time. In every district."
+    }
+  },
+  {
+    "id": "fritidsgard",
+    "x": 970,
+    "y": 163,
+    "g": 1,
+    "n": {"sv": "Fritidsgård", "en": "Youth centre"},
+    "ty": "youth",
+    "sec": "social",
+    "d": {
+      "sv": "Ställe att hänga på efter skolan. Fältsekreterare och fritidsledare finns där ungdomar finns.",
+      "en": "A place to hang out after school. Outreach workers and youth leaders go where young people are."
+    }
+  },
+  {
+    "id": "utredning",
+    "x": 558,
+    "y": 502,
+    "g": 1,
+    "n": {"sv": "Kommunens utredningsenhet", "en": "City research unit"},
+    "ty": "office",
+    "sec": "forsk",
+    "d": {
+      "sv": "Tar reda på vad som funkar – till exempel varför vissa unga slutar skolan, och vad som hjälper.",
+      "en": "Finds out what works, for example why some young people drop out of school and what helps."
+    }
+  },
+  {
+    "id": "universeum",
+    "x": 786,
+    "y": 554,
+    "n": {"sv": "Universeum", "en": "Universeum"},
+    "ty": "museum",
+    "sec": "hav",
+    "d": {
+      "sv": "Vetenskapscenter med regnskog, haj-akvarium och massor av djur.",
+      "en": "Science centre with a rainforest, a shark aquarium and lots of animals."
+    }
+  },
+  {
+    "id": "liseberg",
+    "x": 719,
+    "y": 594,
+    "n": {"sv": "Liseberg", "en": "Liseberg"},
+    "ty": "park",
+    "sec": "kultur",
+    "d": {
+      "sv": "Nöjesparken. Bakom karusellerna: tekniker, eventfolk, kockar och ekonomer.",
+      "en": "The amusement park. Behind the rides: technicians, event people, chefs and economists."
+    }
+  },
+  {
+    "id": "restaurang",
+    "x": 308,
+    "y": 445,
+    "g": 1,
+    "n": {"sv": "Restaurang", "en": "Restaurant"},
+    "ty": "restaurant",
+    "sec": "kultur",
+    "d": {
+      "sv": "Från foodtruck till finkrog. Göteborg har gott om båda.",
+      "en": "From food trucks to fine dining. Gothenburg has plenty of both."
+    }
+  },
+  {
+    "id": "advokat",
+    "x": 580,
+    "y": 626,
+    "g": 1,
+    "n": {"sv": "Advokatbyrå", "en": "Law firm"},
+    "ty": "law",
+    "sec": "trygg",
+    "d": {
+      "sv": "Jurister som hjälper företag och privatpersoner – med avtal, tvister och brottmål.",
+      "en": "Lawyers who help companies and people with contracts, disputes and criminal cases."
+    }
+  },
+  {
+    "id": "forskola",
+    "x": 964,
+    "y": 62,
+    "g": 1,
+    "n": {"sv": "Förskola", "en": "Preschool"},
+    "ty": "preschool",
+    "sec": "skola",
+    "d": {
+      "sv": "För barn mellan 1 och 5 år. Det finns flera hundra förskolor i Göteborg.",
+      "en": "For 1 to 5-year-olds. Gothenburg has several hundred preschools."
+    }
+  },
+  {
+    "id": "fk",
+    "x": 464,
+    "y": 615,
+    "n": {"sv": "Försäkringskassan", "en": "Försäkringskassan"},
+    "ty": "agency",
+    "sec": "social",
+    "d": {
+      "sv": "Betalar ut föräldrapenning, sjukpenning och bostadsbidrag – och utreder vem som har rätt till vad.",
+      "en": "Pays out parental benefit, sickness benefit and housing allowance, and investigates who is entitled to what."
+    }
+  },
+  {
+    "id": "migr",
+    "x": 852,
+    "y": 548,
+    "n": {"sv": "Migrationsverket", "en": "Migrationsverket"},
+    "ty": "agency",
+    "sec": "social",
+    "d": {
+      "sv": "Prövar ansökningar om uppehållstillstånd och medborgarskap.",
+      "en": "Decides on applications for residence permits and citizenship."
+    }
+  },
+  {
+    "id": "bygg",
+    "x": 961,
+    "y": 319,
+    "g": 1,
+    "n": {"sv": "Byggföretag", "en": "Construction company"},
+    "ty": "site",
+    "sec": "teknik",
+    "d": {
+      "sv": "Bygger hus, broar och tunnlar. Just nu grävs Västlänken under centrala Göteborg.",
+      "en": "Builds homes, bridges and tunnels. Right now the Västlänken rail tunnel is being dug under central Gothenburg."
+    }
+  }
+]

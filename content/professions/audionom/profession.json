@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Audionom",
+  "sec": "vard",
+  "p": "lakare",
+  "r": "SIR",
+  "s": ["people", "things"],
+  "fc": "sun",
+  "sub": {"sv": "Hörselexpert", "en": "Audiologist"},
+  "does": {
+    "sv": "Testa hörsel, ställa in hörapparater och hjälpa folk att höra sina barnbarn igen.",
+    "en": "Test hearing, fit hearing aids and help people hear their grandkids again."
+  },
+  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
+  "workplaces": ["sahlgrenska", "ostra"],
+  "hobbies": ["music"],
+  "sticker": "sticker.svg"
+}

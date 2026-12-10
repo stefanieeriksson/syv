@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Studie- och yrkesvägledare",
+  "sec": "skola",
+  "p": "larare",
+  "r": "SE",
+  "s": ["people"],
+  "fc": "cloud",
+  "sub": {"sv": "SYV", "en": "Career counsellor"},
+  "does": {
+    "sv": "Hjälpa elever lista ut vad som kommer sen. (Ja, som personen som kanske visar dig det här.)",
+    "en": "Help students work out what comes next. (Yes, like the person who might show you this.)"
+  },
+  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
+  "workplaces": ["gu", "gymnasieskola"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Revisor",
+  "sec": "pengar",
+  "p": "ekonom",
+  "r": "CI",
+  "s": ["data", "desk"],
+  "fc": "cloud",
+  "sub": {"sv": "Detektiv med Excel", "en": "Auditor"},
+  "does": {
+    "sv": "Kolla att ett företags siffror stämmer. Typ detektiv, fast med kalkylark.",
+    "en": "Check that a company's numbers are true. Basically a detective with spreadsheets."
+  },
+  "route": {"sv": "Ekonom plus några år på revisionsbyrå", "en": "Ekonom plus years at an audit firm"},
+  "workplaces": ["skatteverket", "bank", "revision"],
+  "hobbies": ["fantasy", "debate"],
+  "sticker": "sticker.svg"
+}

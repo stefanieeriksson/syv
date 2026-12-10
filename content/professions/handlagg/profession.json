@@ -1,0 +1,117 @@
+{
+  "playable": true,
+  "t": "Handläggare",
+  "sec": "social",
+  "art": "handlagg",
+  "sub": {"sv": "I offentlig förvaltning", "en": "In public administration"},
+  "r": "CSI",
+  "s": ["desk", "people", "data"],
+  "gear": "stamp",
+  "fc": "sun",
+  "does": {
+    "sv": "Utreda ärenden och fatta beslut enligt lagen: föräldrapenning, bostadsbidrag, uppehållstillstånd, bygglov. Rättvist, noggrant – och skrivet så att folk förstår.",
+    "en": "Investigate cases and make decisions by law: parental benefit, housing allowance, residence permits, building permits. Fair, careful, and written so people understand."
+  },
+  "pay": {
+    "sv": "Runt 32 000 kr som ny, 38 000–45 000 kr med erfarenhet",
+    "en": "About 32,000 kr starting, 38,000–45,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Kontorstider med flextid, ofta delvis hemifrån.",
+    "en": "Office hours with flexitime, often partly from home."
+  },
+  "req": {
+    "sv": "Ofta en högskoleexamen (samhällsvetenskap, juridik, ekonomi). Vissa myndigheter anställer direkt efter gymnasiet och utbildar själva.",
+    "en": "Often a degree (social science, law, business). Some agencies hire straight after upper secondary and train you themselves."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Samhällsvetenskap, offentlig förvaltning eller juridik (3 år)",
+            "en": "Social science, public administration or law (3 years)"
+          }
+        },
+        {"y": 3, "l": {"sv": "Handläggare på en myndighet", "en": "Case officer at an agency"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {
+            "sv": "Kundtjänst på en myndighet – direkt efter studenten",
+            "en": "Customer service at an agency, straight after school"
+          }
+        },
+        {"y": 2, "sc": 1, "l": {"sv": "Internutbildning på jobbet", "en": "Training on the job"}},
+        {"y": 3, "l": {"sv": "Handläggare", "en": "Case officer"}}
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {"sv": "Komvux: fyll på det som saknas", "en": "Komvux: top up what is missing"}
+        },
+        {"y": 1, "gate": "b", "l": {"sv": "Samhällsvetenskapligt program", "en": "Social science programme"}},
+        {"y": 4, "l": {"sv": "Handläggare", "en": "Case officer"}}
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: t.ex. ekonomi eller administration (2 år)",
+            "en": "YH: e.g. accounting or administration (2 years)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {"sv": "Handläggare, t.ex. på Skatteverket", "en": "Case officer, e.g. at the tax agency"}
+        }
+      ]
+    }
+  ],
+  "nb": ["bistand", "utredare", "socionom", "jurist"],
+  "cut": {"n": {"sv": "Samhällsvetare (exempel)", "en": "Social science (example)"}, "v": 15},
+  "piv": {
+    "edu": {"sv": "en samhällsvetenskaplig examen", "en": "a social science degree"},
+    "p": [
+      {"to": "utredare", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {
+        "to": "bistand",
+        "t": null,
+        "e": 2,
+        "x": {"sv": "Kräver oftast socionom", "en": "Usually needs a social work degree"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Arbetsförmedlare", "en": "Employment officer"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Politisk sekreterare", "en": "Political adviser"},
+        "e": 0,
+        "x": {"sv": "Inget extra – engagemang räknas", "en": "Nothing extra: involvement counts"}
+      },
+      {"to": "hr", "t": null, "e": 1, "x": {"sv": "En kurs i arbetsrätt", "en": "A course in employment law"}},
+      {"to": "jurist", "t": null, "e": 2, "x": {"sv": "Juristprogrammet", "en": "The law programme"}}
+    ]
+  },
+  "workplaces": ["fk", "migr", "skatteverket", "social"],
+  "hobbies": ["translate", "community"],
+  "sticker": "sticker.svg"
+}

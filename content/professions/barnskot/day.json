@@ -1,0 +1,214 @@
+{
+  "who": {
+    "sv": "Barnskötare på en förskola i Angered, avdelning Ekorren (3–5 år)",
+    "en": "Childcare worker at a preschool in Angered, the Squirrels group (ages 3–5)"
+  },
+  "steps": [
+    {
+      "tm": "06:45",
+      "sc": "preschool",
+      "x": {
+        "sv": "Du öppnar. Tre barn kommer samtidigt, ett gråter i hallen och en förälder vill prata om magsjuka.",
+        "en": "You open up. Three kids arrive at once, one is crying in the hall and a parent wants to talk about a stomach bug."
+      },
+      "pet": {"sv": "Magsjuka. Jag väntar ute.", "en": "Stomach bug. I'll wait outside."},
+      "c": [
+        [
+          {"sv": "Ta det gråtande barnet i famnen först", "en": "Pick up the crying child first"},
+          "heart",
+          {"p": 3, "e": -3},
+          "S",
+          {
+            "sv": "Hon slutar gråta efter fem minuter och en bilbok. Pappan hinner till bussen.",
+            "en": "She stops after five minutes and a picture book. Her dad makes his bus."
+          }
+        ],
+        [
+          {"sv": "Lyssna på föräldern om magsjukan", "en": "Listen to the parent about the bug"},
+          "talk",
+          {"p": 2, "e": -2},
+          "C",
+          {
+            "sv": "Viktigt: barnet ska vara hemma 48 timmar efter sista kräkningen. Du skriver upp det.",
+            "en": "Important: the child stays home 48 hours after the last time they were sick. You write it down."
+          }
+        ],
+        [
+          {
+            "sv": "Be en kollega ta hallen och starta frukosten",
+            "en": "Ask a colleague to take the hall and start breakfast"
+          },
+          "food",
+          {"h": 2, "e": -2},
+          "C",
+          {
+            "sv": "Gröten är klar 07:15. Ingen är hungrig och grinig.",
+            "en": "The porridge is ready at 07:15. Nobody is hungry and grumpy."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "09:00",
+      "sc": "preschool",
+      "x": {
+        "sv": "Samling. Tolv barn, en flanellograf och en sång om en spindel. Ahmed vill inte vara med.",
+        "en": "Circle time. Twelve kids, a felt board and a song about a spider. Ahmed doesn't want to join in."
+      },
+      "pet": {"sv": "Spindlar. Inte min grej heller, Ahmed.", "en": "Spiders. Not my thing either, Ahmed."},
+      "c": [
+        [
+          {"sv": "Ge Ahmed ett uppdrag: att hålla i spindeln", "en": "Give Ahmed a job: holding the spider"},
+          "star",
+          {"p": 2, "e": -2},
+          "S",
+          {
+            "sv": "Plötsligt är han med. Barn vill ha ett jobb, precis som vuxna.",
+            "en": "Suddenly he's in. Kids want a job, just like adults."
+          }
+        ],
+        [
+          {"sv": "Låt honom sitta bredvid och titta", "en": "Let him sit to the side and watch"},
+          "eye",
+          {"p": 1, "e": -1},
+          "I",
+          {
+            "sv": "Efter halva sången kryper han närmare. Hans tempo respekterades.",
+            "en": "Halfway through the song he shuffles closer. His pace was respected."
+          }
+        ],
+        [
+          {"sv": "Säg att alla måste vara med", "en": "Say everyone has to join in"},
+          "flag",
+          {"p": 1, "e": -3},
+          "E",
+          {
+            "sv": "Han gråter och samlingen blir kort. Inte fel – men det fanns smartare vägar.",
+            "en": "He cries and circle time is cut short. Not wrong, but there were smarter ways."
+          }
+        ]
+      ]
+    },
+    {"tsr": "bs3"},
+    {
+      "tm": "10:15",
+      "sc": "street",
+      "x": {
+        "sv": "Ut i skogen bakom förskolan. Ett barn hittar en död fågel.",
+        "en": "Out in the woods behind the preschool. A child finds a dead bird."
+      },
+      "pet": {"sv": "…Kollega. Vila i frid.", "en": "…Colleague. Rest in peace."},
+      "c": [
+        [
+          {
+            "sv": "Titta på den tillsammans och prata om döden",
+            "en": "Look at it together and talk about death"
+          },
+          "eye",
+          {"p": 2, "e": -2},
+          "I",
+          {
+            "sv": "Barnen ställer jättebra frågor. Ni begraver fågeln under en gran.",
+            "en": "The kids ask brilliant questions. You bury the bird under a spruce."
+          }
+        ],
+        [
+          {"sv": "Led bort barnen till klätterträdet", "en": "Steer the kids to the climbing tree"},
+          "run",
+          {"h": 2, "e": -3},
+          "R",
+          {
+            "sv": "Ingen blir ledsen. Men ett barn pratar om fågeln hela eftermiddagen ändå.",
+            "en": "Nobody gets upset. But one child talks about the bird all afternoon anyway."
+          }
+        ]
+      ]
+    },
+    {"tsr": "bs2"},
+    {
+      "tm": "12:30",
+      "sc": "preschool",
+      "x": {
+        "sv": "Vila. Åtta barn ska sova. Två vill absolut inte.",
+        "en": "Nap time. Eight kids should sleep. Two absolutely refuse."
+      },
+      "pet": {
+        "sv": "Jag kan sova. Titta. Jag är bäst på det här.",
+        "en": "I can sleep. Watch. I'm the best at this."
+      },
+      "c": [
+        [
+          {"sv": "Läs en lugn bok med låg röst", "en": "Read a calm book in a quiet voice"},
+          "doc",
+          {"p": 2, "e": 1},
+          "S",
+          {
+            "sv": "Sex sover inom tio minuter. Nästan du också.",
+            "en": "Six are asleep within ten minutes. Almost you too."
+          }
+        ],
+        [
+          {
+            "sv": "Låt de två vakna leka tyst i ett annat rum",
+            "en": "Let the two wide-awake ones play quietly next door"
+          },
+          "home",
+          {"p": 1, "h": 1, "e": -1},
+          "S",
+          {
+            "sv": "Funkar. Alla barn behöver inte sova – men alla behöver vila.",
+            "en": "Works. Not every child needs to sleep, but they all need to rest."
+          }
+        ],
+        [
+          {
+            "sv": "Passa på att skriva dagens dokumentation",
+            "en": "Use the time to write today's documentation"
+          },
+          "laptop",
+          {"s": 2, "e": -1},
+          "C",
+          {
+            "sv": "Bilder och korta texter i appen till föräldrarna. Det tar mer tid än folk tror.",
+            "en": "Photos and short notes in the parents' app. It takes longer than people think."
+          }
+        ]
+      ]
+    },
+    {"tsr": "bs1"},
+    {
+      "tm": "17:15",
+      "sc": "preschool",
+      "x": {
+        "sv": "Sista barnet är hämtat. Golvet är täckt av lera och glitter.",
+        "en": "The last child has been picked up. The floor is covered in mud and glitter."
+      },
+      "pet": {"sv": "Glitter. Det finns kvar till 2031.", "en": "Glitter. It'll still be here in 2031."},
+      "c": [
+        [
+          {
+            "sv": "Städa med kollegorna och snacka om dagen",
+            "en": "Tidy up with colleagues and talk about the day"
+          },
+          "people",
+          {"p": 2, "h": 2, "e": -3},
+          "S",
+          {
+            "sv": "Ni planerar morgondagens tema: rymden. Du gör raketerna.",
+            "en": "You plan tomorrow's theme: space. You make the rockets."
+          }
+        ],
+        [
+          {"sv": "Gå hem i tid – idag var tung", "en": "Go home on time: today was heavy"},
+          "home",
+          {"e": 4},
+          "C",
+          {
+            "sv": "Rätt beslut. Barnskötare som orkar är bättre barnskötare.",
+            "en": "Right call. Childcare workers with energy left are better childcare workers."
+          }
+        ]
+      ]
+    }
+  ]
+}

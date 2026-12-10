@@ -1,0 +1,209 @@
+{
+  "ik2": {
+    "g": "weigh",
+    "n": {"sv": "Tre offerter", "en": "Three quotes"},
+    "conn": {
+      "sv": "…jämför tre mobilabonnemang – det billigaste är inte alltid bäst.",
+      "en": "…compare three phone plans: the cheapest isn't always best."
+    },
+    "how": {
+      "sv": "Fabriken behöver nya arbetshandskar till 300 personer. Ställ in vad som är viktigast, se vilken offert som vinner – och välj.",
+      "en": "The factory needs new work gloves for 300 people. Set what matters most, see which quote wins, and choose."
+    },
+    "crit": [
+      {"k": "pris", "n": {"sv": "Lågt pris", "en": "Low price"}},
+      {"k": "kval", "n": {"sv": "Kvalitet och säkerhet", "en": "Quality and safety"}},
+      {"k": "lev", "n": {"sv": "Snabb leverans", "en": "Fast delivery"}},
+      {"k": "milj", "n": {"sv": "Miljö och arbetsvillkor", "en": "Environment and working conditions"}}
+    ],
+    "opts": [
+      {
+        "n": {"sv": "HandyPro", "en": "HandyPro"},
+        "v": {"pris": 5, "kval": 2, "lev": 4, "milj": 1},
+        "tag": {"sv": "Billigast – okänt var de tillverkas", "en": "Cheapest: unknown where they're made"},
+        "fail": 1,
+        "after": {
+          "sv": "Oj: de kan inte visa var handskarna görs, och ni har lovat kunderna spårbarhet. Ett proffs sållar bort sådana först.",
+          "en": "Oops: they can't show where the gloves are made, and you've promised customers traceability. A pro filters those out first."
+        }
+      },
+      {
+        "n": {"sv": "NordGrip", "en": "NordGrip"},
+        "v": {"pris": 3, "kval": 4, "lev": 3, "milj": 4},
+        "tag": {"sv": "Mellanpris, certifierad fabrik", "en": "Mid-price, certified factory"},
+        "after": {
+          "sv": "Stabilt val: säkra handskar, spårbar fabrik och rimligt pris.",
+          "en": "Solid choice: safe gloves, a traceable factory and a fair price."
+        }
+      },
+      {
+        "n": {"sv": "SafeHands Premium", "en": "SafeHands Premium"},
+        "v": {"pris": 1, "kval": 5, "lev": 2, "milj": 5},
+        "tag": {"sv": "Dyrast, bäst på allt utom pris", "en": "Most expensive, best at everything but price"},
+        "after": {
+          "sv": "Toppkvalitet – men budgeten spricker. Behöver alla 300 verkligen premium?",
+          "en": "Top quality, but the budget bursts. Do all 300 really need premium?"
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Inköpare väger pris mot kvalitet, leverans och hållbarhet. I offentlig upphandling bestäms kraven innan anbuden öppnas – och den som inte klarar ett ska-krav åker ut, hur billig den än är.",
+      "en": "Buyers weigh price against quality, delivery and sustainability. In public procurement the requirements are set before bids are opened, and anyone who fails a must-have is out, however cheap."
+    }
+  },
+  "ik1": {
+    "g": "haggle",
+    "n": {"sv": "Förhandlingen", "en": "The negotiation"},
+    "conn": {
+      "sv": "…prutar på en begagnad cykel på Blocket – utan att säljaren blir sur.",
+      "en": "…haggle over a second-hand bike online without annoying the seller."
+    },
+    "how": {
+      "sv": "Du ska köpa 10 000 lagerlådor. Säljaren har lagt sitt första bud. Lägg motbud på pris, leveranstid och garanti. Pressar du för hårt går säljaren.",
+      "en": "You're buying 10,000 storage crates. The seller has made a first offer. Counter on price, delivery time and warranty. Push too hard and the seller walks."
+    },
+    "rounds": 4,
+    "goodSave": 10,
+    "items": [
+      {
+        "k": "p",
+        "n": {"sv": "Pris per låda", "en": "Price per crate"},
+        "unit": "kr",
+        "open": 48,
+        "limit": 41,
+        "min": 30,
+        "max": 55,
+        "step": 1,
+        "better": "low"
+      },
+      {
+        "k": "lev",
+        "n": {"sv": "Leveranstid", "en": "Delivery time"},
+        "unit": {"sv": "dagar", "en": "days"},
+        "unit1": {"sv": "dag", "en": "day"},
+        "open": 30,
+        "limit": 18,
+        "min": 7,
+        "max": 45,
+        "step": 1,
+        "better": "low"
+      },
+      {
+        "k": "gar",
+        "n": {"sv": "Garanti", "en": "Warranty"},
+        "unit": {"sv": "år", "en": "years"},
+        "unit1": {"sv": "år", "en": "year"},
+        "open": 1,
+        "limit": 3,
+        "min": 0,
+        "max": 5,
+        "step": 1,
+        "better": "high"
+      }
+    ],
+    "hello": {
+      "sv": "Säljaren: ”48 kronor styck, leverans om 30 dagar, ett års garanti. Ett bra pris.”",
+      "en": "Seller: \"48 kronor each, delivery in 30 days, one-year warranty. A good price.\""
+    },
+    "counter": {
+      "sv": "Säljaren: ”Okej, vi kan röra oss lite. Här är vårt nya bud.”",
+      "en": "Seller: \"Okay, we can move a little. Here's our new offer.\""
+    },
+    "ok": {"sv": "Säljaren: ”Det funkar för oss. Affär!”", "en": "Seller: \"That works for us. Deal!\""},
+    "yes": {"sv": "Vi tar ert bud.", "en": "We'll take your offer."},
+    "last": {"sv": "Säljaren: ”Det här är vårt sista bud.”", "en": "Seller: \"This is our final offer.\""},
+    "bye": {
+      "sv": "Säljaren: ”Nej, nu får det vara. Vi hittar andra kunder.”",
+      "en": "Seller: \"No, that's enough. We'll find other customers.\""
+    },
+    "pro": {
+      "sv": "Bra inköpare förhandlar om mer än priset – leveranstid och garanti kan vara värda mer. Och de vill att leverantören också är nöjd: ni ska göra affärer igen nästa år.",
+      "en": "Good buyers negotiate on more than price: delivery and warranty can be worth more. And they want the supplier to be happy too, because you'll be doing business again next year."
+    }
+  },
+  "ik3": {
+    "g": "stamp",
+    "n": {"sv": "Fakturakollen", "en": "Invoice check"},
+    "conn": {
+      "sv": "…kollar notan på restaurangen innan ni swishar – stämmer den med vad ni beställde?",
+      "en": "…check the restaurant bill before you pay: does it match what you ordered?"
+    },
+    "how": {
+      "sv": "Fakturorna ska stämma med det du beställt. Jämför med orderlistan till vänster: godkänn, eller stoppa och ring leverantören.",
+      "en": "Invoices should match what you ordered. Compare with the order list on the left: approve, or stop it and call the supplier."
+    },
+    "rules": [
+      {"sv": "Order 1: 2 000 skruvar M8 à 1,20 kr", "en": "Order 1: 2,000 M8 screws at 1.20 kr"},
+      {"sv": "Order 2: 40 ton stål, leverans vecka 12", "en": "Order 2: 40 tonnes of steel, delivery week 12"},
+      {"sv": "Order 3: 300 arbetshandskar à 89 kr", "en": "Order 3: 300 work gloves at 89 kr"},
+      {
+        "sv": "Order 4: service av truck, fast pris 6 000 kr",
+        "en": "Order 4: forklift service, fixed price 6,000 kr"
+      }
+    ],
+    "btns": [
+      {"id": "ok", "n": {"sv": "Godkänn", "en": "Approve"}, "c": "#14b37d"},
+      {"id": "stop", "n": {"sv": "Stoppa", "en": "Stop"}, "c": "#ef5f50"}
+    ],
+    "cases": [
+      {
+        "t": {"sv": "Faktura: skruvar M8", "en": "Invoice: M8 screws"},
+        "lines": [
+          {"sv": "2 000 st à 1,20 kr", "en": "2,000 at 1.20 kr"},
+          {"sv": "Summa: 2 400 kr", "en": "Total: 2,400 kr"}
+        ],
+        "a": "ok",
+        "k": {"sv": "Stämmer exakt med order 1.", "en": "Matches order 1 exactly."}
+      },
+      {
+        "t": {"sv": "Faktura: stål", "en": "Invoice: steel"},
+        "lines": [
+          {"sv": "44 ton", "en": "44 tonnes"},
+          {"sv": "Levererat vecka 12", "en": "Delivered week 12"}
+        ],
+        "a": "stop",
+        "k": {
+          "sv": "Ni beställde 40 ton. Ska ni betala för fyra ton extra?",
+          "en": "You ordered 40 tonnes. Should you pay for four extra?"
+        }
+      },
+      {
+        "t": {"sv": "Faktura: arbetshandskar", "en": "Invoice: work gloves"},
+        "lines": [
+          {"sv": "300 st à 98 kr", "en": "300 at 98 kr"},
+          {"sv": "Summa: 29 400 kr", "en": "Total: 29,400 kr"}
+        ],
+        "a": "stop",
+        "k": {
+          "sv": "Priset var 89 kr – 2 700 kr för mycket.",
+          "en": "The price was 89 kr: 2,700 kr too much."
+        }
+      },
+      {
+        "t": {"sv": "Faktura: truckservice", "en": "Invoice: forklift service"},
+        "lines": [
+          {"sv": "Service, fast pris", "en": "Service, fixed price"},
+          {"sv": "Summa: 6 000 kr", "en": "Total: 6,000 kr"}
+        ],
+        "a": "ok",
+        "k": {"sv": "Fast pris, som avtalat.", "en": "Fixed price, as agreed."}
+      },
+      {
+        "t": {"sv": "Faktura: kontorsstolar", "en": "Invoice: office chairs"},
+        "lines": [
+          {"sv": "10 st à 2 500 kr", "en": "10 at 2,500 kr"},
+          {"sv": "Summa: 25 000 kr", "en": "Total: 25,000 kr"}
+        ],
+        "a": "stop",
+        "k": {
+          "sv": "Ingen har beställt stolar. Bluffakturor är vanligare än man tror.",
+          "en": "Nobody ordered chairs. Fake invoices are more common than you'd think."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Inköpare matchar order, leverans och faktura. Det låter tråkigt men sparar miljoner – och bluffakturor stoppas av folk som faktiskt kollar.",
+      "en": "Buyers match the order, the delivery and the invoice. It sounds dull but saves millions, and fake invoices get stopped by people who actually check."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Molekylärbiolog",
+  "sec": "forsk",
+  "r": "I",
+  "s": ["things", "data", "ideas"],
+  "fc": "cloud",
+  "gem": 1,
+  "sub": {"sv": "Biologin bakom nya mediciner", "en": "Molecular biologist"},
+  "does": {
+    "sv": "Jobba med biologin bakom nya mediciner i ett forskningslabb.",
+    "en": "Work on the biology behind new medicines in a research lab."
+  },
+  "route": {"sv": "Naturvetenskaplig examen, ofta doktorsexamen", "en": "Science degree, often a PhD"},
+  "workplaces": ["azn", "universeum", "chalmers", "gu"],
+  "hobbies": ["cook", "makeup"],
+  "sticker": "sticker.svg"
+}

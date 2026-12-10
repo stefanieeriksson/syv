@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Kurator",
+  "sec": "social",
+  "p": "socionom",
+  "r": "S",
+  "s": ["people"],
+  "fc": "cloud",
+  "sub": {"sv": "Den man pratar med", "en": "School or hospital counsellor"},
+  "does": {
+    "sv": "Personen elever och patienter pratar med när det känns tungt.",
+    "en": "The person students and patients talk to when things are heavy."
+  },
+  "route": {"sv": "Socionom", "en": "Social work degree"},
+  "workplaces": ["ostra", "sahlgrenska", "ungdomsmott", "vardcentral", "grundskola", "gymnasieskola"],
+  "hobbies": ["friends", "siblings", "translate"],
+  "sticker": "sticker.svg"
+}

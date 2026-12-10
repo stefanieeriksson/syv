@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Logoped",
+  "sec": "vard",
+  "r": "SI",
+  "s": ["people"],
+  "fc": "sun",
+  "gem": 1,
+  "sub": {"sv": "Tal och språk", "en": "Speech therapist"},
+  "does": {
+    "sv": "Hjälp barn att lära sig prata och vuxna att prata igen efter en stroke.",
+    "en": "Help kids learn to speak and adults talk again after a stroke."
+  },
+  "route": {"sv": "4 år på högskolan", "en": "4 years at university"},
+  "workplaces": ["ostra", "sahlgrenska"],
+  "hobbies": ["music", "animals"],
+  "sticker": "sticker.svg"
+}

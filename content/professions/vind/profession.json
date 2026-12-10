@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Vindkraftstekniker",
+  "sec": "hav",
+  "r": "R",
+  "s": ["things", "outdoor", "moving"],
+  "fc": "sun",
+  "gem": 1,
+  "sub": {"sv": "Jobb på 100 meters höjd", "en": "Wind turbine technician"},
+  "does": {
+    "sv": "Laga vindkraftverk 100 meter upp. Grym utsikt, starka ben.",
+    "en": "Fix turbines 100 metres up. Great view, strong legs."
+  },
+  "route": {"sv": "YH, ca 1–2 år", "en": "YH, about 1–2 years"},
+  "workplaces": ["gbgenergi", "hamn"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,191 @@
+{
+  "who": {
+    "sv": "Systemvetare på kommunens IT-avdelning – ni bygger skolornas nya app",
+    "en": "Information systems specialist at the council IT department, building the schools' new app"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "office",
+      "x": {
+        "sv": "Stand-up. Rektorerna vill kunna sjukanmäla i appen till hösten. Utvecklarna vill veta exakt hur det ska funka.",
+        "en": "Stand-up. Head teachers want sick reporting in the app by autumn. The developers want to know exactly how it should work."
+      },
+      "pet": {"sv": "Appar. Jag föredrar bröd.", "en": "Apps. I prefer bread."},
+      "c": [
+        [
+          {"sv": "Rita flödet på whiteboarden", "en": "Draw the flow on the whiteboard"},
+          "pen",
+          {"p": 1, "s": 1, "e": -2},
+          "A",
+          {
+            "sv": "Alla ser samma bild. Två missförstånd avslöjas på 30 sekunder.",
+            "en": "Everyone sees the same picture. Two misunderstandings surface in 30 seconds."
+          }
+        ],
+        [
+          {
+            "sv": "Lova svar efter lunch, när du pratat med skolorna",
+            "en": "Promise an answer after lunch, once you've talked to the schools"
+          },
+          "phone",
+          {"p": 2, "e": -2},
+          "S",
+          {
+            "sv": "Smart: det är skolorna som ska använda den, inte ni.",
+            "en": "Smart: the schools will use it, not you."
+          }
+        ]
+      ]
+    },
+    {"tsr": "sv1"},
+    {
+      "tm": "10:30",
+      "sc": "class",
+      "x": {
+        "sv": "Workshop på en gymnasieskola: du tittar på när elever använder den gamla appen. Ingen hittar sjukanmälan.",
+        "en": "Workshop at an upper secondary school: you watch students use the old app. Nobody can find sick reporting."
+      },
+      "pet": {
+        "sv": "Inte ens jag hittade den. Och jag är en fågel.",
+        "en": "Even I couldn't find it. And I'm a bird."
+      },
+      "c": [
+        [
+          {"sv": "Be dem tänka högt medan de klickar", "en": "Ask them to think aloud as they click"},
+          "eye",
+          {"p": 2, "e": -2},
+          "I",
+          {
+            "sv": "”Jag letar under Schema… nej… Meddelanden?” Nu vet du var knappen ska ligga.",
+            "en": "\"I'm looking under Timetable… no… Messages?\" Now you know where the button belongs."
+          }
+        ],
+        [
+          {"sv": "Fråga vad de önskar sig", "en": "Ask what they wish for"},
+          "talk",
+          {"p": 2, "e": -1},
+          "S",
+          {
+            "sv": "Mörkt läge och att matsedeln laddar. Noterat. Typ.",
+            "en": "Dark mode and a menu that actually loads. Noted. Sort of."
+          }
+        ],
+        [
+          {"sv": "Ta tid på hur länge det tar för var och en", "en": "Time how long it takes each of them"},
+          "clock",
+          {"s": 2, "e": -1},
+          "C",
+          {
+            "sv": "Snitt: 2 minuter 40 sekunder. Målet: under 20 sekunder.",
+            "en": "Average: 2 minutes 40 seconds. The goal: under 20 seconds."
+          }
+        ]
+      ]
+    },
+    {"tsr": "sv2"},
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. Utvecklaren Jonna säger att sjukanmälan ”tar max två dagar”. Det har du hört förut.",
+        "en": "Lunch. Jonna the developer says sick reporting will \"take two days, tops\". You've heard that before."
+      },
+      "pet": {"sv": "Max två dagar. Klassiker.", "en": "Two days tops. Classic."},
+      "c": [
+        [
+          {"sv": "Fråga vad som kan göra att det tar längre", "en": "Ask what could make it take longer"},
+          "talk",
+          {"p": 2, "e": -1},
+          "I",
+          {
+            "sv": "Inloggningen. Den hänger ihop med tre andra system. Bra att veta nu.",
+            "en": "The login. It hangs together with three other systems. Good to know now."
+          }
+        ],
+        [
+          {"sv": "Lita på henne – hon kan koden", "en": "Trust her: she knows the code"},
+          "heart",
+          {"p": 1, "e": 1},
+          "S",
+          {
+            "sv": "Okej, men lägg in en buffert i planen ändå.",
+            "en": "Fine, but put a buffer in the plan anyway."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "14:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med dataskyddsombudet: får appen visa frånvaro för föräldrar om eleven är över 18?",
+        "en": "Meeting with the data protection officer: can the app show absences to parents if the student is over 18?"
+      },
+      "pet": {
+        "sv": "Dataskydd. Låter tråkigt. Är viktigt. Typ som tandtråd.",
+        "en": "Data protection. Sounds boring. Is important. Like flossing."
+      },
+      "c": [
+        [
+          {"sv": "Kolla vad som gäller innan ni bygger", "en": "Check the rules before you build"},
+          "doc",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Över 18 bestämmer eleven själv. Bra att ni tog det nu och inte efter lanseringen.",
+            "en": "Over 18, the student decides. Good that you caught it now and not after launch."
+          }
+        ],
+        [
+          {
+            "sv": "Föreslå en inställning där eleven själv väljer",
+            "en": "Suggest a setting where the student chooses"
+          },
+          "laptop",
+          {"s": 1, "p": 1, "e": -2},
+          "A",
+          {
+            "sv": "Snyggt: reglerna följs och eleven har kontrollen.",
+            "en": "Neat: the rules are followed and the student is in control."
+          }
+        ]
+      ]
+    },
+    {"tsr": "sv3"},
+    {
+      "tm": "16:30",
+      "sc": "office",
+      "x": {
+        "sv": "Testmiljön kraschar precis när du ska gå hem.",
+        "en": "The test environment crashes just as you're leaving."
+      },
+      "pet": {
+        "sv": "Datorn är trött. Jag är trött. Alla är trötta.",
+        "en": "The computer's tired. I'm tired. Everyone's tired."
+      },
+      "c": [
+        [
+          {"sv": "Skriv en tydlig felrapport och gå hem", "en": "Write a clear bug report and go home"},
+          "doc",
+          {"s": 2, "e": 1},
+          "C",
+          {
+            "sv": "Morgondagens utvecklare tackar dig: steg 1, 2, 3 och en skärmdump.",
+            "en": "Tomorrow's developer thanks you: steps 1, 2, 3 and a screenshot."
+          }
+        ],
+        [
+          {"sv": "Försök lösa det själv", "en": "Try to fix it yourself"},
+          "laptop",
+          {"s": 3, "e": -6},
+          "I",
+          {
+            "sv": "En timme senare: ett utgånget certifikat. Du känner dig som en hacker.",
+            "en": "An hour later: an expired certificate. You feel like a hacker."
+          }
+        ]
+      ]
+    }
+  ]
+}

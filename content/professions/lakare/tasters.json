@@ -1,0 +1,163 @@
+{
+  "d1": {
+    "g": "lanes",
+    "n": {"sv": "Väntrummet på akuten", "en": "The emergency waiting room"},
+    "conn": {
+      "sv": "…bestämmer vilken läxa som måste göras ikväll och vilken som kan vänta till helgen.",
+      "en": "…decide which homework has to be done tonight and which can wait for the weekend."
+    },
+    "how": {
+      "sv": "Patienter kommer in en i taget. Tryck på en patient och sen på en färg. Rött = direkt, grönt = kan vänta.",
+      "en": "Patients arrive one at a time. Tap a patient, then a colour. Red = now, green = can wait."
+    },
+    "every": 3200,
+    "theme": "er",
+    "lanes": [
+      {"id": "r", "c": "#ff3b30", "n": {"sv": "Rött: nu", "en": "Red: now"}},
+      {"id": "o", "c": "#ff8a1f", "n": {"sv": "Orange: snart", "en": "Orange: soon"}},
+      {"id": "y", "c": "#f5c400", "n": {"sv": "Gult: inom en timme", "en": "Yellow: within an hour"}},
+      {"id": "g", "c": "#14b37d", "n": {"sv": "Grönt: kan vänta", "en": "Green: can wait"}}
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Man, 62. Tryck över bröstet som strålar ut i vänster arm.",
+          "en": "Man, 62. Pressure in the chest spreading to his left arm."
+        },
+        "a": "r",
+        "k": {
+          "sv": "Kan vara en hjärtinfarkt. Minuter spelar roll.",
+          "en": "Could be a heart attack. Minutes matter."
+        }
+      },
+      {
+        "t": {"sv": "Kille, 16. Stukad fot efter fotboll.", "en": "Boy, 16. Twisted ankle at football."},
+        "a": "g",
+        "k": {
+          "sv": "Gör ont, men är inte farligt. Han får vänta (sorry).",
+          "en": "Painful but not dangerous. He waits (sorry)."
+        }
+      },
+      {
+        "t": {
+          "sv": "Barn, 3. Hög feber, väldigt slö och svår att väcka.",
+          "en": "Child, 3. High fever, very drowsy and hard to wake."
+        },
+        "a": "r",
+        "k": {
+          "sv": "Ett slött barn med feber kan vara allvarligt sjukt. Direkt.",
+          "en": "A drowsy child with fever can be seriously ill. Now."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kvinna, 80. Ramlade, ont i höften, kan inte gå.",
+          "en": "Woman, 80. Fell, hip pain, can't walk."
+        },
+        "a": "o",
+        "k": {
+          "sv": "Troligen en höftfraktur. Smärtlindring snart.",
+          "en": "Probably a broken hip. Pain relief soon."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kvinna, 25. Djupt skärsår i handen, blödningen har stannat.",
+          "en": "Woman, 25. Deep cut on her hand, bleeding has stopped."
+        },
+        "a": "y",
+        "k": {
+          "sv": "Behöver sys, men blödningen är under kontroll.",
+          "en": "Needs stitches, but the bleeding is under control."
+        }
+      },
+      {
+        "t": {
+          "sv": "Man, 30. Svullen i ansiktet och andas snabbt efter jordnötter.",
+          "en": "Man, 30. Swollen face and fast breathing after peanuts."
+        },
+        "a": "r",
+        "k": {"sv": "Allergisk chock. Adrenalin nu.", "en": "Severe allergic reaction. Adrenaline now."}
+      }
+    ],
+    "pro": {
+      "sv": "Sjuksköterskor och läkare på akuten sorterar så här hela tiden, med ett system som heter triage. Livshotande först – även om någon annan kom tidigare.",
+      "en": "Emergency nurses and doctors sort like this all day with a system called triage. Life-threatening first, even if someone else arrived earlier."
+    }
+  },
+  "d2": {
+    "g": "clues",
+    "n": {"sv": "Vad är det för fel?", "en": "What's wrong?"},
+    "conn": {
+      "sv": "…listar ut varför wifi:t är segt: du testar en sak i taget i stället för att gissa.",
+      "en": "…work out why the wifi is slow: you test one thing at a time instead of guessing."
+    },
+    "how": {
+      "sv": "Amira, 17, har varit trött i två månader. Du får välja tre undersökningar. Sen gissar du.",
+      "en": "Amira, 17, has been tired for two months. You get to pick three checks. Then you make your call."
+    },
+    "picks": 3,
+    "clues": [
+      {
+        "t": {"sv": "Fråga om sömnen", "en": "Ask about sleep"},
+        "ic": "sleep",
+        "k": {"sv": "Sover åtta timmar men vaknar trött.", "en": "Sleeps eight hours but wakes up tired."}
+      },
+      {
+        "t": {"sv": "Fråga om maten", "en": "Ask about food"},
+        "ic": "food",
+        "k": {
+          "sv": "Äter nästan inget kött. Har bantat sen sommaren.",
+          "en": "Eats almost no meat. Has been dieting since summer."
+        }
+      },
+      {
+        "t": {"sv": "Ta ett blodprov (Hb)", "en": "Take a blood test (Hb)"},
+        "ic": "drop",
+        "k": {"sv": "Hb 98. Normalt är minst 117. Lågt!", "en": "Hb 98. Normal is at least 117. Low!"}
+      },
+      {
+        "t": {"sv": "Lyssna på hjärtat", "en": "Listen to the heart"},
+        "ic": "heart",
+        "k": {"sv": "Lite snabb puls, annars normalt.", "en": "Slightly fast pulse, otherwise normal."}
+      },
+      {
+        "t": {"sv": "Fråga om mensen", "en": "Ask about periods"},
+        "ic": "clock",
+        "k": {"sv": "Kraftiga mensblödningar.", "en": "Heavy periods."}
+      },
+      {
+        "t": {"sv": "Kolla sköldkörteln (blodprov)", "en": "Check the thyroid (blood test)"},
+        "ic": "eye",
+        "k": {"sv": "Normalt.", "en": "Normal."}
+      }
+    ],
+    "dx": [
+      {"t": {"sv": "Järnbrist – blodbrist", "en": "Iron deficiency anaemia"}, "ok": 1},
+      {"t": {"sv": "Sköldkörtelproblem", "en": "Thyroid problem"}},
+      {"t": {"sv": "Sömnbrist", "en": "Not enough sleep"}},
+      {"t": {"sv": "Hjärtfel", "en": "Heart problem"}}
+    ],
+    "pro": {
+      "sv": "Lågt Hb plus lite kött och kraftig mens pekar på järnbrist. En läkare skulle börja med järntabletter och följa upp – och fråga varför hon bantar.",
+      "en": "Low Hb plus little meat and heavy periods points to iron deficiency. A doctor would start iron tablets, follow up, and ask why she's dieting."
+    }
+  },
+  "d3": {
+    "g": "stitch",
+    "n": {"sv": "Sy ihop såret", "en": "Stitch the cut"},
+    "conn": {
+      "sv": "…syr fast en knapp eller fixar en trasig hoodie – små, exakta rörelser.",
+      "en": "…sew on a button or fix a torn hoodie: small, precise movements."
+    },
+    "how": {
+      "sv": "Tryck på punkterna i ordning. Varje par blir ett stygn. Ta det lugnt – det här handlar om precision, inte fart.",
+      "en": "Tap the dots in order. Each pair becomes a stitch. Take it easy: this is about precision, not speed."
+    },
+    "cnt": 5,
+    "pro": {
+      "sv": "Läkare på akuten och vårdcentralen syr ofta enklare sår. Jämna avstånd, inte för hårt, och tvätta ordentligt först.",
+      "en": "Doctors in emergency rooms and health centres often stitch simple cuts. Even spacing, not too tight, and clean it properly first."
+    }
+  }
+}

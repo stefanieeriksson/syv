@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Eventkoordinator",
+  "sec": "kultur",
+  "r": "EA",
+  "s": ["people", "moving"],
+  "fc": "crowded",
+  "gem": 1,
+  "sub": {"sv": "Får 20 000 personer att hitta rätt", "en": "Event coordinator"},
+  "does": {
+    "sv": "Se till att mässan, konserten eller konferensen för 20 000 personer händer i tid.",
+    "en": "Make a fair, concert or conference for 20,000 people happen on time."
+  },
+  "route": {"sv": "YH eller högskola", "en": "YH or university"},
+  "workplaces": ["liseberg", "universeum", "stena", "restaurang"],
+  "hobbies": ["tiktok", "discord", "stream", "playlist", "community", "job", "fashion", "video"],
+  "sticker": "sticker.svg"
+}

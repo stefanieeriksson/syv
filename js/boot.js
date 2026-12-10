@@ -1,20 +1,41 @@
-// js/boot.js: starts Nästa Hållplats by loading the scripts below, in this order (later files use earlier ones).
-// Classic scripts, no modules, no build step: every file's top-level names (window.NS, window.ART, window.GAMES, B …)
+// js/boot.js: starts Nästa Hållplats: reads the content/ files (js/content.js), then loads the scripts below in order.
+// Classic scripts, no modules, no build step: every file's top-level names (window.NS, window.ART, window.GAMES …)
 // are shared. A new script goes in SCRIPTS at the right place, and in ARCHITECTURE.md.
+// The page must be served over http (tools/serve.sh locally, Netlify live): opened as file:// the browser refuses
+// to fetch the content files.
 (function () {
   const SCRIPTS = [
-    'content/data.js', // window.NS and B(sv, en): sectors, stations, jobs, neighbours, hobbies, workplaces …
-    'content/days.js', // NS.days and NS.tasters
-    'art/art.js', // window.ART: stickers, scenes, icons, gull, buildings
+    'art/art.js', // window.ART: scenes, icons, gull, buildings, and the job stickers from window.STICKERS
     'games/games.js', // window.GAMES: taster engines
     'app.js' // the app itself; starts as soon as it runs
   ];
-  // async = false: the browser downloads them in parallel but runs them strictly in list order.
-  SCRIPTS.forEach(p => {
+  const add = (src, onload) => {
     const s = document.createElement('script');
-    s.src = 'js/' + p;
-    s.async = false;
-    s.onerror = () => console.error('Could not load js/' + p);
+    s.src = src;
+    s.async = false; // downloaded in parallel, run strictly in list order
+    if (onload) s.onload = onload;
+    s.onerror = () => console.error('Could not load ' + src);
     document.body.appendChild(s);
+  };
+  // Reads one file under content/: parsed JSON for .json, text for anything else (the .svg stickers).
+  const read = p =>
+    fetch('content/' + p).then(r => {
+      if (!r.ok) throw new Error('content/' + p + ': ' + r.status + ' ' + r.statusText);
+      return r.text().then(t => {
+        if (!p.endsWith('.json')) return t;
+        try { return JSON.parse(t); } catch (e) { throw new Error('content/' + p + ' is not valid JSON: ' + e.message); }
+      });
+    });
+  const fail = e => {
+    console.error(e);
+    const v = document.getElementById('view');
+    if (v) v.textContent = 'Could not load the content: ' + e.message;
+  };
+  add('js/content.js', () => {
+    window.NH_CONTENT.build(read).then(c => {
+      window.NS = c.NS;
+      window.STICKERS = c.stickers;
+      SCRIPTS.forEach(p => add('js/' + p));
+    }).catch(fail);
   });
 })();

@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Automationstekniker",
+  "sec": "teknik",
+  "p": "ingenjor",
+  "r": "RIC",
+  "s": ["things", "moving"],
+  "fc": "sun",
+  "sub": {"sv": "Robotarnas bästa vän", "en": "Automation technician"},
+  "does": {
+    "sv": "Programmera och laga robotarna som bygger bilar. När linan stannar tittar alla på dig.",
+    "en": "Program and fix the robots that build cars. When the line stops, everyone looks at you."
+  },
+  "route": {"sv": "YH, ca 2 år", "en": "YH, about 2 years"},
+  "workplaces": ["volvocars", "skf"],
+  "hobbies": ["gaming", "fix", "code"],
+  "sticker": "sticker.svg"
+}

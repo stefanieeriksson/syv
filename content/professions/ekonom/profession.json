@@ -1,0 +1,123 @@
+{
+  "playable": true,
+  "t": "Ekonom",
+  "sec": "pengar",
+  "art": "ekonom",
+  "sub": {"sv": "Ekonom eller controller", "en": "Economist / business professional"},
+  "r": "CEI",
+  "s": ["data", "desk", "people"],
+  "gear": "tie",
+  "fc": "cloud",
+  "does": {
+    "sv": "Hålla koll på pengarna i ett företag eller en myndighet: budgetar, prognoser, rapporter och mötena där besluten fattas.",
+    "en": "Follow the money in a company or agency: budgets, forecasts, reports and the meetings where decisions get made."
+  },
+  "pay": {
+    "sv": "Runt 35 000 kr som ny, 50 000–60 000 kr med erfarenhet",
+    "en": "About 35,000 kr starting, 50,000–60,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Kontorstider, intensiva veckor vid månadsskifte och bokslut.",
+    "en": "Office hours, busy weeks at month-end and year-end."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus oftast Matematik 3 och samhällskunskap. Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus usually Matematik 3 and social studies. Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Ekonomprogrammet / civilekonom (3–4 år)",
+            "en": "Business programme / civilekonom (3–4 years)"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Bank, revisionsbyrå, industri eller myndighet",
+            "en": "Bank, audit firm, industry or government"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {"y": 0, "sc": 1, "l": {"sv": "Komvux: läs Matematik 3", "en": "Komvux: take Matematik 3"}},
+        {"y": 1, "gate": "b", "l": {"sv": "Ekonomprogrammet", "en": "Business programme"}},
+        {"y": 5, "l": {"sv": "Ekonom", "en": "Ekonom"}}
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {"y": 0, "l": {"sv": "YH: redovisningsekonom (2 år)", "en": "YH: accounting (2 years)"}},
+        {
+          "y": 2,
+          "l": {"sv": "Jobba med bokföring och bokslut", "en": "Work with bookkeeping and year-end accounts"}
+        },
+        {"y": 5, "sc": 1, "l": {"sv": "Väx in i controllerroller", "en": "Grow into controller roles"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {"sv": "Starta eget eller jobba i butik", "en": "Start a small business or work in retail"}
+        },
+        {
+          "y": 2,
+          "sc": 1,
+          "gate": 1,
+          "l": {
+            "sv": "Plugga ekonomi med koll på verkligheten",
+            "en": "Study business knowing how it really works"
+          }
+        },
+        {"y": 5, "l": {"sv": "Ekonom", "en": "Ekonom"}}
+      ]
+    }
+  ],
+  "nb": ["revisor", "controller", "inkop", "lon"],
+  "cut": {"n": {"sv": "Civilekonom (exempel)", "en": "Business (example)"}, "v": 20.5},
+  "piv": {
+    "edu": {"sv": "ekonomprogrammet", "en": "the business programme"},
+    "p": [
+      {
+        "to": "revisor",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "Några år på revisionsbyrå plus prov", "en": "A few years at an audit firm plus an exam"}
+      },
+      {"to": "controller", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {"to": "inkop", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {"to": "lon", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {
+        "to": "handlagg",
+        "t": {"sv": "Skattehandläggare", "en": "Tax case officer"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {"to": "projled", "t": null, "e": 1, "x": {"sv": "Erfarenhet från projekt", "en": "Project experience"}}
+    ]
+  },
+  "workplaces": [
+    "bank",
+    "skatteverket",
+    "vasttrafik",
+    "tingsratt",
+    "volvogroup",
+    "azn",
+    "liseberg",
+    "volvocars",
+    "revision"
+  ],
+  "hobbies": ["job"],
+  "sticker": "sticker.svg"
+}

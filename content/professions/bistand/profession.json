@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Biståndshandläggare",
+  "sec": "social",
+  "p": "socionom",
+  "r": "SC",
+  "s": ["people", "desk"],
+  "fc": "sun",
+  "sub": {"sv": "Hjälp hemma för äldre", "en": "Care needs assessor"},
+  "does": {
+    "sv": "Bestäm vilken hjälp en äldre person får hemma – enligt lag och genom att lyssna.",
+    "en": "Decide what help an older person gets at home, by law and by listening."
+  },
+  "route": {"sv": "Socionom", "en": "Social work degree"},
+  "workplaces": ["social"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

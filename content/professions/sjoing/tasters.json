@@ -1,0 +1,174 @@
+{
+  "sj1": {
+    "g": "gauges",
+    "n": {"sv": "Maskinrummet", "en": "The engine room"},
+    "conn": {
+      "sv": "…steker pannkakor på tre plattor samtidigt och ser till att ingen bränns.",
+      "en": "…fry pancakes on three hobs at once without burning any."
+    },
+    "how": {
+      "sv": "Håll huvudmotorn i grönt i 40 sekunder. Kylvatten, oljetryck och varvtal driver iväg – tryck på knapparna för att justera.",
+      "en": "Keep the main engine in the green for 40 seconds. Cooling water, oil pressure and revs drift off: tap the buttons to adjust."
+    },
+    "secs": 40,
+    "theme": "ship",
+    "gg": [
+      {
+        "n": {"sv": "Kylvatten", "en": "Cooling water"},
+        "unit": "°C",
+        "min": 40,
+        "max": 110,
+        "lo": 70,
+        "hi": 85,
+        "start": 78,
+        "drift": 2.2,
+        "step": 4,
+        "up": {"sv": "Mindre kylning", "en": "Less cooling"},
+        "dn": {"sv": "Mer kylning", "en": "More cooling"}
+      },
+      {
+        "n": {"sv": "Oljetryck", "en": "Oil pressure"},
+        "unit": "bar",
+        "min": 0,
+        "max": 8,
+        "lo": 3.5,
+        "hi": 5.5,
+        "start": 4.5,
+        "drift": 0.25,
+        "step": 0.4,
+        "d": 1,
+        "up": {"sv": "Öka", "en": "Raise"},
+        "dn": {"sv": "Minska", "en": "Lower"}
+      },
+      {
+        "n": {"sv": "Varvtal", "en": "Revs"},
+        "unit": "rpm",
+        "min": 300,
+        "max": 700,
+        "lo": 480,
+        "hi": 560,
+        "start": 520,
+        "drift": 14,
+        "step": 20,
+        "up": {"sv": "Gasa", "en": "Throttle up"},
+        "dn": {"sv": "Sakta", "en": "Ease off"}
+      }
+    ],
+    "events": [
+      {
+        "at": 15,
+        "gi": 0,
+        "kick": 2.5,
+        "msg": {
+          "sv": "Sjögången ökar – motorn jobbar hårdare!",
+          "en": "The sea is getting rougher: the engine is working harder!"
+        }
+      },
+      {
+        "at": 28,
+        "gi": 1,
+        "kick": -0.5,
+        "msg": {
+          "sv": "Ett filter sätts igen – oljetrycket sjunker!",
+          "en": "A filter is clogging: oil pressure is dropping!"
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Sjöingenjörer övervakar hundratals värden, oftast på skärmar i kontrollrummet. Skickligheten är att se trender innan de blir larm – och veta vilket värde som är farligast just nu.",
+      "en": "Marine engineers monitor hundreds of values, usually on screens in the control room. The skill is spotting trends before they become alarms, and knowing which value is most dangerous right now."
+    }
+  },
+  "sj2": {
+    "g": "clues",
+    "n": {"sv": "Varför skakar det?", "en": "Why is it shaking?"},
+    "dxPro": {"sv": "De flesta sjöingenjörer skulle landa i:", "en": "Most marine engineers would land on:"},
+    "conn": {
+      "sv": "…listar ut varför cykeln låter konstigt: du testar en sak i taget i stället för att gissa.",
+      "en": "…work out why your bike sounds weird: you test one thing at a time instead of guessing."
+    },
+    "how": {
+      "sv": "Färjan vibrerar konstigt i aktern sedan i morse. Du får göra tre undersökningar. Sen bestämmer du vad det är.",
+      "en": "The ferry has been vibrating oddly at the stern since this morning. You get three checks. Then you decide what it is."
+    },
+    "picks": 3,
+    "clues": [
+      {
+        "t": {"sv": "Lyssna vid propelleraxeln", "en": "Listen at the propeller shaft"},
+        "ic": "eye",
+        "k": {"sv": "Ett rytmiskt dunk som följer varvtalet.", "en": "A rhythmic thud that follows the revs."}
+      },
+      {
+        "t": {"sv": "Kolla vibrationsdatan", "en": "Check the vibration data"},
+        "ic": "chart",
+        "k": {
+          "sv": "Vibrationen ökar med varvtalet, starkast i aktern.",
+          "en": "Vibration rises with revs, strongest at the stern."
+        }
+      },
+      {
+        "t": {"sv": "Fråga dykaren som inspekterade i Kiel", "en": "Ask the diver who inspected in Kiel"},
+        "ic": "talk",
+        "k": {
+          "sv": "Han såg ett fiskenät runt propellern men hann inte ta bort det.",
+          "en": "He saw a fishing net round the propeller but didn't have time to remove it."
+        }
+      },
+      {
+        "t": {"sv": "Kolla motorns temperaturer", "en": "Check engine temperatures"},
+        "ic": "sun",
+        "k": {"sv": "Normala.", "en": "Normal."}
+      },
+      {
+        "t": {"sv": "Kolla oljeproverna", "en": "Check the oil samples"},
+        "ic": "drop",
+        "k": {"sv": "Rena, inga metallspån.", "en": "Clean, no metal shavings."}
+      },
+      {
+        "t": {"sv": "Kolla lasten på bildäck", "en": "Check the load on the car deck"},
+        "ic": "car",
+        "k": {"sv": "Jämnt fördelad.", "en": "Evenly spread."}
+      }
+    ],
+    "dx": [
+      {"t": {"sv": "Ett nät i propellern", "en": "A net in the propeller"}, "ok": 1},
+      {"t": {"sv": "Ett trasigt lager i motorn", "en": "A broken bearing in the engine"}},
+      {"t": {"sv": "Fel lastad färja", "en": "Badly loaded ferry"}},
+      {"t": {"sv": "Överhettad motor", "en": "Overheated engine"}}
+    ],
+    "pro": {
+      "sv": "Nät och rep i propellern är vanligare än man tror. En sjöingenjör kombinerar data, sinnen och folk – dykaren hade svaret, någon behövde bara fråga.",
+      "en": "Nets and ropes in the propeller are more common than you'd think. A marine engineer combines data, senses and people: the diver had the answer, someone just had to ask."
+    }
+  },
+  "sj3": {
+    "g": "timeline",
+    "n": {"sv": "Starta huvudmotorn", "en": "Start the main engine"},
+    "conn": {
+      "sv": "…följer ett recept där ordningen spelar roll – ägg före mjöl, annars klumpar det sig.",
+      "en": "…follow a recipe where order matters: eggs before flour, or it goes lumpy."
+    },
+    "how": {
+      "sv": "Motorn ska startas efter ett varvsbesök. Lägg stegen i rätt ordning – tryck eller dra.",
+      "en": "The engine is starting up after a shipyard visit. Put the steps in the right order: tap or drag."
+    },
+    "ev": [
+      {"sv": "Kontrollera att ingen jobbar vid motorn", "en": "Check nobody is working on the engine"},
+      {
+        "sv": "Starta smörjoljepumpen och bygg upp tryck",
+        "en": "Start the lube oil pump and build up pressure"
+      },
+      {"sv": "Värm upp kylvattnet", "en": "Warm up the cooling water"},
+      {
+        "sv": "Vrid runt motorn långsamt med tryckluft, utan bränsle",
+        "en": "Turn the engine slowly with compressed air, no fuel"
+      },
+      {"sv": "Starta med bränsle på låg fart", "en": "Start on fuel at low speed"},
+      {"sv": "Öka varvtalet och kolla alla värden", "en": "Increase revs and check all values"}
+    ],
+    "pro": {
+      "sv": "Fartyg har checklistor för allt, och sjöingenjörer följer dem även när de kan dem utantill. Fel ordning – till exempel bränsle före smörjning – kan förstöra en motor för miljoner.",
+      "en": "Ships have checklists for everything, and marine engineers follow them even when they know them by heart. The wrong order, like fuel before lubrication, can wreck an engine worth millions."
+    }
+  }
+}

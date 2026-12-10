@@ -1,0 +1,138 @@
+{
+  "playable": true,
+  "t": "Polis",
+  "sec": "trygg",
+  "art": "polis",
+  "sub": {"sv": "Polis i yttre tjänst", "en": "Police officer"},
+  "r": "SRE",
+  "s": ["people", "moving", "outdoor"],
+  "gear": "cap",
+  "fc": "sun",
+  "does": {
+    "sv": "Åka på larm, lugna ner lägen, utreda brott och skriva rapporter. Mycket mer prat och pappersjobb än på film.",
+    "en": "Respond to calls, calm situations down, investigate crimes and write reports. Much more talking and paperwork than in films."
+  },
+  "pay": {
+    "sv": "Runt 31 000 kr som ny, 38 000–42 000 kr med erfarenhet, plus OB för kvällar och nätter",
+    "en": "About 31,000 kr starting, 38,000–42,000 kr with experience, plus shift supplements"
+  },
+  "hours": {
+    "sv": "Skift, även nätter, helger och helgdagar.",
+    "en": "Shifts, including nights, weekends and holidays."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus vissa kurser, körkort B, simkunnighet och godkända fys- och lämplighetstester. Kolla polisen.se.",
+    "en": "Basic eligibility plus some courses, a B driving licence, swimming ability and passed fitness and suitability tests. Check polisen.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": "pol",
+          "l": {
+            "sv": "Polisutbildningen (2,5 år, sista halvåret betald aspirantpraktik)",
+            "en": "Police education (2.5 years, the last half-year a paid trainee period)"
+          }
+        },
+        {"y": 2.5, "l": {"sv": "Polis, placerad i en region", "en": "Police officer, placed in a region"}}
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Komvux: fyll luckorna och ta körkort",
+            "en": "Komvux: fill the gaps and get a driving licence"
+          }
+        },
+        {"y": 1, "gate": "pol", "l": {"sv": "Polisutbildningen", "en": "Police education"}},
+        {"y": 3.5, "l": {"sv": "Polis", "en": "Police officer"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {"y": 0, "l": {"sv": "Jobba några år med vad som helst", "en": "Work a few years at anything"}},
+        {
+          "y": 3,
+          "sc": 1,
+          "gate": "pol",
+          "l": {
+            "sv": "Sök i 20- eller 30-årsåldern: livserfarenhet räknas",
+            "en": "Apply in your 20s or 30s: life experience counts"
+          }
+        },
+        {"y": 5.5, "l": {"sv": "Polis", "en": "Police officer"}}
+      ]
+    },
+    {
+      "k": "voc",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Väktare eller ordningsvakt (kortare kurser)",
+            "en": "Security guard or crowd control (short courses)"
+          }
+        },
+        {"y": 1, "l": {"sv": "Testa om du gillar jobbet", "en": "See if you like the work"}},
+        {"y": 2, "sc": 1, "gate": "pol", "l": {"sv": "Polisutbildningen", "en": "Police education"}}
+      ],
+      "endB": {"y": 4.5, "l": {"sv": "Polis", "en": "Police officer"}}
+    }
+  ],
+  "nb": ["kriminaltek", "tull", "kriminalvard", "itforens"],
+  "cut": null,
+  "piv": {
+    "edu": {"sv": "polisutbildningen", "en": "police education"},
+    "p": [
+      {
+        "to": "kriminaltek",
+        "t": null,
+        "e": 2,
+        "x": {"sv": "Specialistutbildning inom polisen", "en": "Specialist training within the police"}
+      },
+      {
+        "to": "utredare",
+        "t": {"sv": "Brottsutredare", "en": "Criminal investigator"},
+        "e": 1,
+        "x": {"sv": "Intern vidareutbildning", "en": "Internal further training"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Gränspolis", "en": "Border police"},
+        "e": 1,
+        "x": {"sv": "Intern vidareutbildning", "en": "Internal further training"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Säkerhetschef på ett företag", "en": "Head of security at a company"},
+        "e": 0,
+        "x": {"sv": "Inget extra – erfarenheten räcker", "en": "Nothing extra: the experience is enough"}
+      },
+      {
+        "to": "tull",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "Tullverkets egen utbildning", "en": "Customs' own training"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Förhandlare", "en": "Negotiator"},
+        "e": 2,
+        "x": {
+          "sv": "Specialistutbildning och många års erfarenhet",
+          "en": "Specialist training and many years of experience"
+        }
+      }
+    ]
+  },
+  "workplaces": ["polisen"],
+  "hobbies": ["gym", "football", "translate", "sleep"],
+  "sticker": "sticker.svg"
+}

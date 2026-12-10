@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Landskapsarkitekt",
+  "sec": "hav",
+  "r": "AI",
+  "s": ["ideas", "outdoor"],
+  "fc": "cloud",
+  "gem": 1,
+  "sub": {"sv": "Parker folk vill hänga i", "en": "Landscape architect"},
+  "does": {
+    "sv": "Rita parker, skolgårdar och gator som folk faktiskt vill hänga på.",
+    "en": "Design parks, schoolyards and streets people actually want to hang out in."
+  },
+  "route": {"sv": "5 år på högskolan", "en": "5 years at university"},
+  "workplaces": ["chalmers", "stadsbygg"],
+  "hobbies": ["draw"],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,178 @@
+{
+  "who": {
+    "sv": "Kemiingenjör i läkemedelsproduktionen, Mölndal",
+    "en": "Chemical engineer in pharmaceutical production, Mölndal"
+  },
+  "steps": [
+    {
+      "tm": "07:30",
+      "sc": "lab",
+      "x": {
+        "sv": "Omklädning: skyddsrock, hårnät, skoskydd. En batch tabletter ska analyseras innan den får skickas ut.",
+        "en": "Changing: lab coat, hairnet, shoe covers. A batch of tablets must be analysed before it can ship."
+      },
+      "pet": {"sv": "Hårnät. Jag har fjädrar. Krångligt.", "en": "Hairnet. I have feathers. Complicated."},
+      "c": [
+        [
+          {"sv": "Dubbelkolla vilken metod som gäller", "en": "Double-check which method applies"},
+          "doc",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Metoden uppdaterades förra veckan. Bra att du kollade.",
+            "en": "The method was updated last week. Good thing you checked."
+          }
+        ],
+        [
+          {"sv": "Kör igång direkt – du kan metoden", "en": "Start straight away: you know the method"},
+          "laptop",
+          {"h": 2, "e": -2},
+          "R",
+          {
+            "sv": "Det går bra, men en kollega påminner om den nya versionen. Ni gör om ett steg.",
+            "en": "It goes fine, but a colleague mentions the new version. You redo one step."
+          }
+        ]
+      ]
+    },
+    {"tsr": "gk2"},
+    {
+      "tm": "10:00",
+      "sc": "lab",
+      "x": {
+        "sv": "Ett resultat sticker ut: halten aktiv substans är lite för låg i en batch.",
+        "en": "One result stands out: the active ingredient is slightly too low in a batch."
+      },
+      "pet": {
+        "sv": "För lite medicin. Som när jag får för lite pommes.",
+        "en": "Not enough medicine. Like when I get too few chips."
+      },
+      "c": [
+        [
+          {"sv": "Stoppa batchen och starta en utredning", "en": "Stop the batch and start an investigation"},
+          "flag",
+          {"s": 2, "e": -3},
+          "C",
+          {
+            "sv": "Rätt. Inget lämnar fabriken innan ni vet varför. Patienter litar på er.",
+            "en": "Right. Nothing leaves the plant until you know why. Patients trust you."
+          }
+        ],
+        [
+          {"sv": "Kör om analysen först", "en": "Re-run the analysis first"},
+          "eye",
+          {"h": 2, "e": -2},
+          "I",
+          {
+            "sv": "Samma resultat. Nu vet ni att det inte var ett mätfel.",
+            "en": "Same result. Now you know it wasn't a measuring error."
+          }
+        ]
+      ]
+    },
+    {"tsr": "gk3"},
+    {
+      "tm": "12:30",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med en forskare som jobbar med nya cancerläkemedel. Hon började som kemiingenjör.",
+        "en": "Lunch with a researcher working on new cancer drugs. She started out as a chemical engineer."
+      },
+      "pet": {
+        "sv": "Cancerforskning. Ni är rätt coola ändå.",
+        "en": "Cancer research. You lot are pretty cool after all."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga hur man går från produktion till forskning",
+            "en": "Ask how to move from production to research"
+          },
+          "talk",
+          {"p": 2, "e": 1},
+          "I",
+          {
+            "sv": "En doktorsexamen, eller jobb nära forskningen. Dörrarna står öppna.",
+            "en": "A PhD, or a job close to research. The doors are open."
+          }
+        ],
+        [
+          {"sv": "Berätta om dagens konstiga batch", "en": "Tell her about today's odd batch"},
+          "chart",
+          {"p": 1, "s": 1, "e": 1},
+          "I",
+          {
+            "sv": "Hon har sett liknande: fukt i råvaran. Ett tips att kolla.",
+            "en": "She's seen it before: moisture in the raw material. A tip worth checking."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "14:00",
+      "sc": "factory",
+      "x": {
+        "sv": "I produktionen: en reaktor ska köras med en ny, grönare process som ger mindre avfall.",
+        "en": "In production: a reactor is running a new, greener process that makes less waste."
+      },
+      "pet": {
+        "sv": "Grönt. Jag är för. Måsar gillar rena hav.",
+        "en": "Green. I'm in favour. Gulls like clean seas."
+      },
+      "c": [
+        [
+          {"sv": "Följ körningen på plats", "en": "Follow the run on the floor"},
+          "eye",
+          {"h": 2, "e": -3},
+          "R",
+          {
+            "sv": "Du ser skummet bildas för tidigt och justerar omrörningen. Teori möter verklighet.",
+            "en": "You see foam forming too early and adjust the stirring. Theory meets reality."
+          }
+        ],
+        [
+          {"sv": "Följ datan från kontrollrummet", "en": "Follow the data from the control room"},
+          "laptop",
+          {"s": 2, "e": -2},
+          "I",
+          {
+            "sv": "Kurvorna ser bra ut. Avfallet minskar med 30 procent.",
+            "en": "The curves look good. Waste is down 30 per cent."
+          }
+        ]
+      ]
+    },
+    {"tsr": "gk1"},
+    {
+      "tm": "17:00",
+      "sc": "office",
+      "x": {
+        "sv": "Rapporten om dagens avvikelse ska skrivas. Myndigheterna kan komma att läsa den.",
+        "en": "The report on today's deviation needs writing. The regulators may read it."
+      },
+      "pet": {"sv": "Myndigheter läser? Skriv snyggt.", "en": "Regulators read it? Write neatly."},
+      "c": [
+        [
+          {"sv": "Skriv noggrant med alla data", "en": "Write it carefully with all the data"},
+          "doc",
+          {"s": 3, "e": -4},
+          "C",
+          {
+            "sv": "Klart 18:30. Inom läkemedel är dokumentationen lika viktig som kemin.",
+            "en": "Done at 18:30. In pharma, the paperwork matters as much as the chemistry."
+          }
+        ],
+        [
+          {"sv": "Skriv kort och komplettera i morgon", "en": "Write a short version and add to it tomorrow"},
+          "clock",
+          {"s": 1, "e": 1},
+          "C",
+          {
+            "sv": "Okej, men allt ska in innan batchen kan släppas.",
+            "en": "Fine, but it all has to be in before the batch can be released."
+          }
+        ]
+      ]
+    }
+  ]
+}

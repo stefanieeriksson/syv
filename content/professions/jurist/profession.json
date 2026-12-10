@@ -1,0 +1,153 @@
+{
+  "playable": true,
+  "t": "Jurist",
+  "sec": "trygg",
+  "art": "jurist",
+  "sub": {"sv": "Tingsnotarie, advokat, bolagsjurist…", "en": "Court clerk, lawyer, in-house counsel…"},
+  "r": "EIC",
+  "s": ["people", "desk", "ideas"],
+  "gear": "gavel",
+  "fc": "cloud",
+  "does": {
+    "sv": "Läsa, tolka och använda lagen – i rätten, på en byrå eller på en myndighet. Mycket text och mycket argumenterande, och ibland ett fall som avgör någons framtid.",
+    "en": "Read, interpret and use the law: in court, at a firm or at an agency. Lots of text, lots of arguing, and sometimes a case that decides someone's future."
+  },
+  "pay": {
+    "sv": "Runt 30 000 kr som tingsnotarie, 36 000–42 000 kr som ny jurist, 55 000–80 000 kr med erfarenhet. Advokater på stora byråer tjänar mer.",
+    "en": "About 30,000 kr as a court clerk, 36,000–42,000 kr as a new lawyer, 55,000–80,000 kr with experience. Lawyers at big firms earn more."
+  },
+  "hours": {
+    "sv": "Kontorstider på myndigheter. På advokatbyråer ofta långa dagar inför en förhandling.",
+    "en": "Office hours at agencies. At law firms, often long days before a hearing."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus samhällskunskap. Juristprogrammet har höga antagningspoäng – men högskoleprovet är en lika bra dörr.",
+    "en": "Basic eligibility plus social studies. The law programme has high admission scores, but the aptitude test is just as good a door."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Juristprogrammet (4,5 år, t.ex. Göteborgs universitet)",
+            "en": "Law programme (4.5 years, e.g. University of Gothenburg)"
+          }
+        },
+        {
+          "y": 4.5,
+          "l": {
+            "sv": "Jurist. Många gör sen 2 år som tingsnotarie",
+            "en": "Lawyer. Many then spend 2 years as a court clerk"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Komvux: höj ett betyg eller läs in en kurs",
+            "en": "Komvux: raise a grade or take a missing course"
+          }
+        },
+        {"y": 1, "gate": "b", "l": {"sv": "Juristprogrammet", "en": "Law programme"}},
+        {"y": 5.5, "l": {"sv": "Jurist", "en": "Lawyer"}}
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {"y": 0, "l": {"sv": "YH: juridisk assistent (ca 2 år)", "en": "YH: legal assistant (about 2 years)"}},
+        {"y": 2, "l": {"sv": "Jobba på advokatbyrå eller myndighet", "en": "Work at a law firm or agency"}},
+        {
+          "y": 4,
+          "sc": 1,
+          "gate": 1,
+          "l": {
+            "sv": "Juristprogrammet, med erfarenhet i bagaget",
+            "en": "Law programme, with experience behind you"
+          }
+        },
+        {"y": 8.5, "l": {"sv": "Jurist", "en": "Lawyer"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Plugga något annat, t.ex. statsvetenskap (3 år)",
+            "en": "Study something else, e.g. political science (3 years)"
+          }
+        },
+        {
+          "y": 3,
+          "sc": 1,
+          "gate": 1,
+          "l": {
+            "sv": "Byt till juristprogrammet – en del poäng kan räknas",
+            "en": "Switch to law: some credits may count"
+          }
+        },
+        {"y": 7, "l": {"sv": "Jurist", "en": "Lawyer"}}
+      ]
+    }
+  ],
+  "nb": ["tolk", "utredare", "handlagg", "hr"],
+  "cut": {"n": {"sv": "Juristprogrammet (exempel)", "en": "Law (example)"}, "v": 20.8},
+  "piv": {
+    "edu": {"sv": "juristprogrammet", "en": "the law programme"},
+    "p": [
+      {
+        "to": null,
+        "t": {"sv": "Åklagare", "en": "Prosecutor"},
+        "e": 2,
+        "x": {"sv": "Notarietid plus åklagarutbildning", "en": "Court clerkship plus prosecutor training"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Domare", "en": "Judge"},
+        "e": 2,
+        "x": {"sv": "Notarie, sen domarbanan", "en": "Court clerk, then the judicial track"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Bolagsjurist", "en": "In-house counsel"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": "hr",
+        "t": {"sv": "HR med arbetsrätt", "en": "HR with employment law"},
+        "e": 0,
+        "x": {"sv": "Inget extra – du kan arbetsrätten", "en": "Nothing extra: you know employment law"}
+      },
+      {
+        "to": "handlagg",
+        "t": {
+          "sv": "Handläggare eller beslutsfattare på myndighet",
+          "en": "Case officer or decision-maker at an agency"
+        },
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": "inkop",
+        "t": {"sv": "Upphandlingsjurist", "en": "Procurement lawyer"},
+        "e": 1,
+        "x": {"sv": "En kurs i upphandlingsrätt", "en": "A course in procurement law"}
+      }
+    ]
+  },
+  "workplaces": ["fk", "migr", "tingsratt", "skatteverket", "polisen", "bank", "advokat"],
+  "hobbies": ["translate", "debate"],
+  "sticker": "sticker.svg"
+}

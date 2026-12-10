@@ -1,0 +1,221 @@
+{
+  "s1": {
+    "g": "planner",
+    "n": {"sv": "Fredag 08:00", "en": "Friday 08:00"},
+    "conn": {
+      "sv": "…har tre prov samma vecka och måste välja vad du pluggar på först.",
+      "en": "…have three tests in the same week and have to choose what to study first."
+    },
+    "how": {
+      "sv": "Du har åtta timmar. Allt får inte plats. Tryck på det du lägger in i dagen, i den ordning du gör det.",
+      "en": "You have eight hours. Not everything fits. Tap what goes into your day, in the order you'd do it."
+    },
+    "hours": 8,
+    "items": [
+      {
+        "id": "child",
+        "h": 2,
+        "t": {
+          "sv": "Skolan larmar: en 12-åring har blåmärken",
+          "en": "School alert: a 12-year-old has bruises"
+        },
+        "u": 3
+      },
+      {
+        "id": "rent",
+        "h": 1,
+        "t": {
+          "sv": "En familj har inga pengar till hyran på fredag",
+          "en": "A family can't pay rent on Friday"
+        },
+        "u": 2
+      },
+      {
+        "id": "doc",
+        "h": 2,
+        "t": {
+          "sv": "Dokumentera gårdagens hembesök (lagkrav)",
+          "en": "Write up yesterday's home visit (required by law)"
+        },
+        "u": 2
+      },
+      {"id": "lunch", "h": 1, "t": {"sv": "Äta lunch", "en": "Eat lunch"}, "u": 2},
+      {
+        "id": "call",
+        "h": 1,
+        "t": {
+          "sv": "En ungdom på behandlingshem vill prata",
+          "en": "A teen at a treatment home wants to talk"
+        },
+        "u": 1
+      },
+      {
+        "id": "plan",
+        "h": 2,
+        "t": {"sv": "Planeringsmöte om sommarens fältarbete", "en": "Planning meeting about summer outreach"},
+        "u": 0
+      },
+      {
+        "id": "it",
+        "h": 2,
+        "t": {"sv": "Utbildning i nytt datasystem", "en": "Training in a new computer system"},
+        "u": 0
+      }
+    ],
+    "pro": {
+      "sv": "Barnets säkerhet först, sen akuta behov som hyran. Dokumentationen är lag. Lunch är inte lyx – trötta socionomer fattar sämre beslut. Möten och utbildning kan oftast flyttas.",
+      "en": "Child safety first, then urgent needs like rent. Documentation is the law. Lunch isn't a luxury: tired social workers make worse decisions. Meetings and training can usually move."
+    }
+  },
+  "s2": {
+    "g": "tram",
+    "n": {"sv": "Rätt hjälp, rätt hållplats", "en": "The right help, the right stop"},
+    "conn": {
+      "sv": "…vet precis vem en kompis borde prata med när hen har det jobbigt.",
+      "en": "…know exactly who a friend should talk to when they're struggling."
+    },
+    "how": {
+      "sv": "Fem personer kliver på. Tryck på en person och sen på hållplatsen där de får rätt hjälp.",
+      "en": "Five people get on. Tap a person, then the stop where they get the right help."
+    },
+    "stops": [
+      {"id": "eko", "n": {"sv": "Ekonomiskt bistånd", "en": "Financial support"}},
+      {"id": "fam", "n": {"sv": "Familjebehandling", "en": "Family support"}},
+      {"id": "mini", "n": {"sv": "Mini-Maria (unga och droger)", "en": "Mini-Maria (youth and drugs)"}},
+      {"id": "hem", "n": {"sv": "Hemtjänst", "en": "Home care"}},
+      {"id": "skydd", "n": {"sv": "Skyddat boende", "en": "Protected housing"}}
+    ],
+    "ppl": [
+      {"t": {"sv": "Kan inte betala hyran den här månaden", "en": "Can't pay rent this month"}, "a": "eko"},
+      {
+        "t": {
+          "sv": "Förälder som är helt slut med tre små barn",
+          "en": "Parent completely overwhelmed with three small kids"
+        },
+        "a": "fam"
+      },
+      {"t": {"sv": "Tonåring som dricker varje helg", "en": "Teen drinking every weekend"}, "a": "mini"},
+      {
+        "t": {
+          "sv": "Äldre man som inte klarar trappor eller matlagning",
+          "en": "Older man who can't manage stairs or cooking"
+        },
+        "a": "hem"
+      },
+      {"t": {"sv": "Kvinna som är rädd för sin partner", "en": "Woman afraid of her partner"}, "a": "skydd"}
+    ],
+    "pro": {
+      "sv": "En stor del av socionomens jobb är att veta vilken hjälp som finns och hur man kommer dit – och att följa med en bit på vägen.",
+      "en": "A big part of the job is knowing what help exists and how to get there, and walking part of the way with people."
+    }
+  },
+  "s3": {
+    "g": "dialog",
+    "n": {"sv": "Samtalet", "en": "The conversation"},
+    "conn": {
+      "sv": "…medlar i gruppchatten när två kompisar bråkar.",
+      "en": "…calm things down in the group chat when two friends are fighting."
+    },
+    "how": {
+      "sv": "En pappa är arg. Välj vad du säger. Mätaren visar hur upprörd han är.",
+      "en": "A dad is angry. Choose what you say. The meter shows how upset he is."
+    },
+    "meter": {
+      "n": {"sv": "Temperatur", "en": "Temperature"},
+      "start": 75,
+      "lo": {"sv": "Lugn", "en": "Calm"},
+      "hi": {"sv": "Exploderar", "en": "Exploding"},
+      "face": 1
+    },
+    "rounds": [
+      {
+        "say": {"sv": "\"Ni försöker ta mina barn!\"", "en": "\"You're trying to take my kids!\""},
+        "o": [
+          {
+            "t": {"sv": "\"Lugna ner dig.\"", "en": "\"Calm down.\""},
+            "d": 15,
+            "r": {"sv": "\"Säg inte åt mig att lugna mig!\"", "en": "\"Don't tell me to calm down!\""}
+          },
+          {
+            "t": {
+              "sv": "\"Jag hör att du är jätteorolig för dina barn. Får jag berätta varför jag är här?\"",
+              "en": "\"I can hear you're really worried about your kids. Can I explain why I'm here?\""
+            },
+            "d": -25,
+            "r": {"sv": "\"...Okej. Varför är du här?\"", "en": "\"...Fine. Why are you here?\""}
+          },
+          {
+            "t": {
+              "sv": "\"Det är inte mitt beslut, det är lagen.\"",
+              "en": "\"It's not my decision, it's the law.\""
+            },
+            "d": 5,
+            "r": {"sv": "\"Så du gömmer dig bakom regler?\"", "en": "\"So you hide behind rules?\""}
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "\"Skolan har ljugit om oss. Ingen frågar mig någonting.\"",
+          "en": "\"The school lied about us. Nobody asks me anything.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "\"Då frågar jag nu. Hur har ni haft det hemma den senaste tiden?\"",
+              "en": "\"Then I'm asking now. How have things been at home lately?\""
+            },
+            "d": -20,
+            "r": {
+              "sv": "\"...Det har varit tungt. Jag förlorade jobbet i våras.\"",
+              "en": "\"...It's been hard. I lost my job in the spring.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "\"Skolan har anmälningsplikt.\"",
+              "en": "\"The school is legally required to report.\""
+            },
+            "d": 5,
+            "r": {"sv": "\"Så alla är emot mig.\"", "en": "\"So everyone's against me.\""}
+          },
+          {
+            "t": {"sv": "Säg ingenting och anteckna", "en": "Say nothing and take notes"},
+            "d": 10,
+            "r": {
+              "sv": "\"Vad skriver du? Vad skriver du om mig?\"",
+              "en": "\"What are you writing? What are you writing about me?\""
+            }
+          }
+        ]
+      },
+      {
+        "say": {"sv": "\"Vad händer nu då?\"", "en": "\"So what happens now?\""},
+        "o": [
+          {
+            "t": {
+              "sv": "\"Vi gör en utredning tillsammans med er. Du får vara med hela vägen.\"",
+              "en": "\"We do an assessment together with you. You're involved the whole way.\""
+            },
+            "d": -15,
+            "r": {"sv": "\"Okej. Vi kan prata.\"", "en": "\"Okay. We can talk.\""}
+          },
+          {
+            "t": {"sv": "\"Det kan jag inte säga.\"", "en": "\"I can't say.\""},
+            "d": 10,
+            "r": {"sv": "\"Fantastiskt.\"", "en": "\"Fantastic.\""}
+          },
+          {
+            "t": {"sv": "\"Det beror på vad vi hittar.\"", "en": "\"It depends on what we find.\""},
+            "d": 5,
+            "r": {"sv": "\"Låter som ett hot.\"", "en": "\"Sounds like a threat.\""}
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Att sätta ord på känslan först sänker ofta temperaturen. Socionomer tränar på det här, men det är svårt även för proffs.",
+      "en": "Naming the feeling first often lowers the temperature. Social workers train for this, and it's hard even for pros."
+    }
+  }
+}

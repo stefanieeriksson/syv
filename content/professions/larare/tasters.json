@@ -1,0 +1,128 @@
+{
+  "l1": {
+    "g": "seats",
+    "n": {"sv": "Placeringen", "en": "The seating plan"},
+    "conn": {
+      "sv": "…bestämmer vem som ska sitta var på ett kalas – så att ingen bråkar och ingen blir ensam.",
+      "en": "…decide who sits where at a party, so nobody fights and nobody ends up alone."
+    },
+    "how": {
+      "sv": "Tryck på en elev och sen på en plats. Lapparna lyser grönt när de stämmer.",
+      "en": "Tap a student, then a seat. The notes turn green when they're satisfied."
+    },
+    "kids": ["Ali", "Bea", "Cem", "Dana", "Elin", "Filip", "Gabi", "Hugo"],
+    "rules": [
+      {
+        "k": "apart",
+        "a": "Ali",
+        "b": "Bea",
+        "t": {
+          "sv": "Ali och Bea pratar hela tiden. Inte bredvid varandra.",
+          "en": "Ali and Bea talk non-stop. Not next to each other."
+        }
+      },
+      {
+        "k": "front",
+        "a": "Cem",
+        "t": {"sv": "Cem ser dåligt. Längst fram.", "en": "Cem can't see well. Front row."}
+      },
+      {
+        "k": "pair",
+        "a": "Dana",
+        "b": "Elin",
+        "t": {
+          "sv": "Dana är ny. Bredvid Elin, som är snäll.",
+          "en": "Dana is new. Next to Elin, who is kind."
+        }
+      },
+      {
+        "k": "door",
+        "a": "Filip",
+        "t": {
+          "sv": "Filip behöver kunna gå ut ibland. Nära dörren.",
+          "en": "Filip sometimes needs to step out. Near the door."
+        }
+      },
+      {
+        "k": "pair",
+        "a": "Gabi",
+        "b": "Hugo",
+        "t": {"sv": "Gabi och Hugo jobbar bäst ihop.", "en": "Gabi and Hugo work best together."}
+      }
+    ],
+    "pro": {
+      "sv": "Lärare gör placeringar hela tiden. Det handlar inte om att straffa – det handlar om att alla ska kunna lära sig. Och planen ändras när klassen ändras.",
+      "en": "Teachers make seating plans all the time. It's not about punishment; it's about everyone being able to learn. And the plan changes as the class does."
+    }
+  },
+  "l2": {
+    "g": "attention",
+    "n": {"sv": "Håll klassen vaken", "en": "Keep the class awake"},
+    "conn": {
+      "sv": "…förklarar ett spel för lillebror och märker att han börjar kolla på mobilen.",
+      "en": "…explain a game to your little brother and notice he's drifting to his phone."
+    },
+    "how": {
+      "sv": "Lektionen pågår i 40 sekunder. Uppmärksamheten sjunker. Tryck på en elev för att fånga hen, eller använd knapparna.",
+      "en": "The lesson runs for 40 seconds. Attention drops. Tap a student to win them back, or use the buttons."
+    },
+    "secs": 40,
+    "acts": [
+      {"id": "q", "n": {"sv": "Ställ en fråga", "en": "Ask a question"}, "cd": 5, "boost": "low3"},
+      {"id": "pic", "n": {"sv": "Visa en bild", "en": "Show a picture"}, "cd": 9, "boost": "all15"},
+      {"id": "pair", "n": {"sv": "Parövning", "en": "Pair task"}, "cd": 14, "boost": "all30"}
+    ],
+    "pro": {
+      "sv": "Ingen klass är fokuserad hela tiden. Bra lärare byter aktivitet ungefär var tionde minut och läser av rummet hela tiden.",
+      "en": "No class is focused all the time. Good teachers switch activity about every ten minutes and read the room constantly."
+    }
+  },
+  "l3": {
+    "g": "support",
+    "n": {"sv": "En uppgift, fyra elever", "en": "One task, four students"},
+    "conn": {
+      "sv": "…hjälper en kompis med läxan och märker att förklaringen som funkade för dig inte funkar för hen.",
+      "en": "…help a friend with homework and notice the explanation that worked for you doesn't work for them."
+    },
+    "how": {
+      "sv": "Dra eller tryck stödet till rätt elev. Kolla hur de reagerar.",
+      "en": "Drag or tap each kind of support onto a student. Watch how they react."
+    },
+    "kids": [
+      {
+        "n": "Nora",
+        "t": {"sv": "Klar på tio minuter. Uttråkad.", "en": "Done in ten minutes. Bored."},
+        "a": "x"
+      },
+      {
+        "n": "Yusuf",
+        "t": {"sv": "Läser långsamt men tänker snabbt.", "en": "Reads slowly but thinks fast."},
+        "a": "aud"
+      },
+      {
+        "n": "Lin",
+        "t": {"sv": "Ny i Sverige, stark i matte.", "en": "New in Sweden, strong in maths."},
+        "a": "pic"
+      },
+      {
+        "n": "Theo",
+        "t": {"sv": "Har inte lämnat in något på veckor.", "en": "Hasn't handed anything in for weeks."},
+        "a": "talk"
+      }
+    ],
+    "sup": [
+      {"id": "x", "t": {"sv": "En svårare extrauppgift", "en": "A harder extension task"}, "ic": "flag"},
+      {"id": "aud", "t": {"sv": "Ljudversion av texten", "en": "An audio version of the text"}, "ic": "phone"},
+      {"id": "pic", "t": {"sv": "Nyckelord med bilder", "en": "Key words with pictures"}, "ic": "eye"},
+      {
+        "id": "talk",
+        "t": {"sv": "Ett lugnt snack efter lektionen", "en": "A quiet chat after class"},
+        "ic": "talk"
+      }
+    ],
+    "pro": {
+      "sv": "Att anpassa samma uppgift för olika elever kallas differentiering. Det är en av de svåraste och viktigaste delarna av läraryrket.",
+      "en": "Adapting one task for different students is called differentiation. It's one of the hardest and most important parts of teaching."
+    }
+  }
+}

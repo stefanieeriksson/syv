@@ -1,0 +1,21 @@
+{
+  "playable": false,
+  "t": "Kriminalvårdare",
+  "sec": "trygg",
+  "p": "polis",
+  "r": "SE",
+  "s": ["people", "moving"],
+  "fc": "sun",
+  "sub": {"sv": "Häkte och frivård", "en": "Prison and probation officer"},
+  "does": {
+    "sv": "Håll en anstalt trygg och hjälp de som sitter där att bli redo för livet utanför.",
+    "en": "Keep a facility safe and help people inside get ready for life outside."
+  },
+  "route": {
+    "sv": "Betald utbildning hos Kriminalvården",
+    "en": "Paid training at the Prison and Probation Service"
+  },
+  "workplaces": ["kriminalvarden"],
+  "hobbies": [],
+  "sticker": "sticker.svg"
+}

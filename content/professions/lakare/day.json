@@ -1,0 +1,172 @@
+{
+  "who": {
+    "sv": "ST-läkare i internmedicin, Sahlgrenska",
+    "en": "Specialist trainee in internal medicine, Sahlgrenska"
+  },
+  "steps": [
+    {
+      "tm": "07:30",
+      "sc": "ward",
+      "x": {
+        "sv": "Morgonmöte. 18 patienter på avdelningen, fyra nya i natt.",
+        "en": "Morning meeting. 18 patients on the ward, four new overnight."
+      },
+      "pet": {"sv": "18? Jag kan räkna till fyra.", "en": "18? I can count to four."},
+      "c": [
+        [
+          {"sv": "Fråga nattläkaren om den sjukaste", "en": "Ask the night doctor about the sickest one"},
+          "talk",
+          {"p": 2, "e": -3},
+          "I",
+          {
+            "sv": "Bra instinkt. En patient blev sämre 04:00 och behöver dig först.",
+            "en": "Good instinct. One patient got worse at 04:00 and needs you first."
+          }
+        ],
+        [
+          {"sv": "Läs journalerna för alla fyra nya", "en": "Read the notes on all four new ones"},
+          "doc",
+          {"s": 3, "e": -4},
+          "C",
+          {"sv": "Noggrant, men du missar halva mötet.", "en": "Thorough, and you miss half the meeting."}
+        ]
+      ]
+    },
+    {"tsr": "d1"},
+    {
+      "tm": "09:00",
+      "sc": "ward",
+      "x": {
+        "sv": "Rond. Fru Lindqvist, 82, säger att hon mår bra. Dottern säger att hon inte gör det.",
+        "en": "Ward round. Mrs Lindqvist, 82, says she's fine. Her daughter says she isn't."
+      },
+      "pet": {"sv": "Lita på dottern. Döttrar vet.", "en": "Trust the daughter. Daughters know."},
+      "c": [
+        [
+          {"sv": "Ställ fler frågor och undersök igen", "en": "Ask more questions and examine her again"},
+          "eye",
+          {"p": 3, "h": 2, "e": -5},
+          "I",
+          {
+            "sv": "Svullna anklar. Det är hjärtat. Bra fångat.",
+            "en": "Swollen ankles. It's her heart. Good catch."
+          }
+        ],
+        [
+          {"sv": "Lita på patienten och gå vidare", "en": "Trust the patient and move on"},
+          "run",
+          {"p": 1, "e": -2},
+          "S",
+          {
+            "sv": "Du kommer tillbaka 14:00 för att sköterskan är orolig. Borde kollat närmare.",
+            "en": "You come back at 14:00 because the nurse is worried. Should have looked closer."
+          }
+        ]
+      ]
+    },
+    {"tsr": "d2"},
+    {
+      "tm": "12:30",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. Personsökaren piper två gånger innan du hunnit sätta dig.",
+        "en": "Lunch. Your pager goes off twice before you sit down."
+      },
+      "pet": {
+        "sv": "Jag äter din lunch åt dig. Som en tjänst.",
+        "en": "I'll eat your lunch for you. As a favour."
+      },
+      "c": [
+        [
+          {"sv": "Svara, ät sen", "en": "Answer, eat later"},
+          "phone",
+          {"p": 1, "s": 1, "e": -6},
+          "S",
+          {"sv": "Lunch 14:40. Helt normalt.", "en": "Lunch at 14:40. Very normal."}
+        ],
+        [
+          {"sv": "Ät på fem minuter, svara sen", "en": "Eat in five minutes, then answer"},
+          "food",
+          {"e": 3},
+          "C",
+          {
+            "sv": "Båda frågorna kunde vänta. Läkare som äter fattar bättre beslut.",
+            "en": "Both questions could wait. Doctors who eat make better decisions."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "14:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Du ska berätta för en patient att röntgen visar något allvarligt.",
+        "en": "You have to tell a patient his scan shows something serious."
+      },
+      "pet": {"sv": "...jag är tyst den här gången.", "en": "...I'll be quiet for this one."},
+      "c": [
+        [
+          {
+            "sv": "Hitta ett lugnt rum, sätt dig och ge honom tid",
+            "en": "Find a quiet room, sit down and give him time"
+          },
+          "heart",
+          {"p": 4, "e": -8},
+          "S",
+          {
+            "sv": "Han frågar om han får ringa sin son. Du stannar medan han gör det.",
+            "en": "He asks if he can call his son. You stay while he does."
+          }
+        ],
+        [
+          {
+            "sv": "Säg det tydligt och ta in en sköterska som stöd",
+            "en": "Say it clearly and bring in a nurse for support"
+          },
+          "people",
+          {"p": 3, "e": -6},
+          "S",
+          {
+            "sv": "Tydligt och varmt. Många läkare tycker det här är det svåraste i jobbet.",
+            "en": "Clear and kind. Many doctors find this the hardest part of the job."
+          }
+        ]
+      ]
+    },
+    {"tsr": "d3"},
+    {
+      "tm": "17:00",
+      "sc": "office",
+      "x": {
+        "sv": "Diktera anteckningar för varje patient. Sen har du jour i natt.",
+        "en": "Dictating notes for every patient. Then you're on call tonight."
+      },
+      "pet": {
+        "sv": "Jour betyder natt? Typ hela natten?",
+        "en": "On call means nights? Like, the entire night?"
+      },
+      "c": [
+        [
+          {"sv": "Kör igenom anteckningarna", "en": "Power through the notes"},
+          "laptop",
+          {"s": 3, "e": -6},
+          "C",
+          {
+            "sv": "Klar 18:00. Två timmars sömn innan jouren. Glamour.",
+            "en": "Done by 18:00. Two hours of sleep before the night. Glamour."
+          }
+        ],
+        [
+          {"sv": "Be en kollega byta jour", "en": "Ask a colleague to swap the night"},
+          "talk",
+          {"p": 2, "e": 3},
+          "E",
+          {
+            "sv": "Hon säger ja – om du tar hennes julafton. Förhandling är en medicinsk färdighet.",
+            "en": "She agrees, if you take her Christmas Eve. Negotiation is a medical skill."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "who": {
+    "sv": "Inköpare på en fabrik som gör delar till lastbilar, Göteborg",
+    "en": "Buyer at a factory making truck parts, Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "Stålpriset har stigit tolv procent på en vecka. Produktionen behöver 40 ton nästa månad.",
+        "en": "The price of steel has risen twelve per cent in a week. Production needs 40 tonnes next month."
+      },
+      "pet": {"sv": "Stål. Inte ätbart. Ointressant.", "en": "Steel. Not edible. Not interested."},
+      "c": [
+        [
+          {
+            "sv": "Ring leverantören och fråga om fast pris",
+            "en": "Call the supplier and ask for a fixed price"
+          },
+          "phone",
+          {"p": 2, "e": -2},
+          "E",
+          {
+            "sv": "De erbjuder fast pris om ni skriver på för ett år. Värt att fundera på.",
+            "en": "They offer a fixed price if you sign for a year. Worth thinking about."
+          }
+        ],
+        [
+          {"sv": "Kolla tre andra leverantörer", "en": "Check three other suppliers"},
+          "chart",
+          {"s": 2, "e": -2},
+          "I",
+          {
+            "sv": "En är billigare men levererar långsammare. Allt har ett pris.",
+            "en": "One is cheaper but slower to deliver. Everything has a price."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ik2"},
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med hållbarhetschefen: kunderna vill veta varifrån metallen kommer.",
+        "en": "Meeting with the head of sustainability: customers want to know where the metal comes from."
+      },
+      "pet": {
+        "sv": "Var min räkmacka kommer ifrån? Ett café vid Saluhallen. Spårbart.",
+        "en": "Where my prawn sandwich comes from? A café by the market hall. Traceable."
+      },
+      "c": [
+        [
+          {
+            "sv": "Kräv ursprungsintyg av alla leverantörer",
+            "en": "Require proof of origin from every supplier"
+          },
+          "doc",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Mer jobb för leverantörerna, men nu kan ni svara kunderna.",
+            "en": "More work for suppliers, but now you can answer your customers."
+          }
+        ],
+        [
+          {"sv": "Besök den viktigaste leverantören", "en": "Visit the most important supplier"},
+          "car",
+          {"p": 2, "h": 1, "e": -3},
+          "I",
+          {
+            "sv": "Du ser fabriken med egna ögon. Inget slår det.",
+            "en": "You see the factory with your own eyes. Nothing beats that."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med en kompis som är upphandlare på regionen. Hon köper in sjukhussängar.",
+        "en": "Lunch with a friend who is a procurement officer for the region. She buys hospital beds."
+      },
+      "pet": {"sv": "Sängar. Jag sover på en lyktstolpe.", "en": "Beds. I sleep on a lamppost."},
+      "c": [
+        [
+          {
+            "sv": "Fråga hur upphandling skiljer sig från ditt jobb",
+            "en": "Ask how public procurement differs from your job"
+          },
+          "talk",
+          {"p": 2, "e": 1},
+          "I",
+          {
+            "sv": "Hon följer upphandlingslagen: alla leverantörer ska behandlas lika och allt ska vara öppet. Samma jobb, andra regler.",
+            "en": "She follows procurement law: all suppliers treated equally, everything in the open. Same job, different rules."
+          }
+        ],
+        [
+          {"sv": "Prata om att byta bransch någon gång", "en": "Talk about switching industries one day"},
+          "star",
+          {"p": 1, "e": 1},
+          "E",
+          {
+            "sv": "Inköpare behövs överallt: sjukhus, handel, tech, bygg. Ditt yrke reser bra.",
+            "en": "Buyers are needed everywhere: hospitals, retail, tech, construction. Your job travels well."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ik1"},
+    {
+      "tm": "14:30",
+      "sc": "factory",
+      "x": {
+        "sv": "Produktionschefen är arg: skruvarna från en ny leverantör passar inte.",
+        "en": "The production manager is angry: the screws from a new supplier don't fit."
+      },
+      "pet": {
+        "sv": "Fel skruv. Klassiker. Som med möbler.",
+        "en": "Wrong screw. Classic. Like flat-pack furniture."
+      },
+      "c": [
+        [
+          {"sv": "Gå ut i fabriken och titta själv", "en": "Go onto the factory floor and look yourself"},
+          "eye",
+          {"h": 2, "p": 1, "e": -2},
+          "I",
+          {
+            "sv": "Gängan är fel. Leverantören skickade fel artikel. Nu har du bevis.",
+            "en": "Wrong thread. The supplier sent the wrong part. Now you have proof."
+          }
+        ],
+        [
+          {"sv": "Mejla leverantören och kräv ersättning", "en": "Email the supplier and demand compensation"},
+          "mail",
+          {"s": 2, "e": -2},
+          "E",
+          {
+            "sv": "Bra, men produktionen står still under tiden. Ett snabbt samtal hade varit bättre.",
+            "en": "Fine, but production is standing still meanwhile. A quick call would have been better."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ik3"},
+    {
+      "tm": "16:30",
+      "sc": "office",
+      "x": {
+        "sv": "Ett nytt avtal ska in i systemet innan du går hem.",
+        "en": "A new contract needs entering into the system before you go."
+      },
+      "pet": {
+        "sv": "Systemet. Låter som en boss i ett spel.",
+        "en": "The system. Sounds like a boss in a game."
+      },
+      "c": [
+        [
+          {"sv": "Gör det nu, ordentligt", "en": "Do it now, properly"},
+          "laptop",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Om fyra månader hittar alla avtalet. Tack vare dig.",
+            "en": "In four months everyone can find the contract. Thanks to you."
+          }
+        ],
+        [
+          {"sv": "I morgon bitti", "en": "First thing tomorrow"},
+          "sleep",
+          {"e": 2},
+          "C",
+          {
+            "sv": "Okej – men skriv en lapp, annars glömmer du.",
+            "en": "Fine, but write a note or you'll forget."
+          }
+        ]
+      ]
+    }
+  ]
+}

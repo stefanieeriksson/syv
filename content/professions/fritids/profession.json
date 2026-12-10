@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Lärare i fritidshem",
+  "sec": "skola",
+  "p": "larare",
+  "r": "SA",
+  "s": ["people", "moving", "outdoor"],
+  "fc": "sun",
+  "sub": {"sv": "Eftermiddagarna på lågstadiet", "en": "After-school teacher"},
+  "does": {
+    "sv": "Styr eftermiddagarna för 6–12-åringar: lekar, projekt, bråk och mellanmål.",
+    "en": "Run the afternoons for 6–12-year-olds: games, projects, fights and snacks."
+  },
+  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
+  "workplaces": ["fritidsgard", "forskola", "grundskola"],
+  "hobbies": ["football", "siblings", "coach"],
+  "sticker": "sticker.svg"
+}

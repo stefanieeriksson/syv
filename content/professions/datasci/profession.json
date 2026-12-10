@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Data scientist",
+  "sec": "teknik",
+  "r": "IC",
+  "s": ["data", "desk", "ideas"],
+  "fc": "cloud",
+  "gem": 1,
+  "sub": {"sv": "Mönster i enorma datamängder", "en": "Data scientist"},
+  "does": {
+    "sv": "Hitta mönster i jättestora datamängder, t.ex. hur självkörande bilar ser vägen.",
+    "en": "Find patterns in huge data sets, like how self-driving cars see the road."
+  },
+  "route": {"sv": "Ingenjör, matte eller statistik", "en": "Engineering, maths or statistics"},
+  "workplaces": ["azn", "ericsson", "chalmers", "bank", "volvogroup", "volvocars", "spelstudio", "appstudio"],
+  "hobbies": ["gaming", "fantasy", "code"],
+  "sticker": "sticker.svg"
+}

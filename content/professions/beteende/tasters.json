@@ -1,0 +1,211 @@
+{
+  "b1": {
+    "g": "survey",
+    "n": {"sv": "Fixa enkäten", "en": "Fix the survey"},
+    "conn": {
+      "sv": "…formulerar en fråga i klassens gruppchatt så att alla svarar som du vill. Eller inte.",
+      "en": "…phrase a question in the class group chat so everyone answers the way you want. Or not."
+    },
+    "how": {
+      "sv": "Enkäten om skollunchen har tre dåliga frågor. Tryck på en fråga du tycker leder svaret – och välj en bättre.",
+      "en": "The school lunch survey has three bad questions. Tap a question you think pushes people towards an answer, then pick a better one."
+    },
+    "qs": [
+      {"t": {"sv": "Hur ofta äter du skollunch?", "en": "How often do you eat school lunch?"}},
+      {
+        "t": {
+          "sv": "Håller du inte med om att maten är för salt?",
+          "en": "Don't you agree the food is too salty?"
+        },
+        "bad": {"sv": "Den säger vad du ska tycka.", "en": "It tells you what to think."},
+        "fix": [
+          {"sv": "Hur skulle du beskriva smaken?", "en": "How would you describe the taste?"},
+          {"sv": "Är maten inte för salt?", "en": "Isn't the food too salty?"},
+          {"sv": "Hur salt är den äckliga maten?", "en": "How salty is the gross food?"}
+        ],
+        "ok": 0
+      },
+      {
+        "t": {"sv": "Hur mycket älskar du den nya matsalen?", "en": "How much do you love the new canteen?"},
+        "bad": {"sv": "Förutsätter att alla älskar den.", "en": "Assumes everyone loves it."},
+        "fix": [
+          {"sv": "Älskar du den nya matsalen mycket?", "en": "Do you love the new canteen a lot?"},
+          {"sv": "Vad tycker du om den nya matsalen?", "en": "What do you think of the new canteen?"},
+          {"sv": "Visst är den nya matsalen bättre?", "en": "The new canteen is better, right?"}
+        ],
+        "ok": 1
+      },
+      {
+        "t": {
+          "sv": "Vad skulle få dig att äta i skolan oftare?",
+          "en": "What would make you eat at school more often?"
+        }
+      },
+      {
+        "t": {
+          "sv": "Äter du lunch varje dag och tycker att den är god?",
+          "en": "Do you eat lunch every day and think it tastes good?"
+        },
+        "bad": {
+          "sv": "Två frågor i en. Vad svarar man om man äter varje dag men tycker den är äcklig?",
+          "en": "Two questions in one. What do you answer if you eat every day but hate the taste?"
+        },
+        "fix": [
+          {"sv": "Äter du lunch och gillar du den?", "en": "Do you eat lunch and like it?"},
+          {"sv": "Är lunchen god varje dag?", "en": "Is lunch good every day?"},
+          {
+            "sv": "Två frågor: \"Hur ofta äter du?\" och \"Hur god är maten?\"",
+            "en": "Two questions: \"How often do you eat?\" and \"How good is the food?\""
+          }
+        ],
+        "ok": 2
+      },
+      {"t": {"sv": "Betygsätt lunchen från 1 till 5.", "en": "Rate lunch from 1 to 5."}}
+    ],
+    "pro": {
+      "sv": "Hur du frågar styr vad du får för svar. Beteendevetare testar sina frågor på några personer först, just för att hitta de som leder.",
+      "en": "How you ask shapes the answers you get. Behavioural scientists test their questions on a few people first, exactly to find the leading ones."
+    }
+  },
+  "b2": {
+    "g": "nudge",
+    "n": {"sv": "Nudge-matsalen", "en": "The nudge canteen"},
+    "conn": {
+      "sv": "…ställer chipsen långt bort från soffan för att du ska orka plugga.",
+      "en": "…put the crisps far from the sofa so you can actually study."
+    },
+    "how": {
+      "sv": "Få fler elever att ta grönsaker – utan att förbjuda något. Placera maten i kön och testa skyltarna. Mätaren uppdateras direkt.",
+      "en": "Get more students to take vegetables, without banning anything. Place the food along the line and try the signs. The meter updates live."
+    },
+    "base": 30,
+    "slots": [
+      {"id": "first", "n": {"sv": "Först i kön", "en": "Start of the line"}},
+      {"id": "mid", "n": {"sv": "Mitten", "en": "Middle"}},
+      {"id": "last", "n": {"sv": "Sist", "en": "End"}},
+      {"id": "till", "n": {"sv": "Vid kassan", "en": "By the till"}}
+    ],
+    "food": [
+      {
+        "id": "sal",
+        "n": {"sv": "Salladsbuffé", "en": "Salad bar"},
+        "ic": "leaf",
+        "v": {"first": 14, "mid": 6, "last": 0, "till": 3}
+      },
+      {
+        "id": "pasta",
+        "n": {"sv": "Pasta", "en": "Pasta"},
+        "ic": "food",
+        "v": {"first": -6, "mid": 0, "last": 2, "till": 0}
+      },
+      {
+        "id": "fruit",
+        "n": {"sv": "Frukt", "en": "Fruit"},
+        "ic": "apple",
+        "v": {"first": 3, "mid": 2, "last": 2, "till": 6}
+      },
+      {
+        "id": "cake",
+        "n": {"sv": "Kakor", "en": "Cookies"},
+        "ic": "cookie",
+        "v": {"first": -4, "mid": -2, "last": 0, "till": -5}
+      }
+    ],
+    "tog": [
+      {"id": "plates", "n": {"sv": "Mindre tallrikar", "en": "Smaller plates"}, "v": 4},
+      {
+        "id": "norm",
+        "n": {"sv": "Skylt: \"De flesta här tar sallad\"", "en": "Sign: \"Most people here take salad\""},
+        "v": 7
+      },
+      {
+        "id": "scare",
+        "n": {
+          "sv": "Skylt: \"Ät grönt annars blir du sjuk!\"",
+          "en": "Sign: \"Eat greens or you'll get sick!\""
+        },
+        "v": -2
+      }
+    ],
+    "pro": {
+      "sv": "En nudge är en liten knuff som gör det lättare att välja något – utan att tvinga. Det som står först och är lätt att nå väljs oftare. Skrämselskyltar funkar sämre än man tror.",
+      "en": "A nudge is a small push that makes a choice easier without forcing it. What comes first and is easy to reach gets picked more. Scare signs work worse than you'd think."
+    }
+  },
+  "b3": {
+    "g": "affinity",
+    "n": {"sv": "Lapparna från fokusgruppen", "en": "The focus-group notes"},
+    "conn": {
+      "sv": "…sorterar anteckningar inför ett prov i högar som hör ihop.",
+      "en": "…sort notes before a test into piles that belong together."
+    },
+    "how": {
+      "sv": "Unga har skrivit lappar om varför de inte går till fritidsgården. Tryck på en lapp och sen på högen där den hör hemma.",
+      "en": "Teens wrote notes on why they don't go to the youth centre. Tap a note, then the pile where it belongs."
+    },
+    "piles": [
+      {"id": "time", "n": {"sv": "Öppettider", "en": "Opening hours"}, "c": "#ffd34d"},
+      {"id": "place", "n": {"sv": "Läge och väg dit", "en": "Location and getting there"}, "c": "#7fe0c2"},
+      {"id": "vibe", "n": {"sv": "Stämning", "en": "Vibe"}, "c": "#ffa3cf"},
+      {"id": "act", "n": {"sv": "Aktiviteter", "en": "Activities"}, "c": "#9fc2ff"}
+    ],
+    "notes": [
+      {
+        "t": {
+          "sv": "\"Stänger 19. Då har jag knappt ätit.\"",
+          "en": "\"Closes at 7. I've barely eaten by then.\""
+        },
+        "a": "time"
+      },
+      {
+        "t": {
+          "sv": "\"Bussen dit går bara en gång i halvtimmen.\"",
+          "en": "\"The bus there only runs every half hour.\""
+        },
+        "a": "place"
+      },
+      {"t": {"sv": "\"Det är bara 13-åringar där.\"", "en": "\"It's only 13-year-olds there.\""}, "a": "vibe"},
+      {
+        "t": {"sv": "\"Öppet på helgerna hade varit nice.\"", "en": "\"Open at weekends would be nice.\""},
+        "a": "time"
+      },
+      {
+        "t": {"sv": "\"Pingis och fifa. Det är allt.\"", "en": "\"Ping-pong and FIFA. That's it.\""},
+        "a": "act"
+      },
+      {
+        "t": {
+          "sv": "\"Mörkt och läskigt att gå dit på vintern.\"",
+          "en": "\"Dark and creepy walking there in winter.\""
+        },
+        "a": "place"
+      },
+      {
+        "t": {
+          "sv": "\"Personalen är schyst men lite cringe.\"",
+          "en": "\"The staff are nice but a bit cringe.\""
+        },
+        "a": "vibe"
+      },
+      {
+        "t": {
+          "sv": "\"Vill kunna göra musik eller plugga där.\"",
+          "en": "\"I want to make music or study there.\""
+        },
+        "a": "act"
+      },
+      {
+        "t": {
+          "sv": "\"Måste hem innan mörkret av mina föräldrar.\"",
+          "en": "\"My parents want me home before dark.\""
+        },
+        "a": "time"
+      },
+      {"t": {"sv": "\"Ingen av mina kompisar går dit.\"", "en": "\"None of my friends go.\""}, "a": "vibe"}
+    ],
+    "pro": {
+      "sv": "Att sortera citat i teman kallas affinitetsanalys. Den största högen blir ofta rubriken i rapporten – här: öppettiderna.",
+      "en": "Sorting quotes into themes is called affinity mapping. The biggest pile often becomes the report's headline: here, opening hours."
+    }
+  }
+}

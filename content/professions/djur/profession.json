@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Djurvårdare",
+  "sec": "hav",
+  "r": "RS",
+  "s": ["things", "moving"],
+  "fc": "crowded",
+  "gem": 1,
+  "sub": {"sv": "Hajar mitt i stan", "en": "Animal keeper"},
+  "does": {
+    "sv": "Ta hand om regnskogsdjur och hajar mitt i stan.",
+    "en": "Look after rainforest animals and sharks in the middle of the city."
+  },
+  "route": {"sv": "Naturbruksprogrammet eller YH", "en": "Naturbruk programme or YH"},
+  "workplaces": ["universeum"],
+  "hobbies": ["animals"],
+  "sticker": "sticker.svg"
+}

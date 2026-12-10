@@ -1,0 +1,122 @@
+{
+  "playable": true,
+  "t": "HR-specialist",
+  "sec": "social",
+  "art": "hr",
+  "sub": {"sv": "Rätt folk – och att de trivs", "en": "The right people, and keeping them happy"},
+  "r": "SEC",
+  "s": ["people", "desk"],
+  "gear": "lanyard",
+  "fc": "cloud",
+  "does": {
+    "sv": "Rekrytera, utveckla och stötta medarbetare – och ta de svåra samtalen när det skaver. Arbetsrätt, löner, arbetsmiljö och massor av prat.",
+    "en": "Recruit, develop and support staff, and have the hard conversations when things rub. Employment law, pay, the work environment and lots of talking."
+  },
+  "pay": {
+    "sv": "Runt 34 000 kr som ny, 45 000–55 000 kr med erfarenhet",
+    "en": "About 34,000 kr starting, 45,000–55,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Kontorstider. Intensivt vid omorganisationer och lönerevision.",
+    "en": "Office hours. Intense during reorganisations and pay reviews."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus samhällskunskap. Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus social studies. Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {"sv": "Personalvetarprogrammet (3,5 år)", "en": "Human resources programme (3.5 years)"}
+        },
+        {"y": 3.5, "l": {"sv": "HR-specialist eller rekryterare", "en": "HR specialist or recruiter"}}
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {"sv": "Beteendevetare, jurist eller ekonom", "en": "Behavioural science, law or business"}
+        },
+        {"y": 3, "ty": "work", "l": {"sv": "Jobba nära HR", "en": "Work close to HR"}},
+        {"y": 4, "l": {"sv": "HR-specialist", "en": "HR specialist"}}
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: HR-assistent eller lönespecialist (1,5 år)",
+            "en": "YH: HR assistant or payroll specialist (1.5 years)"
+          }
+        },
+        {"y": 1.5, "l": {"sv": "HR-assistent", "en": "HR assistant"}},
+        {
+          "y": 4,
+          "sc": 1,
+          "l": {"sv": "Väx in i HR-specialistrollen", "en": "Grow into the HR specialist role"}
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {"sv": "Jobba i butik och bli skiftledare", "en": "Work in a shop and become shift lead"}
+        },
+        {
+          "y": 3,
+          "sc": 1,
+          "l": {"sv": "Kurser i arbetsrätt och ledarskap", "en": "Courses in employment law and leadership"}
+        },
+        {"y": 5, "l": {"sv": "HR-specialist", "en": "HR specialist"}}
+      ]
+    }
+  ],
+  "nb": ["lon", "beteende", "psykolog", "utredare"],
+  "cut": {"n": {"sv": "Personalvetare (exempel)", "en": "Human resources (example)"}, "v": 17.5},
+  "piv": {
+    "edu": {"sv": "personalvetarprogrammet", "en": "the HR programme"},
+    "p": [
+      {
+        "to": null,
+        "t": {"sv": "Rekryterare", "en": "Recruiter"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {"to": "lon", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {
+        "to": null,
+        "t": {"sv": "Arbetsmiljöspecialist", "en": "Work environment specialist"},
+        "e": 1,
+        "x": {"sv": "En kurs i arbetsmiljö", "en": "A course in work environment"}
+      },
+      {
+        "to": "syv",
+        "t": null,
+        "e": 2,
+        "x": {"sv": "Påbyggnad till studie- och yrkesvägledare", "en": "Top-up to careers adviser"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Ombudsman på ett fackförbund", "en": "Union official"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {"to": "utredare", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}}
+    ]
+  },
+  "workplaces": ["volvogroup", "skf", "bank", "volvocars", "advokat"],
+  "hobbies": ["friends", "job", "coach"],
+  "sticker": "sticker.svg"
+}

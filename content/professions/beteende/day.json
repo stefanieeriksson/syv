@@ -1,0 +1,172 @@
+{
+  "who": {
+    "sv": "Beteendevetare, analysenheten, Göteborgs Stad",
+    "en": "Behavioural scientist, analysis unit, City of Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "office",
+      "x": {
+        "sv": "Nytt projekt: varför går så få unga till stadens fritidsgårdar?",
+        "en": "New project: why do so few young people use the city's youth centres?"
+      },
+      "pet": {
+        "sv": "För att de sitter i en gruppchatt. Nästa fråga.",
+        "en": "Because they're in a group chat. Next question."
+      },
+      "c": [
+        [
+          {"sv": "Börja med att läsa vad som redan finns", "en": "Start by reading what's already known"},
+          "doc",
+          {"s": 3, "e": -2},
+          "I",
+          {
+            "sv": "Två gamla rapporter, en användbar. Du uppfinner inte hjulet igen.",
+            "en": "Two old reports, one useful. You don't reinvent the wheel."
+          }
+        ],
+        [
+          {"sv": "Gå direkt ut och prata med unga", "en": "Go straight out and talk to teens"},
+          "talk",
+          {"p": 3, "e": -4},
+          "S",
+          {
+            "sv": "Du lär dig mycket, men chefen vill se en plan först.",
+            "en": "You learn a lot, but your boss asks for a plan first."
+          }
+        ]
+      ]
+    },
+    {"tsr": "b1"},
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Fokusgrupp med sex 16-åringar. En pratar, fem kollar mobilen.",
+        "en": "Focus group with six 16-year-olds. One talks, five look at their phones."
+      },
+      "pet": {"sv": "Relaterbart.", "en": "Relatable."},
+      "c": [
+        [
+          {
+            "sv": "Dela ut lappar att skriva anonymt på",
+            "en": "Hand out sticky notes to write on anonymously"
+          },
+          "pen",
+          {"p": 2, "h": 1, "e": -3},
+          "A",
+          {
+            "sv": "Plötsligt har alla åsikter. Gården stänger 19:00. För tidigt.",
+            "en": "Suddenly everyone has opinions. The centre closes at 19:00. Too early."
+          }
+        ],
+        [
+          {"sv": "Fråga de tysta direkt", "en": "Ask the quiet ones directly"},
+          "talk",
+          {"p": 3, "e": -4},
+          "S",
+          {
+            "sv": "Två öppnar sig. En rycker på axlarna. Det är också data.",
+            "en": "Two open up. One shrugs. That's data too."
+          }
+        ]
+      ]
+    },
+    {"tsr": "b2"},
+    {
+      "tm": "13:00",
+      "sc": "office",
+      "x": {
+        "sv": "Koda intervjuer. 40 sidor. Du taggar varje citat med teman.",
+        "en": "Coding interview transcripts. 40 pages. You tag every quote with themes."
+      },
+      "pet": {"sv": "Överstrykningspennor. Jag föredrar gul.", "en": "Highlighter time. I prefer yellow."},
+      "c": [
+        [
+          {"sv": "Använd ett program som taggar och räknar", "en": "Use software to tag and count themes"},
+          "laptop",
+          {"s": 3, "e": -3},
+          "I",
+          {
+            "sv": "\"Öppettider\" dyker upp 23 gånger. Det är din rubrik.",
+            "en": "\"Opening hours\" comes up 23 times. That's your headline."
+          }
+        ],
+        [
+          {"sv": "Läs allt och lita på magkänslan", "en": "Read it all and trust your gut"},
+          "eye",
+          {"s": 2, "e": -3},
+          "I",
+          {
+            "sv": "Magkänslan är bra, men siffror övertygar politiker.",
+            "en": "Your gut is good, but numbers convince politicians."
+          }
+        ]
+      ]
+    },
+    {"tsr": "b3"},
+    {
+      "tm": "15:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Du presenterar första resultaten för dem som driver gårdarna.",
+        "en": "Presenting early findings to the people who run the centres."
+      },
+      "pet": {"sv": "De kan bli sura. Var mjuk.", "en": "They might be offended. Be gentle."},
+      "c": [
+        [
+          {
+            "sv": "Börja med det som funkar, sen problemet",
+            "en": "Start with what's working, then the problem"
+          },
+          "heart",
+          {"p": 3, "e": -4},
+          "S",
+          {
+            "sv": "Ingen går i försvar. De frågar hur det kan fixas.",
+            "en": "Nobody gets defensive. They ask how to fix it."
+          }
+        ],
+        [
+          {"sv": "Visa datan rakt av", "en": "Show the data straight"},
+          "chart",
+          {"s": 1, "p": 1, "e": -3},
+          "C",
+          {"sv": "Sant, men det blir kallt i rummet.", "en": "True, but the room goes cold."}
+        ]
+      ]
+    },
+    {
+      "tm": "16:30",
+      "sc": "office",
+      "x": {
+        "sv": "Sammanfattning till politikerna. Max en sida.",
+        "en": "Report summary for politicians. One page, max."
+      },
+      "pet": {
+        "sv": "En sida? Jag kan inte ens skriva ett ord.",
+        "en": "One page? I can't even write one word."
+      },
+      "c": [
+        [
+          {"sv": "Skriv kort och enkelt", "en": "Write it short and plain"},
+          "pen",
+          {"s": 2, "e": -3},
+          "C",
+          {
+            "sv": "Politikern läser den på spårvagnen. Vinst.",
+            "en": "The politician reads it on the tram. Win."
+          }
+        ],
+        [
+          {"sv": "Ta med alla resultat", "en": "Include every finding"},
+          "doc",
+          {"s": 3, "e": -5},
+          "C",
+          {"sv": "Åtta sidor. Ingen läser sidan tre.", "en": "Eight pages. Nobody reads page three."}
+        ]
+      ]
+    }
+  ]
+}

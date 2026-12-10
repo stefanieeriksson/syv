@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Biomedicinsk analytiker",
+  "sec": "vard",
+  "p": "lakare",
+  "r": "IRC",
+  "s": ["things", "data", "desk"],
+  "fc": "sun",
+  "sub": {"sv": "Sjukhuslabbet", "en": "Biomedical lab scientist"},
+  "does": {
+    "sv": "Kör labbproverna som läkarna litar på: blod, vävnad, bakterier. Ditt svar avgör ofta behandlingen.",
+    "en": "Run the lab tests doctors rely on: blood, tissue, bacteria. Your answer often decides the treatment."
+  },
+  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
+  "workplaces": ["sahlgrenska", "molndalsjh", "azn"],
+  "hobbies": ["cook", "makeup"],
+  "sticker": "sticker.svg"
+}

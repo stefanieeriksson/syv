@@ -1,0 +1,207 @@
+{
+  "who": {
+    "sv": "Projektledare för en ny idrottshall i Gamlestaden – började som byggingenjör",
+    "en": "Project manager for a new sports hall in Gamlestaden, who started out as a civil engineer"
+  },
+  "steps": [
+    {
+      "tm": "07:30",
+      "sc": "site",
+      "x": {
+        "sv": "Morgonmöte i byggboden. Betongen är försenad två dagar, och elektrikerna kommer i morgon.",
+        "en": "Morning meeting in the site hut. The concrete is two days late and the electricians arrive tomorrow."
+      },
+      "pet": {"sv": "Byggbodskaffe. Smakar asfalt.", "en": "Site-hut coffee. Tastes like tarmac."},
+      "c": [
+        [
+          {"sv": "Ring betongleverantören direkt", "en": "Call the concrete supplier right away"},
+          "phone",
+          {"p": 1, "s": 1, "e": -2},
+          "E",
+          {
+            "sv": "Du får en dag tillbaka. Leverantören vill hålla er nöjda.",
+            "en": "You win back a day. The supplier wants to keep you happy."
+          }
+        ],
+        [
+          {
+            "sv": "Flytta elektrikerna till en annan del av bygget",
+            "en": "Move the electricians to another part of the site"
+          },
+          "grid",
+          {"s": 2, "e": -2},
+          "C",
+          {"sv": "Ingen står och väntar. Smart pussel.", "en": "Nobody stands around waiting. Clever puzzle."}
+        ],
+        [
+          {"sv": "Fråga laget vad de tycker", "en": "Ask the team what they think"},
+          "people",
+          {"p": 2, "e": -2},
+          "S",
+          {
+            "sv": "Snickarna har en idé: börja med taket i stället.",
+            "en": "The carpenters have an idea: start on the roof instead."
+          }
+        ]
+      ]
+    },
+    {"tsr": "pl1"},
+    {
+      "tm": "10:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med kommunen som beställt hallen. De vill plötsligt ha solceller på taket.",
+        "en": "Meeting with the council that ordered the hall. Suddenly they want solar panels on the roof."
+      },
+      "pet": {
+        "sv": "Solceller. Varmt att sitta på. Jag är för.",
+        "en": "Solar panels. Warm to sit on. I'm in favour."
+      },
+      "c": [
+        [
+          {
+            "sv": "Säg ja – men förklara vad det kostar i tid och pengar",
+            "en": "Say yes, but explain the cost in time and money"
+          },
+          "chart",
+          {"p": 2, "s": 1, "e": -3},
+          "E",
+          {
+            "sv": "Beställaren beslutar med öppna ögon. Det är jobbet.",
+            "en": "The client decides with eyes open. That's the job."
+          }
+        ],
+        [
+          {"sv": "Säg att det inte går", "en": "Say it can't be done"},
+          "x",
+          {"p": 1, "e": -1},
+          "C",
+          {
+            "sv": "Det hade nog gått. De blir irriterade och tar det med din chef.",
+            "en": "It probably could. They're annoyed and take it to your boss."
+          }
+        ],
+        [
+          {
+            "sv": "Be att få återkomma med ett förslag på fredag",
+            "en": "Ask to come back with a proposal on Friday"
+          },
+          "clock",
+          {"s": 2, "e": -1},
+          "C",
+          {
+            "sv": "Klokt. Du hinner räkna med elektrikern och kalkylatorn.",
+            "en": "Wise. You get time to work it out with the electrician and a calculator."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. En gammal kurskompis från byggingenjörsprogrammet ringer: hon funderar också på att bli projektledare.",
+        "en": "Lunch. An old classmate from civil engineering calls: she's thinking of becoming a project manager too."
+      },
+      "pet": {
+        "sv": "Kurskompisar. Mina flyttade alla till Liseberg.",
+        "en": "Classmates. Mine all moved to Liseberg."
+      },
+      "c": [
+        [
+          {
+            "sv": "Säg ärligt att du ibland saknar att räkna själv",
+            "en": "Admit you sometimes miss doing the calculations yourself"
+          },
+          "talk",
+          {"p": 2, "e": 1},
+          "S",
+          {
+            "sv": "”Men du är bra på att få folk att jobba ihop.” Det värmer.",
+            "en": "\"But you're good at getting people to work together.\" That's nice to hear."
+          }
+        ],
+        [
+          {"sv": "Tipsa om en kurs i projektledning", "en": "Recommend a project management course"},
+          "doc",
+          {"s": 1, "e": 1},
+          "I",
+          {"sv": "Hon anmäler sig samma kväll.", "en": "She signs up that evening."}
+        ]
+      ]
+    },
+    {"tsr": "pl2"},
+    {
+      "tm": "14:30",
+      "sc": "site",
+      "x": {
+        "sv": "Skyddsrond. Ett räcke på tredje våningen saknas.",
+        "en": "Safety walk. A guardrail is missing on the third floor."
+      },
+      "pet": {
+        "sv": "Tredje våningen utan räcke? Bra för mig. Dåligt för er.",
+        "en": "Third floor with no railing? Fine for me. Bad for you."
+      },
+      "c": [
+        [
+          {"sv": "Stoppa arbetet där tills räcket är uppe", "en": "Stop work there until the rail is up"},
+          "flag",
+          {"p": 1, "e": -2},
+          "E",
+          {
+            "sv": "Ingen deadline är viktigare än att alla kommer hem. Arbetsmiljön är ditt ansvar.",
+            "en": "No deadline matters more than everyone getting home. Safety is your responsibility."
+          }
+        ],
+        [
+          {
+            "sv": "Be arbetsledaren fixa det före lunch i morgon",
+            "en": "Ask the supervisor to fix it before lunch tomorrow"
+          },
+          "list",
+          {"p": 1, "e": -1},
+          "C",
+          {
+            "sv": "Fel prio – det här måste fixas direkt. Ingen skadades den här gången.",
+            "en": "Wrong priority: this needs fixing now. Nobody got hurt this time."
+          }
+        ]
+      ]
+    },
+    {"tsr": "pl3"},
+    {
+      "tm": "17:00",
+      "sc": "office",
+      "x": {
+        "sv": "Veckorapport till ledningen. Allt är grönt utom budgeten, som är gul.",
+        "en": "Weekly report to management. Everything is green except the budget, which is amber."
+      },
+      "pet": {"sv": "Gult. Som en räkmacka. Inte så illa.", "en": "Amber. Like a prawn sandwich. Not so bad."},
+      "c": [
+        [
+          {"sv": "Var ärlig och förklara varför", "en": "Be honest and explain why"},
+          "doc",
+          {"s": 2, "e": -2},
+          "C",
+          {
+            "sv": "Ledningen litar mer på projektledare som säger som det är.",
+            "en": "Management trusts project managers who tell it like it is."
+          }
+        ],
+        [
+          {
+            "sv": "Skriv att allt är grönt, du fixar budgeten",
+            "en": "Report all green: you'll fix the budget"
+          },
+          "x",
+          {"s": 1, "e": -1},
+          "E",
+          {
+            "sv": "Riskabelt. Om en månad är gult rött – och ingen var varnad.",
+            "en": "Risky. In a month amber turns red, and nobody was warned."
+          }
+        ]
+      ]
+    }
+  ]
+}

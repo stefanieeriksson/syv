@@ -1,0 +1,78 @@
+{
+  "hello": {
+    "sv": [
+      "Jaha. Du igen.",
+      "Jag sov på ett vagntak. Vad vill du?",
+      "Har du räkmacka? Nej? Okej. Vi kollar jobb då."
+    ],
+    "en": [
+      "Oh. You again.",
+      "I was napping on a tram roof. What.",
+      "Got a prawn sandwich? No? Fine. Let's look at jobs."
+    ]
+  },
+  "like": {
+    "sv": ["Noterat.", "Intressant.", "Modigt val.", "Jag ser det.", "Okej, du har smak."],
+    "en": ["Noted.", "Interesting.", "Bold choice.", "I can see it.", "Okay, you have taste."]
+  },
+  "nope": {
+    "sv": ["Rimligt.", "Nästa.", "Nä.", "Att skippa är också data."],
+    "en": ["Fair.", "Next.", "Yeah, no.", "Skipping is also data."]
+  },
+  "hobby": {
+    "sv": ["Ser du? Inte från noll.", "Det räknas. Det räknas totalt.", "Skriv det på ett CV."],
+    "en": ["See? Not starting from zero.", "That counts. That totally counts.", "Put that on a CV."]
+  },
+  "scen": {
+    "sv": ["Väldigt du.", "Hm. Avslöjande.", "Jag hade snott snacksen."],
+    "en": ["Very you.", "Hm. Telling.", "I'd have stolen the snacks."]
+  },
+  "taster": {
+    "sv": [
+      "Var det kul eller var det jobb?",
+      "Du såg fokuserad ut. Konstigt.",
+      "Jag hade anställt dig. Jag kan inte anställa någon, men ändå."
+    ],
+    "en": [
+      "Was that fun or was that work?",
+      "You looked focused. Weird.",
+      "I'd hire you. I can't hire anyone, but still."
+    ]
+  },
+  "done": {
+    "sv": [
+      "En hel dag. Jag är slut och jag bara tittade.",
+      "Skiftet klart. Jag tar ledigt resten av dagen.",
+      "Överlevde. Knappt. Nästa hållplats?"
+    ],
+    "en": [
+      "A whole day. I'm exhausted and I just watched.",
+      "Shift complete. I'm taking the rest of the day off.",
+      "Survived. Barely. Next stop?"
+    ]
+  },
+  "level": {
+    "sv": ["Nivå upp. Fjädrarna blir bättre.", "Kolla på mig. Jag växer.", "Jag håller på att bli någon."],
+    "en": ["Level up. My feathers are improving.", "Look at me. Growing.", "I'm becoming someone."]
+  },
+  "poke": {
+    "sv": [
+      "Sluta peta.",
+      "Jag nyper. Lite.",
+      "Räkmacka. Nu.",
+      "Svep lite, jag har tråkigt.",
+      "Har du testat dagen på Sahlgrenska? Intensivt."
+    ],
+    "en": [
+      "Stop poking me.",
+      "I bite. Gently.",
+      "Prawn sandwich. Now.",
+      "Do some swipes, I'm bored.",
+      "Tried the Sahlgrenska day? Intense."
+    ]
+  },
+  "badge": {
+    "sv": ["Klistermärke! Jag sätter det på vagnen.", "Ett märke. Vi är typ kända nu."],
+    "en": ["A sticker! I'm putting it on the tram.", "A badge. We're basically famous now."]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Tandhygienist",
+  "sec": "vard",
+  "r": "SR",
+  "s": ["people", "things"],
+  "fc": "sun",
+  "gem": 1,
+  "sub": {"sv": "Rena tänder", "en": "Dental hygienist"},
+  "does": {
+    "sv": "Rengör tänder, upptäck problem tidigt och håll tandtrådsföreläsningen.",
+    "en": "Clean teeth, spot problems early and give the floss lecture."
+  },
+  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
+  "workplaces": ["tandvard"],
+  "hobbies": ["makeup"],
+  "sticker": "sticker.svg"
+}

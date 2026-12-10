@@ -1,0 +1,138 @@
+{
+  "playable": true,
+  "t": "Inköpare",
+  "sec": "pengar",
+  "art": "inkop",
+  "sub": {"sv": "Inköpare eller upphandlare", "en": "Purchaser or procurement specialist"},
+  "r": "ECI",
+  "s": ["people", "data", "desk"],
+  "gear": "calc",
+  "fc": "cloud",
+  "does": {
+    "sv": "Köpa in det en organisation behöver – från stål till skolmat – till rätt pris, kvalitet och miljökrav. I kommuner och regioner heter det upphandling och har egna lagar.",
+    "en": "Buy what an organisation needs, from steel to school lunches, at the right price, quality and environmental standard. In councils and regions it is called procurement and has its own laws."
+  },
+  "pay": {
+    "sv": "Runt 34 000 kr som ny, 45 000–60 000 kr med erfarenhet",
+    "en": "About 34,000 kr starting, 45,000–60,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Kontorstider, ibland resor till leverantörer.",
+    "en": "Office hours, sometimes travel to suppliers."
+  },
+  "req": {
+    "sv": "YH eller högskola inom ekonomi, logistik eller juridik.",
+    "en": "YH or university in business, logistics or law."
+  },
+  "routes": [
+    {
+      "k": "yh",
+      "stops": [
+        {"y": 0, "l": {"sv": "YH: inköpare (ca 2 år)", "en": "YH: purchaser (about 2 years)"}},
+        {"y": 2, "l": {"sv": "Inköpare", "en": "Purchaser"}}
+      ]
+    },
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {"sv": "Ekonomi eller logistik (3 år)", "en": "Business or logistics (3 years)"}
+        },
+        {
+          "y": 3,
+          "l": {"sv": "Upphandlare eller strategisk inköpare", "en": "Procurement officer or strategic buyer"}
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {
+            "sv": "Jobba på lager, i butik eller i kundtjänst",
+            "en": "Work in a warehouse, shop or customer service"
+          }
+        },
+        {
+          "y": 2,
+          "sc": 1,
+          "l": {"sv": "YH på deltid eller utbildning på jobbet", "en": "Part-time YH or training on the job"}
+        },
+        {"y": 4, "l": {"sv": "Inköpare", "en": "Purchaser"}}
+      ]
+    }
+  ],
+  "nb": ["ekonom", "controller", "jurist", "projled"],
+  "cut": {"n": {"sv": "Logistik och inköp (exempel)", "en": "Logistics and purchasing (example)"}, "v": 14.5},
+  "perk": {
+    "t": {"sv": "Samma jobb i nästan alla branscher", "en": "The same job in almost every industry"},
+    "x": {
+      "sv": "Alla organisationer köper saker. Som inköpare kan du byta bransch utan att byta yrke.",
+      "en": "Every organisation buys things. As a buyer you can switch industries without switching jobs."
+    },
+    "list": {
+      "sv": [
+        "Fabriker: stål, delar, maskiner",
+        "Kommuner och regioner: skolmat, bussar, vård",
+        "Sjukhus: medicin och utrustning",
+        "Handel: allt som står på hyllan",
+        "Tech: mjukvara och molntjänster",
+        "Bygg: material och underentreprenörer"
+      ],
+      "en": [
+        "Manufacturing: steel, parts, machines",
+        "Councils and regions: school meals, buses, care",
+        "Hospitals: medicines and equipment",
+        "Retail: everything on the shelves",
+        "Tech: software and cloud services",
+        "Construction: materials and subcontractors"
+      ]
+    }
+  },
+  "piv": {
+    "edu": {"sv": "inköpsutbildningen", "en": "purchasing"},
+    "p": [
+      {
+        "to": null,
+        "t": {"sv": "Logistiker", "en": "Logistics coordinator"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Upphandlare på kommun eller region", "en": "Procurement officer at a council or region"},
+        "e": 1,
+        "x": {"sv": "En kurs i upphandlingsrätt", "en": "A course in procurement law"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Säljare (key account)", "en": "Sales (key account)"},
+        "e": 0,
+        "x": {
+          "sv": "Inget extra – du vet hur köpare tänker",
+          "en": "Nothing extra: you know how buyers think"
+        }
+      },
+      {
+        "to": "controller",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "Kurser i ekonomistyrning", "en": "Courses in management accounting"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Hållbarhetsspecialist", "en": "Sustainability specialist"},
+        "e": 1,
+        "x": {"sv": "En kurs i hållbar leverantörskedja", "en": "A course in sustainable supply chains"}
+      },
+      {"to": "projled", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}}
+    ]
+  },
+  "workplaces": ["volvogroup", "skf", "hamn", "stena", "volvocars", "azn", "sahlgrenska", "advokat", "bygg"],
+  "hobbies": ["job", "fashion"],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,195 @@
+{
+  "who": {
+    "sv": "Biträdande jurist på en advokatbyrå i centrala Göteborg",
+    "en": "Associate lawyer at a law firm in central Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "08:15",
+      "sc": "office",
+      "x": {
+        "sv": "Inkorgen: en klient vill stämma sin hyresvärd, och ett avtal på 40 sidor ska skrivas under idag.",
+        "en": "Your inbox: a client wants to sue her landlord, and a 40-page contract has to be signed today."
+      },
+      "pet": {"sv": "Fyrtio sidor. Jag läser inte ens menyer.", "en": "Forty pages. I don't even read menus."},
+      "c": [
+        [
+          {"sv": "Läs avtalet först – deadline idag", "en": "Read the contract first: deadline today"},
+          "doc",
+          {"s": 2, "e": -4},
+          "C",
+          {
+            "sv": "Bra prio. Sida 31 har en klausul som ingen ska skriva under blint.",
+            "en": "Good call. Page 31 has a clause nobody should sign blind."
+          }
+        ],
+        [
+          {"sv": "Ring hyresklienten och lyssna", "en": "Call the tenant client and listen"},
+          "phone",
+          {"p": 2, "e": -3},
+          "S",
+          {
+            "sv": "Hon är rädd att bli vräkt. Nu vet du vad som faktiskt är viktigt för henne.",
+            "en": "She's afraid of being evicted. Now you know what really matters to her."
+          }
+        ],
+        [
+          {"sv": "Fråga delägaren vad som är viktigast", "en": "Ask the partner what matters most"},
+          "talk",
+          {"p": 1, "e": -2},
+          "E",
+          {
+            "sv": "Hon säger avtalet. Och att du gjorde rätt som frågade.",
+            "en": "She says the contract. And that you were right to ask."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ju1"},
+    {
+      "tm": "10:30",
+      "sc": "court",
+      "x": {
+        "sv": "Förhandling i tingsrätten: Leo, 17, är åtalad för att ha tagit grannens moped utan lov. Du sitter bredvid advokaten.",
+        "en": "A hearing at the district court: Leo, 17, is charged with taking his neighbour's moped without permission. You sit next to the lawyer."
+      },
+      "pet": {
+        "sv": "Får man ropa ”invändning”? Nej? Tråkigt.",
+        "en": "Can I shout \"objection\"? No? Boring."
+      },
+      "c": [
+        [
+          {
+            "sv": "Anteckna allt vittnet säger, ord för ord",
+            "en": "Write down everything the witness says, word for word"
+          },
+          "pen",
+          {"s": 1, "h": 1, "e": -4},
+          "C",
+          {
+            "sv": "Senare märker ni att vittnet sa ”jag tror” tre gånger. Det är guld.",
+            "en": "Later you notice the witness said \"I think\" three times. That's gold."
+          }
+        ],
+        [
+          {"sv": "Viska en följdfråga till advokaten", "en": "Whisper a follow-up question to the lawyer"},
+          "talk",
+          {"p": 2, "e": -3},
+          "E",
+          {
+            "sv": "Hon ställer den. Vittnet tvekar. Rätten antecknar.",
+            "en": "She asks it. The witness hesitates. The court takes note."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ju2"},
+    {
+      "tm": "12:30",
+      "sc": "street",
+      "x": {
+        "sv": "Lunch med en tingsnotarie. Hen funderar på att bli åklagare i stället.",
+        "en": "Lunch with a court clerk who is thinking of becoming a prosecutor instead."
+      },
+      "pet": {
+        "sv": "Åklagare, advokat. Samma kostym, olika sida.",
+        "en": "Prosecutor, defence. Same suit, different side."
+      },
+      "c": [
+        [
+          {"sv": "Fråga hur man blir åklagare", "en": "Ask how you become a prosecutor"},
+          "talk",
+          {"p": 2, "e": 2},
+          "I",
+          {
+            "sv": "Notarietid, sen åklagarutbildning. Låter som en väg för dig också.",
+            "en": "A clerkship, then prosecutor training. Sounds like a path for you too."
+          }
+        ],
+        [
+          {"sv": "Ät snabbt och läs domar från förra veckan", "en": "Eat fast and read last week's judgments"},
+          "doc",
+          {"s": 1, "e": -1},
+          "C",
+          {
+            "sv": "Du hittar ett liknande fall. Det kan bli ert bästa argument.",
+            "en": "You find a similar case. It could be your best argument."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "14:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Klientmöte: ett litet bageri har fått en faktura på 80 000 kr för en ugn som aldrig kom.",
+        "en": "Client meeting: a small bakery got an 80,000 kr invoice for an oven that never arrived."
+      },
+      "pet": {
+        "sv": "Ingen ugn? Inga bullar? Det här är allvarligt.",
+        "en": "No oven? No buns? This is serious."
+      },
+      "c": [
+        [
+          {"sv": "Förklara juridiken enkelt, utan latin", "en": "Explain the law simply, no Latin"},
+          "talk",
+          {"p": 3, "e": -3},
+          "S",
+          {
+            "sv": "Hon slappnar av. Kanske det bästa du gjort idag.",
+            "en": "She relaxes. Maybe the best thing you did today."
+          }
+        ],
+        [
+          {"sv": "Gå igenom alla papper noga med henne", "en": "Go through every paper with her"},
+          "doc",
+          {"s": 2, "p": 1, "e": -4},
+          "C",
+          {
+            "sv": "I mejl nummer fyra lovar säljaren leverans i maj. Det håller.",
+            "en": "In email number four the seller promises delivery in May. That holds up."
+          }
+        ],
+        [
+          {"sv": "Föreslå att ni ringer säljaren direkt", "en": "Suggest calling the seller right away"},
+          "phone",
+          {"p": 2, "e": -2},
+          "E",
+          {
+            "sv": "Förlikning på telefon. Ibland vinner man genom att inte gå till rätten.",
+            "en": "Settled on the phone. Sometimes you win by not going to court."
+          }
+        ]
+      ]
+    },
+    {"tsr": "ju3"},
+    {
+      "tm": "17:30",
+      "sc": "office",
+      "x": {
+        "sv": "Advokaten vill ha ett utkast till yttrande i morgon klockan 08.",
+        "en": "The lawyer wants a draft submission by 08:00 tomorrow."
+      },
+      "pet": {"sv": "08:00. Jag är redan trött å dina vägnar.", "en": "08:00. I'm already tired for you."},
+      "c": [
+        [
+          {"sv": "Skriv nu, medan allt är färskt", "en": "Write it now while it's fresh"},
+          "pen",
+          {"s": 3, "e": -8},
+          "C",
+          {"sv": "Klart 21:00. Det blev riktigt bra.", "en": "Done at 21:00. It turned out really well."}
+        ],
+        [
+          {"sv": "Gå hem och börja 06:30", "en": "Go home and start at 06:30"},
+          "sleep",
+          {"s": 1, "e": 3},
+          "C",
+          {
+            "sv": "En utvilad hjärna skriver kortare meningar. Domare gillar korta meningar.",
+            "en": "A rested brain writes shorter sentences. Judges like short sentences."
+          }
+        ]
+      ]
+    }
+  ]
+}

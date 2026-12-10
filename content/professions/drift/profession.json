@@ -1,0 +1,18 @@
+{
+  "playable": false,
+  "t": "Drifttekniker",
+  "sec": "teknik",
+  "p": "ingenjor",
+  "r": "RC",
+  "s": ["things", "moving"],
+  "fc": "sun",
+  "sub": {"sv": "Värme, el och ventilation", "en": "Operations technician"},
+  "does": {
+    "sv": "Håller värme, el och ventilation igång i stora byggnader och anläggningar.",
+    "en": "Keep heating, power and ventilation running in big buildings and plants."
+  },
+  "route": {"sv": "YH, ca 2 år", "en": "YH, about 2 years"},
+  "workplaces": ["gbgenergi", "liseberg", "skf", "sahlgrenska", "teknikkonsult"],
+  "hobbies": ["fix"],
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,140 @@
+{
+  "playable": true,
+  "t": "Sjöingenjör",
+  "sec": "hav",
+  "art": "sjoing",
+  "sub": {"sv": "Maskinrummet på ett fartyg", "en": "Marine engineer"},
+  "r": "RIC",
+  "s": ["things", "moving"],
+  "gear": "earmuffs",
+  "fc": "sun",
+  "gem": 1,
+  "does": {
+    "sv": "Sköt maskinrummet på ett fartyg: motorer, el, pumpar och larm. Två veckor ombord, två veckor ledigt.",
+    "en": "Run the engine room of a ship: engines, power, pumps and alarms. Two weeks on board, two weeks off."
+  },
+  "pay": {
+    "sv": "Runt 40 000 kr som ny, 55 000–70 000 kr som maskinchef",
+    "en": "About 40,000 kr starting, 55,000–70,000 kr as chief engineer"
+  },
+  "hours": {
+    "sv": "Skift ombord, ofta två veckor på och två veckor helt ledigt.",
+    "en": "Shifts on board, often two weeks on and two weeks fully off."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Matematik 3 och Fysik 1. Sjötid ingår i utbildningen.",
+    "en": "Basic eligibility plus Matematik 3 and Fysik 1. Sea time is part of the training."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Sjöingenjörsprogrammet, Chalmers (3 år inkl. sjötid)",
+            "en": "Marine engineering, Chalmers (3 years incl. sea time)"
+          }
+        },
+        {"y": 3, "l": {"sv": "Fartygsingenjör, sen maskinchef", "en": "Ship engineer, later chief engineer"}}
+      ]
+    },
+    {
+      "k": "voc",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {
+            "sv": "Sjöfartsprogrammet: jobba som motorman",
+            "en": "Maritime programme: work as a motorman"
+          }
+        },
+        {
+          "y": 2,
+          "sc": 1,
+          "l": {"sv": "YH eller Chalmers med sjövana", "en": "YH or Chalmers with sea experience"}
+        },
+        {"y": 5, "l": {"sv": "Sjöingenjör", "en": "Marine engineer"}}
+      ]
+    },
+    {
+      "k": "bas",
+      "stops": [
+        {
+          "y": 0,
+          "sc": 1,
+          "l": {
+            "sv": "Saknar Matte 3 eller Fysik? Basår eller komvux",
+            "en": "Missing Maths 3 or Physics? Foundation year or komvux"
+          }
+        },
+        {"y": 1, "gate": "b", "l": {"sv": "Sjöingenjörsprogrammet", "en": "Marine engineering"}},
+        {"y": 4, "l": {"sv": "Sjöingenjör", "en": "Marine engineer"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {"y": 0, "ty": "work", "l": {"sv": "Jobba som mekaniker på land", "en": "Work as a mechanic on land"}},
+        {
+          "y": 3,
+          "sc": 1,
+          "gate": 1,
+          "l": {
+            "sv": "Sjöingenjörsprogrammet – med verkstadsvana",
+            "en": "Marine engineering, with workshop experience"
+          }
+        },
+        {"y": 6, "l": {"sv": "Sjöingenjör", "en": "Marine engineer"}}
+      ]
+    }
+  ],
+  "nb": ["vind", "lots", "drift", "ingenjor"],
+  "cut": {"n": {"sv": "Sjöingenjör (exempel)", "en": "Marine engineering (example)"}, "v": 13.5},
+  "piv": {
+    "edu": {"sv": "sjöingenjörsprogrammet", "en": "marine engineering"},
+    "p": [
+      {
+        "to": "drift",
+        "t": {"sv": "Drifttekniker på land", "en": "Operations engineer on land"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": "vind",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "Kort certifiering för höjdarbete", "en": "Short certificate for working at height"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Fartygsinspektör", "en": "Ship inspector"},
+        "e": 1,
+        "x": {"sv": "Några år till sjöss först", "en": "A few years at sea first"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Driftchef på ett kraftverk", "en": "Plant manager at a power station"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": "ingenjor",
+        "t": {"sv": "Energiingenjör", "en": "Energy engineer"},
+        "e": 2,
+        "x": {"sv": "Påbyggnad till energiingenjör", "en": "Top-up to energy engineer"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Varvsingenjör", "en": "Shipyard engineer"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      }
+    ]
+  },
+  "workplaces": ["stena", "hamn"],
+  "hobbies": ["fix"],
+  "sticker": "sticker.svg"
+}

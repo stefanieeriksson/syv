@@ -1,0 +1,21 @@
+{
+  "playable": false,
+  "t": "Yrkeslärare",
+  "sec": "skola",
+  "p": "larare",
+  "r": "SR",
+  "s": ["people", "things", "moving"],
+  "fc": "sun",
+  "sub": {"sv": "Lär ut ditt hantverk", "en": "Vocational teacher"},
+  "does": {
+    "sv": "Lär blivande elektriker, kockar eller mekaniker yrket du själv jobbat i.",
+    "en": "Teach electricians, chefs or mechanics the trade you used to work in."
+  },
+  "route": {
+    "sv": "Jobba i ett yrke, sen yrkeslärarutbildning",
+    "en": "Work in a trade, then vocational teacher training"
+  },
+  "workplaces": ["gymnasieskola"],
+  "hobbies": ["coach"],
+  "sticker": "sticker.svg"
+}

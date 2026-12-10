@@ -1,0 +1,56 @@
+[
+  {
+    "id": "swipe1",
+    "n": {"sv": "Första svepet", "en": "First swipe"},
+    "d": {"sv": "Du svepte ditt första jobb.", "en": "You swiped your first job."},
+    "c": "#2f6bff"
+  },
+  {
+    "id": "swipe25",
+    "n": {"sv": "Halva leken", "en": "Half the deck"},
+    "d": {"sv": "25 jobb svepta.", "en": "25 jobs swiped."},
+    "c": "#8b4dff"
+  },
+  {
+    "id": "swipeall",
+    "n": {"sv": "Hela leken", "en": "The whole deck"},
+    "d": {"sv": "Alla jobb svepta.", "en": "Every job swiped."},
+    "c": "#ff4fa3"
+  },
+  {
+    "id": "hob3",
+    "n": {"sv": "Inte från noll", "en": "Not from zero"},
+    "d": {"sv": "Tre hobbys tillagda.", "en": "Three hobbies added."},
+    "c": "#14b37d"
+  },
+  {
+    "id": "scen",
+    "n": {"sv": "Självinsikt", "en": "Self-insight"},
+    "d": {"sv": "Alla scenarier klara.", "en": "All scenarios done."},
+    "c": "#f5a300"
+  },
+  {
+    "id": "day1",
+    "n": {"sv": "Första skiftet", "en": "First shift"},
+    "d": {"sv": "En hel dag spelad.", "en": "A whole day played."},
+    "c": "#ff5a4e"
+  },
+  {
+    "id": "day3",
+    "n": {"sv": "Trejobbare", "en": "Three-jobber"},
+    "d": {"sv": "Tre dagar spelade.", "en": "Three days played."},
+    "c": "#00a6b8"
+  },
+  {
+    "id": "day7",
+    "n": {"sv": "Hela linjenätet", "en": "The whole network"},
+    "d": {"sv": "Alla dagar spelade.", "en": "Every day played."},
+    "c": "#3a3f9e"
+  },
+  {
+    "id": "gem",
+    "n": {"sv": "Pärlfinnare", "en": "Gem hunter"},
+    "d": {"sv": "Du gillade ett dolt pärljobb.", "en": "You liked a hidden-gem job."},
+    "c": "#ff8a1f"
+  }
+]

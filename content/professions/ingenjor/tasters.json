@@ -1,0 +1,426 @@
+{
+  "e1": {
+    "g": "line",
+    "n": {"sv": "Flaskhalsen", "en": "The bottleneck"},
+    "conn": {
+      "sv": "…gör grupparbete och hela gruppen väntar på att en person ska bli klar med sin del.",
+      "en": "…do a group project and the whole group waits for one person to finish their part."
+    },
+    "how": {
+      "sv": "Fabriken ska bygga 60 bilar i timmen men klarar 40. Du har tre uppgraderingar (+15 bilar/h). Tryck på en station för att uppgradera den.",
+      "en": "The factory should build 60 cars an hour but manages 40. You have three upgrades (+15 cars/h). Tap a station to upgrade it."
+    },
+    "goal": 60,
+    "tokens": 3,
+    "st": [
+      {"n": {"sv": "Svetsning", "en": "Welding"}, "v": 60},
+      {"n": {"sv": "Lackering", "en": "Painting"}, "v": 40},
+      {"n": {"sv": "Montering", "en": "Assembly"}, "v": 55},
+      {"n": {"sv": "Test", "en": "Testing"}, "v": 70}
+    ],
+    "pro": {
+      "sv": "En linje går aldrig fortare än sin långsammaste station. När du fixar en flaskhals dyker nästa upp. Produktionsingenjörer jagar flaskhalsar hela dagarna.",
+      "en": "A line never runs faster than its slowest station. Fix one bottleneck and the next appears. Production engineers chase bottlenecks all day."
+    }
+  },
+  "e2": {
+    "g": "circuit",
+    "n": {"sv": "Koppla kameran", "en": "Wire the camera"},
+    "conn": {
+      "sv": "…kopplar ihop konsol, tv och högtalare och inget funkar förrän allt sitter rätt.",
+      "en": "…hook up a console, TV and speakers, and nothing works until everything is right."
+    },
+    "how": {
+      "sv": "Backkameran är inte kopplad till skärmen. Tryck på bitarna för att vrida dem tills signalen går hela vägen.",
+      "en": "The reversing camera isn't connected to the screen. Tap pieces to rotate them until the signal goes all the way."
+    },
+    "pro": {
+      "sv": "Ingenjörer felsöker steg för steg från källan: var tar signalen slut? Samma tänk används för kablar, kod och vattenrör.",
+      "en": "Engineers debug step by step from the source: where does the signal stop? The same thinking works for cables, code and water pipes."
+    }
+  },
+  "e3": {
+    "g": "bike",
+    "n": {"sv": "Designa skolcykeln", "en": "Design the school bike"},
+    "conn": {
+      "sv": "…väljer mobil: kamera, batteri eller pris – du kan inte få allt.",
+      "en": "…choose a phone: camera, battery or price. You can't have everything."
+    },
+    "how": {
+      "sv": "Designa en cykel för elever. Den ska klara backarna, hålla och kosta högst 5 000 kr. Dra i reglagen och se vad testpiloterna säger.",
+      "en": "Design a bike for students. It should handle hills, last, and cost at most 5,000 kr. Move the sliders and see what the test riders say."
+    },
+    "pro": {
+      "sv": "Det finns inget perfekt svar, bara kompromisser du kan försvara. Det är ungefär vad ingenjörsjobbet är.",
+      "en": "There's no perfect answer, only trade-offs you can defend. That's roughly what engineering is."
+    }
+  },
+  "gb1": {
+    "g": "spot",
+    "n": {"sv": "Granska ritningen", "en": "Check the design"},
+    "conn": {
+      "sv": "…läser igenom en kompis uppsats och hittar felen innan läraren gör det.",
+      "en": "…read through a friend's essay and catch the mistakes before the teacher does."
+    },
+    "how": {
+      "sv": "En beskrivning av en ny gångbro över spårvägen vid Korsvägen. Hitta de fyra sakerna som inte håller.",
+      "en": "A description of a new footbridge over the tram line at Korsvägen. Find the four things that don't hold up."
+    },
+    "title": {"sv": "Gångbro vid Korsvägen – beskrivning", "en": "Footbridge at Korsvägen: description"},
+    "paper": "drawing",
+    "doc": [
+      {
+        "t": {
+          "sv": "Bron är 24 meter lång och 3 meter bred.",
+          "en": "The bridge is 24 metres long and 3 metres wide."
+        }
+      },
+      {
+        "t": {"sv": "Fri höjd över spåret: 2,1 meter.", "en": "Clearance over the track: 2.1 metres."},
+        "bad": 1,
+        "why": {
+          "sv": "Spårvagnens kontaktledning hänger cirka 5–6 meter upp. Bron måste ligga högt över den.",
+          "en": "The tram's overhead wire hangs around 5–6 metres up. The bridge must sit well above it."
+        }
+      },
+      {"t": {"sv": "Räcket är 1,4 meter högt.", "en": "The railing is 1.4 metres high."}},
+      {
+        "t": {
+          "sv": "Bron byggs av trä som inte behandlas mot fukt.",
+          "en": "The bridge is built from untreated timber."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Göteborgsregn! Obehandlat trä ruttnar på några år.",
+          "en": "Gothenburg rain! Untreated timber rots in a few years."
+        }
+      },
+      {"t": {"sv": "Ytan har halkskydd för vintern.", "en": "The surface is non-slip for winter."}},
+      {
+        "t": {"sv": "Ramperna lutar 20 procent.", "en": "The ramps slope at 20 per cent."},
+        "bad": 1,
+        "why": {
+          "sv": "Alldeles för brant för rullstol och barnvagn. Tillgängliga ramper lutar bara några procent.",
+          "en": "Far too steep for wheelchairs and buggies. Accessible ramps slope only a few per cent."
+        }
+      },
+      {"t": {"sv": "Belysningen sitter i räcket.", "en": "Lighting is built into the railing."}},
+      {
+        "t": {
+          "sv": "Bron dimensioneras för tio personer åt gången.",
+          "en": "The bridge is designed for ten people at a time."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Efter en konsert på Ullevi går tusentals över. Bron måste klara folkmassor.",
+          "en": "After a concert at Ullevi, thousands cross. The bridge has to carry crowds."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Byggingenjörer granskar varandras ritningar hela tiden: höjder, laster, tillgänglighet och klimat. Ett fel som hittas på papper kostar ett suddgummi. Ett fel på bygget kostar miljoner.",
+      "en": "Civil engineers check each other's drawings all the time: heights, loads, accessibility and climate. A mistake caught on paper costs an eraser. A mistake on site costs millions."
+    }
+  },
+  "gb2": {
+    "g": "bins",
+    "n": {"sv": "Rätt material på rätt plats", "en": "The right material in the right place"},
+    "conn": {
+      "sv": "…väljer skor efter vädret: gummistövlar i leran, inte vita sneakers.",
+      "en": "…choose shoes for the weather: wellies in the mud, not white trainers."
+    },
+    "how": {
+      "sv": "Sortera materialen till den del av huset där de gör mest nytta.",
+      "en": "Sort the materials into the part of the building where they do the most good."
+    },
+    "bins": [
+      {"id": "grund", "n": {"sv": "Grunden i leran", "en": "The foundation in the clay"}, "c": "#8b98a3"},
+      {"id": "stom", "n": {"sv": "Stommen (bärande)", "en": "The frame (load-bearing)"}, "c": "#ff8a1f"},
+      {"id": "fas", "n": {"sv": "Fasaden (utsidan)", "en": "The facade (outside)"}, "c": "#2f6bff"}
+    ],
+    "items": [
+      {
+        "t": {"sv": "Betongpålar", "en": "Concrete piles"},
+        "a": "grund",
+        "k": {"sv": "Går ner genom leran till berget.", "en": "Go down through the clay to bedrock."}
+      },
+      {
+        "t": {"sv": "Armerad betong", "en": "Reinforced concrete"},
+        "a": "stom",
+        "k": {
+          "sv": "Stark och tål brand – perfekt som bärande.",
+          "en": "Strong and fire-resistant: ideal for carrying loads."
+        }
+      },
+      {
+        "t": {"sv": "Stålbalkar", "en": "Steel beams"},
+        "a": "stom",
+        "k": {"sv": "Långa spann utan pelare.", "en": "Long spans without columns."}
+      },
+      {
+        "t": {"sv": "Tegel", "en": "Brick"},
+        "a": "fas",
+        "k": {
+          "sv": "Tåligt mot regn och snyggt. Göteborg är fullt av tegel.",
+          "en": "Rain-proof and good-looking. Gothenburg is full of brick."
+        }
+      },
+      {
+        "t": {"sv": "Dränerande grus", "en": "Drainage gravel"},
+        "a": "grund",
+        "k": {
+          "sv": "Leder bort vattnet så att grunden inte blir blöt.",
+          "en": "Carries water away so the foundation stays dry."
+        }
+      },
+      {
+        "t": {"sv": "Fasadskivor av fibercement", "en": "Fibre-cement cladding"},
+        "a": "fas",
+        "k": {"sv": "Lätta, tåliga och klarar fukt.", "en": "Light, tough and moisture-proof."}
+      },
+      {
+        "t": {"sv": "Korslimmat trä (KL-trä)", "en": "Cross-laminated timber"},
+        "a": "stom",
+        "k": {
+          "sv": "Ett allt vanligare klimatsmart alternativ för stommar.",
+          "en": "An increasingly common, climate-smarter choice for frames."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Materialval handlar om hållfasthet, fukt, brand och pris – och allt mer om klimatet. Betong ger stora utsläpp, så byggingenjörer räknar i dag på trästommar i allt fler hus.",
+      "en": "Choosing materials is about strength, moisture, fire and cost, and more and more about climate. Concrete has big emissions, so engineers now calculate timber frames for more and more buildings."
+    }
+  },
+  "gb3": {
+    "g": "gantt",
+    "n": {"sv": "Spårbytet", "en": "The track replacement"},
+    "conn": {
+      "sv": "…planerar sommarlovet: jobb, resa och kompisar – i rätt ordning.",
+      "en": "…plan your summer holiday: job, trip and friends, in the right order."
+    },
+    "how": {
+      "sv": "Spåret på en gata ska bytas under sommarlovet – åtta veckor, sen börjar skolan och folk behöver spårvagnen. Lägg uppgifterna så att vagnarna går igen i tid.",
+      "en": "The tram track on one street is being replaced over the summer: eight weeks, then school starts and people need the tram. Schedule the tasks so trams run again on time."
+    },
+    "weeks": 10,
+    "deadline": 8,
+    "tasks": [
+      {"id": "led", "n": {"sv": "Leda om trafiken", "en": "Divert the traffic"}, "len": 1, "c": "#8b98a3"},
+      {
+        "id": "riv",
+        "n": {"sv": "Riva det gamla spåret", "en": "Remove the old track"},
+        "len": 2,
+        "dep": ["led"],
+        "c": "#ef5f50"
+      },
+      {
+        "id": "ledn",
+        "n": {"sv": "Byta ledningar under gatan", "en": "Replace pipes under the street"},
+        "len": 2,
+        "dep": ["riv"],
+        "c": "#2f6bff"
+      },
+      {
+        "id": "spar",
+        "n": {"sv": "Lägga nytt spår", "en": "Lay new track"},
+        "len": 2,
+        "dep": ["ledn"],
+        "c": "#ff8a1f"
+      },
+      {
+        "id": "test",
+        "n": {"sv": "Testköra spårvagn", "en": "Test-run a tram"},
+        "len": 1,
+        "dep": ["spar"],
+        "c": "#14b37d"
+      },
+      {
+        "id": "trad",
+        "n": {"sv": "Plantera nya träd", "en": "Plant new trees"},
+        "len": 1,
+        "dep": ["riv"],
+        "c": "#8b4dff"
+      }
+    ],
+    "pro": {
+      "sv": "Byggingenjörer planerar så att staden fungerar under tiden. Sommaren är guld – färre resenärer. Att lägga allt som kan göras parallellt, som träden, är nyckeln.",
+      "en": "Civil engineers plan so the city keeps working in the meantime. Summer is gold: fewer passengers. Running whatever can run in parallel, like the trees, is the key."
+    }
+  },
+  "gk2": {
+    "g": "dose",
+    "n": {"sv": "Späd lösningen", "en": "Dilute the solution"},
+    "conn": {
+      "sv": "…blandar saft: för stark är äckligt, för svag är bara vatten.",
+      "en": "…mix squash: too strong is gross, too weak is just water."
+    },
+    "how": {
+      "sv": "Du behöver en lösning på exakt 2 % till en analys. Stamlösningen är 10 %. Blanda stamlösning och vatten – minst 100 ml.",
+      "en": "You need a solution of exactly 2% for an analysis. The stock solution is 10%. Mix stock and water: at least 100 ml."
+    },
+    "stock": 10,
+    "target": 2,
+    "tol": 0.1,
+    "minV": 100,
+    "maxA": 100,
+    "maxB": 300,
+    "maxV": 400,
+    "color": "#8b4dff",
+    "pro": {
+      "sv": "C1 × V1 = C2 × V2 – formeln från kemin på gymnasiet är vardag i labbet. 20 ml stamlösning plus 80 ml vatten ger 2 %. Och man skriver alltid ner exakt vad man gjort.",
+      "en": "C1 × V1 = C2 × V2: the formula from school chemistry is everyday lab life. 20 ml of stock plus 80 ml of water gives 2%. And you always write down exactly what you did."
+    }
+  },
+  "gk3": {
+    "g": "clues",
+    "n": {"sv": "Varför blev batchen fel?", "en": "Why did the batch fail?"},
+    "dxPro": {
+      "sv": "De flesta kemiingenjörer skulle landa i:",
+      "en": "Most chemical engineers would land on:"
+    },
+    "conn": {
+      "sv": "…listar ut varför bullarna inte jäste: fel jäst, för varmt, eller glömde du sockret?",
+      "en": "…work out why the buns didn't rise: wrong yeast, too hot, or did you forget the sugar?"
+    },
+    "how": {
+      "sv": "Halten aktiv substans är för låg i batch 4471. Du får göra tre undersökningar. Sen bestämmer du orsaken.",
+      "en": "The active ingredient is too low in batch 4471. You get three checks. Then you decide the cause."
+    },
+    "picks": 3,
+    "clues": [
+      {
+        "t": {"sv": "Kolla fuktmätningen på råvaran", "en": "Check the moisture reading on the raw material"},
+        "ic": "drop",
+        "k": {
+          "sv": "Råvaran från en ny leverantör hade dubbelt så hög fukthalt.",
+          "en": "The raw material from a new supplier had twice the moisture."
+        }
+      },
+      {
+        "t": {"sv": "Kolla vågens kalibrering", "en": "Check the scale's calibration"},
+        "ic": "chart",
+        "k": {"sv": "Kalibrerad i måndags. Inga avvikelser.", "en": "Calibrated on Monday. No deviations."}
+      },
+      {
+        "t": {"sv": "Kolla blandningstiden i loggen", "en": "Check the mixing time in the log"},
+        "ic": "clock",
+        "k": {"sv": "Rätt tid, 20 minuter.", "en": "Correct time, 20 minutes."}
+      },
+      {
+        "t": {"sv": "Fråga operatören", "en": "Ask the operator"},
+        "ic": "talk",
+        "k": {
+          "sv": "”Pulvret klumpade sig mer än vanligt idag.”",
+          "en": "\"The powder clumped more than usual today.\""
+        }
+      },
+      {
+        "t": {"sv": "Kolla temperaturen i torken", "en": "Check the dryer temperature"},
+        "ic": "sun",
+        "k": {"sv": "Normal.", "en": "Normal."}
+      },
+      {
+        "t": {"sv": "Kolla analysinstrumentet", "en": "Check the analysis instrument"},
+        "ic": "eye",
+        "k": {
+          "sv": "Kontrollprovet visar rätt värde. Instrumentet funkar.",
+          "en": "The control sample reads correctly. The instrument works."
+        }
+      }
+    ],
+    "dx": [
+      {
+        "t": {
+          "sv": "Fuktig råvara – vatten väger, men är ingen medicin",
+          "en": "Damp raw material: water has weight but isn't medicine"
+        },
+        "ok": 1
+      },
+      {"t": {"sv": "Felkalibrerad våg", "en": "Miscalibrated scale"}},
+      {"t": {"sv": "För kort blandning", "en": "Mixing too short"}},
+      {"t": {"sv": "Trasigt analysinstrument", "en": "Broken analysis instrument"}}
+    ],
+    "pro": {
+      "sv": "Fuktig råvara betyder att en del av vikten är vatten – så det blir mindre substans per tablett. Kemiingenjörer utesluter orsaker en i taget och ändrar sen processen så att det inte händer igen.",
+      "en": "Damp raw material means part of the weight is water, so each tablet gets less active ingredient. Chemical engineers rule out causes one at a time, then change the process so it can't happen again."
+    }
+  },
+  "gk1": {
+    "g": "gauges",
+    "n": {"sv": "Reaktorn", "en": "The reactor"},
+    "conn": {
+      "sv": "…lagar risotto: rör hela tiden, lagom värme, inte för tjockt.",
+      "en": "…cook risotto: keep stirring, right heat, not too thick."
+    },
+    "how": {
+      "sv": "En ny, grönare process körs i reaktorn. Håll temperatur, pH och omrörning i grönt i 40 sekunder.",
+      "en": "A new, greener process is running in the reactor. Keep temperature, pH and stirring in the green for 40 seconds."
+    },
+    "secs": 40,
+    "theme": "lab",
+    "gg": [
+      {
+        "n": {"sv": "Temperatur", "en": "Temperature"},
+        "unit": "°C",
+        "min": 20,
+        "max": 100,
+        "lo": 55,
+        "hi": 65,
+        "start": 60,
+        "drift": 1.8,
+        "step": 3,
+        "up": {"sv": "Värm", "en": "Heat"},
+        "dn": {"sv": "Kyl", "en": "Cool"}
+      },
+      {
+        "n": {"sv": "pH", "en": "pH"},
+        "unit": "",
+        "min": 0,
+        "max": 14,
+        "lo": 6.5,
+        "hi": 7.5,
+        "start": 7,
+        "drift": 0.18,
+        "step": 0.3,
+        "d": 1,
+        "up": {"sv": "Mer bas", "en": "More base"},
+        "dn": {"sv": "Mer syra", "en": "More acid"}
+      },
+      {
+        "n": {"sv": "Omrörning", "en": "Stirring"},
+        "unit": "rpm",
+        "min": 0,
+        "max": 400,
+        "lo": 180,
+        "hi": 240,
+        "start": 210,
+        "drift": 9,
+        "step": 15,
+        "up": {"sv": "Snabbare", "en": "Faster"},
+        "dn": {"sv": "Långsammare", "en": "Slower"}
+      }
+    ],
+    "events": [
+      {
+        "at": 14,
+        "gi": 0,
+        "kick": 2,
+        "msg": {
+          "sv": "Reaktionen tar fart och blir varmare!",
+          "en": "The reaction speeds up and gets hotter!"
+        }
+      },
+      {
+        "at": 27,
+        "gi": 1,
+        "kick": -0.4,
+        "msg": {"sv": "pH sjunker – det bildas mer syra!", "en": "pH is dropping: more acid is forming!"}
+      }
+    ],
+    "pro": {
+      "sv": "I riktiga anläggningar sköter styrsystem det mesta, men kemiingenjören sätter gränserna och förstår vad som händer när något sticker iväg. Grönare processer kräver ofta snävare marginaler.",
+      "en": "In real plants the control system does most of this, but the chemical engineer sets the limits and understands what's happening when something runs away. Greener processes often need tighter margins."
+    }
+  }
+}

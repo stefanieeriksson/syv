@@ -1,0 +1,198 @@
+{
+  "who": {
+    "sv": "Elektriker på en elfirma – idag ett nybygge i Frölunda och en kund i Majorna",
+    "en": "Electrician at an electrical firm: today a new build in Frölunda and a customer in Majorna"
+  },
+  "steps": [
+    {
+      "tm": "06:45",
+      "sc": "site",
+      "x": {
+        "sv": "Bygget i Frölunda. Snickarna vill att du drar el i väggarna innan de sätter upp gipset – idag.",
+        "en": "The Frölunda site. The carpenters want you to wire the walls before they put up plasterboard. Today."
+      },
+      "pet": {"sv": "Idag? Ingen sa något till mig heller.", "en": "Today? Nobody told me either."},
+      "c": [
+        [
+          {"sv": "Kolla ritningen innan du börjar", "en": "Check the drawing before you start"},
+          "doc",
+          {"s": 1, "h": 1, "e": -1},
+          "C",
+          {
+            "sv": "Ritningen är ändrad – ett uttag har flyttats. Nu borrar du rätt från början.",
+            "en": "The drawing has changed: an outlet moved. Now you drill in the right place first time."
+          }
+        ],
+        [
+          {"sv": "Börja direkt, tiden är knapp", "en": "Start right away, time is short"},
+          "tool",
+          {"h": 3, "e": -3},
+          "R",
+          {
+            "sv": "Du hinner mycket. Ett uttag hamnar fel och måste flyttas senare.",
+            "en": "You get loads done. One outlet ends up wrong and has to move later."
+          }
+        ],
+        [
+          {"sv": "Prata med snickarna om ordningen", "en": "Agree the order with the carpenters"},
+          "talk",
+          {"p": 2, "e": -1},
+          "S",
+          {
+            "sv": "Ni tar ett rum i taget. Ingen står i vägen för någon.",
+            "en": "You do one room at a time. Nobody gets in anybody's way."
+          }
+        ]
+      ]
+    },
+    {"tsr": "el1"},
+    {
+      "tm": "09:30",
+      "sc": "site",
+      "x": {
+        "sv": "Lärlingen Amir frågar varför man inte får dra el själv hemma.",
+        "en": "Amir the apprentice asks why you're not allowed to do your own wiring at home."
+      },
+      "pet": {
+        "sv": "Jag drog en gång ut en sladd. Med näbben. Inte bra.",
+        "en": "I once pulled out a cable. With my beak. Not good."
+      },
+      "c": [
+        [
+          {"sv": "Förklara säkerheten och reglerna", "en": "Explain the safety and the rules"},
+          "talk",
+          {"p": 2, "e": -1},
+          "S",
+          {
+            "sv": "Ett fel kan orsaka brand långt senare. Därför krävs behörighet.",
+            "en": "A mistake can cause a fire much later. That's why you need to be qualified."
+          }
+        ],
+        [
+          {"sv": "Visa hur du mäter att det är spänningslöst", "en": "Show how you check it's dead"},
+          "tool",
+          {"h": 2, "p": 1, "e": -2},
+          "R",
+          {
+            "sv": "Han lär sig rutinen: mät, mät igen, rör sen. Livsviktigt.",
+            "en": "He learns the routine: test, test again, then touch. Life-saving."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "12:00",
+      "sc": "car",
+      "x": {
+        "sv": "Lunch i servicebilen. Nästa jobb: en kund i Majorna där proppen går hela tiden.",
+        "en": "Lunch in the van. Next job: a customer in Majorna whose fuse keeps blowing."
+      },
+      "pet": {
+        "sv": "Lunch i servicebilen. Mysigt. Lite trångt.",
+        "en": "Lunch in the van. Cosy. Bit cramped."
+      },
+      "c": [
+        [
+          {"sv": "Ring kunden och fråga när det händer", "en": "Call the customer and ask when it happens"},
+          "phone",
+          {"p": 2, "e": -1},
+          "I",
+          {
+            "sv": "”När jag kör tvättmaskinen och ugnen samtidigt.” Där har du en ledtråd.",
+            "en": "\"When I run the washing machine and the oven at the same time.\" There's your clue."
+          }
+        ],
+        [
+          {"sv": "Kolla vad som finns i bilen", "en": "Check what's in the van"},
+          "tool",
+          {"h": 1, "e": -1},
+          "C",
+          {"sv": "Bra att veta innan du åker.", "en": "Good to know before you go."}
+        ]
+      ]
+    },
+    {"tsr": "el3"},
+    {
+      "tm": "13:30",
+      "sc": "home",
+      "x": {
+        "sv": "Hos kunden i Majorna. En elcentral från 60-talet. Kunden är orolig.",
+        "en": "At the customer's in Majorna. A fuse box from the 1960s. The customer is worried."
+      },
+      "pet": {
+        "sv": "Gammal el. Som gamla måsar. Gnistrar ibland.",
+        "en": "Old wiring. Like old gulls. Sparks sometimes."
+      },
+      "c": [
+        [
+          {
+            "sv": "Förklara lugnt vad du gör, steg för steg",
+            "en": "Calmly explain what you're doing, step by step"
+          },
+          "talk",
+          {"p": 3, "e": -2},
+          "S",
+          {
+            "sv": "Kunden slappnar av och bjuder på kaffe.",
+            "en": "The customer relaxes and offers you coffee."
+          }
+        ],
+        [
+          {"sv": "Jobba tyst och effektivt", "en": "Work quietly and efficiently"},
+          "tool",
+          {"h": 3, "e": -2},
+          "R",
+          {
+            "sv": "Snabbt klart. Kunden undrar fortfarande vad du gjorde.",
+            "en": "Done fast. The customer still wonders what you did."
+          }
+        ]
+      ]
+    },
+    {"tsr": "el2"},
+    {
+      "tm": "16:00",
+      "sc": "street",
+      "x": {
+        "sv": "Dagen är slut. Chefen frågar om du vill bli arbetsledare på nästa stora bygge.",
+        "en": "The day's done. Your boss asks if you'd like to be site supervisor on the next big job."
+      },
+      "pet": {
+        "sv": "Chef över andra elektriker? Låter som makt.",
+        "en": "Boss of other electricians? Sounds like power."
+      },
+      "c": [
+        [
+          {"sv": "Ja, testa!", "en": "Yes, give it a go!"},
+          "flag",
+          {"p": 2, "e": -1},
+          "E",
+          {
+            "sv": "Mer planering, mindre borrande. Lönen går upp.",
+            "en": "More planning, less drilling. The pay goes up."
+          }
+        ],
+        [
+          {"sv": "Nej, du gillar att jobba med händerna", "en": "No, you like working with your hands"},
+          "tool",
+          {"h": 2, "e": 2},
+          "R",
+          {
+            "sv": "Helt rimligt. Många elektriker vill vara just elektriker.",
+            "en": "Totally fair. Lots of electricians want to stay electricians."
+          }
+        ],
+        [
+          {"sv": "Fråga om att starta eget i stället", "en": "Ask about starting your own firm instead"},
+          "star",
+          {"s": 1, "e": -1},
+          "E",
+          {
+            "sv": "Då behöver du auktorisation. Chefen ger dig tips.",
+            "en": "Then you need authorisation. Your boss gives you tips."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "playable": true,
+  "t": "Projektledare",
+  "sec": "pengar",
+  "art": "projled",
+  "sub": {"sv": "Får saker att hända – i tid", "en": "Makes things happen, on time"},
+  "r": "ECS",
+  "s": ["people", "desk", "ideas"],
+  "gear": "clipboard",
+  "fc": "cloud",
+  "does": {
+    "sv": "Hålla ihop ett projekt från idé till klart: planera, fördela, jaga deadlines och lösa problemen ingen såg komma. Ett nytt sjukhus, en app eller en festival.",
+    "en": "Hold a project together from idea to done: plan, share out the work, chase deadlines and solve the problems no one saw coming. A new hospital, an app or a festival."
+  },
+  "pay": {
+    "sv": "Runt 38 000 kr som ny, 50 000–65 000 kr med erfarenhet",
+    "en": "About 38,000 kr starting, 50,000–65,000 kr with experience"
+  },
+  "hours": {
+    "sv": "Kontorstider plus ute på plats. Intensivt nära deadlines.",
+    "en": "Office hours plus time on site. Intense near deadlines."
+  },
+  "req": {
+    "sv": "Ofta högskola (ingenjör, ekonom, systemvetare) plus erfarenhet. YH i projektledning finns också.",
+    "en": "Often a degree (engineering, business, information systems) plus experience. YH courses in project management exist too."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Bli ingenjör eller systemvetare först (3–5 år)",
+            "en": "Become an engineer or IT specialist first (3–5 years)"
+          }
+        },
+        {
+          "y": 4,
+          "ty": "work",
+          "l": {
+            "sv": "Jobba i projekt, ta mer och mer ansvar",
+            "en": "Work in projects, take on more and more"
+          }
+        },
+        {"y": 8, "l": {"sv": "Projektledare", "en": "Project manager"}}
+      ]
+    },
+    {
+      "k": "voc",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {
+            "sv": "Byggnads- eller elprogrammet: jobba i yrket",
+            "en": "Building or electrical programme: work in your trade"
+          }
+        },
+        {"y": 5, "ty": "work", "l": {"sv": "Arbetsledare på bygget", "en": "Site supervisor"}},
+        {"y": 7, "sc": 1, "l": {"sv": "Kurs i projektledning", "en": "Project management course"}},
+        {"y": 8, "l": {"sv": "Projektledare", "en": "Project manager"}}
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "ty": "work",
+          "l": {
+            "sv": "Jobba med event, butik eller kundtjänst",
+            "en": "Work in events, retail or customer service"
+          }
+        },
+        {
+          "y": 2,
+          "sc": 1,
+          "l": {"sv": "YH: projektledning (1,5–2 år)", "en": "YH: project management (1.5–2 years)"}
+        },
+        {"y": 4, "ty": "work", "l": {"sv": "Projektkoordinator", "en": "Project coordinator"}},
+        {"y": 6, "l": {"sv": "Projektledare", "en": "Project manager"}}
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "gate": 1,
+          "l": {
+            "sv": "Sjuksköterska, lärare eller ekonom (3–4 år)",
+            "en": "Nurse, teacher or business (3–4 years)"
+          }
+        },
+        {
+          "y": 4,
+          "ty": "work",
+          "l": {"sv": "Jobba i yrket, driv förbättringar", "en": "Work in the job, drive improvements"}
+        },
+        {"y": 7, "sc": 1, "l": {"sv": "Ta över projekten", "en": "Take over the projects"}},
+        {"y": 8, "l": {"sv": "Projektledare", "en": "Project manager"}}
+      ]
+    }
+  ],
+  "nb": ["event", "trafik", "controller", "systemvet"],
+  "cut": {"n": {"sv": "Projektledning (exempel)", "en": "Project management (example)"}, "v": 15.5},
+  "grow": {
+    "t": {"sv": "Vanliga vägar hit", "en": "Common ways here"},
+    "x": {
+      "sv": "De flesta blir inte projektledare direkt. Man blir något först, jobbar några år – och tar sen över projekten.",
+      "en": "Most people don't start as project managers. You become something first, work a few years, and then take over the projects."
+    },
+    "p": [
+      {
+        "to": "ingenjor",
+        "f": {"sv": "Ingenjör", "en": "Engineer"},
+        "y": {"sv": "3–5 år i projekt", "en": "3–5 years in projects"},
+        "w": {"sv": "Bygg-, IT- eller produktprojekt", "en": "Construction, IT or product projects"}
+      },
+      {
+        "to": "systemvet",
+        "f": {"sv": "Systemvetare", "en": "Information systems specialist"},
+        "y": {"sv": "2–4 år", "en": "2–4 years"},
+        "w": {"sv": "IT-projekt", "en": "IT projects"}
+      },
+      {
+        "to": "elektriker",
+        "f": {"sv": "Elektriker eller snickare", "en": "Electrician or carpenter"},
+        "y": {"sv": "5+ år, arbetsledare först", "en": "5+ years, supervisor first"},
+        "w": {"sv": "Byggprojekt", "en": "Construction projects"}
+      },
+      {
+        "to": "event",
+        "f": {"sv": "Eventkoordinator", "en": "Event coordinator"},
+        "y": {"sv": "2–3 år", "en": "2–3 years"},
+        "w": {"sv": "Festivaler och mässor", "en": "Festivals and fairs"}
+      },
+      {
+        "to": null,
+        "f": {"sv": "Sjuksköterska", "en": "Nurse"},
+        "y": {"sv": "några år", "en": "a few years"},
+        "w": {"sv": "Förbättringsprojekt i vården", "en": "Improvement projects in healthcare"}
+      }
+    ],
+    "rx": {
+      "sv": "Det här jobbet växer man oftast in i – från ett annat yrke.",
+      "en": "People usually grow into this job, from another profession."
+    }
+  },
+  "piv": {
+    "edu": {"sv": "projektledning", "en": "project management"},
+    "p": [
+      {"to": "event", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
+      {
+        "to": null,
+        "t": {"sv": "Byggledare", "en": "Site manager"},
+        "e": 1,
+        "x": {"sv": "Erfarenhet från bygg", "en": "Construction experience"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Verksamhetsutvecklare", "en": "Business developer"},
+        "e": 0,
+        "x": {"sv": "Inget extra", "en": "Nothing extra"}
+      },
+      {
+        "to": null,
+        "t": {"sv": "Scrum master", "en": "Scrum master"},
+        "e": 1,
+        "x": {"sv": "Certifiering", "en": "A certificate"}
+      },
+      {
+        "to": "trafik",
+        "t": null,
+        "e": 1,
+        "x": {"sv": "Kurser i samhällsplanering", "en": "Courses in urban planning"}
+      },
+      {"to": "inkop", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}}
+    ]
+  },
+  "workplaces": [
+    "vasttrafik",
+    "ericsson",
+    "liseberg",
+    "azn",
+    "volvocars",
+    "volvogroup",
+    "bygg",
+    "stadsbygg",
+    "teknikkonsult"
+  ],
+  "hobbies": ["discord"],
+  "sticker": "sticker.svg"
+}

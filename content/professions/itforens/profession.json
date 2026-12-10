@@ -1,0 +1,15 @@
+{
+  "playable": false,
+  "t": "IT-forensiker",
+  "sec": "trygg",
+  "p": "polis",
+  "r": "IC",
+  "s": ["data", "desk"],
+  "fc": "sun",
+  "sub": {"sv": "Bevis i mobilen", "en": "Digital forensics analyst"},
+  "does": {"sv": "Gräv fram bevis ur mobiler och datorer.", "en": "Dig evidence out of phones and computers."},
+  "route": {"sv": "Högskola eller YH inom IT", "en": "University or YH in IT"},
+  "workplaces": ["tullverket", "polisen", "ericsson"],
+  "hobbies": ["code"],
+  "sticker": "sticker.svg"
+}
