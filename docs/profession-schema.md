@@ -1,0 +1,163 @@
+# The profession files, field by field
+
+Every profession is a folder in `content/professions/`, named after its **id** (lower-case letters and digits, e.g.
+`larare`, `bma`). The id is permanent: saved progress points at it, so never rename or reuse one.
+The folder is listed in `content/professions/index.json`. JSON has no comments, so this page explains the fields.
+The step-by-step guide is [adding-a-profession.md](adding-a-profession.md).
+
+```
+content/professions/<id>/
+  profession.json      always
+  sticker.svg          the drawing (optional: without it the game shows the initials, see "The sticker")
+  day.json             playable professions only: the day in the life
+  tasters.json         playable professions only: the mini-games its day uses
+```
+
+**Texts.** Everything a player reads is written twice, Swedish first:
+`{"sv": "Svensk text", "en": "English text"}`. Both are required (`node tools/check.js` says which one is missing).
+Titles (`t`) are the exception: they are plain Swedish and shown in both languages.
+
+**Placeholders.** Pay (`pay`), the outlook (`fc`) and admission cut-offs (`cut`) are rough example values for now.
+Write something reasonable; don't spend time making them precise. Real figures come in a later phase.
+
+## profession.json
+
+### Fields every profession has
+
+| Field | What it is | Example |
+|---|---|---|
+| `playable` | `true` if it has a day in the life (then `day.json` and `tasters.json` are required), `false` for a neighbour job (content only). | `false` |
+| `t` | The title, in Swedish. | `"Biomedicinsk analytiker"` |
+| `sub` | A short subtitle. | `{"sv": "Sjukhuslabbet", "en": "Biomedical lab scientist"}` |
+| `sec` | The sector, which decides the colours. One of `vard`, `teknik`, `social`, `trygg`, `pengar`, `skola`, `forsk`, `hav`, `kultur` (`content/world/sectors.json`). | `"vard"` |
+| `r` | RIASEC code: 1–3 letters from R I A S E C, strongest first. Used to match the job to a player's interests. | `"IRC"` |
+| `s` | Work styles, from `people`, `things`, `data`, `ideas`, `outdoor`, `moving`, `desk`. | `["things", "data", "desk"]` |
+| `fc` | Job outlook (placeholder): `sun` many jobs, `cloud` some competition, `crowded` crowded. | `"sun"` |
+| `does` | What you actually do, 1–2 sentences. | `{"sv": "…", "en": "…"}` |
+| `workplaces` | **Where the job is**: ids from `content/world/workplaces.json`, at least one. The first one is the main example; the job page and the swipe card show them in this order, and each workplace's page lists the jobs that name it. | `["sahlgrenska", "molndalsjh", "azn"]` |
+| `hobbies` | Hobbies that point at this job, ids from `content/world/hobbies.json` (the hobbies page lists the jobs that name it). May be empty. | `["gaming", "code"]` |
+| `sticker` | The file name of the drawing in this folder, usually `"sticker.svg"`. Leave it out if there is no drawing yet. | `"sticker.svg"` |
+| `gem` | `1` marks a hidden gem: it gets a "Dold pärla" chip, and swiping right on one earns a badge. Optional. | `1` |
+| `art` | The sticker id, if it should differ from the profession id. Rarely needed. | `"larare"` |
+
+### Neighbour jobs (`"playable": false`)
+
+| Field | What it is |
+|---|---|
+| `p` | The parent: the playable job it sits next to (shown as "neighbour to …"). Optional. |
+| `route` | One line on how you get there. `{"sv": "3 år på högskolan", "en": "3 years at university"}` |
+
+### Playable jobs (`"playable": true`)
+
+| Field | What it is |
+|---|---|
+| `gear` | What the gull wears on this job's day, from `content/world/gear.json` (`hardhat`, `stetho`, `gavel` …). |
+| `pay`, `hours`, `req` | Pay (placeholder), working hours, entry requirements. Texts. |
+| `routes` | Ways in, drawn like a journey planner. See below. |
+| `nb` | Neighbour jobs shown on the page: profession ids. |
+| `cut` | An example admission cut-off for the grade calculator (placeholder): `{"n": {"sv": "Ämneslärare (exempel)", "en": "…"}, "v": 15.5}`, or `null` if there isn't one. |
+| `nocalc` | `1` hides the grade calculator (for jobs you don't get into with grades). Optional. |
+| `piv` | "Same training, other doors". See below. |
+| `grow`, `perk`, `branchNote` | Optional extra boxes on the page; copy the shape from `projled` (`grow`), `inkop` (`perk`) or `ingenjor` (`branchNote`). |
+
+**`routes`** is a list of ways in. Each is `{"k": route type, "stops": [stop, …]}`; the route types are in
+`content/world/routeTypes.json` (`uni`, `uni2`, `bas`, `yh`, `voc`, `folk`, `komvux`, `abroad`, `switch`). A stop is
+`{"y": years after upper secondary (0, 0.5, 3 …), "l": label text}` plus, where it applies, `"gate"`: how you get in at
+that stop (`1` grades or the Swedish SAT, `"b"` grades only, `"pol"` the police's own tests), and `"ty": "work"` to
+force a stop to be drawn as work. A route may end with `"endB"`, a last stop shown after the others.
+
+**`piv`** is `{"edu": the training, as text, "p": [door, …]}`. A door is
+`{"to": profession id or null, "t": title text when it isn't a profession in the game, "e": how much extra (0 nothing,
+1 a course or two, 2 a longer top-up), "x": one line explaining it}`.
+
+### Branches (only Ingenjör uses this)
+
+`branches` lists the specialisations shown on the page (`{id, t, sub, sec, art, does, emp, len, sticker, day}`, or
+`{id, job, emp, len}` to point at another profession). `branchDays` gives a branch its own playable day:
+`{"ingbygg": {t, art, sub, gear, r}}`, with the day in `day-ingbygg.json` in the same folder.
+
+## day.json
+
+`{"who": text: who you are today, "steps": [step, …]}`, usually 6–9 steps. A step is a **moment** or a **taster**.
+
+A moment:
+
+```json
+{
+  "tm": "07:20",
+  "sc": "staff",
+  "x": {"sv": "What happens", "en": "…"},
+  "pet": {"sv": "The gull's comment", "en": "…"},
+  "c": [choice, choice, choice]
+}
+```
+
+- `tm` the clock time (it also sets the sky).
+- `sc` the backdrop: `staff`, `class`, `canteen`, `meeting`, `office`, `home`, `ward`, `testhall`, `factory`,
+  `street`, `car`, `tram`, `court`, `preschool`, `engine`, `site`, `lab`, `deck`. (A new backdrop is a drawing in
+  `js/art/art.js`: ask Claude.)
+- a choice is a list of five things: `[label text, icon, effects, RIASEC letter, reply text]`.
+  - icons: `mail`, `tool`, `talk`, `flag`, `people`, `food`, `pen`, `clock`, `phone`, `laptop`, `sleep`, `heart`,
+    `list`, `sun`, `doc`, `eye`, `run`, `car`, `chart`, `game`, `home`, `star`, `x`, `drop`, `bolt`, `grid`, `check`
+    (any icon in `js/art/art.js` works; check.js says if one doesn't exist).
+  - effects move the meters: `{"p": people, "h": hands-on, "s": screen, "e": energy}`, small numbers like
+    `{"s": 2, "e": -5}`.
+  - the RIASEC letter is what the choice says about the player: one of R I A S E C.
+
+A taster: `{"tsr": "l1"}`, the id of a taster in this folder's `tasters.json`.
+
+## tasters.json
+
+`{"<taster id>": taster, …}`. Taster ids are unique across the whole game (check.js checks). A taster is a mini-game:
+`g` names the game engine, the rest are its texts and settings:
+
+- `g` the engine (see the table below), `n` its name, `conn` how the skill shows up in your own life ("…"),
+  `how` the instructions, `pro` what a professional would do;
+- everything else is the engine's own settings. **Copy an existing taster that uses the same engine** and change
+  the texts and settings: each engine has its own shape.
+
+A taster belongs to the profession whose day uses it. An entirely new kind of game is a new engine in
+`js/games/games.js`: ask Claude.
+
+| Engine | Used by (taster, name, profession) |
+|---|---|
+| seats | `l1` Placeringen (larare) |
+| attention | `l2` Håll klassen vaken (larare) |
+| support | `l3` En uppgift, fyra elever (larare) |
+| planner | `s1` Fredag 08:00 (socionom) |
+| tram | `s2` Rätt hjälp, rätt hållplats (socionom) |
+| dialog | `s3` Samtalet (socionom), `k3` Förhandla om tröjorna (ekonom), `ju3` Förhöret (jurist), `bs2` Utbrottet (barnskot), `hr3` Det svåra samtalet (hr) |
+| lanes | `d1` Väntrummet på akuten (lakare), `p2` Radion går varm (polis), `pl2` Kaosmorgonen (projled) |
+| clues | `d2` Vad är det för fel? (lakare), `gk3` Varför blev batchen fel? (ingenjor), `sj2` Varför skakar det? (sjoing) |
+| stitch | `d3` Sy ihop såret (lakare) |
+| line | `e1` Flaskhalsen (ingenjor) |
+| circuit | `e2` Koppla kameran (ingenjor) |
+| bike | `e3` Designa skolcykeln (ingenjor) |
+| spot | `gb1` Granska ritningen (ingenjor), `ju1` Det finstilta (jurist), `hr2` Den skeva annonsen (hr) |
+| bins | `gb2` Rätt material på rätt plats (ingenjor), `ju2` Bevisen (jurist), `sv1` Önskelistan (systemvet), `hr1` Rätt person, rätt plats (hr), `pl3` Vem gör vad? (projled) |
+| gantt | `gb3` Spårbytet (ingenjor), `pl1` Tidsplanen (projled) |
+| dose | `gk2` Späd lösningen (ingenjor) |
+| gauges | `gk1` Reaktorn (ingenjor), `sj1` Maskinrummet (sjoing) |
+| observe | `p1` Vittnet (polis) |
+| timeline | `p3` Skriv rapporten (polis), `sj3` Starta huvudmotorn (sjoing) |
+| cafe | `k1` Bullförsäljningen (ekonom) |
+| receipts | `k2` Kvittokollen (ekonom) |
+| survey | `b1` Fixa enkäten (beteende), `ha2` Klarspråk (handlagg) |
+| nudge | `b2` Nudge-matsalen (beteende) |
+| affinity | `b3` Lapparna från fokusgruppen (beteende) |
+| pack | `bs3` Packa utflykten (barnskot), `el3` Packa servicebilen (elektriker) |
+| pickup | `bs1` Hämtningen (barnskot) |
+| query | `sv2` Hitta rätt elever (systemvet), `ha3` Vilka ska få brev? (handlagg) |
+| wire | `sv3` Koppla ihop systemen (systemvet), `el1` Koppla uttaget (elektriker) |
+| stamp | `ha1` Bostadsbidraget (handlagg), `ik3` Fakturakollen (inkop) |
+| breakers | `el2` Elcentralen (elektriker) |
+| weigh | `ik2` Tre offerter (inkop) |
+| haggle | `ik1` Förhandlingen (inkop) |
+
+## The sticker
+
+`sticker.svg` is a 100×100 drawing in the house style: white and yellow (`#ffd23f`) shapes on the sector colour,
+`currentColor` for the sector's dark ink, a soft shadow ellipse at the bottom. The game uses what is inside
+`<svg …>…</svg>`; the attributes on the `<svg>` tag itself (the preview colours) are ignored. The easiest way to get
+one is to ask Claude to draw it. Without a sticker the game shows the profession's initials on a white disc with a
+small yellow star, and `node tools/check.js` warns `no sticker yet: <id>`.

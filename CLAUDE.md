@@ -11,12 +11,19 @@ and lines are only scenery (nothing links a job to a stop). A gull rides along a
 scenarios to interests (RIASEC), and play "a day in the life" of a job, with short mini-games (tasters)
 along the way. The tone is cheeky and warm, honest about jobs, never a verdict.
 
-Plain files, no build step, no framework: `index.html` (shell), `css/` (9 files, loaded in order),
-`js/` (5 classic scripts loaded in order by `js/boot.js`). Published on Netlify only (no Claude artifact).
+Plain files, no build step, no framework: `index.html` (shell), `css/` (9 files, loaded in order), `content/`
+(the content as JSON and SVG files) and `js/` (the loader plus 3 classic scripts, loaded by `js/boot.js`).
+Published on Netlify only (no Claude artifact). The page fetches its content, so run it with `tools/serve.sh`
+(opening `index.html` as a file won't work).
 
-- Content: `js/content/data.js` (jobs, neighbours, workplaces, hobbies, scenarios, the map's stops and lines …)
-  and `js/content/days.js` (days and tasters). Each thing is defined once; no file patches another.
-- Drawings (all SVG written in code): `js/art/`.
+- **Professions** are the unit: one folder each in `content/professions/<id>/` with `profession.json` (always; a
+  neighbour job is just this file), and for playable ones `day.json` and `tasters.json`, plus `sticker.svg`.
+  A profession lists its own `workplaces` and `hobbies`; the reverse links are built by the loader.
+  Field reference: `docs/profession-schema.md`. Guide for anyone: `docs/adding-a-profession.md`.
+- **Everything else** (sectors, map stops and lines, workplaces, hobbies, scenarios, the gull's gear and badges):
+  `content/world/<key>.json`.
+- `js/content.js` reads all of it and builds `window.NS` in the shape the app uses (see ARCHITECTURE.md).
+- Drawings (scenes, icons, gull, buildings; SVG written in code): `js/art/art.js`. Stickers are the SVG files above.
 - Mini-game engines: `js/games/`.
 - Everything else (state, views, routing): `js/app.js`.
 
@@ -25,38 +32,41 @@ Plain files, no build step, no framework: `index.html` (shell), `css/` (9 files,
 1. Start every new file with a one-line `// path: what it holds` (or `/* path: what it holds */` in CSS) comment
    and add it to ARCHITECTURE.md. A new script goes in `SCRIPTS` in `js/boot.js`, at the right place in the order;
    a new style file gets a `<link>` in `index.html` (order matters: later files override earlier ones).
+   Content files (JSON, SVG) have no header: JSON can't hold comments, so the docs describe them.
 2. Before every commit: `node tools/check.js` and `python3 tests/smoke.py` must both pass.
-   `check.js` catches broken links between content (unknown job, workplace, scene, taster, engine…) and jobs
-   that no workplace lists;
+   `check.js` checks the content files (valid JSON, folders vs `index.json`, required fields, declared files exist)
+   and the links between them (unknown job, workplace, hobby, scene, taster, engine …), and names the file;
    the smoke test opens every page and plays every day in a headless browser.
 3. **Never rename or remove ids** of jobs, neighbours, days, tasters, stations, workplaces, hobbies or badges,
    and never rename the localStorage keys `nh.v2` (saved progress) and `nh.lang`. (`nh.map` and `nh.routes` are
    retired: nothing reads them, don't reuse those names.)
    Saved progress points at those ids; renaming one silently loses players' progress.
    Add new things with new ids.
-4. Content is Swedish first, English second: every player-visible text is `B(sv, en)` → `{sv, en}`.
+4. Content is Swedish first, English second: every player-visible text is `{"sv": …, "en": …}`.
    Both languages, always (`check.js` fails otherwise). UI strings in `app.js` are `'key':[sv, en]` in `UI`;
    game strings are `key:[sv, en]` in `STR` in games.js (one table for all engines: pick a key that isn't taken).
-5. Pay figures, job outlooks and admission cut-offs (`cut`) are **placeholders** for now. Don't present them as
+5. Pay figures (`pay`), job outlooks (`fc`) and admission cut-offs (`cut`) are **placeholders** for now. Don't present them as
    facts and don't spend effort making them precise: admissions and grade calculations are a later phase.
 6. Write for 16–19-year-olds: short, concrete, a bit funny, never preachy. Swedish that sounds like a person.
 
+7. Keep content in `content/`, code in `js/`. Don't put texts or job data back into JS. A new field in
+   `profession.json` goes in `docs/profession-schema.md` (and in `NEED` in `tools/check.js` if every profession must
+   have it). Profession order in `content/professions/index.json` matters: it is the order of `NS.jobs` / `NS.more`,
+   which the swipe deck shuffles from and workplace and hobby job lists follow; add new ones at the end.
+
 ## Where this is heading
 
-Phase 1 moved the app in unchanged. **Phase 2 is done:**
-- the "round 6" files are folded into `data.js`, `days.js`, `art.js` and `games.js` (nothing patches anything);
-- only one map (the buildings) and one "ways in" view are left; the profile-menu switches are gone;
-- jobs are placed only through workplaces: tram stops are scenery, and there are no station pages;
-- the CSS override layers are merged where that could be done without changing the look; the rest is in
-  `css/overrides.css`, which loads last.
+Phase 1 moved the app in unchanged. Phase 2 folded the "round 6" files into their base files, left one map (the
+buildings) and one "ways in" view, made the tram stops scenery only, and merged most CSS overrides.
 
-Planned next (don't do these unasked, but don't build against them either):
+**Phase 3 is done:** the profession is the unit (one folder each, JSON content, declared files only), the world
+content is JSON, `js/content.js` builds `window.NS`, professions without a drawing show their initials, and
+`tools/check.js` reports problems by file. Non-developers can edit texts, pay, routes, pivots, workplaces and hobbies
+with `docs/adding-a-profession.md`.
 
-- **Phase 3:** the profession becomes the unit. One folder per profession (`content/professions/<id>/`) with
-  `profession.json` always (a neighbour job is just this file) and, for playable ones, `day.json`, `tasters.json`
-  and a sticker. A profession declares which workplaces and hobbies it belongs to; the app builds the reverse
-  lookups. A profession without a drawing shows a default sticker in its sector colour (check.js warns).
-  JSON so that non-developers (counsellors, teachers) can edit texts, pay, routes and pivots with a guide.
+Planned next (don't do this unasked, but don't build against it either):
+
 - **Phase 4:** split `app.js` into views (map, job, day, swipe, hobbies, scenarios, overview, gull) and core
   (state, i18n, router); one game engine per file with its own CSS (placing what's left in `css/overrides.css`,
   checking each view by eye); one format for UI strings.
+- **Later:** admissions and grade calculations with real figures (replacing the placeholders).

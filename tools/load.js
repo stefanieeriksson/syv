@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 async function load(root) {
+  root = path.resolve(root);
   const read = p => {
     const f = path.join(root, 'content', p);
     const t = fs.readFileSync(f, 'utf8');

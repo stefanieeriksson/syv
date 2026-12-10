@@ -43,4 +43,4 @@ Rule of thumb: *if it's ready to go live, it goes to `main`; if it isn't, it goe
 ## Trying it locally
 
 `tools/serve.sh`, then open http://localhost:8000 (opening `index.html` directly won't work: the page loads its
-scripts from `js/`).
+scripts from `js/` and its content from `content/`).

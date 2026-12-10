@@ -1,0 +1,17 @@
+{
+  "playable": false,
+  "t": "Yrkets namn",
+  "sec": "vard",
+  "p": "lakare",
+  "r": "SIC",
+  "s": ["people", "desk"],
+  "fc": "sun",
+  "sub": {"sv": "Kort underrubrik", "en": "Short subtitle"},
+  "does": {
+    "sv": "Vad man faktiskt gör, i en eller två meningar.",
+    "en": "What you actually do, in one or two sentences."
+  },
+  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
+  "workplaces": ["sahlgrenska"],
+  "hobbies": []
+}
