@@ -78,7 +78,6 @@ body.dnd-on,body.dnd-on *{cursor:grabbing!important;user-select:none!important}
 .wph .wpart{display:grid;place-items:center}.wph .wpart .bld{width:min(78%,220px);height:auto}
 .chip.gen{background:var(--card2)}
 .wlist.wpl li{display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:center}.wlist.wpl li a{display:contents}.wlist.wpl .wli{grid-row:span 2;width:34px;height:34px}.wlist.wpl li span{grid-column:2;color:var(--mute);font-size:13.5px}
-.seg.mapm{margin-bottom:12px}
 /* ===== round 6: routes B, pivots, branches, perks, new tasters ===== */
 .rp .rpdoor{display:flex;gap:14px;align-items:center;margin:10px 0;padding:10px 14px;border-radius:10px;background:color-mix(in srgb,var(--grape) 10%,var(--card));border:1.5px solid color-mix(in srgb,var(--grape) 32%,var(--line))}
 .rp .rpdoor p{margin:0;font-size:15.5px}.rp .rpdoor.pol{background:color-mix(in srgb,#3a3f9e 10%,var(--card))}

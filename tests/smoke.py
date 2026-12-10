@@ -11,9 +11,9 @@ What it checks
 - the content checker (tools/check.js) passes;
 - no page errors and no console errors anywhere (blocked web fonts are ignored);
 - no "undefined" or "NaN" shows up as text on any page;
-- the first-visit name screen, and every view: the map (both versions), swipe (a few swipes), hobbies (a few picks),
+- the first-visit name screen, and every view: the map, swipe (a few swipes), hobbies (a few picks),
   scenarios (an answer), overview, the gull page, every station, every workplace, every job page (playable jobs and
-  neighbours, with both versions of the routes), switching to English and back;
+  neighbours), switching to English and back;
 - every day: each moment is answered, each taster's game is started and poked at, and the day ends with a rating
   and a ticket. A taster can't be finished generically, so after poking it the test skips ahead by editing the saved
   progress (localStorage nh.v2) and reloading, the same way a returning player lands mid-day.
@@ -149,16 +149,6 @@ class Smoke:
             if j in ids['jobs']:
                 self.go('map-' + j)  # the map, showing where this job is
 
-    def other_versions(self, ids):
-        # the older map and routes versions (A) are still switchable from the profile menu
-        self.page.evaluate("localStorage.setItem('nh.map', 'a'); localStorage.setItem('nh.routes', 'a')")
-        self.reload('map')
-        self.text_ok()
-        for j in ids['jobs']:
-            self.go('job-' + j)
-        self.page.evaluate("localStorage.setItem('nh.map', 'b'); localStorage.setItem('nh.routes', 'b')")
-        self.reload('map')
-
     def english(self, ids):
         self.page.evaluate("localStorage.setItem('nh.lang', 'en')")
         self.reload('map')
@@ -238,7 +228,6 @@ def main():
         sm = Smoke(page, url)
         sm.first_visit()
         sm.views(ids)
-        sm.other_versions(ids)
         sm.english(ids)
         days = list(ids['days'].items())
         for did, steps in days[:1] if args.quick else days:

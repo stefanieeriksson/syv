@@ -4,7 +4,6 @@ const N = window.NS, A = window.ART, GM = window.GAMES;
 const ALL = Object.assign({}, N.jobs, N.more);
 Object.keys(ALL).forEach(id => { if(!ALL[id].art) ALL[id].art = id; });
 /* days: most belong to one job; engineer branch days (N.dayJob) belong to Ingenjör */
-const A7 = ['larare', 'socionom', 'lakare', 'ingenjor', 'polis', 'ekonom', 'beteende'];
 const DJ = id => N.jobs[id] || (N.dayJob && N.dayJob[id] ? Object.assign({}, N.jobs[N.dayJob[id].base], N.dayJob[id]) : null);
 const dayBase = id => N.dayJob && N.dayJob[id] ? N.dayJob[id].base : id;
 const daysOf = jid => Object.keys(N.days).filter(d => dayBase(d) === jid);
@@ -18,28 +17,19 @@ const stOf = id => N.stations.find(s => s.id === id);
 /* ---------- language ---------- */
 let LANG = 'sv';
 try{ LANG = localStorage.getItem(LKEY) === 'en' ? 'en' : 'sv'; }catch(e){}
-const MKEY = 'nh.map';
-let MAPM = 'b';
-try{ MAPM = localStorage.getItem(MKEY) === 'a' ? 'a' : 'b'; }catch(e){}
-const RKEY = 'nh.routes';
-let RTM = 'b';
-try{ RTM = localStorage.getItem(RKEY) === 'a' ? 'a' : 'b'; }catch(e){}
 const tx = v => v == null ? '' : (typeof v === 'object' && !Array.isArray(v) && 'sv' in v) ? v[LANG] : v;
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
  'prof':['Profil','Profile'],'prof.lang':['Språk','Language'],'prof.name':['Din trut heter','Your gull is called'],'prof.rename':['Byt namn','Rename'],'prof.reset':['Börja om från noll','Start over from scratch'],'prof.sure':['Tryck igen för att radera allt','Tap again to erase everything'],'prof.badges':['Klistermärken','Stickers'],'prof.see':['Se truten','See your gull'],
- 'map.t':['Kartan','The map'],'map.l':['Tryck på en hållplats för att se vem som jobbar där, eller välj ett jobb för att se alla ställen det finns på.','Tap a stop to see who works there, or pick a job to see every place it exists.'],
- 'map.show':['Visa var jobbet finns','Show where a job is'],'map.all':['Alla','All'],'map.lg1':['Jobb du kan spela','Job you can play'],'map.lg2':['Arbetsplatser','Workplaces'],'map.lg3':['Lyser när det passar dig','Lights up when it fits you'],'map.lg4':['Här finns jobbet','The job is here'],
- 'map.note':['Arbetsgivarna är placerade vid en hållplats i närheten och kartan är förenklad. Namnen är bara för orientering – ingen koppling till företagen.','Employers are placed at a nearby stop and the map is simplified. Names are for orientation only, with no affiliation.'],
- 'map.start':['Börja här','Start here'],'map.startT':['Svep några jobb först så tänds hållplatserna som passar dig. Eller hoppa rakt in i en dag.','Swipe a few jobs first and the stops that fit you light up. Or jump straight into a day.'],'map.swipe':['Börja svepa','Start swiping'],'map.hob':['Lägg till hobbys','Add your hobbies'],'map.play':['Spela en dag','Play a day'],'map.done':['Klar','Done'],'map.more':['{0} jobb till','{0} more jobs'],'map.moreT':['Svep dem alla','Swipe them all'],
+ 'map.t':['Kartan','The map'],
+ 'map.show':['Visa var jobbet finns','Show where a job is'],'map.all':['Alla','All'],
+ 'map.start':['Börja här','Start here'],'map.swipe':['Börja svepa','Start swiping'],'map.hob':['Lägg till hobbys','Add your hobbies'],'map.play':['Spela en dag','Play a day'],'map.done':['Klar','Done'],'map.more':['{0} jobb till','{0} more jobs'],'map.moreT':['Svep dem alla','Swipe them all'],
  'st.back':['Kartan','The map'],'st.line':['Linje {0}','Line {0}'],'st.who':['Här jobbar man på','Who works here'],'st.jobs':['Jobb vid hållplatsen','Jobs at this stop'],
- 'j.play':['Spelbar dag','Playable day'],'j.gem':['Dold pärla','Hidden gem'],'j.ex':['Till exempel vid {0}','For example at {0}'],'j.also':['…men också vid','…but also at'],'j.exL':['Hållplatsen är bara ett exempel. Jobbet finns på många ställen:','The stop is just an example. This job is in many places:'],
+ 'j.play':['Spelbar dag','Playable day'],'j.gem':['Dold pärla','Hidden gem'],'j.exL':['Hållplatsen är bara ett exempel. Jobbet finns på många ställen:','The stop is just an example. This job is in many places:'],
  'j.pay':['Lön (ungefär)','Pay (approx.)'],'j.hours':['Arbetstider','Hours'],'j.way':['Vägen in','Way in'],'j.close':['Granne till','Next door to'],'j.closeP':['som du kan spela','which you can play'],
  'j.start':['Spela en dag som {0}','Play a day as {0}'],'j.cont':['Fortsätt dagen','Continue the day'],'j.ticket':['Se din biljett','See your ticket'],'j.showMap':['Visa på kartan','Show on the map'],
- 'j.lines':['Linjerna in','Lines into this job'],'j.linesL':['Det finns aldrig bara en väg in. Gula hållplatser är andra chanser – där kan du byta linje senare. År 0 är när du tar studenten.','There is never only one way in. Yellow stops are second chances where you can switch lines later. Year 0 is when you finish gymnasiet.'],
- 'j.need':['Du behöver','You need'],'j.y0':['Studenten','Graduation'],'j.yr':['+{0} år','+{0} yrs'],'j.sc':['Andra chans','Second chance'],
- 'j.doors':['Två dörrar in till högskolan – alltid','Two doors into university, always'],'j.doorsT':['Du kommer in med betygen eller med högskoleprovet. Du kan söka med båda samtidigt och hamnar i den grupp där du står starkast. Högskoleprovet kan du skriva flera gånger – bästa resultatet räknas. Därför sitter båda dörrarna på samma hållplats.','You get in with your grades or with högskoleprovet (the university aptitude test). You can apply with both at once and compete where you are strongest. You can take the test several times: your best result counts. That\'s why both doors sit at the same stop.'],
- 'j.dG':['Betyg','Grades'],'j.dH':['Högskoleprov','Aptitude test'],'j.dP':['Polisens tester','Police tests'],'j.pol':['Polisutbildningen har egen antagning. Betygen gör dig behörig – sen avgör tester och intervjuer.','Police education has its own admission. Grades make you eligible; then tests and interviews decide.'],
+ 'j.need':['Du behöver','You need'],'j.sc':['Andra chans','Second chance'],
+ 'j.dG':['Betyg','Grades'],'j.dP':['Polisens tester','Police tests'],'j.pol':['Polisutbildningen har egen antagning. Betygen gör dig behörig – sen avgör tester och intervjuer.','Police education has its own admission. Grades make you eligible; then tests and interviews decide.'],
  'j.grades':['Betygskoll (demo)','Grades check (demo)'],'j.mv':['Ditt meritvärde','Your merit value'],'j.mvN':['Max är 22,5 (20 från betygen plus upp till 2,5 meritpoäng). Gränserna är påhittade exempel, inte riktiga siffror. Riktiga finns på antagning.se.','Max is 22.5 (20 from grades plus up to 2.5 merit points). The cut-offs are made-up examples, not real figures. Real ones are on antagning.se.'],
  'j.in':['In','In'],'j.polCut':['Polis: antagningen avgörs av tester och intervjuer, inte bara betyg.','Police: admission is decided by tests and interviews, not only grades.'],'j.below':['Under strecket? Kolla de gula andra-chans-hållplatserna: komvux, basår, högskoleprovet eller en annan linje in.','Below the line? Look at the yellow second-chance stops: komvux, a foundation year, the aptitude test or another line in.'],
  'j.nb':['Grannar till {0}','Next door to {0}'],'j.nbL':['Samma sorts jobb – fast färre har hört talas om dem.','Same kind of work, but fewer people have heard of them.'],
@@ -75,7 +65,6 @@ const UI = {
  'wp.more':['+{0} till','+{0} more'],'wp.open':['Klicka för att se alla jobb','Click to see all the jobs'],'wp.tap':['Tryck igen för att öppna','Tap again to open'],'wp.jobs':['Jobb här','Jobs here'],'wp.jobsL':['{0} olika jobb på den här arbetsplatsen. Tryck på ett för att läsa mer.','{0} different jobs at this workplace. Tap one to read more.'],
  'map.startTB':['Svep några jobb först så tänds byggnaderna som passar dig. Eller hoppa rakt in i en dag.','Swipe a few jobs first and the buildings that fit you light up. Or jump straight into a day.'],
  'j.exB':['Till exempel på {0}','For example at {0}'],'j.alsoB':['…men också på','…but also at'],
- 'prof.map':['Kartvy','Map view'],'prof.mapB':['Byggnader','Buildings'],'prof.mapA':['Hållplatser','Stops'],
  'loading':['Laddar kartan…','Loading the map…'],
  'j.ticketS':['klar','done'],'j.contS':['fortsätt','continue'],'j.dHs':['Högskole\u00adprov','Aptitude test'],
  'rp.t':['Vägar in','Ways in'],'rp.l':['Som en reseplanerare: välj var du står, se hur lång resan är och var du kan byta. Tryck på en resa för alla hållplatser. År 0 är när du tar studenten.','Like a journey planner: pick where you are now, see how long the trip takes and where you can change. Tap a trip for every stop. Year 0 is when you finish upper secondary.'],
@@ -86,7 +75,6 @@ const UI = {
  'rp.ty_study':['Plugga','Study'],'rp.ty_work':['Jobba','Work'],'rp.ty_prep':['Komvux/basår','Komvux/foundation'],'rp.ty_abroad':['Utomlands','Abroad'],
  'pv.t':['Samma utbildning, andra dörrar','Same training, other doors'],'pv.l':['En bonus: om du pluggar {0} kan du också bli…','A bonus: if you study {0}, you could also become…'],'pv.e0':['Inget extra','Nothing extra'],'pv.e1':['Lite extra','A little extra'],'pv.e2':['Påbyggnad','Further study'],
  'br.t':['Olika sorters ingenjörer','Different kinds of engineer'],'br.l':['Ingenjör är inte ett jobb utan många. Samma start – matte och fysik – men väldigt olika vardagar. Tre av dem kan du spela.','Engineer isn\'t one job but many. The same start (maths and physics), but very different days. You can play three of them.'],'br.play':['Spela en dag','Play a day'],'br.read':['Läs mer','Read more'],
- 'prof.rt':['Vägar in','Ways in'],'prof.rtB':['Version B','Version B'],'prof.rtA':['Version A','Version A']
 };
 const t = (k, a) => { let s = (UI[k] || [k, k])[LANG === 'en' ? 1 : 0]; if(a != null) [].concat(a).forEach((v, i) => { s = s.split('{' + i + '}').join(v); }); return s; };
 
@@ -121,7 +109,6 @@ function fit(id){
   return Math.max(0, Math.min(1, f));
 }
 const topJobs = n => Object.keys(ALL).map(id => [id, fit(id)]).sort((a, b) => b[1] - a[1]).slice(0, n).map(x => x[0]);
-function litStations(){ if(evidence() < 5) return new Set(); const s = new Set(); topJobs(7).forEach(id => s.add(ALL[id].at[0])); return s; }
 
 /* ---------- xp, gear, badges, gull talk ---------- */
 const lvl = () => { let l = 0; XPL.forEach((x, i) => { if(S.xp >= x) l = i; }); return l; };
@@ -197,7 +184,7 @@ function route(){
   else if(v === 'wp' && wpOf(arg)) view.innerHTML = vWP(arg);
   else if(v === 'job' && ALL[arg]){ S.seen[arg] = 1; save(); view.innerHTML = vJob(arg); }
   else if(v === 'day' && N.days[arg]) view.innerHTML = vDay(arg);
-  else { V = 'map'; view.innerHTML = MAPM === 'b' ? vMapB(ALL[arg] ? arg : null) : vMap(ALL[arg] ? arg : null); centerMap(); }
+  else { V = 'map'; view.innerHTML = vMap(ALL[arg] ? arg : null); centerMap(); }
   if(V === 'swipe') bindSwipe();
   if(V === 'job') bindCalc();
   if(V === 'day') bindDay(arg);
@@ -205,48 +192,9 @@ function route(){
   window.scrollTo(0, 0);
 }
 
-/* map */
-function mapSVG(hl){
-  const lit = litStations(), P = id => stOf(id), at = hl ? new Set(ALL[hl].at) : null, hc = hl ? sec(ALL[hl]).c : null;
-  let s = '<svg viewBox="0 0 1000 700" role="img" aria-label="' + esc(t('map.t')) + '">';
-  s += '<rect width="1000" height="700" fill="var(--land)"/>';
-  s += '<path d="M0 0 L858 0 C848 120 838 205 786 242 C730 280 650 292 560 298 C450 304 350 290 250 304 C160 316 80 312 0 318Z" fill="var(--land2)"/>';
-  s += '<rect x="0" y="0" width="34" height="700" fill="var(--water)"/><g fill="var(--land2)"><ellipse cx="18" cy="420" rx="14" ry="22"/><ellipse cx="22" cy="520" rx="10" ry="16"/><ellipse cx="14" cy="610" rx="12" ry="18"/></g>';
-  s += '<path d="M860 -10 C850 120 840 205 788 245 C732 284 652 297 560 303 C450 309 350 295 250 309 C160 321 80 317 0 323" fill="none" stroke="var(--water)" stroke-width="46" stroke-linecap="round"/>';
-  s += '<text x="300" y="86" class="area">Hisingen</text><text x="250" y="318" class="river">Göta älv</text><text x="40" y="690" class="river">Kattegatt</text>';
-  N.lines.forEach((L, li) => { const off = (li % 3 - 1) * 3; s += '<polyline points="' + L.p.map(id => (P(id).x + off) + ',' + (P(id).y + off)).join(' ') + '" fill="none" stroke="' + L.c + '" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="' + (hl ? .35 : .95) + '"/>'; });
-  N.stations.forEach(st => {
-    const an = A7.find(k => N.jobs[k].at[0] === st.id), done = an && doneOf(an), here = at && at.has(st.id);
-    const tx0 = st.x + (st.lx || 0), ty = st.y + (st.ly || 0), ta = st.ta || 'middle';
-    s += '<g class="st' + (at && !here ? ' dim' : '') + '" tabindex="0" role="link" data-st="' + st.id + '" aria-label="' + esc(st.name + (an ? ', ' + N.jobs[an].t : '')) + '">';
-    if(here) s += '<circle cx="' + st.x + '" cy="' + st.y + '" r="30" fill="' + hc + '" opacity=".35" class="ping"/>';
-    else if(!at && lit.has(st.id)) s += '<circle cx="' + st.x + '" cy="' + st.y + '" r="' + (an ? 31 : 25) + '" fill="#f5c842" opacity=".7"/>';
-    s += '<circle cx="' + st.x + '" cy="' + st.y + '" r="30" fill="transparent"/>';
-    s += '<circle class="dot" cx="' + st.x + '" cy="' + st.y + '" r="' + (here ? 18 : an ? 16 : 11) + '" fill="' + (here ? hc : 'var(--stop)') + '" stroke="var(--ink)" stroke-width="' + (an ? 6 : 4.5) + '"/>';
-    if(done) s += '<circle cx="' + st.x + '" cy="' + st.y + '" r="7" fill="#14b37d"/>';
-    if(here) s += '<circle cx="' + st.x + '" cy="' + st.y + '" r="7" fill="#fff"/>';
-    s += '<text x="' + tx0 + '" y="' + ty + '" text-anchor="' + ta + '">' + esc(st.name) + '</text>';
-    if(an) s += '<text class="jt" x="' + tx0 + '" y="' + (ty + (st.ly > 0 ? 23 : -25)) + '" text-anchor="' + ta + '">' + esc(N.jobs[an].t) + '</text>';
-    s += '</g>';
-  });
-  return s + '</svg>';
-}
-function vMap(hl){
-  const ev = evidence();
-  let h = ptitle(t('map.t'), t('map.l'));
-  h += '<div class="jobpick" role="group" aria-label="' + esc(t('map.show')) + '"><span class="lab">' + ic('pin') + t('map.show') + '</span><div class="chips scr"><a class="chip pk' + (!hl ? ' on' : '') + '" href="#map">' + t('map.all') + '</a>' + A7.map(id => '<a class="chip pk' + (hl === id ? ' on' : '') + '" href="#map-' + id + '" style="--sc:' + sec(N.jobs[id]).c + '">' + esc(N.jobs[id].t) + '</a>').join('') + (hl && !A7.includes(hl) ? '<a class="chip pk on" href="#map-' + hl + '">' + esc(ALL[hl].t) + '</a>' : '') + '</div></div>';
-  h += '<div class="mapwrap" id="mapwrap">' + mapSVG(hl) + '</div>';
-  h += '<div class="legend">' + (hl ? '<span><i class="lg" style="background:' + sec(ALL[hl]).c + '"></i>' + t('map.lg4') + '</span>' : '<span><i class="lg an"></i>' + t('map.lg1') + '</span><span><i class="lg"></i>' + t('map.lg2') + '</span><span><i class="lg lit"></i>' + t('map.lg3') + '</span>') + '</div>';
-  if(hl) h += '<div class="hlcard">' + jcard(hl) + '</div>';
-  h += '<p class="note">' + t('map.note') + '</p>';
-  h += '<section class="sec"><h2 class="h2">' + (ev < 5 ? t('map.start') : t('map.play')) + '</h2>';
-  if(ev < 5) h += '<p class="muted">' + t('map.startT') + '</p><div class="cta"><a class="btn pri" href="#swipe">' + ic('cards') + t('map.swipe') + '</a><a class="btn" href="#hobbies">' + ic('star') + t('map.hob') + '</a></div>';
-  h += '<div class="starter">' + Object.keys(N.jobs).map((id, i) => { const j = N.jobs[id], dn = doneOf(id); return '<a href="#job-' + id + '" class="stc' + (dn ? ' done' : '') + '" style="--sc:' + sec(j).c + ';--sd:' + sec(j).d + ';--tilt:' + ((i % 3) - 1) * .8 + 'deg">' + thumb(id) + '<b>' + esc(j.t) + '</b><span>' + esc(tx(j.sub)) + '</span>' + (dn ? '<em>' + ic('check') + t('map.done') + '</em>' : '') + '</a>'; }).join('') + '<a href="#swipe" class="stc more"><span class="th">' + ic('cards') + '</span><b>' + t('map.more', Object.keys(ALL).length) + '</b><span>' + t('map.moreT') + '</span></a></div></section>';
-  return h;
-}
+/* ---------- map: workplaces drawn as small buildings on the tram map ---------- */
 function centerMap(){ const w = $('#mapwrap'); if(w && w.scrollWidth > w.clientWidth) w.scrollLeft = (w.scrollWidth - w.clientWidth) / 2; }
 
-/* ---------- map mode B: workplaces as small buildings ---------- */
 const WPS = N.workplaces || [];
 const wpOf = id => WPS.find(w => w.id === id);
 const wpsFor = id => WPS.filter(w => w.j.includes(id)).sort((a, b) => ((a.g ? 1 : 0) - (b.g ? 1 : 0)) || (a.j.indexOf(id) - b.j.indexOf(id)));
@@ -257,7 +205,7 @@ const wpsFor = id => WPS.filter(w => w.j.includes(id)).sort((a, b) => ((a.g ? 1 
   window.NH_COVERAGE = {workplaces: WPS.length, jobs: Object.keys(ALL).length, uncovered: unc, unknown: bad};
 })();
 function litWPs(){ if(evidence() < 5) return new Set(); const top = topJobs(3), s = new Set(); WPS.forEach(w => { if(top.some(id => w.j.includes(id))) s.add(w.id); }); return s; }
-function mapSVGB(hl){
+function mapSVG(hl){
   const P = id => stOf(id), hc = hl ? sec(ALL[hl]).c : null, lit = hl ? new Set() : litWPs();
   let s = '<svg viewBox="0 0 1000 700" role="group" aria-label="' + esc(t('map.t')) + '">';
   s += '<rect width="1000" height="700" fill="var(--land)"/>';
@@ -281,11 +229,11 @@ function mapSVGB(hl){
   });
   return s + '</g></svg>';
 }
-function vMapB(hl){
+function vMap(hl){
   const ev = evidence();
   let h = ptitle(t('map.t'), t('map.lB'));
   h += '<div class="jobpick" role="group" aria-label="' + esc(t('map.show')) + '"><span class="lab">' + ic('pin') + t('map.show') + '</span><div class="chips scr"><a class="chip pk' + (!hl ? ' on' : '') + '" href="#map">' + t('map.all') + '</a>' + Object.keys(N.jobs).map(id => '<a class="chip pk' + (hl === id ? ' on' : '') + '" href="#map-' + id + '" style="--sc:' + sec(N.jobs[id]).c + '">' + esc(N.jobs[id].t) + '</a>').join('') + (hl && !N.jobs[hl] ? '<a class="chip pk on" href="#map-' + hl + '">' + esc(ALL[hl].t) + '</a>' : '') + '</div></div>';
-  h += '<div class="mapwrap mb" id="mapwrap">' + mapSVGB(hl) + '<div class="wptip" id="wptip" role="tooltip" hidden></div></div>';
+  h += '<div class="mapwrap mb" id="mapwrap">' + mapSVG(hl) + '<div class="wptip" id="wptip" role="tooltip" hidden></div></div>';
   h += '<div class="legend">' + (hl ? '<span><i class="lg" style="background:' + sec(ALL[hl]).c + '"></i>' + t('map.lgB4') + '</span>' : '<span>' + A.bld('office', 'teknik', 'lgb') + t('map.lgB1') + '</span>' + (ev >= 5 ? '<span><i class="lg lit"></i>' + t('map.lgB3') + '</span>' : '')) + '</div>';
   if(hl) h += '<div class="hlcard">' + jcard(hl) + '</div>';
   h += '<p class="note">' + t('map.noteB') + '</p>';
@@ -349,24 +297,6 @@ function vStation(id){
 }
 
 /* job */
-function routesHTML(j){
-  let maxY = 0; j.routes.forEach(r => r.stops.forEach(s => { maxY = Math.max(maxY, s.y); }));
-  maxY = Math.ceil(maxY) + 2; const cols = maxY * 2;
-  let h = '<div class="rtw"><div class="rt" style="--cols:' + cols + '"><div class="axis">';
-  for(let y = 0; y < maxY; y++) h += '<span style="grid-column:' + (y * 2 + 1) + ' / span 2">' + (y === 0 ? t('j.y0') : t('j.yr', y)) + '</span>';
-  h += '</div>';
-  j.routes.forEach(r => {
-    const T = N.routeTypes[r.k];
-    h += '<div class="rname" style="--rc:' + T.c + '"><i></i>' + esc(tx(T.n)) + '</div><div class="rrow" style="--rc:' + T.c + '">';
-    r.stops.forEach((s, i) => {
-      const c0 = Math.round(s.y * 2) + 1, nx = r.stops[i + 1], c1 = nx ? Math.round(nx.y * 2) + 1 : Math.min(cols + 1, c0 + 5), last = !nx;
-      const gate = s.gate ? '<span class="gate">' + (s.gate === 'pol' ? '<em class="dp">' + t('j.dP') + '</em>' : '<em class="dg">' + t('j.dG') + '</em><em class="dh' + (s.gate === 'b' ? ' off' : '') + '">' + t('j.dH') + '</em>') + '</span>' : '';
-      h += '<div class="rs' + (last ? ' end' : '') + (s.sc ? ' sc' : '') + (s.gate ? ' g' : '') + '" style="grid-column:' + c0 + ' / ' + c1 + '"><span class="rd">' + (s.gate ? ic(s.gate === 'pol' ? 'lock' : 'grid') : '') + '</span><span class="rl">' + esc(tx(s.l)) + '</span>' + (s.sc ? '<span class="tl">' + t('j.sc') + '</span>' : '') + gate + '</div>';
-    });
-    h += '</div>';
-  });
-  return h + '</div></div>';
-}
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j), st = stOf(j.at[0]);
   let h = '<a class="back" href="#map-' + id + '">' + ic('back') + t('st.back') + '</a>';
@@ -375,15 +305,9 @@ function vJob(id){
     if(ds.length > 1) h += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
     else { const d = S.days[id]; h += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(j.t))) + '</a></div>'; } }
   h += '</div></section>';
-  if(MAPM === 'b'){
-    const ws = wpsFor(id), w0 = ws[0];
-    h += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.exB', '<a href="#wp-' + w0.id + '">' + esc(tx(w0.n)) + '</a>') + '</b>' + (ws.length > 1 ? ' ' + t('j.alsoB') + ' ' + ws.slice(1).map(w => '<a href="#wp-' + w.id + '">' + esc(tx(w.n)) + '</a>').join(', ') + '.' : '') + '</div><a class="btn sm" href="#map-' + id + '">' + ic('map') + t('j.showMap') + '</a></div>';
-    h += '<ul class="wlist wpl">' + ws.map(w => '<li><a href="#wp-' + w.id + '">' + A.bld(w.ty, w.sec, 'wli') + '<b>' + esc(tx(w.n)) + '</b></a><span>' + (w.g ? t('wp.gen') + ' · ' : '') + t('wp.near', esc(stOf(w.near).name)) + '</span></li>').join('') + '</ul>';
-  } else {
-    h += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.ex', esc(st.name)) + '</b> ' + t('j.also') + ' ' + j.at.slice(1).map(k => '<a href="#st-' + k + '">' + esc(stOf(k).name) + '</a>').join(', ') + '.</div><a class="btn sm" href="#map-' + id + '">' + ic('map') + t('j.showMap') + '</a></div>';
-    if(j.emp) h += '<ul class="wlist">' + j.emp.map(e => '<li><a href="#st-' + e[0] + '"><b>' + esc(stOf(e[0]).name) + '</b></a><span>' + esc(tx(e[1])) + '</span></li>').join('') + '</ul>';
-    else h += '<ul class="wlist">' + j.at.map(k => '<li><a href="#st-' + k + '"><b>' + esc(stOf(k).name) + '</b></a><span>' + esc(tx(stOf(k).emp).slice(0, 3).join(', ')) + '</span></li>').join('') + '</ul>';
-  }
+  const ws = wpsFor(id), w0 = ws[0];
+  h += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.exB', '<a href="#wp-' + w0.id + '">' + esc(tx(w0.n)) + '</a>') + '</b>' + (ws.length > 1 ? ' ' + t('j.alsoB') + ' ' + ws.slice(1).map(w => '<a href="#wp-' + w.id + '">' + esc(tx(w.n)) + '</a>').join(', ') + '.' : '') + '</div><a class="btn sm" href="#map-' + id + '">' + ic('map') + t('j.showMap') + '</a></div>';
+  h += '<ul class="wlist wpl">' + ws.map(w => '<li><a href="#wp-' + w.id + '">' + A.bld(w.ty, w.sec, 'wli') + '<b>' + esc(tx(w.n)) + '</b></a><span>' + (w.g ? t('wp.gen') + ' · ' : '') + t('wp.near', esc(stOf(w.near).name)) + '</span></li>').join('') + '</ul>';
   h += '</section>';
   h += '<div class="facts">';
   if(anchor) h += '<div class="fact f1">' + ic('chart') + '<b>' + t('j.pay') + '</b>' + esc(tx(j.pay)) + '<small>' + t('j.payN') + '</small></div><div class="fact f2">' + ic('clock') + '<b>' + t('j.hours') + '</b>' + esc(tx(j.hours)) + '</div><div class="fact f3">' + ic('doc') + '<b>' + t('j.need') + '</b>' + esc(tx(j.req)) + '</div>';
@@ -393,18 +317,14 @@ function vJob(id){
     if(j.perk) h += perkHTML(j.perk);
     if(id === 'ingenjor') h += branchHTML();
     if(j.grow) h += growHTML(j.grow);
-    if(RTM === 'b') h += routesB(j);
-    else {
-    h += '<section class="sec"><h2 class="h2">' + t('j.lines') + '</h2><p class="muted">' + t('j.linesL') + '</p>' + routesHTML(j);
-    h += '<div class="doors">' + (j.routes.some(r => r.stops.some(x => x.gate === 'pol')) ? '<div class="dimg pol">' + ic('lock') + '</div><div><b>' + t('j.dP') + '</b><p>' + t('j.pol') + '</p></div>' : '<div class="dimg"><span>' + t('j.dG') + '</span><span>' + t('j.dH') + '</span></div><div><b>' + t('j.doors') + '</b><p>' + t('j.doorsT') + '</p></div>') + '</div></section>';
-    }
+    h += routesHTML(j);
     if(j.piv) h += pivHTML(j);
     if(!j.nocalc) h += calcHTML(id);
     h += '<section class="sec"><h2 class="h2">' + t('j.nb', esc(j.t)) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
   } else h += '<p class="note">' + t('j.fcN') + '</p>';
   return h;
 }
-/* ---------- routes, version B: a journey planner ---------- */
+/* ---------- ways in (routes): a journey planner ---------- */
 const SEGC = {study:'#2c62e3', work:'#14b37d', prep:'#f08a2c', abroad:'#e2558f'};
 function segType(r, i){
   const s = r.stops[i], l = s.l.sv;
@@ -426,7 +346,7 @@ function routeInfo(r){
   return R;
 }
 let RSTART = 'have';
-function routesB(j){
+function routesHTML(j){
   const list = j.routes.map(routeInfo), maxT = Math.max(...list.map(R => R.total), 3), fast = Math.min(...list.map(R => R.total));
   const pol = j.routes.some(r => r.stops.some(x => x.gate === 'pol')), uni = j.routes.some(r => r.stops.some(x => x.gate && x.gate !== 'pol'));
   const match = R => RSTART === 'have' ? R.direct : RSTART === 'miss' ? R.miss : R.workFirst;
@@ -449,7 +369,7 @@ function routesB(j){
   h += '</div><div class="rpleg">' + ['study', 'prep', 'work', 'abroad'].filter(k => list.some(R => R.segs.some(g => g.ty === k))).map(k => '<span><i style="background:' + SEGC[k] + '"></i>' + t('rp.ty_' + k) + '</span>').join('') + '<span><i class="scm"></i>' + t('j.sc') + '</span></div></section>';
   return h;
 }
-document.addEventListener('click', e => { const b = e.target.closest('[data-rs]'); if(!b) return; RSTART = b.dataset.rs; const sct = $('#rp'), id = (location.hash.match(/^#job-(.+)$/) || [])[1]; if(sct && id && N.jobs[id]){ const tmp = document.createElement('div'); tmp.innerHTML = routesB(N.jobs[id]); sct.replaceWith(tmp.firstChild); } });
+document.addEventListener('click', e => { const b = e.target.closest('[data-rs]'); if(!b) return; RSTART = b.dataset.rs; const sct = $('#rp'), id = (location.hash.match(/^#job-(.+)$/) || [])[1]; if(sct && id && N.jobs[id]){ const tmp = document.createElement('div'); tmp.innerHTML = routesHTML(N.jobs[id]); sct.replaceWith(tmp.firstChild); } });
 
 /* ---------- same training, other doors ---------- */
 function pivHTML(j){
@@ -742,7 +662,7 @@ function renderChrome(){
 function profMenu(open){
   const m = $('#prof');
   if(!open){ m.hidden = true; $('#profbtn').setAttribute('aria-expanded', 'false'); return; }
-  m.innerHTML = '<div class="pmh">' + gullSVG('happy', true) + '<div><small>' + t('prof.name') + '</small><b>' + esc(S.name || 'Gösta') + '</b></div></div><label class="lab">' + ic('globe') + t('prof.lang') + '</label><div class="seg lang"><button type="button" data-lang="sv" aria-pressed="' + (LANG === 'sv') + '">Svenska</button><button type="button" data-lang="en" aria-pressed="' + (LANG === 'en') + '">English</button></div><label class="lab">' + ic('map') + t('prof.map') + '</label><div class="seg mapm"><button type="button" data-mapm="b" aria-pressed="' + (MAPM === 'b') + '">' + t('prof.mapB') + '</button><button type="button" data-mapm="a" aria-pressed="' + (MAPM === 'a') + '">' + t('prof.mapA') + '</button></div><label class="lab">' + ic('next') + t('prof.rt') + '</label><div class="seg rtm"><button type="button" data-rtm="b" aria-pressed="' + (RTM === 'b') + '">' + t('prof.rtB') + '</button><button type="button" data-rtm="a" aria-pressed="' + (RTM === 'a') + '">' + t('prof.rtA') + '</button></div><div class="pml"><button type="button" class="btn sm" data-rename>' + t('prof.rename') + '</button><a class="btn sm" href="#pet">' + t('prof.see') + ' · ' + S.badges.length + '/' + N.badges.length + '</a></div><button type="button" class="btn sm danger" data-reset>' + t('prof.reset') + '</button>';
+  m.innerHTML = '<div class="pmh">' + gullSVG('happy', true) + '<div><small>' + t('prof.name') + '</small><b>' + esc(S.name || 'Gösta') + '</b></div></div><label class="lab">' + ic('globe') + t('prof.lang') + '</label><div class="seg lang"><button type="button" data-lang="sv" aria-pressed="' + (LANG === 'sv') + '">Svenska</button><button type="button" data-lang="en" aria-pressed="' + (LANG === 'en') + '">English</button></div><div class="pml"><button type="button" class="btn sm" data-rename>' + t('prof.rename') + '</button><a class="btn sm" href="#pet">' + t('prof.see') + ' · ' + S.badges.length + '/' + N.badges.length + '</a></div><button type="button" class="btn sm danger" data-reset>' + t('prof.reset') + '</button>';
   m.hidden = false; $('#profbtn').setAttribute('aria-expanded', 'true');
 }
 function setLang(l){ LANG = l; try{ localStorage.setItem(LKEY, l); }catch(e){} renderChrome(); renderMini(); renderSide(); const y = window.scrollY; route(); window.scrollTo(0, y); profMenu(true); }
@@ -750,8 +670,6 @@ function setLang(l){ LANG = l; try{ localStorage.setItem(LKEY, l); }catch(e){} r
 document.addEventListener('click', e => {
   if(e.target.closest('#profbtn')){ profMenu($('#prof').hidden); return; }
   const lb = e.target.closest('[data-lang]'); if(lb){ setLang(lb.dataset.lang); return; }
-  const mb = e.target.closest('[data-mapm]'); if(mb){ MAPM = mb.dataset.mapm === 'a' ? 'a' : 'b'; try{ localStorage.setItem(MKEY, MAPM); }catch(err){} hideTip(); const y = window.scrollY; route(); window.scrollTo(0, y); profMenu(true); return; }
-  const rb = e.target.closest('[data-rtm]'); if(rb){ RTM = rb.dataset.rtm === 'a' ? 'a' : 'b'; try{ localStorage.setItem(RKEY, RTM); }catch(err){} const y = window.scrollY; route(); window.scrollTo(0, y); profMenu(true); return; }
   if(!e.target.closest('#prof') && !$('#prof').hidden) profMenu(false);
   if(e.target.closest('#prof a')) profMenu(false);
   const g = e.target.closest('[data-gear]');
@@ -761,11 +679,9 @@ document.addEventListener('click', e => {
     if(e.target.closest('[data-rename]')){ profMenu(false); nameModal(); return; }
   const rs = e.target.closest('[data-reset]');
   if(rs){ if(rs.dataset.sure){ S = fresh(); save(); profMenu(false); location.hash = '#map'; route(); renderSide(); renderMini(); nameModal(); } else { rs.dataset.sure = 1; rs.textContent = t('prof.sure'); } return; }
-  const st = e.target.closest('.st[data-st]'); if(st){ location.hash = '#st-' + st.dataset.st; }
 });
 document.addEventListener('keydown', e => {
   if(e.key === 'Escape' && !$('#prof').hidden) profMenu(false);
-  const st = e.target.closest && e.target.closest('.st[data-st]'); if(st && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); location.hash = '#st-' + st.dataset.st; }
 });
 
 function nameModal(){

@@ -7,16 +7,11 @@
 @media(max-width:600px){.jobpick{flex-direction:column;align-items:stretch}}
 .mapwrap{overflow-x:auto;border-radius:16px;border:2px solid var(--line);background:var(--land);box-shadow:0 3px 0 var(--shade);scrollbar-width:thin}
 .mapwrap svg{display:block;width:100%;min-width:760px;height:auto}
-.st{cursor:pointer}.st.dim{opacity:.38}
-.st text{font:600 22px 'Bricolage Grotesque',sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:7px;stroke-linejoin:round}
-.st .jt{font-size:20px;fill:var(--blue);font-weight:700}
-.st:hover .dot{stroke:var(--blue)}.st:focus{outline:none}.st:focus-visible .dot{stroke:var(--yel);stroke-width:8}
 .area{font:700 36px 'Bricolage Grotesque',sans-serif;fill:var(--mute);opacity:.5}.river{font:italic 600 19px Figtree,sans-serif;fill:var(--blue);opacity:.8}
 .ping{animation:ping 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ping{0%{transform:scale(.6);opacity:.6}100%{transform:scale(1.5);opacity:0}}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:var(--mute);font-weight:700}
 .legend span{display:inline-flex;align-items:center;gap:6px}
-.lg{display:inline-block;width:14px;height:14px;border-radius:50%;border:3px solid var(--ink);background:var(--stop)}
-.lg.an{width:19px;height:19px;border-width:4px}.lg.lit{box-shadow:0 0 0 5px rgba(255,210,63,.8)}
+.lg{display:inline-block;width:14px;height:14px;border-radius:50%;border:3px solid var(--ink);background:var(--stop)}.lg.lit{box-shadow:0 0 0 5px rgba(255,210,63,.8)}
 .hlcard{margin-top:12px;max-width:560px}
 .starter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}@media(min-width:700px){.starter{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .stc{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px;border-radius:13px;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);box-shadow:0 2px 0 var(--shade);transition:transform .18s cubic-bezier(.3,1.6,.5,1)}

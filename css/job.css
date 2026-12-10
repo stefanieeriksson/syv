@@ -18,30 +18,9 @@
 .fact>.ic{position:absolute;left:14px;top:14px;width:26px;height:26px;padding:4px;border-radius:7px;color:#fff;box-sizing:content-box;margin:-4px}
 .fact.f1>.ic{background:var(--mint)}.fact.f2>.ic{background:var(--grape)}.fact.f3>.ic{background:var(--coral)}
 .fact b{display:block;font:700 15px 'Bricolage Grotesque',sans-serif;color:var(--mute);margin-bottom:2px}.fact small{display:block;font-size:13px;color:var(--mute);margin-top:6px;font-weight:500}
-/* routes as tram lines over a time axis */
-.rtw{overflow-x:auto;margin-top:12px;border-radius:14px;border:2px solid var(--line);background:var(--card);box-shadow:0 3px 0 var(--shade);padding:14px 0 10px}
-.rt{display:grid;grid-template-columns:repeat(var(--cols),minmax(50px,1fr));min-width:calc(var(--cols)*50px + 32px);padding:0 16px;row-gap:2px}
-.axis{grid-column:1/-1;display:grid;grid-template-columns:subgrid;border-bottom:2px dashed var(--line);padding-bottom:6px;margin-bottom:6px}
-.axis span{font:700 13.5px Figtree,sans-serif;color:var(--mute);white-space:nowrap}.axis span:first-child{color:var(--ink)}
-.rname{grid-column:1/-1;display:flex;align-items:center;gap:8px;font:700 16px 'Bricolage Grotesque',sans-serif;margin-top:10px}
-.rname i{width:26px;height:9px;border-radius:5px;background:var(--rc)}
-.rrow{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:start}
-.rs{position:relative;padding:28px 10px 4px 0;font-size:14.5px;font-weight:700;line-height:1.3}
-.rs::before{content:"";position:absolute;left:0;right:0;top:9px;height:8px;background:var(--rc);border-radius:4px}
-.rs.end::before{right:auto;width:22px}
-.rd{position:absolute;left:-4px;top:0;width:26px;height:26px;border-radius:50%;background:var(--stop);border:5px solid var(--rc);display:grid;place-items:center}
-.rs.end .rd{background:var(--rc)}
-.rs.sc .rd{border-color:var(--ink);box-shadow:0 0 0 3px var(--yel)}
-.rs.g .rd{width:34px;height:34px;top:-4px;left:-8px;border-radius:6px;background:var(--ink);border-color:var(--ink);color:var(--yel)}.rs.g .rd .ic{width:18px;height:18px}
+/* labels in the ways-in journey planner */
 .rl{display:block}
 .tl{display:inline-block;margin-top:4px;font:800 12.5px Figtree,sans-serif;padding:2px 8px;border-radius:999px;background:var(--yel);color:#2a2000;white-space:nowrap}
-.gate{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}.gate em{font:800 12.5px Figtree,sans-serif;font-style:normal;padding:2px 8px;border-radius:5px;background:var(--ink);color:var(--bg);white-space:nowrap}
-.gate em.dh{background:var(--grape);color:#fff}.gate em.off{opacity:.35}.gate em.dp{background:#3a3f9e;color:#fff}
-.doors{display:flex;gap:16px;align-items:center;margin-top:14px;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--grape) 12%,var(--card));border:2px solid color-mix(in srgb,var(--grape) 35%,var(--line))}
-.doors p{margin:4px 0 0;font-size:15.5px}
-.dimg{flex:none;display:flex;gap:4px}.dimg span{display:grid;place-items:end center;width:84px;height:78px;padding-bottom:8px;border-radius:7px 12px 4px 4px;background:var(--ink);color:var(--bg);font:700 12.5px Figtree;text-align:center;line-height:1.1}
-.dimg span:last-child{background:var(--grape);color:#fff}.dimg.pol{width:60px;height:60px;border-radius:10px;background:#3a3f9e;color:#fff;place-items:center;display:grid}.dimg.pol .ic{width:30px;height:30px}
-@media(max-width:520px){.doors{flex-direction:column;align-items:flex-start}}
 .calc{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 @media(min-width:720px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
 .bigv{font:700 clamp(58px,9vw,86px)/1 'Bricolage Grotesque',sans-serif;color:var(--blue);font-variant-numeric:tabular-nums}
