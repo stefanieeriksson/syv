@@ -12,9 +12,29 @@ A.star = star;
 /* ---------- job stickers (100 x 100): drawn in content/professions/<id>/*.svg, read by js/content.js into window.STICKERS ---------- */
 var J = window.STICKERS || {};
 A._J = J;
+/* A profession without a drawing gets a placeholder on purpose: its initials on a white disc, in the sticker style
+   (white on the sector colour, sector ink, soft shadow), with a small yellow star. tools/check.js warns about it. */
+function titleOf(id){
+  var N = window.NS, b, j = N.jobs[id] || N.more[id] || N.dayJob[id];
+  if(!j) (N.engBranches || []).forEach(function(x){ if(!b && (x.art === id || x.id === id)) b = x; });
+  var t = j ? j.t : b ? b.t : id;
+  return typeof t === 'object' && t ? t.sv : String(t);
+}
+function initials(t){
+  var w = String(t).split(/\s+/).map(function(x){ return x.replace(/[^A-Za-zÅÄÖåäöÉéÜü]/g, ''); }).filter(Boolean);
+  if(!w.length) return '?';
+  return w.length > 1 ? (w[0][0] + w[1][0]).toUpperCase() : w[0][0].toUpperCase() + (w[0][1] || '').toLowerCase();
+}
+A.placeholder = function(id){
+  return '<ellipse cx="50" cy="90" rx="30" ry="4" fill="currentColor" opacity=".28"/>' +
+    '<circle cx="50" cy="47" r="35" fill="#fff"/>' +
+    '<circle cx="50" cy="47" r="28" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 4" opacity=".3"/>' +
+    '<text x="50" y="48" text-anchor="middle" dominant-baseline="central" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="29" fill="currentColor">' + initials(titleOf(id)) + '</text>' +
+    '<path d="' + star(80, 18, 11) + '" fill="#ffd23f"/>';
+};
 A.job = function(id, sec){
   var s = window.NS.sectors[sec] || window.NS.sectors.teknik;
-  return '<svg viewBox="0 0 100 100" aria-hidden="true" style="color:' + s.d + '">' + (J[id] || J.ingenjor) + '</svg>';
+  return '<svg viewBox="0 0 100 100" aria-hidden="true" style="color:' + s.d + '">' + (J[id] || A.placeholder(id)) + '</svg>';
 };
 A.jobIds = Object.keys(J);
 
