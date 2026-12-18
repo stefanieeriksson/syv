@@ -1,8 +1,10 @@
 {
-  "_about": "Which UHR programmes lead to which professions: profession id -> patterns matched against the programme name (case-insensitive regular expressions). Used by tools/build_admissions.py. A programme can lead to several professions.",
+  "_about": "Which UHR programmes lead to which professions: profession id -> patterns matched against the programme name (case-insensitive regular expressions; \\b = word start, so 'inköp' doesn't hit 'Linköping'). A pattern starting with ! excludes: a programme that matches any ! pattern is not linked to that profession. Used by tools/build_admissions.py. A programme can lead to several professions.",
   "larare": [
     "ämneslärar",
-    "gymnasielärar"
+    "gymnasielärar",
+    "!årskurs 7",
+    "!7 ?- ?9"
   ],
   "yrkeslar": [
     "yrkeslärar"
@@ -31,7 +33,8 @@
   "ingenjor": [
     "civilingenjör",
     "högskoleingenjör",
-    "basår"
+    "tekni[a-z-]* ?(?:\\S+ )?basår",
+    "!hälsovetenskap"
   ],
   "medtek": [
     "medicinsk teknik",
@@ -45,20 +48,28 @@
     "ekonomiprogram",
     "business and economics",
     "internationell ekonomi",
-    "international business"
+    "international business",
+    "!arkivarie",
+    "!human resources"
   ],
   "revisor": [
     "ekonomprogram",
     "civilekonom",
     "redovisning",
     "revision",
-    "ekonomiprogram"
+    "ekonomiprogram",
+    "!turism",
+    "!nationalekonom",
+    "!fastighet"
   ],
   "controller": [
     "ekonomprogram",
     "civilekonom",
     "controller",
-    "ekonomiprogram"
+    "ekonomiprogram",
+    "!turism",
+    "!nationalekonom",
+    "!fastighet"
   ],
   "beteende": [
     "beteendevetar",
@@ -82,12 +93,12 @@
     "rättsvetenskap"
   ],
   "systemvet": [
-    "systemvetenskap",
-    "systemvetar",
-    "informatik",
+    "\\bsystemvet",
+    "\\binformatik",
     "software engineering",
     "webbutveckling",
-    "mjukvaru"
+    "mjukvaru",
+    "!bioinformatik"
   ],
   "datasci": [
     "data science",
@@ -97,14 +108,14 @@
     "artificiell intelligens"
   ],
   "itforens": [
-    "forensik",
+    "it-forensik",
     "it-säkerhet",
     "informationssäkerhet",
     "cybersäkerhet"
   ],
   "kriminaltek": [
     "kriminalteknik",
-    "forensisk"
+    "kemi med inriktning mot forensik"
   ],
   "hr": [
     "personalvetar",
@@ -118,14 +129,18 @@
     "offentlig förvaltning",
     "förvaltar",
     "politices kandidat",
-    "statsvetar"
+    "statsvetar",
+    "!ingång för samhällsvetare"
   ],
   "utredare": [
     "samhällsvetar",
     "statsvetenskap",
     "politices kandidat",
     "samhällsanalys",
-    "statsvetar"
+    "statsvetar",
+    "!arkivarie",
+    "!journalistik",
+    "!ingång för samhällsvetare"
   ],
   "sjoing": [
     "sjöingenjör"
@@ -138,10 +153,11 @@
     "projektledar"
   ],
   "inkop": [
-    "inköp",
+    "\\binköp",
     "logistik",
+    "logistics",
     "supply chain",
-    "logistics"
+    "!basår"
   ],
   "bma": [
     "biomedicinsk analytiker",
@@ -155,10 +171,12 @@
     "audionom"
   ],
   "ambulans": [
-    "sjuksköterske"
+    "sjuksköterske",
+    "!röntgen"
   ],
   "barnmorska": [
-    "sjuksköterske"
+    "sjuksköterske",
+    "!röntgen"
   ],
   "logoped": [
     "logoped"
@@ -178,7 +196,8 @@
   "molbio": [
     "molekylärbiologi",
     "bioteknik",
-    "biomedicin"
+    "biomedicin",
+    "!analytiker"
   ],
   "tolk": [
     "tolk"
@@ -189,10 +208,10 @@
     "upplevelse"
   ],
   "spelljud": [
+    "ljudproduktion",
     "ljuddesign",
-    "speldesign",
-    "spelutveckling",
-    "ljudteknik"
+    "ljudteknik",
+    "utveckling - ljud"
   ],
   "kock": [
     "gastronomi",
@@ -200,17 +219,14 @@
     "måltid"
   ],
   "djur": [
-    "djurvård",
-    "hippolog",
     "djursjukskötar"
   ],
   "vind": [
-    "vindkraft",
-    "energiteknik"
+    "vindkraft"
   ],
   "drift": [
-    "energiteknik",
-    "drifttekni"
+    "\\bdrifttekni(?!.*\\bit)",
+    "!it-drift"
   ],
   "kvalitet": [
     "kvalitet"

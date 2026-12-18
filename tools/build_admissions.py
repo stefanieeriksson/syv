@@ -10,7 +10,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 regions = json.load(open(os.path.join(ROOT, 'content/world/regions.json')))
 CITY = {c.lower(): r['id'] for r in regions for c in r['cities']}
 CITY.update({'ortsoberoende': 'dist', 'internet mm': 'dist'})
-match = {k: [re.compile(p, re.I) for p in v] for k, v in json.load(open(os.path.join(ROOT, 'content/admissions/match.json'))).items() if not k.startswith('_')}
+RULES = {k: v for k, v in json.load(open(os.path.join(ROOT, 'content/admissions/match.json'))).items() if not k.startswith('_')}
+match = {k: ([re.compile(p, re.I) for p in v if not p.startswith('!')], [re.compile(p[1:], re.I) for p in v if p.startswith('!')]) for k, v in RULES.items()}
+# programmes a gymnasium student can't apply to: entry to a later term, or only for people with work experience
+NOT_FOR_STUDENTS = re.compile(r'senare del|erfarenhetsbaserad|yrkeserfarenhe|yrkesverksam', re.I)
 files = sorted(glob.glob(os.path.join(SRC, 'HT2?-Urval2.csv')))
 terms = ['HT20' + os.path.basename(f)[2:4] for f in files]
 P = {}  # (name, school, city) -> programme
@@ -33,10 +36,11 @@ out, unmatched, nocity = [], collections.Counter(), collections.Counter()
 for p in P.values():
     recent = [p['k'].get(t, {}) for t in terms[-2:]]
     if not any('BI' in g or 'HP' in g for g in recent): continue  # no longer offered, or not open to gymnasium grades / HP
+    if NOT_FOR_STUDENTS.search(p['n']): continue
     if re.search(r'kompletterande pedagogisk|\bkpu\b|påbyggnad|magister|master', p['n'], re.I): continue  # for people who already have a degree
     p['r'] = CITY.get(p['o'].lower(), '')
     if not p['r']: nocity[p['o']] += 1
-    p['j'] = [j for j, pats in match.items() if any(x.search(p['n']) for x in pats)]
+    p['j'] = [j for j, (yes, no) in match.items() if any(x.search(p['n']) for x in yes) and not any(x.search(p['n']) for x in no)]
     if p['o'] == 'Ortsoberoende': p['o'] = 'Distans'
     if not p['j']: unmatched[p['n']] += p['size']
     out.append({'n': p['n'], 's': p['s'], 'o': p['o'], 'r': p['r'], 'c': p['code'], 'j': p['j'], 'k': p['k']})

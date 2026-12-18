@@ -23,7 +23,8 @@
     loading: ['Hämtar antagningssiffror…', 'Loading admission figures…'],
     nodata: ['Antagningssiffrorna är inte inlagda än. De kommer från UHR:s statistik och läggs in här när de är hämtade.', 'The admission figures are not in yet. They come from UHR’s statistics and show up here once fetched.'],
     count: ['{0} program', '{0} programmes'], empty: ['Inget program matchar filtren.', 'No programme matches the filters.'], more: ['Visa {0} till', 'Show {0} more'],
-    other: ['Övriga program', 'Other programmes']
+    other: ['Övriga program', 'Other programmes'],
+    basar: ['Basår: ett extra år som ger dig behörigheten', 'Foundation year: one extra year that makes you eligible']
   };
   let C = null; // the context from app.js
   const L = () => C.LANG === 'en' ? 1 : 0;
@@ -82,7 +83,7 @@
     const b = best(p), v = b.top, tr = trend(p);
     const pill = v ? '<span class="gst ' + v.st + '">' + s(v.st) + (v.st !== 'allIn' && v.st !== 'none' ? ' <small>' + s('via') + ' ' + (v.g === 'HP' ? 'HP' : 'BI') + '</small>' : '') + (v.st === 'under' ? ' <small>' + s('miss', fmt(v.gap, v.g === 'HP' ? 2 : 2)) + '</small>' : '') + '</span>' : '<span class="gst none">' + s('none') + '</span>';
     const fig = (g, d) => { const x = g === 'BI' ? b.a : b.b; if (!x) return ''; if (x.st === 'allIn') return '<span><b>' + g + '</b> ' + s('allIn') + '</span>'; return '<span><b>' + g + '</b> ' + fmt(x.last, d) + ' <small>(' + s('range3') + ' ' + fmt(x.lo, d) + '–' + fmt(x.hi, d) + ')</small></span>'; };
-    return '<li class="gp"><div class="gpn"><b>' + C.esc(p.n) + '</b><small>' + C.esc(p.s) + (p.o ? ' · ' + C.esc(p.o) : '') + '</small></div><div class="gpf">' + fig('BI', 2) + fig('HP', 2) + '</div><div class="gpt">' + spark(p) + (tr ? '<small>' + s('trend') + ': ' + s(tr) + '</small>' : '') + '</div>' + pill + '</li>';
+    return '<li class="gp"><div class="gpn"><b>' + C.esc(p.n) + '</b>' + (/basår/i.test(p.n) ? '<span class="gtag">' + s('basar') + '</span>' : '') + '<small>' + C.esc(p.s) + (p.o ? ' · ' + C.esc(p.o) : '') + '</small></div><div class="gpf">' + fig('BI', 2) + fig('HP', 2) + '</div><div class="gpt">' + spark(p) + (tr ? '<small>' + s('trend') + ': ' + s(tr) + '</small>' : '') + '</div>' + pill + '</li>';
   }
   // Map mode: every study town as a ring split by the same verdicts as the list (safe, on the edge, below …),
   // sized by how many programmes match the filters there. Click a town to list its programmes beside the map.

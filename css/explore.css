@@ -140,3 +140,4 @@
 .gbar{display:flex;gap:2px;height:10px;border-radius:3px;overflow:hidden}.gbar i{border-radius:0}
 .gside .gp{grid-template-columns:minmax(0,2fr) minmax(0,1.5fr) 150px}.gside .gpt{display:none}
 @media(max-width:900px){.gmapw{grid-template-columns:1fr}.gmapc{position:static}.gmap{max-height:70vh}}
+.gtag{display:inline-block;margin:2px 0;padding:1px 8px;border-radius:999px;background:var(--card2);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mute)}
