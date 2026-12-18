@@ -1,0 +1,199 @@
+{
+  "who": {
+    "sv": "Data scientist på en spelstudio på Lindholmen",
+    "en": "Data scientist at a game studio at Lindholmen"
+  },
+  "steps": [
+    {
+      "tm": "09:00",
+      "sc": "office",
+      "x": {
+        "sv": "Morgonmöte. Antalet spelare sjönk med 12 procent i helgen. Vd:n vill veta varför till lunch.",
+        "en": "Morning meeting. The number of players dropped 12 percent over the weekend. The CEO wants to know why by lunch."
+      },
+      "pet": {
+        "sv": "12 procent. Jag tappar också intresse på helger. Då är det strandvecka.",
+        "en": "12 percent. I lose interest at weekends too. Beach season."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga vad som ändrades i fredags",
+            "en": "Ask what changed on Friday"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "En ny uppdatering släpptes fredag kväll. Det är din första ledtråd, och den kostade dig en fråga.",
+            "en": "A new update was released on Friday evening. That's your first clue, and it cost you one question."
+          }
+        ],
+        [
+          {
+            "sv": "Öppna datan och börja gräva direkt",
+            "en": "Open the data and start digging right away"
+          },
+          "laptop",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "Du hittar mycket, men det tar en timme innan du ens vet var du ska titta. Att fråga folk först sparar ofta tid.",
+            "en": "You find a lot, but it's an hour before you even know where to look. Asking people first often saves time."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ds1"
+    },
+    {
+      "tm": "11:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Produktchefen: ”Kan du bygga en AI som förutsäger vilka spelare som tänker sluta, så vi kan ge dem gratis grejer?”",
+        "en": "The product manager: \"Can you build an AI that predicts which players are about to quit, so we can give them free stuff?\""
+      },
+      "pet": {
+        "sv": "Förutsäga? Jag förutsäger att någon tappar en glass vid Liseberg i dag.",
+        "en": "Predict? I predict someone will drop an ice cream at Liseberg today."
+      },
+      "c": [
+        [
+          {
+            "sv": "”Ja, men först: hur många av spelarna är under 18?”",
+            "en": "\"Yes, but first: how many players are under 18?\""
+          },
+          "eye",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Ungefär hälften. Att rikta erbjudanden till barn har särskilda regler. Det blir en längre men bättre diskussion.",
+            "en": "About half. Targeting offers at children has special rules. It becomes a longer but better discussion."
+          }
+        ],
+        [
+          {
+            "sv": "”Absolut, jag kan ha något om en vecka.”",
+            "en": "\"Sure, I can have something in a week.\""
+          },
+          "chart",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Du bygger den. Men ingen hade frågat om det är okej att rikta köperbjudanden till 13-åringar. Det dyker upp sen.",
+            "en": "You build it. But nobody had asked whether it's okay to target purchase offers at 13-year-olds. That comes up later."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ds2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med speldesignerna. En av dem: ”Datan säger ju vad som helst om man vill.”",
+        "en": "Lunch with the game designers. One of them: \"Data says whatever you want it to.\""
+      },
+      "pet": {
+        "sv": "Data säger att jag är 100 procent hungrig. Det stämmer.",
+        "en": "Data says I'm 100 percent hungry. That's accurate."
+      },
+      "c": [
+        [
+          {
+            "sv": "”Bara om man fuskar. Därför visar jag alltid hur jag räknat.”",
+            "en": "\"Only if you cheat. That's why I always show my workings.\""
+          },
+          "check",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Hon blir nyfiken. Ni bestämmer att designerna får se hela analysen nästa gång, inte bara slutsatsen.",
+            "en": "She gets curious. You agree the designers will see the whole analysis next time, not just the conclusion."
+          }
+        ],
+        [
+          {
+            "sv": "Skratta och byt ämne",
+            "en": "Laugh and change the subject"
+          },
+          "food",
+          {
+            "e": 2
+          },
+          "S",
+          {
+            "sv": "Lugnt. Men misstron finns kvar, och nästa gång ifrågasätter hon dina siffror på mötet.",
+            "en": "Relaxed. But the mistrust is still there, and next time she questions your numbers in the meeting."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ds3"
+    },
+    {
+      "tm": "17:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen från Lindholmen. Analysen visade att kraschen på Android låg bakom tappet. Felet är rättat, spelarna är tillbaka.",
+        "en": "The tram from Lindholmen. The analysis showed the Android crash was behind the drop. The bug is fixed, the players are back."
+      },
+      "pet": {
+        "sv": "Spelarna kom tillbaka. Som jag, när någon öppnar en chipspåse.",
+        "en": "The players came back. Like me, when someone opens a bag of crisps."
+      },
+      "c": [
+        [
+          {
+            "sv": "Skriv ner hur du hittade felet, till nästa gång",
+            "en": "Write down how you found the bug, for next time"
+          },
+          "pen",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Nästa gång tar det tio minuter i stället för tre timmar. Det är så ett team blir snabbare.",
+            "en": "Next time it'll take ten minutes instead of three hours. That's how a team gets faster."
+          }
+        ],
+        [
+          {
+            "sv": "Spela spelet själv en stund",
+            "en": "Play the game yourself for a bit"
+          },
+          "game",
+          {
+            "e": 3
+          },
+          "A",
+          {
+            "sv": "Du märker saker som inte syns i datan: musiken är bra, menyerna är röriga. Data är inte allt.",
+            "en": "You notice things that don't show in the data: the music is good, the menus are messy. Data isn't everything."
+          }
+        ]
+      ]
+    }
+  ]
+}

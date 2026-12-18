@@ -1,18 +1,174 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Trafikplanerare",
-  "sec": "teknik",
-  "r": "IC",
-  "s": ["data", "ideas", "desk"],
-  "fc": "cloud",
-  "gem": 1,
-  "sub": {"sv": "Någon planerade din spårvagn", "en": "Transport planner"},
-  "does": {
-    "sv": "Bestäm var spårvagnar och bussar går, och hur ofta. Någon planerade din väg till skolan.",
-    "en": "Decide where the trams and buses go, and how often. Someone planned your commute."
+  "sub": {
+    "sv": "Någon planerade din spårvagn",
+    "en": "Transport planner"
   },
-  "route": {"sv": "Samhällsplanering eller ingenjör", "en": "Urban planning or engineering"},
-  "workplaces": ["vasttrafik", "stadsbygg"],
-  "hobbies": [],
-  "sticker": "sticker.svg"
+  "sec": "teknik",
+  "r": "ICE",
+  "s": [
+    "data",
+    "ideas",
+    "outdoor"
+  ],
+  "fc": "sun",
+  "gem": 1,
+  "sticker": "sticker.svg",
+  "does": {
+    "sv": "Planera hur folk tar sig fram i staden: var cykelbanor, busskörfält och övergångsställen ska ligga, hur trafikljusen ska gå, och vad som händer när en gata stängs. Räkna, rita, och lyssna på arga grannar.",
+    "en": "Plan how people get around the city: where bike lanes, bus lanes and crossings go, how traffic lights should run, and what happens when a street closes. Count, draw, and listen to angry neighbours."
+  },
+  "workplaces": [
+    "stadsbygg",
+    "vasttrafik",
+    "teknikkonsult"
+  ],
+  "hobbies": [
+    "fantasy",
+    "gaming",
+    "community"
+  ],
+  "gear": "hardhat",
+  "pay": {
+    "sv": "Runt 36 000 kr som ny, 42 000–52 000 kr med erfarenhet.",
+    "en": "Around 36,000 kr as a new starter, 42,000–52,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Kontorstider, med en del ute på stan och kvällsmöten med boende.",
+    "en": "Office hours, with some time out in the city and evening meetings with residents."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Matematik 3b eller 3c (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Mathematics 3b or 3c (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Samhällsplanering eller bygg- och samhällsplanering (3 år, t.ex. Stockholm, Karlstad eller Borlänge)",
+            "en": "Urban planning, or building and urban planning (3 years, e.g. Stockholm, Karlstad or Borlänge)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Trafikplanerare på kommun eller konsultbolag",
+            "en": "Traffic planner at a council or consultancy"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Civilingenjör i väg- och vattenbyggnad (5 år, t.ex. Chalmers)",
+            "en": "MSc in civil engineering (5 years, e.g. Chalmers)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Trafikingenjör: signaler, kapacitet och säkerhet",
+            "en": "Traffic engineer: signals, capacity and safety"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Kulturgeografi eller statsvetenskap (3 år)",
+            "en": "Human geography or political science (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Jobba med kollektivtrafik på region eller Västtrafik",
+            "en": "Work with public transport at the region or Västtrafik"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Trafikplanerare",
+            "en": "Traffic planner"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "landskap",
+    "arkitekt",
+    "ingenjor",
+    "lantmatare",
+    "datasci"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "samhällsplanering",
+      "en": "urban planning"
+    },
+    "p": [
+      {
+        "to": "arkitekt",
+        "e": 2,
+        "x": {
+          "sv": "Stadsplanerare: hela kvarter, inte bara gatorna.",
+          "en": "Urban planner: whole blocks, not just the streets."
+        }
+      },
+      {
+        "to": "landskap",
+        "e": 2,
+        "x": {
+          "sv": "Parker och torg, där folk ska vilja stanna.",
+          "en": "Parks and squares, where people want to stay."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Kollektivtrafikplanerare",
+          "en": "Public transport planner"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Linjer och tidtabeller hos Västtrafik.",
+          "en": "Routes and timetables at Västtrafik."
+        }
+      },
+      {
+        "to": "lantmatare",
+        "e": 1,
+        "x": {
+          "sv": "Mät och kartlägg marken som allt byggs på.",
+          "en": "Measure and map the land everything is built on."
+        }
+      },
+      {
+        "to": "datasci",
+        "e": 1,
+        "x": {
+          "sv": "Analysera resdata från miljontals resor.",
+          "en": "Analyse travel data from millions of journeys."
+        }
+      }
+    ]
+  }
 }

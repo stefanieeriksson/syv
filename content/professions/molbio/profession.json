@@ -1,18 +1,205 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Molekylärbiolog",
+  "sub": {
+    "sv": "Biologin bakom nya mediciner",
+    "en": "Molecular biologist"
+  },
   "sec": "forsk",
-  "r": "I",
-  "s": ["things", "data", "ideas"],
+  "r": "IRC",
+  "s": [
+    "things",
+    "ideas",
+    "data"
+  ],
   "fc": "cloud",
   "gem": 1,
-  "sub": {"sv": "Biologin bakom nya mediciner", "en": "Molecular biologist"},
+  "sticker": "sticker.svg",
   "does": {
-    "sv": "Jobba med biologin bakom nya mediciner i ett forskningslabb.",
-    "en": "Work on the biology behind new medicines in a research lab."
+    "sv": "Undersöka liv på DNA-nivå: hur gener fungerar, varför bakterier blir resistenta, hur ett nytt läkemedel påverkar en cell. Pipettera, köra försök som ofta misslyckas, läsa resultat och göra om, tills det håller.",
+    "en": "Study life at the DNA level: how genes work, why bacteria become resistant, how a new drug affects a cell. Pipette, run experiments that often fail, read the results and try again, until it holds up."
   },
-  "route": {"sv": "Naturvetenskaplig examen, ofta doktorsexamen", "en": "Science degree, often a PhD"},
-  "workplaces": ["azn", "universeum", "chalmers", "gu"],
-  "hobbies": ["cook", "makeup"],
-  "sticker": "sticker.svg"
+  "workplaces": [
+    "gu",
+    "azn",
+    "chalmers",
+    "sahlgrenska",
+    "universeum"
+  ],
+  "hobbies": [
+    "cook",
+    "makeup",
+    "youtube"
+  ],
+  "gear": "goggles",
+  "pay": {
+    "sv": "Doktorander får lön, runt 30 000–35 000 kr. I industrin runt 38 000 kr som ny, 45 000–60 000 kr med erfarenhet.",
+    "en": "PhD students are paid, around 30,000–35,000 kr. In industry around 38,000 kr as a new starter, 45,000–60,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Flexibla tider, men experiment bestämmer ibland: celler måste matas även på helger.",
+    "en": "Flexible hours, but experiments sometimes decide: cells need feeding at weekends too."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Biologi 2, Fysik 1, Kemi 2 och Matematik 4 (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Biology 2, Physics 1, Chemistry 2 and Mathematics 4 (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Molekylärbiologi, kandidat (3 år, t.ex. Göteborg, Uppsala eller Stockholm)",
+            "en": "Molecular biology, bachelor's (3 years, e.g. Gothenburg, Uppsala or Stockholm)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Master i molekylärbiologi (2 år)",
+            "en": "Master's in molecular biology (2 years)"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Labbjobb i industrin, till exempel läkemedel",
+            "en": "Lab job in industry, for example pharmaceuticals"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Molekylärbiologi, kandidat (3 år)",
+            "en": "Molecular biology, bachelor's (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Master (2 år)",
+            "en": "Master's (2 years)"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Doktorand, med lön (4–5 år)",
+            "en": "PhD student, paid (4–5 years)"
+          }
+        },
+        {
+          "y": 10,
+          "l": {
+            "sv": "Forskare",
+            "en": "Researcher"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Biomedicinsk analytiker (3 år) och jobba på sjukhuslabb",
+            "en": "Biomedical scientist (3 years) and work in a hospital lab"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Läs en master i molekylärbiologi",
+            "en": "Take a master's in molecular biology"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Forskningslabb",
+            "en": "Research lab"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "bma",
+    "apotekare",
+    "ingenjor",
+    "lakare",
+    "datasci"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "molekylärbiologi",
+      "en": "molecular biology"
+    },
+    "p": [
+      {
+        "to": "bma",
+        "e": 1,
+        "x": {
+          "sv": "Biomedicinsk analytiker: analysera prov på sjukhuset.",
+          "en": "Biomedical scientist: analyse samples at the hospital."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Läkemedelsindustrin",
+          "en": "The pharmaceutical industry"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Utveckla och testa nya läkemedel, till exempel i Mölndal.",
+          "en": "Develop and test new medicines, for example in Mölndal."
+        }
+      },
+      {
+        "to": "datasci",
+        "e": 1,
+        "x": {
+          "sv": "Bioinformatik: analysera DNA med programmering.",
+          "en": "Bioinformatics: analyse DNA with programming."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Patentrådgivare",
+          "en": "Patent adviser"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Hjälp företag att skydda sina uppfinningar. Kräver koll på både biologi och juridik.",
+          "en": "Help companies protect their inventions. Needs both biology and law."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Gymnasielärare i biologi och kemi",
+          "en": "Upper secondary biology and chemistry teacher"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Med en kompletterande lärarutbildning.",
+          "en": "With a supplementary teacher training course."
+        }
+      }
+    ]
+  }
 }

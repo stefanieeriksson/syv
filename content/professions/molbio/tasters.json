@@ -1,0 +1,352 @@
+{
+  "mb1": {
+    "g": "clues",
+    "n": {
+      "sv": "Bandet i kontrollen",
+      "en": "The band in the control"
+    },
+    "picks": 3,
+    "conn": {
+      "sv": "…listar ut varför kakan inte jäste: var det jästen, ugnen eller receptet?",
+      "en": "…work out why the cake didn't rise: was it the yeast, the oven or the recipe?"
+    },
+    "how": {
+      "sv": "Det negativa kontrollprovet innehåller allt utom DNA, så det ska vara tomt. Ändå syns ett band. Kolla tre saker. Sen bestämmer du vad som troligen hänt.",
+      "en": "The negative control contains everything except DNA, so it should be empty. Yet a band shows up. Check three things. Then decide what most likely happened."
+    },
+    "clues": [
+      {
+        "t": {
+          "sv": "Hur stort är bandet?",
+          "en": "How big is the band?"
+        },
+        "ic": "eye",
+        "k": {
+          "sv": "Exakt samma storlek som i dina riktiga prov.",
+          "en": "Exactly the same size as in your real samples."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vilket vatten användes?",
+          "en": "Which water was used?"
+        },
+        "ic": "drop",
+        "k": {
+          "sv": "Samma flaska som hela labbet använt i tre veckor.",
+          "en": "The same bottle the whole lab has used for three weeks."
+        }
+      },
+      {
+        "t": {
+          "sv": "Fick kollegorna också band?",
+          "en": "Did colleagues get bands too?"
+        },
+        "ic": "people",
+        "k": {
+          "sv": "Ja, två till har fått band i sina kontroller i veckan.",
+          "en": "Yes, two others got bands in their controls this week."
+        }
+      },
+      {
+        "t": {
+          "sv": "Var maskinen rätt inställd?",
+          "en": "Was the machine set correctly?"
+        },
+        "ic": "tool",
+        "k": {
+          "sv": "Ja, samma program som alltid.",
+          "en": "Yes, the same programme as always."
+        }
+      },
+      {
+        "t": {
+          "sv": "Var gelen ny?",
+          "en": "Was the gel new?"
+        },
+        "ic": "list",
+        "k": {
+          "sv": "Ja, nygjuten i morse.",
+          "en": "Yes, freshly made this morning."
+        }
+      },
+      {
+        "t": {
+          "sv": "Bytte du pipettspets mellan proven?",
+          "en": "Did you change pipette tips between samples?"
+        },
+        "ic": "check",
+        "k": {
+          "sv": "Ja, varje gång.",
+          "en": "Yes, every time."
+        }
+      }
+    ],
+    "dx": [
+      {
+        "t": {
+          "sv": "Maskinen är trasig",
+          "en": "The machine is broken"
+        }
+      },
+      {
+        "t": {
+          "sv": "Vattenflaskan har blivit förorenad med DNA",
+          "en": "The water bottle has been contaminated with DNA"
+        },
+        "ok": 1
+      },
+      {
+        "t": {
+          "sv": "Du har slarvat med pipettspetsarna",
+          "en": "You've been careless with the pipette tips"
+        }
+      },
+      {
+        "t": {
+          "sv": "Gelen var dålig",
+          "en": "The gel was bad"
+        }
+      }
+    ],
+    "dxPro": {
+      "sv": "De flesta forskare skulle landa i:",
+      "en": "Most researchers would land on:"
+    },
+    "pro": {
+      "sv": "PCR kopierar DNA miljontals gånger, så en enda osynlig droppe räcker för att förstöra ett försök. Därför har varje försök en negativ kontroll. När den visar något letar man efter det alla har gemensamt, här vattnet, och slänger det.",
+      "en": "PCR copies DNA millions of times, so one invisible drop is enough to ruin an experiment. That's why every experiment has a negative control. When it shows something, you look for what everyone has in common, here the water, and throw it out."
+    }
+  },
+  "mb2": {
+    "g": "gel",
+    "n": {
+      "sv": "Läs gelen",
+      "en": "Read the gel"
+    },
+    "conn": {
+      "sv": "…jämför två streckkoder och ser direkt om det är samma vara.",
+      "en": "…compare two barcodes and see at once whether it's the same product."
+    },
+    "how": {
+      "sv": "På en gel vandrar DNA-bitar olika långt beroende på storlek. Varje prov blir ett mönster av band. Jämför med referensen och tryck på den brunn som matchar.",
+      "en": "On a gel, pieces of DNA travel different distances depending on their size. Each sample becomes a pattern of bands. Compare with the reference and tap the lane that matches."
+    },
+    "ladder": [
+      15,
+      30,
+      45,
+      60,
+      75,
+      90
+    ],
+    "puzzles": [
+      {
+        "q": {
+          "sv": "Vilken bakterie bär på resistensgenen? Referensen är en bakterie som vi vet har den.",
+          "en": "Which bacterium carries the resistance gene? The reference is a bacterium we know has it."
+        },
+        "ref": {
+          "n": {
+            "sv": "Har genen",
+            "en": "Has the gene"
+          },
+          "bands": [
+            62
+          ]
+        },
+        "lanes": [
+          {
+            "n": {
+              "sv": "A",
+              "en": "A"
+            },
+            "bands": []
+          },
+          {
+            "n": {
+              "sv": "B",
+              "en": "B"
+            },
+            "bands": [
+              40
+            ]
+          },
+          {
+            "n": {
+              "sv": "C",
+              "en": "C"
+            },
+            "bands": [
+              62
+            ]
+          }
+        ],
+        "a": 2,
+        "why": {
+          "sv": "C har ett band på exakt samma ställe. B har ett band, men av fel storlek: det är något annat.",
+          "en": "C has a band in exactly the same place. B has a band, but the wrong size: it's something else."
+        }
+      },
+      {
+        "q": {
+          "sv": "Smittspårning: tjugo personer blev sjuka efter ett bröllop. Vilken mat matchar patienternas bakterie?",
+          "en": "Outbreak tracing: twenty people got ill after a wedding. Which food matches the patients' bacterium?"
+        },
+        "ref": {
+          "n": {
+            "sv": "Patienterna",
+            "en": "The patients"
+          },
+          "bands": [
+            85,
+            60,
+            48,
+            30
+          ]
+        },
+        "lanes": [
+          {
+            "n": {
+              "sv": "Kyckling",
+              "en": "Chicken"
+            },
+            "bands": [
+              80,
+              55,
+              48,
+              22
+            ]
+          },
+          {
+            "n": {
+              "sv": "Gurka",
+              "en": "Cucumber"
+            },
+            "bands": [
+              85,
+              62,
+              40,
+              30
+            ]
+          },
+          {
+            "n": {
+              "sv": "Sallad",
+              "en": "Lettuce"
+            },
+            "bands": [
+              85,
+              60,
+              48,
+              30
+            ]
+          }
+        ],
+        "a": 2,
+        "why": {
+          "sv": "Alla fyra banden matchar. Gurkan liknar, men två band sitter fel: en annan stam.",
+          "en": "All four bands match. The cucumber is similar, but two bands are off: a different strain."
+        }
+      },
+      {
+        "q": {
+          "sv": "Har genen hamnat i bakterien? Rätt resultat ger ett band på referensens storlek.",
+          "en": "Did the gene end up in the bacterium? The right result gives a band the size of the reference."
+        },
+        "ref": {
+          "n": {
+            "sv": "Förväntad storlek",
+            "en": "Expected size"
+          },
+          "bands": [
+            70
+          ]
+        },
+        "lanes": [
+          {
+            "n": {
+              "sv": "Koloni 1",
+              "en": "Colony 1"
+            },
+            "bands": [
+              35
+            ]
+          },
+          {
+            "n": {
+              "sv": "Koloni 2",
+              "en": "Colony 2"
+            },
+            "bands": [
+              70
+            ]
+          },
+          {
+            "n": {
+              "sv": "Koloni 3",
+              "en": "Colony 3"
+            },
+            "bands": [
+              90
+            ]
+          }
+        ],
+        "a": 1,
+        "why": {
+          "sv": "Koloni 2 har rätt storlek. Koloni 1 är för liten (genen kom inte med), koloni 3 har fått med fel bit.",
+          "en": "Colony 2 is the right size. Colony 1 is too small (the gene didn't get in), colony 3 picked up the wrong piece."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En gel är ett av de vanligaste verktygen i ett molekylärbiologiskt labb. Små bitar DNA vandrar längre än stora. Den som kan läsa ett bandmönster kan svara på allt från ”vilken bakterie?” till ”funkade försöket?”.",
+      "en": "A gel is one of the most common tools in a molecular biology lab. Small pieces of DNA travel further than big ones. If you can read a band pattern, you can answer everything from \"which bacterium?\" to \"did the experiment work?\"."
+    }
+  },
+  "mb3": {
+    "g": "timeline",
+    "n": {
+      "sv": "PCR i rätt ordning",
+      "en": "PCR in the right order"
+    },
+    "conn": {
+      "sv": "…följer ett recept där ordningen spelar roll: först smält smör, sen socker, sist mjöl.",
+      "en": "…follow a recipe where the order matters: melt the butter first, then sugar, flour last."
+    },
+    "how": {
+      "sv": "PCR kopierar en bit DNA miljontals gånger. Tryck på stegen i den ordning de görs.",
+      "en": "PCR copies a piece of DNA millions of times. Tap the steps in the order they're done."
+    },
+    "ev": [
+      {
+        "sv": "Blanda DNA, primers, byggstenar och enzym i ett litet rör",
+        "en": "Mix DNA, primers, building blocks and enzyme in a small tube"
+      },
+      {
+        "sv": "Värm till 95 °C: DNA-strängarna släpper från varandra",
+        "en": "Heat to 95 °C: the DNA strands separate"
+      },
+      {
+        "sv": "Kyl till cirka 55 °C: primers fäster vid DNA:t",
+        "en": "Cool to about 55 °C: the primers attach to the DNA"
+      },
+      {
+        "sv": "Värm till 72 °C: enzymet bygger nya strängar",
+        "en": "Heat to 72 °C: the enzyme builds new strands"
+      },
+      {
+        "sv": "Upprepa 30 gånger, och antalet kopior fördubblas varje varv",
+        "en": "Repeat 30 times, and the number of copies doubles each round"
+      },
+      {
+        "sv": "Kör proven på en gel och titta på banden",
+        "en": "Run the samples on a gel and look at the bands"
+      }
+    ],
+    "pro": {
+      "sv": "PCR uppfanns på 1980-talet och fick Nobelpriset. Det används överallt, från forskning till covidtester och brottsutredningar. En molekylärbiolog kör det så ofta att det blir rutin, men varje steg måste ändå vara exakt.",
+      "en": "PCR was invented in the 1980s and won a Nobel Prize. It's used everywhere, from research to covid tests and crime investigations. A molecular biologist runs it so often it becomes routine, but every step still has to be exact."
+    }
+  }
+}

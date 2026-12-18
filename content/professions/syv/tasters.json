@@ -1,0 +1,500 @@
+{
+  "sy1": {
+    "g": "stamp",
+    "n": {
+      "sv": "Är du behörig?",
+      "en": "Are you eligible?"
+    },
+    "conn": {
+      "sv": "…kollar om du har tillräckligt med pengar på kortet innan du lägger varorna på bandet.",
+      "en": "…check you've got enough money on your card before putting your shopping on the belt."
+    },
+    "how": {
+      "sv": "Elever vill veta om de kan söka sin drömutbildning. Läs reglerna och bestäm, en elev i taget. (Förenklat, kolla alltid antagning.se.)",
+      "en": "Students want to know whether they can apply for their dream course. Read the rules and decide, one student at a time. (Simplified, always check antagning.se.)"
+    },
+    "rules": [
+      {
+        "sv": "Alla högskoleprogram kräver gymnasieexamen och godkänt i Svenska 3, Engelska 6 och Matematik 1.",
+        "en": "All university programmes need a diploma and passes in Swedish 3, English 6 and Mathematics 1."
+      },
+      {
+        "sv": "Sjuksköterska kräver dessutom Matematik 2, Naturkunskap 2 och Samhällskunskap 1b.",
+        "en": "Nursing also needs Mathematics 2, Natural Science 2 and Social Studies 1b."
+      },
+      {
+        "sv": "Civilingenjör kräver dessutom Fysik 2, Kemi 1 och Matematik 4.",
+        "en": "Engineering also needs Physics 2, Chemistry 1 and Mathematics 4."
+      },
+      {
+        "sv": "Saknas något kan man läsa in det på komvux.",
+        "en": "If something's missing, you can take it at adult education (komvux)."
+      }
+    ],
+    "btns": [
+      {
+        "id": "yes",
+        "n": {
+          "sv": "Behörig",
+          "en": "Eligible"
+        },
+        "c": "#14b37d"
+      },
+      {
+        "id": "kv",
+        "n": {
+          "sv": "Komvux först",
+          "en": "Komvux first"
+        },
+        "c": "#f5a623"
+      }
+    ],
+    "cases": [
+      {
+        "t": {
+          "sv": "Ella, Ekonomiprogrammet, vill bli sjuksköterska",
+          "en": "Ella, Business programme, wants to be a nurse"
+        },
+        "lines": [
+          {
+            "sv": "Gymnasieexamen: ja",
+            "en": "Diploma: yes"
+          },
+          {
+            "sv": "Har Matematik 2b och Samhällskunskap 1b",
+            "en": "Has Mathematics 2b and Social Studies 1b"
+          },
+          {
+            "sv": "Har Naturkunskap 1b, men inte 2",
+            "en": "Has Natural Science 1b, but not 2"
+          }
+        ],
+        "a": "kv",
+        "k": {
+          "sv": "Naturkunskap 2 saknas. En kurs på komvux, sen kan hon söka.",
+          "en": "Natural Science 2 is missing. One course at komvux, then she can apply."
+        }
+      },
+      {
+        "t": {
+          "sv": "Omar, Naturvetenskapsprogrammet, vill bli civilingenjör",
+          "en": "Omar, Natural Science programme, wants to be an engineer"
+        },
+        "lines": [
+          {
+            "sv": "Gymnasieexamen: ja",
+            "en": "Diploma: yes"
+          },
+          {
+            "sv": "Har Matematik 4, Fysik 2 och Kemi 2",
+            "en": "Has Mathematics 4, Physics 2 and Chemistry 2"
+          },
+          {
+            "sv": "Godkänd i Svenska 3 och Engelska 6",
+            "en": "Passed Swedish 3 and English 6"
+          }
+        ],
+        "a": "yes",
+        "k": {
+          "sv": "Allt finns. Behörig.",
+          "en": "Everything's there. Eligible."
+        }
+      },
+      {
+        "t": {
+          "sv": "Linnea, Barn- och fritidsprogrammet, vill bli förskollärare",
+          "en": "Linnea, Child and Recreation programme, wants to be a preschool teacher"
+        },
+        "lines": [
+          {
+            "sv": "Gymnasieexamen: ja",
+            "en": "Diploma: yes"
+          },
+          {
+            "sv": "Valde Svenska 3 och Engelska 6 som individuellt val",
+            "en": "Chose Swedish 3 and English 6 as electives"
+          },
+          {
+            "sv": "Förskollärare kräver bara grundläggande behörighet",
+            "en": "Preschool teaching only needs basic eligibility"
+          }
+        ],
+        "a": "yes",
+        "k": {
+          "sv": "Smart val i ettan. Från ett yrkesprogram blir man behörig om man väljer rätt kurser.",
+          "en": "A smart choice in year one. From a vocational programme you can become eligible by choosing the right courses."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ali, Elprogrammet, vill bli civilingenjör",
+          "en": "Ali, Electrical programme, wants to be an engineer"
+        },
+        "lines": [
+          {
+            "sv": "Gymnasieexamen: ja",
+            "en": "Diploma: yes"
+          },
+          {
+            "sv": "Har Matematik 2c och Fysik 1",
+            "en": "Has Mathematics 2c and Physics 1"
+          },
+          {
+            "sv": "Saknar Matematik 3–4, Fysik 2 och Kemi 1",
+            "en": "Missing Mathematics 3–4, Physics 2 and Chemistry 1"
+          }
+        ],
+        "a": "kv",
+        "k": {
+          "sv": "Flera kurser saknas, men det går. Ett tekniskt basår på högskolan är också en väg.",
+          "en": "Several courses are missing, but it's doable. A technical foundation year at university is another route."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sara, Samhällsprogrammet, vill bli sjuksköterska",
+          "en": "Sara, Social Science programme, wants to be a nurse"
+        },
+        "lines": [
+          {
+            "sv": "Har Matematik 2b, Naturkunskap 2 och Samhällskunskap 1b",
+            "en": "Has Mathematics 2b, Natural Science 2 and Social Studies 1b"
+          },
+          {
+            "sv": "Underkänd i Engelska 6",
+            "en": "Failed English 6"
+          },
+          {
+            "sv": "Gymnasieexamen: ja",
+            "en": "Diploma: yes"
+          }
+        ],
+        "a": "kv",
+        "k": {
+          "sv": "Engelska 6 ingår i grundläggande behörighet. Läs den på komvux.",
+          "en": "English 6 is part of basic eligibility. Take it at komvux."
+        }
+      },
+      {
+        "t": {
+          "sv": "Noah, Teknikprogrammet, vill bli civilingenjör",
+          "en": "Noah, Technology programme, wants to be an engineer"
+        },
+        "lines": [
+          {
+            "sv": "Gymnasieexamen: ja",
+            "en": "Diploma: yes"
+          },
+          {
+            "sv": "Har Matematik 4, Fysik 2 och Kemi 1",
+            "en": "Has Mathematics 4, Physics 2 and Chemistry 1"
+          },
+          {
+            "sv": "Godkänd i Svenska 3 och Engelska 6",
+            "en": "Passed Swedish 3 and English 6"
+          }
+        ],
+        "a": "yes",
+        "k": {
+          "sv": "Behörig. Nu handlar det om betygen och högskoleprovet.",
+          "en": "Eligible. Now it's about grades and the SweSAT."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En studie- och yrkesvägledare kan behörighetsreglerna utantill, men säger aldrig ”det går inte”. Nästan allt går, frågan är bara hur lång vägen blir. Att visa vägen är jobbet.",
+      "en": "A careers counsellor knows the eligibility rules by heart, but never says \"you can't\". Almost everything is possible, the question is just how long the road is. Showing the road is the job."
+    }
+  },
+  "sy2": {
+    "g": "dialog",
+    "n": {
+      "sv": "Jag vill hoppa av",
+      "en": "I want to drop out"
+    },
+    "conn": {
+      "sv": "…pratar med en kompis som vill sluta i laget, och försöker förstå varför innan du säger något.",
+      "en": "…talk to a friend who wants to quit the team, and try to understand why before you say anything."
+    },
+    "how": {
+      "sv": "Kevin går i tvåan och har underkänt i fyra ämnen. Han kommer in och säger att han vill hoppa av. Välj vad du säger. Mätaren visar hur mycket hopp han har.",
+      "en": "Kevin is in year two and failing four subjects. He comes in and says he wants to drop out. Choose what to say. The meter shows how much hope he has."
+    },
+    "meter": {
+      "n": {
+        "sv": "Hopp",
+        "en": "Hope"
+      },
+      "start": 20,
+      "lo": {
+        "sv": "Ger upp",
+        "en": "Gives up"
+      },
+      "hi": {
+        "sv": "Ser en väg",
+        "en": "Sees a way"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Kevin: ”Det är ingen idé. Jag fattar ingenting och jag hatar skolan.”",
+          "en": "Kevin: \"There's no point. I don't get anything and I hate school.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det låter tungt. Vad är det som är värst?”",
+              "en": "\"That sounds hard. What's the worst part?\""
+            },
+            "r": {
+              "sv": "”…Matten. Och att alla tror att jag är lat.”",
+              "en": "\"…Maths. And that everyone thinks I'm lazy.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Du kan inte hoppa av, du behöver en examen.”",
+              "en": "\"You can't drop out, you need a diploma.\""
+            },
+            "r": {
+              "sv": "”Okej. Tack för ingenting.”",
+              "en": "\"Okay. Thanks for nothing.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Alla har det jobbigt i tvåan.”",
+              "en": "\"Everyone finds year two hard.\""
+            },
+            "r": {
+              "sv": "”Inte som jag.”",
+              "en": "\"Not like me.\""
+            },
+            "d": -10
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Kevin: ”Jag vill bara börja jobba och tjäna pengar.”",
+          "en": "Kevin: \"I just want to start working and earn money.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Vad skulle du vilja jobba med?”",
+              "en": "\"What would you like to work with?\""
+            },
+            "r": {
+              "sv": "”Bilar, typ. Jag fixar mopeder hemma.”",
+              "en": "\"Cars, sort of. I fix mopeds at home.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Utan examen blir det svårt att få jobb.”",
+              "en": "\"Without a diploma it'll be hard to get a job.\""
+            },
+            "r": {
+              "sv": "”Min kusin fick jobb.”",
+              "en": "\"My cousin got a job.\""
+            },
+            "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Pengar är inte allt.”",
+              "en": "\"Money isn't everything.\""
+            },
+            "r": {
+              "sv": "”Lätt för dig att säga.”",
+              "en": "\"Easy for you to say.\""
+            },
+            "d": -15
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Kevin: ”Så vad ska jag göra då?”",
+          "en": "Kevin: \"So what am I supposed to do?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det finns ett fordonsprogram, och du kan byta. Ska vi titta på det tillsammans?”",
+              "en": "\"There's a vehicle programme, and you can switch. Shall we look at it together?\""
+            },
+            "r": {
+              "sv": "”Går det? Ja.”",
+              "en": "\"Is that possible? Yes.\""
+            },
+            "d": 30
+          },
+          {
+            "t": {
+              "sv": "”Prata med dina föräldrar först.”",
+              "en": "\"Talk to your parents first.\""
+            },
+            "r": {
+              "sv": "”De vet redan att jag suger.”",
+              "en": "\"They already know I'm rubbish.\""
+            },
+            "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Försök plugga lite mer, så går det nog.”",
+              "en": "\"Try studying a bit more and it'll probably be fine.\""
+            },
+            "r": {
+              "sv": "”Jag har försökt.”",
+              "en": "\"I've tried.\""
+            },
+            "d": -15
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Den som vill hoppa av har nästan alltid en anledning som inte syns i betygen. En vägledare lyssnar först, och visar sen vägar eleven inte visste fanns: byta program, läsa i en annan takt, eller komvux senare. Ingen väg är stängd för alltid.",
+      "en": "Someone who wants to drop out almost always has a reason that doesn't show in their grades. A counsellor listens first, then shows paths the student didn't know existed: switch programme, study at a different pace, or komvux later. No road is closed for ever."
+    }
+  },
+  "sy3": {
+    "g": "bins",
+    "n": {
+      "sv": "Vilken väg?",
+      "en": "Which route?"
+    },
+    "conn": {
+      "sv": "…tipsar en kompis om vägen till ett nytt ställe: snabbast, billigast eller enklast?",
+      "en": "…give a friend directions to a new place: fastest, cheapest or easiest?"
+    },
+    "how": {
+      "sv": "Eleverna berättar vad de vill bli och var de står i dag. Dra varje elev till den väg som passar bäst just nu.",
+      "en": "Students tell you what they want to be and where they are now. Drag each student to the route that fits best right now."
+    },
+    "bins": [
+      {
+        "id": "uni",
+        "n": {
+          "sv": "Högskola",
+          "en": "University"
+        },
+        "c": "#2c62e3"
+      },
+      {
+        "id": "yh",
+        "n": {
+          "sv": "Yrkeshögskola (YH)",
+          "en": "Vocational college (YH)"
+        },
+        "c": "#14b37d"
+      },
+      {
+        "id": "kv",
+        "n": {
+          "sv": "Komvux först",
+          "en": "Komvux first"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "job",
+        "n": {
+          "sv": "Jobba direkt",
+          "en": "Work straight away"
+        },
+        "c": "#ef5f50"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Vill bli läkare, har toppbetyg från Natur",
+          "en": "Wants to be a doctor, top grades from the Science programme"
+        },
+        "a": "uni",
+        "k": {
+          "sv": "Läkarprogrammet finns bara på universitet.",
+          "en": "Medicine is only taught at university."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vill bli lokförare och komma ut i jobb snabbt",
+          "en": "Wants to be a train driver and start work quickly"
+        },
+        "a": "yh",
+        "k": {
+          "sv": "Lokförare utbildas på yrkeshögskola, med mycket praktik.",
+          "en": "Train drivers train at vocational college, with lots of practice."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vill bli polis",
+          "en": "Wants to be a police officer"
+        },
+        "a": "uni",
+        "k": {
+          "sv": "Polisutbildningen ges i dag på högskolor.",
+          "en": "Police training is now given at universities."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vill bli sjuksköterska, saknar Naturkunskap 2",
+          "en": "Wants to be a nurse, missing Natural Science 2"
+        },
+        "a": "kv",
+        "k": {
+          "sv": "En kurs på komvux, sen kan hon söka.",
+          "en": "One course at komvux, then she can apply."
+        }
+      },
+      {
+        "t": {
+          "sv": "Har gått El och haft lärlingstid, vill börja som elektriker",
+          "en": "Did the Electrical programme with an apprenticeship, wants to start as an electrician"
+        },
+        "a": "job",
+        "k": {
+          "sv": "Han är redo. Jobba först, plugga mer senare om han vill.",
+          "en": "He's ready. Work first, study more later if he wants."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vill bli systemutvecklare och vill ha mycket praktik",
+          "en": "Wants to be a software developer and wants lots of placement time"
+        },
+        "a": "yh",
+        "k": {
+          "sv": "YH har praktik (LIA) och nära kontakt med arbetsgivare.",
+          "en": "YH includes placements (LIA) and close contact with employers."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vill läsa juridik, men underkänd i Engelska 6",
+          "en": "Wants to study law, but failed English 6"
+        },
+        "a": "kv",
+        "k": {
+          "sv": "Läs engelskan på komvux först. Sen är vägen öppen.",
+          "en": "Take English at komvux first. Then the way is open."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Det finns nästan alltid mer än en väg till samma mål. En vägledare känner till alla, och hjälper eleven att välja den som passar just hen: tid, pengar, hur man lär sig bäst, och vad man orkar.",
+      "en": "There's almost always more than one route to the same goal. A counsellor knows them all, and helps the student choose the one that suits them: time, money, how they learn best, and what they can manage."
+    }
+  }
+}

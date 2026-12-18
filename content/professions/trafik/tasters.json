@@ -1,0 +1,481 @@
+{
+  "tp1": {
+    "g": "signal",
+    "n": {
+      "sv": "Korsningen vid Järntorget",
+      "en": "The Järntorget junction"
+    },
+    "conn": {
+      "sv": "…delar på badrummet hemma på morgonen, när alla ska hinna före sju.",
+      "en": "…share the bathroom at home in the morning, when everyone has to be done before seven."
+    },
+    "how": {
+      "sv": "Ett varv i trafikljusen tar 100 sekunder. 10 av dem är gult och rött för alla. Fördela resten med + och −, och kör en timme. Ingen kö får växa, och folk ska inte behöva vänta för länge i snitt.",
+      "en": "One cycle of the lights takes 100 seconds. 10 of them are amber and red for everyone. Share out the rest with + and −, and run an hour. No queue may grow, and people shouldn't wait too long on average."
+    },
+    "cycle": 100,
+    "lost": 10,
+    "step": 5,
+    "flows": [
+      {
+        "id": "tram",
+        "n": {
+          "sv": "Spårvagn",
+          "en": "Tram"
+        },
+        "u": {
+          "sv": "vagnar/timme, ca 150 pers. i varje",
+          "en": "trams/hour, about 150 people each"
+        },
+        "c": "#2c62e3",
+        "sat": 120,
+        "ppl": 150,
+        "g0": 15,
+        "min": 5
+      },
+      {
+        "id": "bus",
+        "n": {
+          "sv": "Buss",
+          "en": "Bus"
+        },
+        "u": {
+          "sv": "bussar/timme, ca 40 pers. i varje",
+          "en": "buses/hour, about 40 people each"
+        },
+        "c": "#14b37d",
+        "sat": 300,
+        "ppl": 40,
+        "g0": 15,
+        "min": 5
+      },
+      {
+        "id": "bike",
+        "n": {
+          "sv": "Cyklar",
+          "en": "Bikes"
+        },
+        "u": {
+          "sv": "cyklister/timme",
+          "en": "cyclists/hour"
+        },
+        "c": "#f5a623",
+        "sat": 3600,
+        "ppl": 1,
+        "g0": 15,
+        "min": 5
+      },
+      {
+        "id": "car",
+        "n": {
+          "sv": "Bilar",
+          "en": "Cars"
+        },
+        "u": {
+          "sv": "bilar/timme",
+          "en": "cars/hour"
+        },
+        "c": "#ef5f50",
+        "sat": 1800,
+        "ppl": 1.3,
+        "g0": 15,
+        "min": 5
+      }
+    ],
+    "rounds": [
+      {
+        "n": {
+          "sv": "Morgonrusning.",
+          "en": "Morning rush hour."
+        },
+        "d": {
+          "sv": "Vanlig tisdag klockan åtta.",
+          "en": "A normal Tuesday at eight."
+        },
+        "dem": {
+          "tram": 24,
+          "bus": 30,
+          "bike": 900,
+          "car": 450
+        },
+        "maxWait": 30,
+        "yes": {
+          "sv": "Den extra tiden gick till spårvagnen, där flest människor sitter.",
+          "en": "The spare time went to the tram, where most people are."
+        }
+      },
+      {
+        "n": {
+          "sv": "Skolan slutar.",
+          "en": "School's out."
+        },
+        "d": {
+          "sv": "Klockan fyra: dubbelt så många cyklister, färre bilar.",
+          "en": "Four o'clock: twice as many cyclists, fewer cars."
+        },
+        "dem": {
+          "tram": 24,
+          "bus": 30,
+          "bike": 1400,
+          "car": 300
+        },
+        "maxWait": 32,
+        "yes": {
+          "sv": "Exakt rätt. Signaler kan ha olika program för olika tider på dygnet.",
+          "en": "Spot on. Signals can run different programmes at different times of day."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En trafikplanerare räknar människor, inte fordon. En spårvagn med 150 personer som väntar en minut kostar mer tid än 100 bilar som väntar lika länge. Därför får kollektivtrafik och cyklar mer grönt i många städer i dag.",
+      "en": "A traffic planner counts people, not vehicles. A tram with 150 people waiting a minute costs more time than 100 cars waiting just as long. That's why public transport and bikes get more green time in many cities today."
+    }
+  },
+  "tp2": {
+    "g": "data",
+    "n": {
+      "sv": "Räkningarna",
+      "en": "The counts"
+    },
+    "title": {
+      "sv": "Trafikräkning på Linnégatan",
+      "en": "Traffic count on Linnégatan"
+    },
+    "conn": {
+      "sv": "…kollar hur många som faktiskt kom på klassfesten, inte hur många som sa att de skulle komma.",
+      "en": "…check how many people actually came to the class party, not how many said they would."
+    },
+    "how": {
+      "sv": "Byt vy med knapparna och svara på frågorna. Titta på vad siffrorna faktiskt visar.",
+      "en": "Switch view with the buttons and answer the questions. Look at what the numbers actually show."
+    },
+    "views": [
+      {
+        "n": {
+          "sv": "Så kommer kunderna",
+          "en": "How customers come"
+        },
+        "unit": "%",
+        "bars": [
+          {
+            "l": {
+              "sv": "Går",
+              "en": "Walk"
+            },
+            "v": 41
+          },
+          {
+            "l": {
+              "sv": "Spårvagn, buss",
+              "en": "Tram, bus"
+            },
+            "v": 29
+          },
+          {
+            "l": {
+              "sv": "Cykel",
+              "en": "Bike"
+            },
+            "v": 18
+          },
+          {
+            "l": {
+              "sv": "Bil",
+              "en": "Car"
+            },
+            "v": 12,
+            "hi": 1
+          }
+        ],
+        "note": {
+          "sv": "Intervjuer med 600 kunder utanför butikerna.",
+          "en": "Interviews with 600 customers outside the shops."
+        }
+      },
+      {
+        "n": {
+          "sv": "Cyklister per dag",
+          "en": "Cyclists per day"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Jan",
+              "en": "Jan"
+            },
+            "v": 2100
+          },
+          {
+            "l": {
+              "sv": "Apr",
+              "en": "Apr"
+            },
+            "v": 4300
+          },
+          {
+            "l": {
+              "sv": "Jul",
+              "en": "Jul"
+            },
+            "v": 3600
+          },
+          {
+            "l": {
+              "sv": "Okt",
+              "en": "Oct"
+            },
+            "v": 3900
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Olyckor",
+          "en": "Accidents"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Före cykelbanan",
+              "en": "Before the bike lane"
+            },
+            "v": 14
+          },
+          {
+            "l": {
+              "sv": "Efter cykelbanan",
+              "en": "After the bike lane"
+            },
+            "v": 6,
+            "hi": 1
+          }
+        ],
+        "note": {
+          "sv": "Personskador per år, där en ny cykelbana byggdes för tre år sedan.",
+          "en": "Injuries per year where a new bike lane was built three years ago."
+        }
+      }
+    ],
+    "qs": [
+      {
+        "view": 0,
+        "claim": {
+          "sv": "Butiksägaren: ”Utan parkering dör butikerna!”",
+          "en": "Shop owner: \"Without parking, the shops will die!\""
+        },
+        "q": {
+          "sv": "Vad visar intervjuerna?",
+          "en": "What do the interviews show?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Att de flesta kunder kommer med bil",
+              "en": "That most customers come by car"
+            }
+          },
+          {
+            "t": {
+              "sv": "Att ungefär var åttonde kund kommer med bil",
+              "en": "That about one customer in eight comes by car"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Att ingen kommer med bil",
+              "en": "That nobody comes by car"
+            }
+          }
+        ],
+        "why": {
+          "sv": "12 procent. Bilkunderna betyder något, men de är inte de flesta. Det är vanligt att butiker tror att fler kommer med bil än vad som stämmer.",
+          "en": "12 percent. Car customers matter, but they aren't the majority. Shops commonly think more people come by car than actually do."
+        }
+      },
+      {
+        "view": 1,
+        "claim": {
+          "sv": "”Ingen cyklar på vintern ändå.”",
+          "en": "\"Nobody cycles in winter anyway.\""
+        },
+        "q": {
+          "sv": "Stämmer det?",
+          "en": "Is that right?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja",
+              "en": "Yes"
+            }
+          },
+          {
+            "t": {
+              "sv": "Nej, i januari cyklar ungefär hälften så många som i april",
+              "en": "No, in January about half as many cycle as in April"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Det går inte att se",
+              "en": "Can't tell"
+            }
+          }
+        ],
+        "why": {
+          "sv": "2 100 cyklister om dagen i januari är långt från ingen. Och de behöver snöröjda cykelbanor.",
+          "en": "2,100 cyclists a day in January is far from nobody. And they need cleared bike lanes."
+        }
+      },
+      {
+        "view": 2,
+        "q": {
+          "sv": "Vad hände med olyckorna efter cykelbanan?",
+          "en": "What happened to accidents after the bike lane?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "De blev fler",
+              "en": "They went up"
+            }
+          },
+          {
+            "t": {
+              "sv": "De blev mer än hälften färre",
+              "en": "They fell by more than half"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Ingen skillnad",
+              "en": "No difference"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Från 14 till 6. Med små tal kan slumpen spela in, men det pekar tydligt åt rätt håll.",
+          "en": "From 14 to 6. With small numbers chance can play a part, but it clearly points the right way."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Trafikplanering är fullt av starka åsikter. Trafikplanerarens jobb är att ta fram siffrorna, även när de är obekväma, och visa dem så att alla kan förstå.",
+      "en": "Traffic planning is full of strong opinions. The traffic planner's job is to get the numbers, even when they're awkward, and show them so everyone can understand."
+    }
+  },
+  "tp3": {
+    "g": "weigh",
+    "n": {
+      "sv": "Linnégatan",
+      "en": "Linnégatan"
+    },
+    "conn": {
+      "sv": "…bestämmer hur klassrummet ska möbleras så att både grupparbete och prov funkar.",
+      "en": "…decide how to arrange the classroom so both group work and exams work."
+    },
+    "how": {
+      "sv": "Gatan är 18 meter bred och kan inte bli bredare. Ställ in vad som är viktigast, se vilket förslag som vinner, och välj.",
+      "en": "The street is 18 metres wide and can't get wider. Set what matters most, see which proposal wins, and choose."
+    },
+    "crit": [
+      {
+        "k": "folk",
+        "n": {
+          "sv": "Fler människor kommer fram",
+          "en": "More people get through"
+        }
+      },
+      {
+        "k": "saker",
+        "n": {
+          "sv": "Trafiksäkerhet",
+          "en": "Road safety"
+        }
+      },
+      {
+        "k": "kost",
+        "n": {
+          "sv": "Lägre kostnad",
+          "en": "Lower cost"
+        }
+      },
+      {
+        "k": "butik",
+        "n": {
+          "sv": "Butikerna är nöjda",
+          "en": "The shops are happy"
+        }
+      }
+    ],
+    "opts": [
+      {
+        "n": {
+          "sv": "Busskörfält",
+          "en": "Bus lane"
+        },
+        "v": {
+          "folk": 5,
+          "saker": 3,
+          "kost": 4,
+          "butik": 2
+        },
+        "tag": {
+          "sv": "Parkeringen bort, bussarna slipper kön",
+          "en": "Parking goes, buses skip the queue"
+        },
+        "after": {
+          "sv": "Bussarna går tre minuter snabbare. Butikerna klagar ett år, sen märker de att kunderna blev fler.",
+          "en": "The buses run three minutes faster. The shops complain for a year, then notice there are more customers."
+        }
+      },
+      {
+        "n": {
+          "sv": "Bred cykelbana",
+          "en": "Wide bike lane"
+        },
+        "v": {
+          "folk": 4,
+          "saker": 5,
+          "kost": 3,
+          "butik": 3
+        },
+        "tag": {
+          "sv": "Säkrare för cyklister, men bussarna står kvar i kö",
+          "en": "Safer for cyclists, but the buses stay stuck"
+        },
+        "after": {
+          "sv": "Färre cykelolyckor, och cyklandet ökar. Men bussproblemet är kvar.",
+          "en": "Fewer bike accidents, and cycling rises. But the bus problem remains."
+        }
+      },
+      {
+        "n": {
+          "sv": "Behåll som det är",
+          "en": "Keep it as it is"
+        },
+        "v": {
+          "folk": 1,
+          "saker": 2,
+          "kost": 5,
+          "butik": 4
+        },
+        "tag": {
+          "sv": "Billigast, och ingen blir arg i dag",
+          "en": "Cheapest, and nobody gets angry today"
+        },
+        "after": {
+          "sv": "Ingen protesterar. Men köerna växer, och om fem år är problemet större.",
+          "en": "Nobody protests. But the queues grow, and in five years the problem is bigger."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "I en stad finns aldrig plats för allt. Trafikplanerare väger flöde, säkerhet, kostnad och de som bor och jobbar där. Det är politikerna som beslutar, men planeraren visar vad varje val kostar.",
+      "en": "In a city there's never room for everything. Traffic planners weigh flow, safety, cost and the people who live and work there. Politicians decide, but the planner shows what each choice costs."
+    }
+  }
+}

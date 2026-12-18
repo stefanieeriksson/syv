@@ -1,18 +1,193 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Data scientist",
-  "sec": "teknik",
-  "r": "IC",
-  "s": ["data", "desk", "ideas"],
-  "fc": "cloud",
-  "gem": 1,
-  "sub": {"sv": "Mönster i enorma datamängder", "en": "Data scientist"},
-  "does": {
-    "sv": "Hitta mönster i jättestora datamängder, t.ex. hur självkörande bilar ser vägen.",
-    "en": "Find patterns in huge data sets, like how self-driving cars see the road."
+  "sub": {
+    "sv": "Mönster i enorma datamängder",
+    "en": "Data scientist"
   },
-  "route": {"sv": "Ingenjör, matte eller statistik", "en": "Engineering, maths or statistics"},
-  "workplaces": ["azn", "ericsson", "chalmers", "bank", "volvogroup", "volvocars", "spelstudio", "appstudio"],
-  "hobbies": ["gaming", "fantasy", "code"],
-  "sticker": "sticker.svg"
+  "sec": "teknik",
+  "r": "ICR",
+  "s": [
+    "data",
+    "ideas",
+    "desk"
+  ],
+  "fc": "sun",
+  "gem": 1,
+  "sticker": "sticker.svg",
+  "does": {
+    "sv": "Hitta svar i stora mängder data: varför något hände, vad som troligen händer härnäst, och bygga modeller (ofta det som kallas AI) som gör det automatiskt. Programmera i Python, prata med folk som inte gör det, och vara ärlig med vad datan inte visar.",
+    "en": "Find answers in large amounts of data: why something happened, what will probably happen next, and build models (often what's called AI) that do it automatically. Code in Python, talk to people who don't, and be honest about what the data doesn't show."
+  },
+  "workplaces": [
+    "spelstudio",
+    "ericsson",
+    "azn",
+    "volvocars",
+    "bank",
+    "chalmers",
+    "volvogroup",
+    "appstudio"
+  ],
+  "hobbies": [
+    "gaming",
+    "fantasy",
+    "code"
+  ],
+  "gear": "glasses",
+  "pay": {
+    "sv": "Runt 40 000 kr som ny, 50 000–70 000 kr med erfarenhet.",
+    "en": "Around 40,000 kr as a new graduate, 50,000–70,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Kontorstider, ofta flexibelt och delvis hemifrån.",
+    "en": "Office hours, often flexible and partly from home."
+  },
+  "req": {
+    "sv": "Oftast Matematik 4 (eller motsvarande), och för civilingenjör också Fysik 2 och Kemi 1. Kolla programmet på antagning.se.",
+    "en": "Usually Mathematics 4 (or equivalent), and for engineering degrees also Physics 2 and Chemistry 1. Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Civilingenjör i datateknik, teknisk fysik eller data science (5 år)",
+            "en": "MSc in engineering: computer science, engineering physics or data science (5 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Data scientist",
+            "en": "Data scientist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Statistik, matematik eller datavetenskap, kandidat (3 år)",
+            "en": "Statistics, maths or computer science, bachelor's (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Master i data science eller maskininlärning (2 år)",
+            "en": "Master's in data science or machine learning (2 years)"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Data scientist",
+            "en": "Data scientist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: dataanalys eller data engineering (2 år)",
+            "en": "Vocational: data analysis or data engineering (2 years)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Dataanalytiker",
+            "en": "Data analyst"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Väx in i data science, ofta med kurser vid sidan av",
+            "en": "Grow into data science, often with courses on the side"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "systemvet",
+    "ingenjor",
+    "ux",
+    "kriminolog",
+    "utredare"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "data science",
+      "en": "data science"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "ML-ingenjör",
+          "en": "Machine learning engineer"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Mer programmering: få modellerna att fungera i en riktig produkt.",
+          "en": "More coding: get models working in a real product."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Dataanalytiker",
+          "en": "Data analyst"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Mer rapporter och dashboards, mindre modeller.",
+          "en": "More reports and dashboards, fewer models."
+        }
+      },
+      {
+        "to": "ux",
+        "e": 1,
+        "x": {
+          "sv": "Kombinera data med intervjuer och förstå varför användare gör som de gör.",
+          "en": "Combine data with interviews and understand why users do what they do."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Forskare i AI",
+          "en": "AI researcher"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Doktorsexamen och forskning på Chalmers eller ett stort företag.",
+          "en": "A PhD and research at Chalmers or a big company."
+        }
+      },
+      {
+        "to": "kriminolog",
+        "e": 1,
+        "x": {
+          "sv": "Samma metoder, andra frågor: brott, hälsa eller klimat.",
+          "en": "The same methods, different questions: crime, health or climate."
+        }
+      }
+    ]
+  }
 }

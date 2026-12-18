@@ -1,0 +1,704 @@
+{
+  "ds1": {
+    "g": "data",
+    "n": {
+      "sv": "Varför sjönk det?",
+      "en": "Why did it drop?"
+    },
+    "title": {
+      "sv": "Spelare per dag, förra veckan",
+      "en": "Players per day, last week"
+    },
+    "conn": {
+      "sv": "…listar ut varför din mobil plötsligt laddar ur snabbare: hände det efter en uppdatering?",
+      "en": "…work out why your phone suddenly drains faster: did it start after an update?"
+    },
+    "how": {
+      "sv": "Byt vy med knapparna och svara på frågorna. Leta efter vad som ändrades, och var.",
+      "en": "Switch view with the buttons and answer the questions. Look for what changed, and where."
+    },
+    "views": [
+      {
+        "n": {
+          "sv": "Per dag",
+          "en": "By day"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Mån",
+              "en": "Mon"
+            },
+            "v": 41000
+          },
+          {
+            "l": {
+              "sv": "Tis",
+              "en": "Tue"
+            },
+            "v": 40500
+          },
+          {
+            "l": {
+              "sv": "Ons",
+              "en": "Wed"
+            },
+            "v": 41200
+          },
+          {
+            "l": {
+              "sv": "Tor",
+              "en": "Thu"
+            },
+            "v": 42000
+          },
+          {
+            "l": {
+              "sv": "Fre",
+              "en": "Fri"
+            },
+            "v": 47000
+          },
+          {
+            "l": {
+              "sv": "Lör",
+              "en": "Sat"
+            },
+            "v": 41500,
+            "hi": 1
+          },
+          {
+            "l": {
+              "sv": "Sön",
+              "en": "Sun"
+            },
+            "v": 40800,
+            "hi": 1
+          }
+        ],
+        "note": {
+          "sv": "Uppdateringen släpptes fredag kl. 20. En vanlig helg har runt 47 000 spelare per dag.",
+          "en": "The update went out on Friday at 8 pm. A normal weekend has around 47,000 players a day."
+        }
+      },
+      {
+        "n": {
+          "sv": "Per plattform",
+          "en": "By platform"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "iPhone",
+              "en": "iPhone"
+            },
+            "v": 101
+          },
+          {
+            "l": {
+              "sv": "Android",
+              "en": "Android"
+            },
+            "v": 69,
+            "hi": 1
+          },
+          {
+            "l": {
+              "sv": "PC",
+              "en": "PC"
+            },
+            "v": 102
+          }
+        ],
+        "note": {
+          "sv": "Spelare i helgen, om helgen innan räknas som 100.",
+          "en": "Players at the weekend, counting the weekend before as 100."
+        }
+      },
+      {
+        "n": {
+          "sv": "Krascher",
+          "en": "Crashes"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Före",
+              "en": "Before"
+            },
+            "v": 120
+          },
+          {
+            "l": {
+              "sv": "Efter, iPhone",
+              "en": "After, iPhone"
+            },
+            "v": 130
+          },
+          {
+            "l": {
+              "sv": "Efter, Android",
+              "en": "After, Android"
+            },
+            "v": 4800,
+            "hi": 1
+          }
+        ],
+        "note": {
+          "sv": "Antal krascher per dag.",
+          "en": "Number of crashes per day."
+        }
+      }
+    ],
+    "qs": [
+      {
+        "view": 0,
+        "q": {
+          "sv": "När började tappet?",
+          "en": "When did the drop start?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "På måndagen",
+              "en": "On Monday"
+            }
+          },
+          {
+            "t": {
+              "sv": "Efter uppdateringen på fredagskvällen",
+              "en": "After the update on Friday evening"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Det har sjunkit hela veckan",
+              "en": "It's been falling all week"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Vardagarna ser normala ut. Det är helgen som är lägre än vanligt, precis efter uppdateringen.",
+          "en": "Weekdays look normal. It's the weekend that's lower than usual, right after the update."
+        }
+      },
+      {
+        "view": 1,
+        "q": {
+          "sv": "Var syns tappet?",
+          "en": "Where is the drop?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Överallt",
+              "en": "Everywhere"
+            }
+          },
+          {
+            "t": {
+              "sv": "Nästan bara på Android",
+              "en": "Almost only on Android"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "På PC",
+              "en": "On PC"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Android föll med 31 procent, resten är oförändrat. Då handlar det knappast om att spelet blivit tråkigare.",
+          "en": "Android fell by 31 percent, the rest is unchanged. So it's hardly that the game got more boring."
+        }
+      },
+      {
+        "view": 2,
+        "claim": {
+          "sv": "Speldesignern: ”Den nya banan är för svår, det är därför folk slutar!”",
+          "en": "Game designer: \"The new level is too hard, that's why people quit!\""
+        },
+        "q": {
+          "sv": "Vad stöder datan bäst?",
+          "en": "What does the data support best?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Banan är för svår",
+              "en": "The level is too hard"
+            }
+          },
+          {
+            "t": {
+              "sv": "Spelet kraschar på Android efter uppdateringen",
+              "en": "The game crashes on Android since the update"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Det går inte att säga",
+              "en": "Can't tell"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Krascherna på Android ökade fyrtio gånger. Om banan var för svår borde alla plattformar tappa.",
+          "en": "Android crashes went up fortyfold. If the level were too hard, all platforms should drop."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En data scientist börjar med att dela upp datan: per dag, per plattform, per land, tills skillnaden syns. Ofta är svaret inte det spännande, utan något tråkigt som en krasch. Och det är bra, för det går att fixa i dag.",
+      "en": "A data scientist starts by splitting the data: by day, by platform, by country, until the difference shows. Often the answer isn't the exciting one but something boring like a crash. And that's good, because it can be fixed today."
+    }
+  },
+  "ds2": {
+    "g": "threshold",
+    "n": {
+      "sv": "Fuskfiltret",
+      "en": "The cheat filter"
+    },
+    "conn": {
+      "sv": "…bestämmer hur strängt spamfiltret i din mejl ska vara, och märker att viktiga mejl hamnar i skräpposten.",
+      "en": "…decide how strict your email spam filter should be, and notice important emails ending up in junk."
+    },
+    "how": {
+      "sv": "Din modell ger varje spelare en poäng för hur troligt det är att hen fuskar. Röda prickar är spelare ni vet fuskade, blå är ärliga. Dra i reglaget: alla till höger om strecket flaggas. Hitta rätt gräns för varje läge.",
+      "en": "Your model gives each player a score for how likely they are to be cheating. Red dots are players you know cheated, blue are honest. Drag the slider: everyone right of the line gets flagged. Find the right line for each situation."
+    },
+    "badN": {
+      "sv": "Fuskare",
+      "en": "Cheaters"
+    },
+    "goodN": {
+      "sv": "Ärliga spelare",
+      "en": "Honest players"
+    },
+    "rounds": [
+      {
+        "n": {
+          "sv": "Läge 1: automatisk avstängning.",
+          "en": "Situation 1: automatic ban."
+        },
+        "goal": {
+          "sv": "Den som flaggas stängs av direkt. Ingen ärlig spelare får stängas av, men fånga minst 8 fuskare.",
+          "en": "Anyone flagged is banned straight away. No honest player may be banned, but catch at least 8 cheaters."
+        },
+        "items": [
+          [
+            95,
+            1
+          ],
+          [
+            92,
+            1
+          ],
+          [
+            90,
+            1
+          ],
+          [
+            88,
+            1
+          ],
+          [
+            85,
+            1
+          ],
+          [
+            82,
+            1
+          ],
+          [
+            80,
+            1
+          ],
+          [
+            77,
+            1
+          ],
+          [
+            74,
+            1
+          ],
+          [
+            70,
+            1
+          ],
+          [
+            66,
+            1
+          ],
+          [
+            61,
+            1
+          ],
+          [
+            55,
+            1
+          ],
+          [
+            48,
+            1
+          ],
+          [
+            72,
+            0
+          ],
+          [
+            64,
+            0
+          ],
+          [
+            58,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            42,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            38,
+            0
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            33,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "start": 50,
+        "maxFP": 0,
+        "minTP": 8,
+        "yes": {
+          "sv": "Inga oskyldiga avstängda. Några fuskare slipper undan, men det är priset.",
+          "en": "No innocent players banned. Some cheaters get away, but that's the price."
+        },
+        "no": {
+          "sv": "Antingen stängs ärliga spelare av, eller så fångar du för få. Flytta strecket.",
+          "en": "Either honest players get banned, or you catch too few. Move the line."
+        }
+      },
+      {
+        "n": {
+          "sv": "Läge 2: en människa granskar.",
+          "en": "Situation 2: a person reviews."
+        },
+        "goal": {
+          "sv": "Nu tittar en moderator på alla som flaggas. Missa högst 2 fuskare, och skicka högst 6 ärliga till granskning.",
+          "en": "Now a moderator looks at everyone flagged. Miss at most 2 cheaters, and send at most 6 honest players for review."
+        },
+        "items": [
+          [
+            95,
+            1
+          ],
+          [
+            92,
+            1
+          ],
+          [
+            90,
+            1
+          ],
+          [
+            88,
+            1
+          ],
+          [
+            85,
+            1
+          ],
+          [
+            82,
+            1
+          ],
+          [
+            80,
+            1
+          ],
+          [
+            77,
+            1
+          ],
+          [
+            74,
+            1
+          ],
+          [
+            70,
+            1
+          ],
+          [
+            66,
+            1
+          ],
+          [
+            61,
+            1
+          ],
+          [
+            55,
+            1
+          ],
+          [
+            48,
+            1
+          ],
+          [
+            72,
+            0
+          ],
+          [
+            64,
+            0
+          ],
+          [
+            58,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            42,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            38,
+            0
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            33,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "start": 80,
+        "maxFN": 2,
+        "maxFP": 6,
+        "yes": {
+          "sv": "Fler flaggas, men en människa sorterar bort de ärliga. Samma modell, annan gräns.",
+          "en": "More get flagged, but a person filters out the honest ones. Same model, different line."
+        },
+        "no": {
+          "sv": "Du missar för många fuskare, eller drunknar moderatorn i ärliga spelare.",
+          "en": "Either you miss too many cheaters, or the moderator drowns in honest players."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Ingen modell är perfekt, så någon måste bestämma var gränsen går. Det är inte bara en teknisk fråga: vad kostar det att straffa en oskyldig, och vad kostar det att missa en fuskare? En data scientist visar valet, och bestämmer det tillsammans med andra.",
+      "en": "No model is perfect, so someone has to decide where the line goes. It's not just a technical question: what does it cost to punish an innocent person, and what does it cost to miss a cheater? A data scientist shows the choice, and decides it together with others."
+    }
+  },
+  "ds3": {
+    "g": "timeline",
+    "n": {
+      "sv": "Från fråga till modell",
+      "en": "From question to model"
+    },
+    "conn": {
+      "sv": "…planerar ett skolarbete: först frågan, sen källorna, sist presentationen.",
+      "en": "…plan a school project: first the question, then the sources, last the presentation."
+    },
+    "how": {
+      "sv": "Så går ett projekt till, från idé till färdig modell. Tryck på stegen i rätt ordning.",
+      "en": "This is how a project goes, from idea to finished model. Tap the steps in the right order."
+    },
+    "ev": [
+      {
+        "sv": "Bestäm frågan: vilka spelare riskerar att sluta?",
+        "en": "Decide the question: which players are at risk of quitting?"
+      },
+      {
+        "sv": "Samla in data om hur folk har spelat",
+        "en": "Collect data on how people have played"
+      },
+      {
+        "sv": "Städa datan: dubletter, fel och luckor",
+        "en": "Clean the data: duplicates, errors and gaps"
+      },
+      {
+        "sv": "Träna en modell på gammal data",
+        "en": "Train a model on old data"
+      },
+      {
+        "sv": "Testa modellen på data den aldrig sett",
+        "en": "Test the model on data it has never seen"
+      },
+      {
+        "sv": "Sätt modellen i drift i spelet",
+        "en": "Put the model live in the game"
+      },
+      {
+        "sv": "Följ upp: blev det bättre på riktigt?",
+        "en": "Follow up: did it actually get better?"
+      }
+    ],
+    "pro": {
+      "sv": "Den som börjar med modellen får ofta svar på fel fråga. Och städningen tar längre tid än allt annat, ofta mer än halva projektet. Att testa på ny data är det enda sättet att veta om modellen funkar på riktigt.",
+      "en": "Anyone who starts with the model often gets answers to the wrong question. And cleaning takes longer than anything else, often more than half the project. Testing on new data is the only way to know if the model really works."
+    }
+  }
+}

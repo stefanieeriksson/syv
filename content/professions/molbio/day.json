@@ -1,0 +1,201 @@
+{
+  "who": {
+    "sv": "Doktorand i molekylärbiologi, forskar om antibiotikaresistens på Medicinareberget",
+    "en": "PhD student in molecular biology, researching antibiotic resistance at Medicinareberget"
+  },
+  "steps": [
+    {
+      "tm": "08:15",
+      "sc": "lab",
+      "x": {
+        "sv": "Gårdagens försök är klart. Men kontrollprovet, som ska vara helt tomt, visar ett band på gelen.",
+        "en": "Yesterday's experiment is done. But the control sample, which should be completely empty, shows a band on the gel."
+      },
+      "pet": {
+        "sv": "Ett band? Jag gillar band. Särskilt sådana med trummor.",
+        "en": "A band? I like bands. Especially ones with drums."
+      },
+      "c": [
+        [
+          {
+            "sv": "Leta efter orsaken innan du gör om",
+            "en": "Look for the cause before redoing it"
+          },
+          "eye",
+          {
+            "s": 1,
+            "h": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Smart. Gör du bara om utan att förstå, kan samma fel hända igen.",
+            "en": "Smart. If you just redo it without understanding, the same thing can happen again."
+          }
+        ],
+        [
+          {
+            "sv": "Gör om hela försöket direkt",
+            "en": "Redo the whole experiment right away"
+          },
+          "tool",
+          {
+            "h": 3,
+            "e": -3
+          },
+          "R",
+          {
+            "sv": "Fyra timmar senare: samma band igen. Nu måste du ändå leta efter orsaken.",
+            "en": "Four hours later: the same band again. Now you have to look for the cause anyway."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "mb1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Labbmöte. Ditt resultat stöder inte idén som din handledare har trott på i två år.",
+        "en": "Lab meeting. Your result doesn't support the idea your supervisor has believed in for two years."
+      },
+      "pet": {
+        "sv": "Två år. Jag har trott på samma pommesbod i två år. Den stängde.",
+        "en": "Two years. I've believed in the same chip stand for two years. It closed."
+      },
+      "c": [
+        [
+          {
+            "sv": "Visa resultatet som det är",
+            "en": "Show the result as it is"
+          },
+          "chart",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "Det blir tyst. Sen säger hon: ”Intressant. Då har vi lärt oss något.” Forskning går framåt även när idéer dör.",
+            "en": "Silence. Then she says: \"Interesting. Then we've learned something.\" Research moves forward even when ideas die."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att du behöver göra fler försök först",
+            "en": "Say you need to run more experiments first"
+          },
+          "clock",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Rimligt om du verkligen är osäker. Men om du bara skjuter upp ett obekvämt svar blir det svårare för varje vecka.",
+            "en": "Reasonable if you're genuinely unsure. But if you're just postponing an awkward answer, it gets harder every week."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "mb2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. En postdoc berättar att hennes kontrakt tar slut om sex månader. ”Kanske får vi pengar från den nya ansökan. Kanske inte.”",
+        "en": "Lunch. A postdoc says her contract ends in six months. \"Maybe we'll get money from the new grant. Maybe not.\""
+      },
+      "pet": {
+        "sv": "Kontrakt. Jag har inget kontrakt. Jag har en bänk vid Saltholmen.",
+        "en": "Contract. I don't have a contract. I have a bench at Saltholmen."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga om hon funderat på industrin",
+            "en": "Ask whether she's considered industry"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Hon har fått ett erbjudande från ett läkemedelsföretag. Fast anställning, bra lön, men någon annan bestämmer vad hon forskar på.",
+            "en": "She's had an offer from a pharma company. Permanent job, good pay, but someone else decides what she researches."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att det säkert löser sig",
+            "en": "Say it'll probably work out"
+          },
+          "heart",
+          {
+            "p": 1,
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "Snällt menat. Men korta kontrakt är vardag i forskning, och det är bra att veta innan man väljer vägen.",
+            "en": "Kindly meant. But short contracts are everyday life in research, and it's good to know before choosing the path."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "mb3"
+    },
+    {
+      "tm": "17:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen nerför Medicinareberget. I morgon ska du lära kandidatstudenter att pipettera.",
+        "en": "The tram down from Medicinareberget. Tomorrow you're teaching bachelor's students to pipette."
+      },
+      "pet": {
+        "sv": "Pipettera. Jag pipetterar med näbben. Det kallas att dricka.",
+        "en": "Pipetting. I pipette with my beak. It's called drinking."
+      },
+      "c": [
+        [
+          {
+            "sv": "Förbered lektionen ordentligt",
+            "en": "Prepare the lesson properly"
+          },
+          "doc",
+          {
+            "s": 1,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Doktorander undervisar ofta en del av tiden. Det är jobbigt, men många tycker det är det roligaste.",
+            "en": "PhD students often teach part of the time. It's hard work, but many find it the most fun part."
+          }
+        ],
+        [
+          {
+            "sv": "Tänk på resistensgenen du hittade",
+            "en": "Think about the resistance gene you found"
+          },
+          "star",
+          {
+            "e": 2
+          },
+          "I",
+          {
+            "sv": "Om några år kanske den hjälper någon att välja rätt antibiotika. Små pusselbitar, ett stort pussel.",
+            "en": "In a few years it might help someone choose the right antibiotic. Small pieces, a big puzzle."
+          }
+        ]
+      ]
+    }
+  ]
+}

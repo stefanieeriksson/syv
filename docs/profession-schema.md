@@ -24,7 +24,7 @@ professions). Write something reasonable; don't spend time making them precise.
 **Engines added in Dec 2026** (in `js/games/more.js`): `check` (stop or OK: compare a card with a reference, tap the
 wrong line), `body` (pick tests, tap where on the body the problem starts), `rehab` (choose the training load week by
 week), `floorplan` (place rooms on a grid to meet wishes), `data` (switch views of a bar chart and answer questions,
-including headline claims), `post` (build a social post, publish, see reach, engagement and clicks), `treaty` (pick the wording of a joint statement so every party signs and it still says something), `booking` (fit patients into a day's schedule around fixed times, move the rest to tomorrow). Copy a taster that
+including headline claims), `post` (build a social post, publish, see reach, engagement and clicks), `treaty` (pick the wording of a joint statement so every party signs and it still says something), `booking` (fit patients into a day's schedule around fixed times, move the rest to tomorrow), `teeth` (an X-ray or pocket-depth view of 16 teeth: choose an action per tooth), `threshold` (move the line on a model's scores to meet a goal), `gel` (find the lane on a DNA gel that matches the reference), `signal` (share the green time at a junction). Copy a taster that
 uses the engine to see its settings.
 
 ## profession.json
@@ -101,7 +101,7 @@ A moment:
 
 - `tm` the clock time (it also sets the sky).
 - `sc` the backdrop: `staff`, `class`, `canteen`, `meeting`, `office`, `home`, `ward`, `testhall`, `factory`,
-  `street`, `car`, `tram`, `court`, `preschool`, `engine`, `site`, `lab`, `deck`, `pharmacy`, `physio`, `drafting`. (A new backdrop is a drawing in
+  `street`, `car`, `tram`, `court`, `preschool`, `engine`, `site`, `lab`, `deck`, `pharmacy`, `physio`, `drafting`, `dental`, `xray`. (A new backdrop is a drawing in
   `js/art/art.js`: ask Claude.)
 - a choice is a list of five things: `[label text, icon, effects, RIASEC letter, reply text]`.
   - icons: `mail`, `tool`, `talk`, `flag`, `people`, `food`, `pen`, `clock`, `phone`, `laptop`, `sleep`, `heart`,
@@ -133,20 +133,20 @@ A taster belongs to the profession whose day uses it. An entirely new kind of ga
 | support | `l3` En uppgift, fyra elever (larare) |
 | planner | `s1` Fredag 08:00 (socionom) |
 | tram | `s2` Rätt hjälp, rätt hållplats (socionom) |
-| dialog | `s3` Samtalet (socionom), `k3` Förhandla om tröjorna (ekonom), `ju3` Förhöret (jurist), `bs2` Utbrottet (barnskot), `hr3` Det svåra samtalet (hr), `ps1` Första samtalet (psykolog), `fy3` Varför blev det inte av? (fysio), `ap3` Antibiotikan (apotekare), `gl3` Bråket på rasten (grundlar), `fs1` Inskolningen (forskolar), `eu3` Pappersarbetet (euhandl), `aj3` Vi skriver på nu! (affjur), `sr2` Lite kontanter vid sidan av (skatt), `as3` Handdatorn (affsys) |
-| lanes | `d1` Väntrummet på akuten (lakare), `p2` Radion går varm (polis), `pl2` Kaosmorgonen (projled), `sk2` Ringklockorna (sjukskot) |
-| clues | `d2` Vad är det för fel? (lakare), `gk3` Varför blev batchen fel? (ingenjor), `sj2` Varför skakar det? (sjoing), `ps3` Vad är det som pågår? (psykolog), `kr3` Varför ökar det? (kriminolog), `gl2` Vad är det som går fel? (grundlar) |
+| dialog | `s3` Samtalet (socionom), `k3` Förhandla om tröjorna (ekonom), `ju3` Förhöret (jurist), `bs2` Utbrottet (barnskot), `hr3` Det svåra samtalet (hr), `rs3` Trångt i tunneln (rontgen), `sy2` Jag vill hoppa av (syv), `ps1` Första samtalet (psykolog), `th2` Snuset (tand), `fy3` Varför blev det inte av? (fysio), `ap3` Antibiotikan (apotekare), `gl3` Bråket på rasten (grundlar), `fs1` Inskolningen (forskolar), `tl2` Tandvårdsrädd (tandlak), `eu3` Pappersarbetet (euhandl), `aj3` Vi skriver på nu! (affjur), `sr2` Lite kontanter vid sidan av (skatt), `as3` Handdatorn (affsys) |
+| lanes | `d1` Väntrummet på akuten (lakare), `p2` Radion går varm (polis), `pl2` Kaosmorgonen (projled), `rs1` Akutkön (rontgen), `sk2` Ringklockorna (sjukskot) |
+| clues | `d2` Vad är det för fel? (lakare), `gk3` Varför blev batchen fel? (ingenjor), `sj2` Varför skakar det? (sjoing), `ps3` Vad är det som pågår? (psykolog), `mb1` Bandet i kontrollen (molbio), `kr3` Varför ökar det? (kriminolog), `gl2` Vad är det som går fel? (grundlar) |
 | stitch | `d3` Sy ihop såret (lakare) |
 | line | `e1` Flaskhalsen (ingenjor) |
 | circuit | `e2` Koppla kameran (ingenjor) |
 | bike | `e3` Designa skolcykeln (ingenjor) |
 | spot | `gb1` Granska ritningen (ingenjor), `ju1` Det finstilta (jurist), `hr2` Den skeva annonsen (hr), `ar2` Kan alla bo här? (arkitekt), `ko3` Pressmeddelandet (kommunikator), `gl1` Högläsningen (grundlar), `di3` Rapporten hem (diplomat), `si3` Budgeten (sida) |
-| bins | `gb2` Rätt material på rätt plats (ingenjor), `ju2` Bevisen (jurist), `sv1` Önskelistan (systemvet), `hr1` Rätt person, rätt plats (hr), `pl3` Vem gör vad? (projled), `ps2` Vad händer i dig? (psykolog), `sk3` Rapporten till läkaren (sjukskot), `ap2` Egenvård, vårdcentral eller akut? (apotekare), `fs3` Vad lär de sig? (forskolar), `va1` Diktatet (vardadm), `di1` Kan ambassaden hjälpa? (diplomat), `eu1` Vem bestämmer? (euhandl), `aj2` Får vi spara det? (affjur), `sr1` Avdrag eller inte? (skatt) |
+| bins | `gb2` Rätt material på rätt plats (ingenjor), `ju2` Bevisen (jurist), `sv1` Önskelistan (systemvet), `hr1` Rätt person, rätt plats (hr), `pl3` Vem gör vad? (projled), `sy3` Vilken väg? (syv), `ps2` Vad händer i dig? (psykolog), `th3` Vad gör mest skada? (tand), `sk3` Rapporten till läkaren (sjukskot), `ap2` Egenvård, vårdcentral eller akut? (apotekare), `fs3` Vad lär de sig? (forskolar), `tl3` Hur bråttom är det? (tandlak), `va1` Diktatet (vardadm), `di1` Kan ambassaden hjälpa? (diplomat), `eu1` Vem bestämmer? (euhandl), `aj2` Får vi spara det? (affjur), `sr1` Avdrag eller inte? (skatt) |
 | gantt | `gb3` Spårbytet (ingenjor), `pl1` Tidsplanen (projled) |
 | dose | `gk2` Späd lösningen (ingenjor) |
 | gauges | `gk1` Reaktorn (ingenjor), `sj1` Maskinrummet (sjoing) |
 | observe | `p1` Vittnet (polis) |
-| timeline | `p3` Skriv rapporten (polis), `sj3` Starta huvudmotorn (sjoing), `as1` Från order till pengar (affsys) |
+| timeline | `p3` Skriv rapporten (polis), `sj3` Starta huvudmotorn (sjoing), `ds3` Från fråga till modell (datasci), `mb3` PCR i rätt ordning (molbio), `as1` Från order till pengar (affsys) |
 | cafe | `k1` Bullförsäljningen (ekonom) |
 | receipts | `k2` Kvittokollen (ekonom) |
 | survey | `b1` Fixa enkäten (beteende), `ha2` Klarspråk (handlagg), `kr2` Trygghetsenkäten (kriminolog) |
@@ -156,12 +156,16 @@ A taster belongs to the profession whose day uses it. An entirely new kind of ga
 | pickup | `bs1` Hämtningen (barnskot) |
 | query | `sv2` Hitta rätt elever (systemvet), `ha3` Vilka ska få brev? (handlagg) |
 | wire | `sv3` Koppla ihop systemen (systemvet), `el1` Koppla uttaget (elektriker) |
-| stamp | `ha1` Bostadsbidraget (handlagg), `ik3` Fakturakollen (inkop), `va3` Får jag lämna ut det? (vardadm), `eu2` Får de pengar? (euhandl) |
+| stamp | `ha1` Bostadsbidraget (handlagg), `ik3` Fakturakollen (inkop), `sy1` Är du behörig? (syv), `va3` Får jag lämna ut det? (vardadm), `eu2` Får de pengar? (euhandl) |
 | breakers | `el2` Elcentralen (elektriker) |
-| weigh | `ik2` Tre offerter (inkop), `ut3` Rekommendationen (utredare), `ar3` Fasaden (arkitekt), `si1` Tre ansökningar (sida), `sr3` Vilken sorts företag? (skatt) |
+| weigh | `ik2` Tre offerter (inkop), `ut3` Rekommendationen (utredare), `tp3` Linnégatan (trafik), `ar3` Fasaden (arkitekt), `si1` Tre ansökningar (sida), `sr3` Vilken sorts företag? (skatt) |
 | haggle | `ik1` Förhandlingen (inkop) |
-| data | `ut1` Vad hände? (utredare), `kr1` Mönstret (kriminolog), `ko2` Vad funkade egentligen? (kommunikator), `si2` Funkade det? (sida) |
-| check | `sk1` Läkemedelsrundan (sjukskot), `ap1` Receptkontrollen (apotekare), `aj1` Stämmer avtalet? (affjur), `as2` Grunddatan (affsys) |
+| check | `rs2` MR-kollen (rontgen), `sk1` Läkemedelsrundan (sjukskot), `ap1` Receptkontrollen (apotekare), `aj1` Stämmer avtalet? (affjur), `as2` Grunddatan (affsys) |
+| data | `ut1` Vad hände? (utredare), `tp2` Räkningarna (trafik), `ds1` Varför sjönk det? (datasci), `kr1` Mönstret (kriminolog), `ko2` Vad funkade egentligen? (kommunikator), `si2` Funkade det? (sida) |
+| signal | `tp1` Korsningen vid Järntorget (trafik) |
+| threshold | `ds2` Fuskfiltret (datasci) |
+| teeth | `th1` Fickorna (tand), `tl1` Röntgenbilden (tandlak) |
+| gel | `mb2` Läs gelen (molbio) |
 | body | `fy1` Var sitter felet? (fysio) |
 | rehab | `fy2` Rehabplanen (fysio) |
 | floorplan | `ar1` Planlösningen (arkitekt) |

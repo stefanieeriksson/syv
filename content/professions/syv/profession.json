@@ -1,29 +1,170 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Studie- och yrkesvägledare",
-  "sec": "skola",
-  "p": "larare",
-  "r": "SE",
-  "s": [
-    "people"
-  ],
-  "fc": "cloud",
   "sub": {
     "sv": "SYV",
     "en": "Career counsellor"
   },
+  "sec": "skola",
+  "r": "SEC",
+  "s": [
+    "people",
+    "data",
+    "ideas"
+  ],
+  "fc": "sun",
+  "sticker": "sticker.svg",
   "does": {
-    "sv": "Hjälpa elever lista ut vad som kommer sen. (Ja, som personen som kanske visar dig det här.)",
-    "en": "Help students work out what comes next. (Yes, like the person who might show you this.)"
-  },
-  "route": {
-    "sv": "Studie- och yrkesvägledarprogrammet, 3 år (t.ex. Stockholm, Malmö, Umeå eller på distans)",
-    "en": "The study and careers guidance programme, 3 years (e.g. Stockholm, Malmö, Umeå or remote)"
+    "sv": "Hjälpa elever och vuxna att hitta sin väg: vilka utbildningar och jobb som finns, vad som krävs för att komma in, och hur man gör om man ångrat sig. Mest samtal, mycket koll på regler, och aldrig bestämma åt någon.",
+    "en": "Help students and adults find their way: which courses and jobs exist, what it takes to get in, and what to do if you change your mind. Mostly conversations, lots of knowing the rules, and never deciding for anyone."
   },
   "workplaces": [
+    "gymnasieskola",
+    "grundskola",
     "gu",
-    "gymnasieskola"
+    "fk"
   ],
-  "hobbies": [],
-  "sticker": "sticker.svg"
+  "hobbies": [
+    "friends",
+    "community",
+    "debate"
+  ],
+  "gear": "lanyard",
+  "pay": {
+    "sv": "Runt 33 000 kr som ny, 37 000–44 000 kr med erfarenhet.",
+    "en": "Around 33,000 kr as a new starter, 37,000–44,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Skoltider, och lov när eleverna har lov (men inte alla). Lite kvällsjobb vid föräldramöten.",
+    "en": "School hours, and holidays when students have them (but not all of them). Some evenings for parent meetings."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Studie- och yrkesvägledarprogrammet (3 år, Stockholm, Malmö eller Umeå, även på distans)",
+            "en": "The careers guidance programme (3 years, Stockholm, Malmö or Umeå, also as distance learning)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Studie- och yrkesvägledare på en skola",
+            "en": "Careers counsellor at a school"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Bli lärare eller socionom och jobba några år",
+            "en": "Become a teacher or social worker and work a few years"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Läs vägledning på distans",
+            "en": "Study careers guidance by distance learning"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Studie- och yrkesvägledare med erfarenhet av livet utanför skolan",
+            "en": "A careers counsellor with experience of life outside school"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Studie- och yrkesvägledarprogrammet (3 år)",
+            "en": "The careers guidance programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Vägledare på Arbetsförmedlingen, komvux eller ett universitet",
+            "en": "Counsellor at the employment service, adult education or a university"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "larare",
+    "kurator",
+    "socionom",
+    "hr",
+    "psykolog"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "studie- och yrkesvägledarprogrammet",
+      "en": "the careers guidance programme"
+    },
+    "p": [
+      {
+        "to": "hr",
+        "e": 0,
+        "x": {
+          "sv": "HR: hjälp anställda att utvecklas och byta roll.",
+          "en": "HR: help employees develop and change roles."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Arbetsförmedlare",
+          "en": "Employment adviser"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Hjälp vuxna som söker jobb eller vill byta bana.",
+          "en": "Help adults looking for work or wanting a change."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Vägledare på universitet",
+          "en": "University counsellor"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Studenter som tvivlar på sitt val, eller vill veta vad de kan bli.",
+          "en": "Students doubting their choice, or wondering what they can become."
+        }
+      },
+      {
+        "to": "kurator",
+        "e": 1,
+        "x": {
+          "sv": "Kurator: fler samtal om hur eleverna mår.",
+          "en": "School counsellor: more conversations about how students are doing."
+        }
+      }
+    ]
+  }
 }

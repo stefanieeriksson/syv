@@ -59,7 +59,7 @@ js/
                         sky by clock time, scene backdrops (400x220), icons (24x24), forecast icons, the gull
                         (with gear), workplace buildings (60x60).
   games/
-    more.js             Eight more engines (check, body, rehab, floorplan, data, post, treaty, booking), added to window.GAMES (Dec 2026).
+    more.js             Twelve more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal), added to window.GAMES (Dec 2026).
     games.js            window.GAMES: the 32 original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real

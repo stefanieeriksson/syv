@@ -134,7 +134,8 @@
     "personal- och arbetsliv",
     "personal och arbetsliv",
     "personal, arbete och organisation",
-    "personalutveckl"
+    "personalutveckl",
+    "arbetsvetenskap"
   ],
   "handlagg": [
     "samhällsvetar",
@@ -144,7 +145,8 @@
     "statsvetar",
     "!ingång för samhällsvetare",
     "förvaltningsprogram",
-    "sociolog"
+    "sociolog",
+    "rättsvetar"
   ],
   "utredare": [
     "samhällsvetar",
@@ -158,7 +160,9 @@
     "sociolog",
     "freds",
     "konfliktvetenskap",
-    "praktisk filosofi, politik och ekonomi"
+    "praktisk filosofi, politik och ekonomi",
+    "mänskliga rättigheter",
+    "krig, kultur och samhälle"
   ],
   "sjoing": [
     "sjöingenjör"
@@ -333,14 +337,18 @@
     "europaprogrammet",
     "politices kandidat",
     "!arkivarie",
-    "!journalistik"
+    "!journalistik",
+    "international relations"
   ],
   "sida": [
     "globala studier",
     "utvecklingsstudier",
     "freds- och utveckling",
     "globala utvecklings",
-    "internationella samhällsvetar"
+    "internationella samhällsvetar",
+    "global utveckling",
+    "mänskliga rättigheter",
+    "human rights"
   ],
   "euhandl": [
     "europaprogram",
@@ -354,7 +362,8 @@
     "affärsjurid",
     "juridik med inriktning mot affär",
     "affärsrätt",
-    "handelsrätt"
+    "handelsrätt",
+    "rättsvetar"
   ],
   "skatt": [
     "redovisning",
