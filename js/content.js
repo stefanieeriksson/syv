@@ -15,7 +15,7 @@
   'use strict';
   // NS keys that come from content/world/<key>.json. Order is the order of window.NS.
   var WORLD = ['sectors', 'stations', 'lines', 'routeTypes', 'styleNames', 'riasec', 'hobbyGroups', 'hobbies',
-    'scenarios', 'gear', 'levels', 'badges', 'petLines', 'workplaces'];
+    'scenarios', 'gear', 'levels', 'badges', 'petLines', 'workplaces', 'regions'];
   // Fields in profession.json that the loader reads itself and does not pass on to NS.jobs / NS.more.
   var OWN = ['playable', 'hobbies', 'sticker', 'branches', 'branchDays'];
 
@@ -83,7 +83,7 @@
       jobs: jobs, engBranches: engBranches, dayJob: dayJob, more: more,
       styleNames: W.styleNames, riasec: W.riasec, hobbyGroups: W.hobbyGroups, hobbies: W.hobbies,
       scenarios: W.scenarios, gear: W.gear, levels: W.levels, badges: W.badges, petLines: W.petLines,
-      workplaces: W.workplaces,
+      workplaces: W.workplaces, regions: W.regions,
       days: Object.assign(mainDays, branchDays), // every main day first, then the branch days (as before)
       tasters: tasters
     };

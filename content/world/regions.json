@@ -1,0 +1,8 @@
+[
+  {"id": "norr", "n": {"sv": "Norrland", "en": "Northern Sweden"}, "cities": ["Umeå", "Luleå", "Sundsvall", "Östersund", "Härnösand", "Kiruna", "Skellefteå", "Örnsköldsvik", "Lycksele"]},
+  {"id": "mitt", "n": {"sv": "Mellansverige", "en": "Central Sweden"}, "cities": ["Uppsala", "Gävle", "Falun", "Borlänge", "Västerås", "Eskilstuna", "Örebro", "Karlstad", "Sandviken", "Hudiksvall"]},
+  {"id": "sthlm", "n": {"sv": "Stockholm", "en": "Stockholm"}, "cities": ["Stockholm", "Solna", "Huddinge", "Flemingsberg", "Södertälje", "Kista", "Lidingö", "Täby"]},
+  {"id": "ost", "n": {"sv": "Östergötland och Småland", "en": "East and Småland"}, "cities": ["Linköping", "Norrköping", "Jönköping", "Kalmar", "Växjö", "Visby", "Nyköping"]},
+  {"id": "vast", "n": {"sv": "Västsverige", "en": "West Sweden"}, "cities": ["Göteborg", "Borås", "Trollhättan", "Skövde", "Halmstad", "Uddevalla", "Varberg", "Lidköping"]},
+  {"id": "syd", "n": {"sv": "Skåne och Blekinge", "en": "Skåne and Blekinge"}, "cities": ["Lund", "Malmö", "Helsingborg", "Kristianstad", "Karlskrona", "Ronneby", "Alnarp"]}
+]

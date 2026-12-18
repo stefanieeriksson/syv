@@ -24,6 +24,7 @@ css/                    Loaded in this order; later files win when two rules are
   pages.css             Swipe, hobbies, scenarios, overview and the gull page.
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
+  explore.css           The revamp's pages: Nu (about me), the Utforska tabs, the job-family graph and its group list.
   welcome.css           The Settings menu's Test mode switch and pickers, and the welcome popup (four variants).
   themes.css            The five skins tried in Test mode (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
@@ -37,7 +38,7 @@ content/                The game's content, as files anyone can edit (see docs/a
     ingenjor/           Also holds the engineer branches ("branches", "branchDays" in profession.json),
                         day-ingbygg.json, day-ingkemi.json and the branch stickers (sticker-<branch>.svg).
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
-                        hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces.
+                        hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
   look.js               window.LOOK: Test mode (nh.test), the skin (nh.skin) and the welcome variant (nh.wel). Loaded
                         first by boot.js so the skin is on from the start; a skin only applies while Test mode is on.
@@ -101,7 +102,9 @@ order.
 - **State** is one object `S` in app.js, saved to localStorage `nh.v2` after every change (`save()`). It keys
   everything by id: `S.days[dayId]`, `S.rate[dayId]`, `S.enj[tasterId]`, `S.sw[jobId]` (swipes), `S.seen`, `S.hob`,
   `S.sc`, `S.badges`, `S.gear`. Hence: never rename ids.
-- **Routing** is the URL hash: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
+- **Routing** (revamp, try/revamp): `#nu` (about me: scenarios, hobbies and "and then what?" in `S.fut`), `#familjer`,
+  `#swipe`, `#overview` (the three Utforska tabs), `#vagen` (Vägen dit). `#map…`, `#hobbies` and `#scenarios` now
+  redirect (the map view's code is still in app.js for now). Before the revamp: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
   `#overview`, `#pet`, `#wp-<workplaceId>`, `#job-<jobId>`, `#day-<dayId>`. `route()` in app.js
   picks the view; each view is a function returning HTML (`vMap`, `vJob`, `vDay` …) plus a `bind…` for events.
 - **Analytics:** Google Analytics (`G-KGDQT8Z060`) is loaded by an inline script in `index.html`'s `<head>`, only when
@@ -132,6 +135,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 | `hobbyGroups`, `hobbies` | Hobbies page: `{id, g: group, n, sk: skills shown, up: level-up tip, r, gear, joke}`, plus `jobs: [job ids]` filled in from the professions' `hobbies`. |
 | `scenarios` | Scenarios page: `{q, ic: icon, o: [[answer, RIASEC letter, icon], …]}`. |
 | `gear`, `levels`, `badges`, `petLines` | The gull: wearable gear (`{slot, n}`), level names, badges (`{id, n, d, c}`), what it says. |
+| `regions` | The six regions for Vägen dit and "where do you live": `{id, n, cities: [city names]}`. |
 | `workplaces` | Buildings on the map: `{id, x, y, n, ty: building type (a drawing in `ART._T`), sec, d, g: 1 if it's an example of a kind of place}`, plus `j: [job ids]` filled in from the professions' `workplaces`. This is how jobs are placed: every profession must list at least one workplace. |
 | `engBranches` | The engineer branches shown on the Ingenjör page: `{id, t, sub, sec, art, day, does, emp …}`. From `branches` in `content/professions/ingenjor/profession.json`. |
 | `dayJob` | Days that belong to a job but aren't the job's own day: id → `{base: job id, t, art, sub, gear, r}`. From `branchDays` (Ingenjör's Byggingenjör and Kemiingenjör days). |

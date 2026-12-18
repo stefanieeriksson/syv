@@ -31,11 +31,30 @@ const UI = {
  'w.g1':['Hej! Jag är {0}, en trut. Jag har sett många jobb uppifrån.','Hi! I am {0}, a gull. I have seen a lot of jobs from above.'],'w.g2':['Ingen här kommer att säga åt dig vad du ska bli. Men vi kan ta reda på vad du verkar gilla, och hur du tar dig dit.','Nobody here will tell you what to become. But we can find out what you seem to like, and how to get there.'],'w.g3':['Börjar vi med dig?','Shall we start with you?'],'w.gGo':['Kör!','Let’s go!'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
+ 'nav.nu':['Om mig','About me'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],
+ 'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep','Swipe'],'x.match':['Min matchning','My match'],
+ 'nu.t':['Nu: om dig','Now: about you'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
+ 'nu.sum':['{0} av {1} lägen · {2} hobbys · {3} av {4} framtidsfrågor','{0} of {1} situations · {2} hobbies · {3} of {4} future questions'],
+ 'nu.sc':['Hur tänker du?','How do you think?'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
+ 'nu.hob':['Vad gör du på fritiden?','What do you do in your free time?'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
+ 'nu.fut':['Och sen då?','And then what?'],'nu.futL':['Inga måsten. Men det hjälper oss att visa rätt saker i Vägen dit.','No musts. But it helps us show the right things in The way there.'],
+ 'nu.next':['Nästa: utforska yrken','Next: explore jobs'],
+ 'f.home':['Var bor du nu?','Where do you live now?'],
+ 'f.move':['Kan du tänka dig att flytta för att plugga?','Could you move to study?'],'f.move0':['Nej, helst inte','No, rather not'],'f.move1':['Kanske, inte för långt','Maybe, not too far'],'f.move2':['Ja, gärna!','Yes, happily!'],
+ 'f.study':['Hur länge orkar du plugga efter gymnasiet?','How long could you study after school?'],'f.study0':['Helst inte alls','Rather not at all'],'f.study1':['Upp till 2 år','Up to 2 years'],'f.study2':['3–4 år','3–4 years'],'f.study3':['5 år eller mer','5 years or more'],
+ 'f.pay':['Hur viktig är lönen?','How important is the pay?'],'f.pay0':['Inte så viktig','Not that important'],'f.pay1':['Lagom','Medium'],'f.pay2':['Väldigt viktig','Very important'],
+ 'f.life':['Vad är viktigast om tio år? (välj gärna flera)','What matters most in ten years? (pick several if you like)'],'f.life0':['Ett jobb jag gillar','A job I like'],'f.life1':['Egna pengar','My own money'],'f.life2':['Tid för familj och vänner','Time for family and friends'],'f.life3':['Frihet att flytta och resa','Freedom to move and travel'],'f.life4':['Att göra skillnad','Making a difference'],
+ 'fam.t':['Yrkesfamiljer','Job families'],'fam.l':['Yrken som hänger ihop. Peka på ett yrke för att se dess grannar, klicka för att öppna det.','Jobs that hang together. Point at a job to see its neighbours, click to open it.'],
+ 'fam.by':['Gruppera efter','Group by'],'fam.edu':['Samma utbildning','Same education'],'fam.kind':['Typ av jobb','Kind of job'],'fam.area':['Område','Area'],'fam.play':['Bara de du kan spela','Only playable ones'],
+ 'fam.lgE0':['samma utbildning räcker','the same education is enough'],'fam.lgE1':['en kurs eller två extra','a course or two extra'],'fam.lgE2':['längre påbyggnad','a longer top-up'],
+ 'fam.lgK':['nära jobb (grannar)','close jobs (neighbours)'],'fam.lgA':['hör till familjen','belongs to the family'],'fam.lgX':['samma utbildning, annan dörr','same education, other door'],
+ 'fam.big':['spelbart yrke','playable job'],'fam.list':['Alla grupper','All groups'],'fam.loose':['Inte kopplade än','Not linked yet'],'fam.looseN':['De här yrkena saknar en koppling i det här läget. Det är en lucka i vårt innehåll, inte i yrket.','These jobs have no link in this view. That is a gap in our content, not in the job.'],
+ 'gap.t':['Vägen dit','The way there'],'gap.l':['Dina betyg mot förra årets antagning. Var kommer du in?','Your grades against last year’s admissions. Where do you get in?'],
  'prof':['Profil','Profile'],'prof.lang':['Språk','Language'],'prof.name':['Din trut heter','Your gull is called'],'prof.rename':['Byt namn','Rename'],'prof.reset':['Börja om från noll','Start over from scratch'],'prof.sure':['Tryck igen för att radera allt','Tap again to erase everything'],'prof.badges':['Klistermärken','Stickers'],'prof.see':['Se truten','See your gull'],
  'map.t':['Kartan','The map'],
  'map.show':['Visa var jobbet finns','Show where a job is'],'map.all':['Alla','All'],
  'map.start':['Börja här','Start here'],'map.swipe':['Börja svepa','Start swiping'],'map.hob':['Lägg till hobbys','Add your hobbies'],'map.play':['Spela en dag','Play a day'],'map.done':['Klar','Done'],'map.more':['{0} jobb till','{0} more jobs'],'map.moreT':['Svep dem alla','Swipe them all'],
- 'back.map':['Kartan','The map'],
+ 'back.map':['Utforska','Explore'],
  'j.play':['Spelbar dag','Playable day'],'j.gem':['Dold pärla','Hidden gem'],'j.exL':['Hållplatsen är bara ett exempel. Jobbet finns på många ställen:','The stop is just an example. This job is in many places:'],
  'j.pay':['Lön (ungefär)','Pay (approx.)'],'j.hours':['Arbetstider','Hours'],'j.way':['Vägen in','Way in'],'j.close':['Granne till','Next door to'],'j.closeP':['som du kan spela','which you can play'],
  'j.start':['Spela en dag som {0}','Play a day as {0}'],'j.cont':['Fortsätt dagen','Continue the day'],'j.ticket':['Se din biljett','See your ticket'],'j.showMap':['Visa på kartan','Show on the map'],
@@ -54,7 +73,7 @@ const UI = {
  'd.l2':['Du gillade de flesta testerna. Värt att lägga märke till.','You enjoyed most of the tasters. Worth noticing.'],'d.l1':['Ett test klickade. Kolla grannjobben – de använder samma sorts tänkande.','One taster clicked. Look at the jobs next door: they use the same kind of thinking.'],'d.l0':['Inte din grej? Bra att veta. Grannjobben funkar ganska annorlunda.','Not your thing? Useful to know. The jobs next door work quite differently.'],
  'd.seeLines':['Linjer in och grannjobb','Lines in and jobs next door'],'d.again':['Spela igen','Play again'],'d.stamp':['GODKÄND','VALID'],
  'sw.t':['Svep din framtid','Swipe your future'],'sw.l':['{0} jobb, ca fem minuter. Höger = kanske jag, vänster = nej tack.','{0} jobs, about five minutes. Right = maybe me, left = no thanks.'],
- 'sw.c':['{0} av {1} svepta','{0} of {1} swiped'],'sw.k':['Piltangenterna funkar också.','Arrow keys work too.'],'sw.y':['Japp','Into it'],'sw.n':['Nej','Nope'],'sw.done':['Leken är slut!','Deck done!'],'sw.doneT':['Kartan lyser nu där du kanske passar. Dina bästa matchningar:','The map now lights up where you might fit. Your top matches:'],'sw.map':['Se kartan','See the map'],'sw.again':['Svep igen','Swipe again'],
+ 'sw.c':['{0} av {1} svepta','{0} of {1} swiped'],'sw.k':['Piltangenterna funkar också.','Arrow keys work too.'],'sw.y':['Japp','Into it'],'sw.n':['Nej','Nope'],'sw.done':['Leken är slut!','Deck done!'],'sw.doneT':['Kartan lyser nu där du kanske passar. Dina bästa matchningar:','The map now lights up where you might fit. Your top matches:'],'sw.map':['Se yrkesfamiljerna','See the job families'],'sw.again':['Svep igen','Swipe again'],
  'sw.p1':['Du väljer hela tiden jobb med {0}','You keep picking jobs with {0}'],'sw.p2':[', och skippar de som handlar om {0}',', and skipping ones built around {0}'],'sw.p3':[' På väg som kanske passar: {0}.',' Coming up that might fit: {0}.'],'and':[' och ',' and '],
  'h.t':['Dina hobbys är redan skills','Your hobbies are already skills'],'h.l':['Tryck på allt du gör utanför skolan – även det som inte känns "nyttigt".','Tap everything you do outside school, even the stuff that doesn\'t feel "useful".'],
  'h.shows':['Visar redan','Already shows'],'h.up':['Nivå upp','Level up'],'h.jobs':['Jobb som använder det','Jobs that use it'],'h.none':['Inget valt än. Att ta hand om syskon räknas. Gaming också.','Nothing picked yet. Looking after siblings counts. So does gaming.'],'h.learn':['Jag lärde mig: {0}.','I learned: {0}.'],'h.joke':['skämt, typ','sort of a joke'],
@@ -90,7 +109,7 @@ const UI = {
 const t = (k, a) => { let s = (UI[k] || [k, k])[LANG === 'en' ? 1 : 0]; if(a != null) [].concat(a).forEach((v, i) => { s = s.split('{' + i + '}').join(v); }); return s; };
 
 /* ---------- state ---------- */
-const fresh = () => ({name:'', xp:0, r:{R:0,I:0,A:0,S:0,E:0,C:0}, lk:{}, nk:{}, sw:{}, hob:[], sc:{}, days:{}, rate:{}, enj:{}, seen:{}, gear:['rakmacka'], eq:{hold:'rakmacka'}, mood:'smug', last:'', badges:[]});
+const fresh = () => ({name:'', xp:0, r:{R:0,I:0,A:0,S:0,E:0,C:0}, lk:{}, nk:{}, sw:{}, hob:[], sc:{}, days:{}, rate:{}, enj:{}, seen:{}, gear:['rakmacka'], eq:{hold:'rakmacka'}, mood:'smug', last:'', badges:[], fut:{}});
 let S = fresh();
 const doneOf = jid => daysOf(jid).some(d => S.days[d] && S.days[d].done);
 const rateOf = jid => Math.max(0, ...daysOf(jid).map(d => S.rate[d] || 0));
@@ -181,26 +200,32 @@ function clearTimers(){ TIM.forEach(x => { clearInterval(x); clearTimeout(x); })
 function route(){
   clearTimers(); TIP = null;
   { const tt = $('#toast'); if(tt) tt.classList.remove('on'); }
-  const h = (location.hash || '#map').slice(1);
+  const h = (location.hash || '#nu').slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
   V = v;
-  document.querySelectorAll('[data-v]').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'map' && (v === 'wp' || v === 'job' || v === 'day')); if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('[data-v]').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'utforska' && ['familjer', 'swipe', 'overview', 'wp', 'job', 'day'].includes(v)); if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const view = $('#view');
-  if(v === 'swipe') view.innerHTML = vSwipe();
-  else if(v === 'hobbies') view.innerHTML = vHobbies();
-  else if(v === 'scenarios') view.innerHTML = vScen();
-  else if(v === 'overview') view.innerHTML = vOver();
+  if(v === 'map'){ location.replace(arg && ALL[arg] ? '#job-' + arg : '#familjer'); return; }
+  if(v === 'hobbies' || v === 'scenarios'){ location.replace('#nu'); return; }
+  if(v === 'utforska'){ location.replace('#familjer'); return; }
+  if(v === 'swipe') view.innerHTML = xtabs('swipe') + vSwipe();
+  else if(v === 'nu') view.innerHTML = vNu();
+  else if(v === 'familjer') view.innerHTML = xtabs('familjer') + vFam();
+  else if(v === 'vagen') view.innerHTML = vGap();
+  else if(v === 'overview') view.innerHTML = xtabs('overview') + vOver();
   else if(v === 'pet') view.innerHTML = sideHTML(true);
   else if(v === 'wp' && wpOf(arg)) view.innerHTML = vWP(arg);
   else if(v === 'job' && ALL[arg]){ S.seen[arg] = 1; save(); view.innerHTML = vJob(arg); }
   else if(v === 'day' && N.days[arg]) view.innerHTML = vDay(arg);
-  else { V = 'map'; view.innerHTML = vMap(ALL[arg] ? arg : null); centerMap(); }
+  else { V = 'nu'; view.innerHTML = vNu(); }
   if(V === 'swipe') bindSwipe();
   if(V === 'job') bindCalc();
   if(V === 'day') bindDay(arg);
+  if(V === 'familjer') bindFam();
+  if(V === 'vagen' && window.bindGap) window.bindGap();
   document.body.dataset.view = V;
   window.scrollTo(0, 0);
-  if(window.pageView) window.pageView(V, V === 'map' ? '' : arg);
+  if(window.pageView) window.pageView(V, arg || '');
 }
 
 /* ---------- map: workplaces drawn as small buildings on the tram map ---------- */
@@ -290,7 +315,7 @@ document.addEventListener('keydown', e => { const g = e.target.closest && e.targ
 /* workplace page */
 function vWP(id){
   const w = wpOf(id), s = N.sectors[w.sec];
-  let h = '<a class="back" href="#map">' + ic('back') + t('back.map') + '</a>';
+  let h = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>';
   h += '<section class="jhero wph" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart wpart">' + A.bld(w.ty, w.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (w.g ? ' <span class="chip gen">' + t('wp.gen') + '</span>' : '') + '<h2 class="jtitle">' + esc(tx(w.n)) + '</h2><p class="lede">' + esc(tx(w.d)) + '</p><p class="small muted">' + (w.g ? t('wp.genL') : t('wp.realL')) + '</p></div></section>';
   h += '<section class="sec"><h2 class="h2">' + t('wp.jobs') + '</h2><p class="muted">' + t('wp.jobsL', w.j.length) + '</p><div class="grid">' + w.j.map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
   return h;
@@ -299,14 +324,14 @@ function vWP(id){
 /* job */
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
-  let h = '<a class="back" href="#map-' + id + '">' + ic('back') + t('back.map') + '</a>';
+  let h = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>';
   h += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + (j.gem ? gemChip() : '') + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) h += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
     else { const d = S.days[id]; h += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(j.t))) + '</a></div>'; } }
   h += '</div></section>';
   const ws = wpsFor(id), w0 = ws[0];
-  h += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.exB', '<a href="#wp-' + w0.id + '">' + esc(tx(w0.n)) + '</a>') + '</b>' + (ws.length > 1 ? ' ' + t('j.alsoB') + ' ' + ws.slice(1).map(w => '<a href="#wp-' + w.id + '">' + esc(tx(w.n)) + '</a>').join(', ') + '.' : '') + '</div><a class="btn sm" href="#map-' + id + '">' + ic('map') + t('j.showMap') + '</a></div>';
+  h += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.exB', '<a href="#wp-' + w0.id + '">' + esc(tx(w0.n)) + '</a>') + '</b>' + (ws.length > 1 ? ' ' + t('j.alsoB') + ' ' + ws.slice(1).map(w => '<a href="#wp-' + w.id + '">' + esc(tx(w.n)) + '</a>').join(', ') + '.' : '') + '</div></div>';
   h += '<ul class="wlist wpl">' + ws.map(w => '<li><a href="#wp-' + w.id + '">' + A.bld(w.ty, w.sec, 'wli') + '<b>' + esc(tx(w.n)) + '</b></a><span>' + (w.g ? t('wp.gen') : '') + '</span></li>').join('') + '</ul>';
   h += '</section>';
   h += '<div class="facts">';
@@ -319,7 +344,7 @@ function vJob(id){
     if(j.grow) h += growHTML(j.grow);
     h += routesHTML(j);
     if(j.piv) h += pivHTML(j);
-    if(!j.nocalc) h += calcHTML(id);
+    h += '<p class="gapnote">' + ic('pin') + '<a href="#vagen">' + t('nav.gap') + '</a>: ' + t('gap.l') + '</p>';
     h += '<section class="sec"><h2 class="h2">' + t('j.nb', esc(j.t)) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
   } else h += '<p class="note">' + t('j.fcN') + '</p>';
   return h;
@@ -506,7 +531,7 @@ function ticket(id){
   h += '<div class="rline"><span>' + t('d.lines') + '</span><span>' + [...new Set(j.routes.map(r => tx(N.routeTypes[r.k].n)))].join(', ') + '</span></div><div class="rline"><span>' + t('d.out') + '</span><span>' + t('fc.' + j.fc) + '</span></div><div class="rline"><span>' + t('d.gear') + '</span><span>' + esc(tx(N.gear[j.gear].n)) + '</span></div>';
   h += '<div class="rline big"><span>' + t('d.rating') + '</span><span>' + (S.rate[id] ? S.rate[id] + '/5 · ' + t('d.r' + S.rate[id]) : '–') + '</span></div>';
   h += '<p class="tkmsg">' + t(liked >= 2 ? 'd.l2' : liked === 1 ? 'd.l1' : 'd.l0') + '</p>' + (j.grow ? '<p class="tkmsg grow">' + ic('next') + esc(tx(j.grow.rx)) + '</p>' : '') + '<div class="barcode"></div><span class="stamp"><b>' + t('d.stamp') + '</b><small>' + ds + '</small></span></div></div>';
-  h += '<div class="cta center"><a class="btn pri" href="#job-' + dayBase(id) + '">' + t('d.seeLines') + '</a><a class="btn" href="#map">' + ic('map') + t('back.map') + '</a><button type="button" class="btn" id="again">' + ic('undo') + t('d.again') + '</button></div>';
+  h += '<div class="cta center"><a class="btn pri" href="#job-' + dayBase(id) + '">' + t('d.seeLines') + '</a><a class="btn" href="#familjer">' + ic('grid') + t('back.map') + '</a><button type="button" class="btn" id="again">' + ic('undo') + t('d.again') + '</button></div>';
   return h;
 }
 function bindTicket(id){ setTimeout(() => { const a = $('#again'); if(a) a.onclick = () => { S.days[id] = {i:0, m:{p:0,h:0,s:0}, e:100, pk:{}, done:1}; delete S.rate[id]; save(); route(); }; }, 0); }
@@ -532,7 +557,7 @@ function vSwipe(){
   let h = ptitle(t('sw.t'), t('sw.l', tot));
   h += '<div class="swprog"><div class="tr"><i style="width:' + (n / tot * 100) + '%"></i></div><span>' + t('sw.c', [n, tot]) + '</span></div>';
   if(!id){
-    h += '<div class="panel done"><h3 class="h2">' + t('sw.done') + '</h3><p>' + t('sw.doneT') + '</p><div class="grid">' + topJobs(6).map(jcard).join('') + '</div><div class="cta"><a class="btn pri" href="#map">' + ic('map') + t('sw.map') + '</a><button type="button" class="btn" id="reswipe">' + ic('undo') + t('sw.again') + '</button></div></div>';
+    h += '<div class="panel done"><h3 class="h2">' + t('sw.done') + '</h3><p>' + t('sw.doneT') + '</p><div class="grid">' + topJobs(6).map(jcard).join('') + '</div><div class="cta"><a class="btn pri" href="#familjer">' + ic('grid') + t('sw.map') + '</a><button type="button" class="btn" id="reswipe">' + ic('undo') + t('sw.again') + '</button></div></div>';
   } else {
     const nx = DECK.find(k => S.sw[k] == null && k !== id);
     h += '<div class="swarea"><button type="button" class="btn no big" data-sw="0">' + ic('x') + t('sw.n') + '</button><div class="deck" id="deck">' + (nx ? cardHTML(nx, 1) : '') + cardHTML(id) + '</div><button type="button" class="btn yes big" data-sw="1">' + ic('heart') + t('sw.y') + '</button></div><p class="muted small center">' + t('sw.k') + '</p>';
@@ -569,25 +594,25 @@ function fling(v){
 document.addEventListener('keydown', e => { if(V !== 'swipe' || e.target.matches('input')) return; if(e.key === 'ArrowRight') fling(1); if(e.key === 'ArrowLeft') fling(0); });
 
 /* ---------- hobbies ---------- */
-function vHobbies(){
-  let h = ptitle(t('h.t'), t('h.l'));
+function vHobbies(bare){
+  let h = bare ? '' : ptitle(t('h.t'), t('h.l'));
   h += N.hobbyGroups.map(g => '<div class="hg"><h3 class="h4">' + esc(tx(g.n)) + '</h3><div class="hchips">' + N.hobbies.filter(x => x.g === g.id).map(x => '<button type="button" class="hchip" data-h="' + x.id + '" aria-pressed="' + S.hob.includes(x.id) + '">' + ic(S.hob.includes(x.id) ? 'check' : 'star') + esc(tx(x.n)) + (x.joke ? ' <small>(' + t('h.joke') + ')</small>' : '') + '</button>').join('') + '</div></div>').join('');
   const sel = N.hobbies.filter(x => S.hob.includes(x.id));
   h += '<div class="hres">' + (sel.length ? sel.map(x => '<div class="hcard"><h4>' + esc(tx(x.n)) + '</h4><div class="hrow"><span class="lab">' + t('h.shows') + '</span><div>' + tx(x.sk).map(s => '<span class="skill">' + esc(s) + '</span>').join('') + '</div></div><div class="lvup">' + ic('bolt') + '<p><b>' + t('h.up') + ':</b> ' + esc(tx(x.up).replace(/^(Nästa nivå|Level up): /, '')) + '</p></div><div class="hrow"><span class="lab">' + t('h.jobs') + '</span><div class="jl">' + x.jobs.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + '</div></div></div>').join('') : '<p class="muted empty">' + t('h.none') + '</p>') + '</div>';
   return h;
 }
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-h]'); if(!b || V !== 'hobbies') return;
+  const b = e.target.closest('[data-h]'); if(!b || V !== 'nu') return;
   const id = b.dataset.h, x = N.hobbies.find(q => q.id === id);
   if(S.hob.includes(id)){ S.hob = S.hob.filter(k => k !== id); addR(x.r, -1.5); }
   else { S.hob.push(id); addR(x.r, 1.5); gain(3); if(x.gear && !S.gear.includes(x.gear)) unlock(x.gear); else say(pick(tx(N.petLines.hobby)) + ' ' + t('h.learn', tx(x.sk)[0].toLowerCase()), 'happy'); }
-  checkBadges(); save(); const y = window.scrollY; $('#view').innerHTML = vHobbies(); window.scrollTo(0, y);
+  checkBadges(); save(); reNu();
 });
 
 /* ---------- scenarios ---------- */
-function vScen(){
+function vScen(bare){
   const n = Object.keys(S.sc).length, all = N.scenarios.length;
-  let h = ptitle(t('s.t'), t('s.l'));
+  let h = bare ? '' : ptitle(t('s.t'), t('s.l'));
   h += '<div class="prog" aria-hidden="true">' + N.scenarios.map((s, i) => '<i class="' + (S.sc[i] != null ? 'd' : i === n ? 'c' : '') + '"></i>').join('') + '</div>';
   if(n < all){
     const s = N.scenarios[n];
@@ -604,11 +629,158 @@ function vScen(){
   return h;
 }
 document.addEventListener('click', e => {
-  if(V !== 'scenarios') return;
+  if(V !== 'nu') return;
   const b = e.target.closest('[data-sc]');
-  if(b){ const n = Object.keys(S.sc).length, o = N.scenarios[n].o[+b.dataset.sc]; S.sc[n] = +b.dataset.sc; addR(o[1], 2); gain(4); if(Math.random() < .4) say(pick(tx(N.petLines.scen)), 'smug'); checkBadges(); save(); b.classList.add('picked'); setTimeout(route, 260); }
-  if(e.target.closest('#rescen')){ S.sc = {}; save(); route(); }
+  if(b){ const n = Object.keys(S.sc).length, o = N.scenarios[n].o[+b.dataset.sc]; S.sc[n] = +b.dataset.sc; addR(o[1], 2); gain(4); if(Math.random() < .4) say(pick(tx(N.petLines.scen)), 'smug'); checkBadges(); save(); b.classList.add('picked'); setTimeout(reNu, 260); }
+  if(e.target.closest('#rescen')){ S.sc = {}; save(); reNu(); }
 });
+
+/* ---------- NU: about me (scenarios, hobbies and "and then what?" on one page) ---------- */
+// The "and then what?" questions. Answers are saved in S.fut; home region and moving are used by Vägen dit.
+const FUT = [['move', 3], ['study', 4], ['pay', 3]];
+function futHTML(){
+  const f = S.fut || {};
+  let h = '<div class="futq"><span class="lab">' + t('f.home') + '</span><div class="chips">' + (N.regions || []).map(r => '<button type="button" class="chip pk' + (f.home === r.id ? ' on' : '') + '" data-fut="home" data-fv="' + r.id + '">' + esc(tx(r.n)) + '</button>').join('') + '</div></div>';
+  h += FUT.map(q => '<div class="futq"><span class="lab">' + t('f.' + q[0]) + '</span><div class="chips">' + Array.from({length:q[1]}, (_, i) => '<button type="button" class="chip pk' + (f[q[0]] === i ? ' on' : '') + '" data-fut="' + q[0] + '" data-fv="' + i + '">' + t('f.' + q[0] + i) + '</button>').join('') + '</div></div>').join('');
+  const life = f.life || [];
+  h += '<div class="futq"><span class="lab">' + t('f.life') + '</span><div class="chips">' + [0, 1, 2, 3, 4].map(i => '<button type="button" class="chip pk' + (life.includes(i) ? ' on' : '') + '" data-fut="life" data-fv="' + i + '">' + t('f.life' + i) + '</button>').join('') + '</div></div>';
+  return h;
+}
+const futN = () => { const f = S.fut || {}; return ['home', 'move', 'study', 'pay'].filter(k => f[k] != null).length + ((f.life || []).length ? 1 : 0); };
+function vNu(){
+  const n = Object.keys(S.sc).length, all = N.scenarios.length;
+  let h = ptitle(t('nu.t'), t('nu.l'), '<div class="nusum">' + t('nu.sum', [n, all, S.hob.length, futN(), 5]) + '</div>');
+  h += '<nav class="nujump"><a href="#nu" data-jump="nusc">' + ic('talk') + t('nu.sc') + '</a><a href="#nu" data-jump="nuhob">' + ic('star') + t('nu.hob') + '</a><a href="#nu" data-jump="nufut">' + ic('next') + t('nu.fut') + '</a></nav>';
+  h += '<section class="sec nus" id="nusc"><h2 class="h2">' + t('nu.sc') + '</h2><p class="muted">' + t('nu.scL') + '</p>' + vScen(true) + '</section>';
+  h += '<section class="sec nus" id="nuhob"><h2 class="h2">' + t('nu.hob') + '</h2><p class="muted">' + t('nu.hobL') + '</p>' + vHobbies(true) + '</section>';
+  h += '<section class="sec nus" id="nufut"><h2 class="h2">' + t('nu.fut') + '</h2><p class="muted">' + t('nu.futL') + '</p><div class="panel">' + futHTML() + '</div></section>';
+  h += '<div class="cta center"><a class="btn pri big" href="#familjer">' + ic('grid') + t('nu.next') + '</a></div>';
+  return h;
+}
+function reNu(){ if(V !== 'nu') return; const y = window.scrollY; $('#view').innerHTML = vNu(); window.scrollTo(0, y); }
+document.addEventListener('click', e => {
+  if(V !== 'nu') return;
+  const j = e.target.closest('[data-jump]'); if(j){ e.preventDefault(); const el = document.getElementById(j.dataset.jump); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); return; }
+  const b = e.target.closest('[data-fut]'); if(!b) return;
+  const k = b.dataset.fut, v = k === 'home' ? b.dataset.fv : +b.dataset.fv;
+  S.fut = S.fut || {};
+  if(k === 'life'){ const l = S.fut.life || []; S.fut.life = l.includes(v) ? l.filter(x => x !== v) : l.concat(v); }
+  else S.fut[k] = S.fut[k] === v ? null : v;
+  save(); reNu();
+});
+
+/* ---------- UTFORSKA: the tabs above job families, swipe and my match ---------- */
+const xtabs = on => '<nav class="xtabs" aria-label="' + esc(t('nav.exp')) + '">' + [['familjer', 'grid', 'x.fam'], ['swipe', 'cards', 'x.swipe'], ['overview', 'chart', 'x.match']].map(x => '<a href="#' + x[0] + '"' + (x[0] === on ? ' aria-current="page"' : '') + '>' + ic(x[1]) + '<span>' + t(x[2]) + '</span></a>').join('') + '</nav>';
+
+/* ---------- job families: a node graph (laptop first) plus the same groups as a list ---------- */
+// Three ways to group, built from what the professions already say:
+//  edu  = "same education, other doors": each playable job's education (piv.edu) linked to the jobs it leads to (piv.p)
+//  kind = close jobs: playable jobs linked to their neighbours (nb) and neighbours to their parent (p)
+//  area = sector -> playable jobs -> their neighbours, plus faint "same education" links across families
+let FM = 'edu', FP = false;
+const FCACHE = {};
+function famData(mode, only){
+  const nodes = [], edges = [], idx = {}, seen = {};
+  const add = (key, o) => { if(idx[key] == null){ idx[key] = nodes.length; nodes.push(Object.assign({key, deg:0}, o)); } return idx[key]; };
+  const jobs = Object.keys(ALL).filter(id => !only || N.jobs[id]);
+  jobs.forEach(id => add('j:' + id, {k:'job', id, sec:ALL[id].sec, play:!!N.jobs[id]}));
+  const J = id => idx['j:' + id];
+  const link = (a, b, w) => { if(a == null || b == null || a === b) return; const k = Math.min(a, b) + '-' + Math.max(a, b); if(seen[k]) return; seen[k] = 1; edges.push({a, b, w}); nodes[a].deg++; nodes[b].deg++; };
+  const groups = [];
+  if(mode === 'edu'){
+    Object.keys(N.jobs).forEach(id => { const j = N.jobs[id]; if(!j.piv) return;
+      const hub = add('e:' + id, {k:'hub', label:tx(j.piv.edu), sec:j.sec});
+      const mem = [[id, 0]].concat(j.piv.p.filter(p => p.to && ALL[p.to]).map(p => [p.to, p.e]));
+      mem.forEach(m => link(hub, J(m[0]), m[1]));
+      groups.push({label:tx(j.piv.edu), sec:j.sec, jobs:mem.map(m => m[0]).filter(x => J(x) != null), extra:j.piv.p.filter(p => !p.to).map(p => tx(p.t))});
+    });
+  } else if(mode === 'kind'){
+    Object.keys(N.jobs).forEach(id => { (N.jobs[id].nb || []).forEach(n => link(J(id), J(n), 0)); });
+    Object.keys(N.more).forEach(id => { if(N.more[id].p) link(J(id), J(N.more[id].p), 0); });
+    Object.keys(N.jobs).forEach(id => groups.push({label:N.jobs[id].t, sec:N.jobs[id].sec, jobs:[id].concat((N.jobs[id].nb || []).filter(n => J(n) != null))}));
+  } else {
+    Object.keys(N.sectors).forEach(sc => {
+      const hub = add('s:' + sc, {k:'hub', label:tx(N.sectors[sc].n), sec:sc, area:1});
+      const mem = jobs.filter(id => ALL[id].sec === sc);
+      mem.forEach(id => { const pj = N.more[id] && N.more[id].p; if(N.jobs[id] || !pj || J(pj) == null) link(hub, J(id), N.jobs[id] ? 0 : 1); else link(J(pj), J(id), 0); });
+      groups.push({label:tx(N.sectors[sc].n), sec:sc, jobs:mem});
+    });
+    Object.keys(N.jobs).forEach(id => { const j = N.jobs[id]; if(j.piv) j.piv.p.forEach(p => { if(p.to && p.e === 0 && J(p.to) != null && ALL[p.to].sec !== j.sec) link(J(id), J(p.to), 'x'); }); });
+  }
+  // jobs with no link in this view stay out of the picture (listed under "not linked yet")
+  const loose = nodes.filter(n => n.k === 'job' && !n.deg).map(n => n.id), keep = nodes.map(n => n.deg > 0), map = {}; let c = 0;
+  keep.forEach((k, i) => { if(k) map[i] = c++; });
+  edges.forEach(e => { e.a = map[e.a]; e.b = map[e.b]; });
+  return {nodes:nodes.filter((n, i) => keep[i]), edges, groups, loose};
+}
+// A force layout, seeded so the picture is the same every time. Nodes of a sector are pulled toward that sector's
+// place on a circle, so areas stay together even where nothing links them.
+function famLayout(G){
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const secs = Object.keys(N.sectors), W = 1200, H = 660;
+  const anchor = sc => { const i = secs.indexOf(sc), a = i / secs.length * Math.PI * 2 - Math.PI / 2; return [W / 2 + Math.cos(a) * 420, H / 2 + Math.sin(a) * 260]; };
+  G.nodes.forEach(n => { const a = anchor(n.sec); n.x = a[0] + (rnd() - .5) * 120; n.y = a[1] + (rnd() - .5) * 120; n.vx = 0; n.vy = 0; });
+  const ns = G.nodes, L = 74;
+  for(let it = 0; it < 600; it++){
+    const cool = 1 - it / 600;
+    for(let i = 0; i < ns.length; i++) for(let k = i + 1; k < ns.length; k++){
+      const a = ns[i], b = ns[k]; let dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy + .01;
+      const hub = (a.k === 'hub') + (b.k === 'hub'), f = 9000 * (hub === 2 ? 7 : hub ? 2.6 : 1) / d2; const d = Math.sqrt(d2); dx /= d; dy /= d;
+      a.vx += dx * f; a.vy += dy * f; b.vx -= dx * f; b.vy -= dy * f;
+    }
+    G.edges.forEach(e => { const a = ns[e.a], b = ns[e.b]; const dx = b.x - a.x, dy = b.y - a.y, d = Math.sqrt(dx * dx + dy * dy) + .01;
+      const rest = e.w === 'x' ? L * 2.4 : (a.k === 'hub' || b.k === 'hub') ? L * (a.area || b.area ? 1.3 : 1) : L * 1.1, k = e.w === 'x' ? .004 : .03;
+      const f = (d - rest) * k; a.vx += dx / d * f; a.vy += dy / d * f; b.vx -= dx / d * f; b.vy -= dy / d * f; });
+    ns.forEach(n => { const a = anchor(n.sec); n.vx += (a[0] - n.x) * .004; n.vy += (a[1] - n.y) * .004; n.vx += (W / 2 - n.x) * .0006; n.vy += (H / 2 - n.y) * .001;
+      const m = 14 * cool + 1, sp = Math.hypot(n.vx, n.vy); if(sp > m){ n.vx *= m / sp; n.vy *= m / sp; }
+      n.x += n.vx; n.y += n.vy; n.vx *= .55; n.vy *= .55; });
+  }
+  // fit into the picture
+  const xs = ns.map(n => n.x), ys = ns.map(n => n.y), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  ns.forEach(n => { n.x = 70 + (n.x - x0) / Math.max(1, x1 - x0) * (W - 140); n.y = 46 + (n.y - y0) / Math.max(1, y1 - y0) * (H - 100); });
+  return G;
+}
+function famSVG(G){
+  const W = 1200, H = 660;
+  let h = '<svg class="fgraph" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(t('fam.t')) + '"><g class="fe">';
+  h += G.edges.map((e, i) => { const a = G.nodes[e.a], b = G.nodes[e.b]; return '<line data-e="' + i + '" data-a="' + e.a + '" data-b="' + e.b + '" class="w' + e.w + '" x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1) + '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1) + '"/>'; }).join('');
+  h += '</g><g class="fnodes">';
+  // hubs first, jobs on top
+  G.nodes.forEach((n, i) => { if(n.k !== 'hub') return; const s = N.sectors[n.sec], w = Math.max(60, n.label.length * 7.6 + 22);
+    h += '<g class="fh" data-n="' + i + '" transform="translate(' + n.x.toFixed(1) + ',' + n.y.toFixed(1) + ')" style="--sc:' + s.c + ';--sd:' + s.d + '"><rect x="' + (-w / 2) + '" y="-14" width="' + w + '" height="28" rx="14"/><text y="5">' + esc(n.label) + '</text></g>'; });
+  G.nodes.forEach((n, i) => { if(n.k !== 'job') return; const j = ALL[n.id], s = sec(j), r = n.play ? 24 : 17;
+    h += '<a href="#job-' + n.id + '" class="fn' + (n.play ? ' pl' : '') + '" data-n="' + i + '" transform="translate(' + n.x.toFixed(1) + ',' + n.y.toFixed(1) + ')" style="--sc:' + s.c + ';--sd:' + s.d + '"><circle r="' + r + '"/>' + A.job(j.art, j.sec).replace('<svg ', '<svg x="' + (-r * .8) + '" y="' + (-r * .8) + '" width="' + (r * 1.6) + '" height="' + (r * 1.6) + '" ') + '<text y="' + (r + 14) + '">' + esc(j.t) + '</text></a>'; });
+  return h + '</g></svg>';
+}
+function vFam(){
+  const key = FM + (FP ? 'p' : '') + LANG;
+  const G = FCACHE[key] || (FCACHE[key] = famLayout(famData(FM, FP)));
+  let h = ptitle(t('fam.t'), t('fam.l'));
+  h += '<div class="fctl"><span class="lab">' + t('fam.by') + '</span><div class="seg">' + ['edu', 'kind', 'area'].map(m => '<button type="button" data-fm="' + m + '" aria-pressed="' + (FM === m) + '">' + t('fam.' + m) + '</button>').join('') + '</div><label class="fpl"><input type="checkbox" data-fp' + (FP ? ' checked' : '') + '> ' + t('fam.play') + '</label></div>';
+  h += '<div class="panel fwrap">' + famSVG(G) + '</div>';
+  const lg = FM === 'edu' ? [['w0', 'fam.lgE0'], ['w1', 'fam.lgE1'], ['w2', 'fam.lgE2']] : FM === 'kind' ? [['w0', 'fam.lgK']] : [['w0', 'fam.lgA'], ['wx', 'fam.lgX']];
+  h += '<div class="flg">' + lg.map(l => '<span><svg viewBox="0 0 40 10" aria-hidden="true"><line class="' + l[0] + '" x1="2" y1="5" x2="38" y2="5"/></svg>' + t(l[1]) + '</span>').join('') + '<span><i class="fbig"></i>' + t('fam.big') + '</span></div>';
+  h += '<section class="sec"><h2 class="h2">' + t('fam.list') + '</h2><div class="fgroups">' + G.groups.filter(g => g.jobs.length).map(g => { const s = N.sectors[g.sec]; return '<div class="fgr" style="--sc:' + s.c + '"><b>' + esc(g.label) + '</b><div class="jl">' + g.jobs.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + (g.extra || []).map(x => '<span class="fx">' + esc(x) + '</span>').join('') + '</div></div>'; }).join('') + '</div>';
+  if(G.loose.length) h += '<h3 class="h4">' + t('fam.loose') + '</h3><p class="note">' + t('fam.looseN') + '</p><div class="jl">' + G.loose.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + '</div>';
+  return h + '</section>';
+}
+function reFam(){ $('#view').innerHTML = xtabs('familjer') + vFam(); bindFam(); }
+function bindFam(){
+  const svg = $('.fgraph'); if(!svg) return;
+  const key = FM + (FP ? 'p' : '') + LANG, G = FCACHE[key];
+  const clear = () => { svg.classList.remove('hl'); svg.querySelectorAll('.on').forEach(x => x.classList.remove('on')); };
+  svg.addEventListener('mouseover', e => { const g = e.target.closest('[data-n]'); if(!g) return; clear(); const i = +g.dataset.n; svg.classList.add('hl'); g.classList.add('on');
+    G.edges.forEach((ed, k) => { if(ed.a === i || ed.b === i){ svg.querySelector('[data-e="' + k + '"]').classList.add('on'); svg.querySelector('[data-n="' + (ed.a === i ? ed.b : ed.a) + '"]').classList.add('on'); } }); });
+  svg.addEventListener('mouseleave', clear);
+}
+document.addEventListener('click', e => {
+  if(V !== 'familjer') return;
+  const b = e.target.closest('[data-fm]'); if(b){ FM = b.dataset.fm; reFam(); return; }
+});
+document.addEventListener('change', e => { if(V === 'familjer' && e.target.matches('[data-fp]')){ FP = e.target.checked; reFam(); } });
+
+/* ---------- VÄGEN DIT: grades against real admission cut-offs (js/gap.js fills this in, step 3) ---------- */
+function vGap(){ return window.gapView ? window.gapView({S, save, t, tx, esc, ic, thumb, ALL, N, LANG}) : ptitle(t('gap.t'), t('gap.l')); }
 
 /* ---------- overview ---------- */
 let OF = 'all', OS = 'fit';
@@ -654,7 +826,7 @@ function renderMini(){
 /* ---------- header, profile, language ---------- */
 function renderChrome(){
   document.documentElement.lang = LANG;
-  const nav = [['map', 'map', 'nav.map'], ['swipe', 'cards', 'nav.swipe'], ['hobbies', 'star', 'nav.hob'], ['scenarios', 'talk', 'nav.scen'], ['overview', 'grid', 'nav.over']];
+  const nav = [['nu', 'user', 'nav.nu'], ['utforska', 'grid', 'nav.exp'], ['vagen', 'pin', 'nav.gap']];
   const links = nav.map(n => '<a href="#' + n[0] + '" data-v="' + n[0] + '">' + ic(n[1]) + '<span>' + t(n[2]) + '</span></a>').join('');
   $('#tabs').innerHTML = links;
   $('#profbtn').innerHTML = GEAR + '<span>' + t('set') + '</span>';
@@ -696,7 +868,7 @@ document.addEventListener('click', e => {
   if(e.target.closest('#petfig')){ say(pick(tx(N.petLines.poke)), pick(['smug', 'shock', 'happy'])); return; }
     if(e.target.closest('[data-rename]')){ profMenu(false); nameModal(); return; }
   const rs = e.target.closest('[data-reset]');
-  if(rs){ if(rs.dataset.sure){ S = fresh(); save(); profMenu(false); location.hash = '#map'; route(); renderSide(); renderMini(); welcome(); } else { rs.dataset.sure = 1; rs.textContent = t('prof.sure'); } return; }
+  if(rs){ if(rs.dataset.sure){ S = fresh(); save(); profMenu(false); location.hash = '#nu'; route(); renderSide(); renderMini(); welcome(); } else { rs.dataset.sure = 1; rs.textContent = t('prof.sure'); } return; }
 });
 document.addEventListener('keydown', e => {
   if(e.key === 'Escape' && !$('#prof').hidden) profMenu(false);
@@ -713,7 +885,7 @@ function nameModal(){
 
 /* ---------- welcome page (a popup on the first visit; four variants to try, see js/look.js) ---------- */
 // Where each step leads. Step 2 of the revamp points these at the new pages.
-const GO = {now:'#scenarios', explore:'#map', gap:''};
+const GO = {now:'#nu', explore:'#familjer', gap:'#vagen'};
 function welcome(){
   const old = document.querySelector('.modal.wel'); if(old) old.remove();
   const v = LK.shownWelcome(), m = document.createElement('div'); m.className = 'modal wel'; m.dataset.variant = v;
