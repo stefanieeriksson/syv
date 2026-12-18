@@ -1,0 +1,187 @@
+{
+  "playable": true,
+  "t": "Affärssystemkonsult",
+  "sub": {
+    "sv": "Systemet som håller ihop hela företaget",
+    "en": "The system that holds the whole company together"
+  },
+  "sec": "teknik",
+  "r": "CIE",
+  "s": [
+    "data",
+    "people",
+    "desk"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Sätta upp och anpassa affärssystem, som SAP, Microsoft Dynamics eller Visma, så att order, lager, fakturor och bokföring hänger ihop. Hälften teknik, hälften att få människor att vilja jobba på ett nytt sätt.",
+    "en": "Set up and adapt business systems, like SAP, Microsoft Dynamics or Visma, so that orders, stock, invoices and bookkeeping fit together. Half tech, half getting people to want to work a new way."
+  },
+  "workplaces": [
+    "teknikkonsult",
+    "volvogroup",
+    "skf",
+    "ehandel"
+  ],
+  "hobbies": [
+    "code",
+    "fantasy",
+    "discord"
+  ],
+  "gear": "headset",
+  "pay": {
+    "sv": "Runt 36 000 kr som ny, 45 000–60 000 kr med erfarenhet.",
+    "en": "Around 36,000 kr as a new starter, 45,000–60,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Kontorstider, ofta ute hos kunden. Veckorna runt ett systembyte blir långa.",
+    "en": "Office hours, often on site at the client. The weeks around a system switch get long."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Matematik 3b eller 3c (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Mathematics 3b or 3c (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Ekonomi och IT, kandidat (3 år, t.ex. Stockholm, Borås eller Karlstad)",
+            "en": "Business and IT, bachelor's (3 years, e.g. Stockholm, Borås or Karlstad)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Juniorkonsult på ett konsultbolag",
+            "en": "Junior consultant at a consultancy"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Affärssystemkonsult",
+            "en": "Business systems consultant"
+          }
+        }
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: affärssystem eller ERP-konsult (2 år)",
+            "en": "Vocational: business systems or ERP consultant (2 years)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Support och förvaltning av affärssystem",
+            "en": "Support and maintenance of business systems"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Affärssystemkonsult",
+            "en": "Business systems consultant"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Ekonomprogrammet (3 år)",
+            "en": "Economics (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Jobba på en ekonomiavdelning och bli den som kan systemet",
+            "en": "Work in a finance department and become the one who knows the system"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Byt till konsult",
+            "en": "Switch to consulting"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "systemvet",
+    "ekonom",
+    "inkop",
+    "projled",
+    "controller"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "ekonomi och IT",
+      "en": "business and IT"
+    },
+    "p": [
+      {
+        "to": "systemvet",
+        "e": 0,
+        "x": {
+          "sv": "IT-analytiker: ta reda på vad verksamheten behöver innan systemet byggs.",
+          "en": "IT analyst: work out what the organisation needs before the system is built."
+        }
+      },
+      {
+        "to": "projled",
+        "e": 0,
+        "x": {
+          "sv": "Leda hela systembytet i stället för en del av det.",
+          "en": "Lead the whole system switch instead of one part of it."
+        }
+      },
+      {
+        "to": "controller",
+        "e": 0,
+        "x": {
+          "sv": "Controller: du förstår siffrorna och var de kommer ifrån.",
+          "en": "Controller: you understand the numbers and where they come from."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Systemförvaltare",
+          "en": "System owner"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Anställd hos företaget, ansvarar för att systemet funkar varje dag.",
+          "en": "Employed at the company, responsible for the system working every day."
+        }
+      },
+      {
+        "to": "datasci",
+        "e": 1,
+        "x": {
+          "sv": "Med mer statistik: analysera all data som systemen samlar.",
+          "en": "With more statistics: analyse all the data the systems collect."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

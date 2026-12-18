@@ -158,8 +158,6 @@
     "sociolog",
     "freds",
     "konfliktvetenskap",
-    "globala studier",
-    "internationella relationer",
     "praktisk filosofi, politik och ekonomi"
   ],
   "sjoing": [
@@ -351,5 +349,32 @@
     "statsvetenskap",
     "!arkivarie",
     "!journalistik"
+  ],
+  "affjur": [
+    "affärsjurid",
+    "juridik med inriktning mot affär",
+    "affärsrätt",
+    "handelsrätt"
+  ],
+  "skatt": [
+    "redovisning",
+    "skatterätt",
+    "revision och skatt",
+    "ekonomprogram",
+    "civilekonom",
+    "!turism",
+    "!nationalekonom",
+    "!fastighet"
+  ],
+  "affsys": [
+    "ekonomi och it",
+    "it och ekonomi",
+    "affärssystem",
+    "management med it",
+    "digital tjänsteutveckling",
+    "ekonomi, teknik och design"
+  ],
+  "biblio": [
+    "bibliotek"
   ]
 }

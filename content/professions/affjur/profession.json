@@ -1,0 +1,178 @@
+{
+  "playable": true,
+  "t": "Affärsjurist",
+  "sub": {
+    "sv": "Avtalen, reglerna och det finstilta i ett företag",
+    "en": "Contracts, rules and the small print in a company"
+  },
+  "sec": "pengar",
+  "r": "ECI",
+  "s": [
+    "desk",
+    "data",
+    "people"
+  ],
+  "fc": "cloud",
+  "does": {
+    "sv": "Läsa och skriva avtal, kolla att reklam, kundvillkor och kunddata följer lagen, och säga ”vänta lite” när någon vill skriva på för fort. Nära affärerna, inte i rättssalen.",
+    "en": "Read and write contracts, check that ads, customer terms and customer data follow the law, and say \"hold on\" when someone wants to sign too fast. Close to the business, not in the courtroom."
+  },
+  "workplaces": [
+    "ehandel",
+    "bank",
+    "volvocars",
+    "advokat"
+  ],
+  "hobbies": [
+    "debate",
+    "fantasy",
+    "job"
+  ],
+  "gear": "clipboard",
+  "pay": {
+    "sv": "Runt 33 000 kr som ny, 40 000–50 000 kr med erfarenhet.",
+    "en": "Around 33,000 kr as a new starter, 40,000–50,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Kontorstider. Lite mer när en stor affär ska bli klar.",
+    "en": "Office hours. A bit more when a big deal is closing."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Obs: advokat, domare och åklagare kräver juristexamen (4,5 år), inte affärsjuridik.",
+    "en": "Basic eligibility plus Social Studies 1b (or equivalent). Note: attorneys, judges and prosecutors need the law degree (4.5 years), not business law."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Affärsjuridiska programmet, kandidat (3 år, t.ex. Linköping, Jönköping eller Södertörn)",
+            "en": "Business law, bachelor's (3 years, e.g. Linköping, Jönköping or Södertörn)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Affärsjurist på ett företag, en bank eller en byrå",
+            "en": "Business lawyer at a company, a bank or a firm"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Ekonomprogrammet med inriktning affärsrätt (3 år)",
+            "en": "Economics with a business law track (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Avtal och regler på en bank eller ett försäkringsbolag",
+            "en": "Contracts and compliance at a bank or insurer"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Affärsjuridik, kandidat (3 år)",
+            "en": "Business law, bachelor's (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Juristprogrammet ovanpå (ca 3 år till)",
+            "en": "The law programme on top (about 3 more years)"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Jurist: domstol eller advokatbyrå blir möjligt",
+            "en": "Lawyer: courts or law firms become possible"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "jurist",
+    "skatt",
+    "inkop",
+    "ekonom",
+    "revisor"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "affärsjuridik",
+      "en": "business law"
+    },
+    "p": [
+      {
+        "to": "skatt",
+        "e": 0,
+        "x": {
+          "sv": "Skatterådgivare: juridik och siffror i samma jobb.",
+          "en": "Tax adviser: law and numbers in the same job."
+        }
+      },
+      {
+        "to": "inkop",
+        "e": 0,
+        "x": {
+          "sv": "Upphandlare: offentliga inköp följer stränga regler.",
+          "en": "Procurement officer: public purchasing follows strict rules."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Penningtvättsanalytiker på bank",
+          "en": "Anti-money-laundering analyst at a bank"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Leta efter misstänkta mönster bland kundernas transaktioner.",
+          "en": "Look for suspicious patterns in customers' transactions."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Dataskyddsombud",
+          "en": "Data protection officer"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Se till att ett företag eller en kommun hanterar personuppgifter rätt.",
+          "en": "Make sure a company or council handles personal data correctly."
+        }
+      },
+      {
+        "to": "jurist",
+        "e": 2,
+        "x": {
+          "sv": "Läs juristprogrammet ovanpå, så öppnas domstolar och advokatbyråer.",
+          "en": "Take the law programme on top, and courts and law firms open up."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

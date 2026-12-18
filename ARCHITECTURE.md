@@ -47,7 +47,7 @@ content/                The game's content, as files anyone can edit (see docs/a
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
-  look.js               window.LOOK: Test mode (nh.test), the skin (nh.skin) and the welcome variant (nh.wel). Loaded
+  look.js               window.LOOK: Test mode (nh.test), the skin (nh.skin), the welcome variant (nh.wel) and the job page layout (nh.jobv). Loaded
                         first by boot.js so the skin is on from the start; a skin only applies while Test mode is on.
   boot.js               Has js/look.js run, then js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
   content.js            The content loader (browser and node): reads the files, builds window.NS in the shape the
@@ -59,7 +59,7 @@ js/
                         sky by clock time, scene backdrops (400x220), icons (24x24), forecast icons, the gull
                         (with gear), workplace buildings (60x60).
   games/
-    more.js             Six more engines (check, body, rehab, floorplan, data, post), added to window.GAMES (Dec 2026).
+    more.js             Eight more engines (check, body, rehab, floorplan, data, post, treaty, booking), added to window.GAMES (Dec 2026).
     games.js            window.GAMES: the 32 original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
@@ -126,7 +126,7 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/workplace/<id>`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en); `nh.test`, `nh.skin`, `nh.wel` (Test mode, js/look.js). `S.wel` = the welcome popup
+- **Settings:** `nh.lang` (sv/en); `nh.test`, `nh.skin`, `nh.wel`, `nh.jobv` (Test mode, js/look.js). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 

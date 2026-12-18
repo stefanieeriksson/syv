@@ -84,7 +84,7 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
 The header has a Settings gear (it replaced "Profil"): the gull's name, language, Test mode and starting over.
 Test mode (`nh.test`) shows what we are trying out: the **look** (`nh.skin`: original plus the looks Tidtabell, Nord and Kväll in
 `css/themes.css`, set as `data-skin` on `<html>` by `js/look.js`; only applied while Test mode is on) and the
-**welcome page** variant (`nh.wel`, four variants, shown on a first visit and from Settings). The game is light only
+**welcome page** variant (`nh.wel`, four variants, shown on a first visit and from Settings). The **job page layout** (`nh.jobv`: a original, b Kompakt, c Berättelse). The game is light only
 (`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.
 Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can change it.
 

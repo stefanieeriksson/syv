@@ -1,18 +1,177 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Utredare",
-  "sec": "forsk",
-  "p": "beteende",
-  "r": "IC",
-  "s": ["data", "desk", "ideas"],
-  "fc": "cloud",
-  "sub": {"sv": "Svaret politikerna behöver", "en": "Policy analyst"},
-  "does": {
-    "sv": "Gräv i en fråga åt staden eller en myndighet och skriv rapporten som avgör vad som händer.",
-    "en": "Dig into a question for the city or an agency and write the report that decides what happens."
+  "sub": {
+    "sv": "Svaret politikerna behöver",
+    "en": "Policy analyst"
   },
-  "route": {"sv": "Samhällsvetenskaplig examen", "en": "Social science degree"},
-  "workplaces": ["tingsratt", "skatteverket", "fk", "gu", "polisen", "utredning", "stadsbygg"],
-  "hobbies": ["debate"],
-  "sticker": "sticker.svg"
+  "sec": "forsk",
+  "r": "ICS",
+  "s": [
+    "data",
+    "desk",
+    "people"
+  ],
+  "fc": "cloud",
+  "does": {
+    "sv": "Ta reda på om något fungerar, åt politiker eller en myndighet: samla siffror, prata med de berörda, och skriva en rapport som håller även när svaret inte är det någon hoppades på.",
+    "en": "Find out whether something works, for politicians or an agency: gather numbers, talk to the people affected, and write a report that holds up even when the answer isn't what anyone hoped for."
+  },
+  "workplaces": [
+    "utredning",
+    "fk",
+    "skatteverket",
+    "polisen",
+    "stadsbygg",
+    "gu",
+    "tingsratt"
+  ],
+  "hobbies": [
+    "debate",
+    "community",
+    "youtube"
+  ],
+  "gear": "notebook",
+  "sticker": "sticker.svg",
+  "pay": {
+    "sv": "Runt 34 000 kr som ny, 40 000–50 000 kr med erfarenhet.",
+    "en": "Around 34,000 kr as a new starter, 40,000–50,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Kontorstider. Lite mer när en rapport ska bli klar.",
+    "en": "Office hours. A bit more when a report is due."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Statsvetenskap, sociologi eller samhällsvetarprogrammet (3 år)",
+            "en": "Political science, sociology or the social science programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Utredare på en kommun, region eller myndighet",
+            "en": "Analyst at a council, region or agency"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Sociologi eller statsvetenskap (3 år)",
+            "en": "Sociology or political science (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Master med statistik eller utvärdering (2 år)",
+            "en": "A master's in statistics or evaluation (2 years)"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Analytiker på en myndighet eller i riksdagen",
+            "en": "Analyst at an agency or in parliament"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Bli socionom eller lärare och jobba några år",
+            "en": "Become a social worker or teacher and work a few years"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Utredare som kan verksamheten inifrån",
+            "en": "An analyst who knows the work from inside"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "handlagg",
+    "kriminolog",
+    "beteende",
+    "euhandl",
+    "datasci"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "samhällsvetenskap",
+      "en": "social science"
+    },
+    "p": [
+      {
+        "to": "handlagg",
+        "e": 0,
+        "x": {
+          "sv": "Handläggare: besluten i enskilda ärenden, med samma regler i botten.",
+          "en": "Case officer: decisions in individual cases, with the same rules underneath."
+        }
+      },
+      {
+        "to": "euhandl",
+        "e": 0,
+        "x": {
+          "sv": "EU-handläggare: utredning och ansökningar med EU-pengar.",
+          "en": "EU officer: analysis and applications for EU money."
+        }
+      },
+      {
+        "to": "hr",
+        "e": 0,
+        "x": {
+          "sv": "HR: sociologer hamnar ofta i frågor om arbetsliv och personal.",
+          "en": "HR: sociologists often end up working on workplace and staff issues."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Opinionsundersökningar",
+          "en": "Opinion polling"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Fråga tusen personer vad de tycker, och få svaren att betyda något.",
+          "en": "Ask a thousand people what they think, and make the answers mean something."
+        }
+      },
+      {
+        "to": "datasci",
+        "e": 1,
+        "x": {
+          "sv": "Med mer statistik och programmering: data scientist.",
+          "en": "With more statistics and programming: data scientist."
+        }
+      }
+    ]
+  }
 }

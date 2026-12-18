@@ -1,0 +1,37 @@
+{
+  "playable": false,
+  "t": "Bibliotekarie",
+  "sub": {
+    "sv": "Hitta rätt, bland allt som finns",
+    "en": "Find the right thing, among everything there is"
+  },
+  "sec": "kultur",
+  "p": "grundlar",
+  "r": "SCI",
+  "s": [
+    "people",
+    "data",
+    "ideas"
+  ],
+  "fc": "cloud",
+  "does": {
+    "sv": "Hjälpa folk att hitta information de kan lita på, få unga att läsa, och hålla ordning på böcker, databaser och e-resurser. På skolbibliotek, folkbibliotek, universitet och företag.",
+    "en": "Help people find information they can trust, get young people reading, and keep books, databases and e-resources in order. At school libraries, public libraries, universities and companies."
+  },
+  "route": {
+    "sv": "Biblioteks- och informationsvetenskap, 3 år (t.ex. Borås, Uppsala eller Lund)",
+    "en": "Library and information science, 3 years (e.g. Borås, Uppsala or Lund)"
+  },
+  "workplaces": [
+    "grundskola",
+    "gymnasieskola",
+    "gu"
+  ],
+  "hobbies": [
+    "youtube",
+    "fantasy",
+    "community"
+  ],
+  "gem": 1,
+  "sticker": "sticker.svg"
+}

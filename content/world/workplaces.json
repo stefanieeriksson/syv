@@ -818,5 +818,20 @@
    "sv": "Västra Götalandsregionen söker EU-pengar till forskning, företag och kollektivtrafik, och har ett eget kontor i Bryssel.",
    "en": "The Västra Götaland region applies for EU money for research, companies and public transport, and has its own office in Brussels."
   }
+ },
+ {
+  "id": "ehandel",
+  "x": 330,
+  "y": 470,
+  "n": {
+   "sv": "E-handelsföretaget i Högsbo",
+   "en": "The online retailer in Högsbo"
+  },
+  "ty": "office",
+  "sec": "pengar",
+  "d": {
+   "sv": "Säljer sportkläder på nätet i hela Norden. Lager, kundtjänst, marknadsföring och en liten juristavdelning.",
+   "en": "Sells sportswear online across the Nordics. Warehouse, customer service, marketing and a small legal team."
+  }
  }
 ]

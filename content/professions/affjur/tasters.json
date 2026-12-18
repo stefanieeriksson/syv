@@ -1,0 +1,676 @@
+{
+  "aj1": {
+    "g": "check",
+    "n": {
+      "sv": "Stämmer avtalet?",
+      "en": "Does the contract match?"
+    },
+    "conn": {
+      "sv": "…kollar att det som står i köpvillkoren är det säljaren lovade i chatten.",
+      "en": "…check that the terms of sale say what the seller promised in the chat."
+    },
+    "how": {
+      "sv": "Till vänster: det ni kom överens om i förhandlingen. Till höger: det som står i avtalet. Stämmer allt? Skriv på. Något fel? Stoppa, och tryck på raden.",
+      "en": "Left: what you agreed in the negotiation. Right: what the contract says. Everything matches? Sign. Something wrong? Stop it, and tap the line."
+    },
+    "refN": {
+      "sv": "Det ni kom överens om",
+      "en": "What you agreed"
+    },
+    "cardN": {
+      "sv": "Det som står i avtalet",
+      "en": "What the contract says"
+    },
+    "okN": {
+      "sv": "Skriv på",
+      "en": "Sign"
+    },
+    "stopN": {
+      "sv": "Stopp!",
+      "en": "Stop!"
+    },
+    "cards": [
+      {
+        "title": {
+          "sv": "Lagerhyra",
+          "en": "Warehouse rent"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "45 000 kr/mån",
+              "en": "45,000 kr/month"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avtalstid",
+              "en": "Term"
+            },
+            "v": {
+              "sv": "2 år",
+              "en": "2 years"
+            }
+          },
+          {
+            "k": {
+              "sv": "Uppsägning",
+              "en": "Notice"
+            },
+            "v": {
+              "sv": "3 månader",
+              "en": "3 months"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "45 000 kr/mån",
+              "en": "45,000 kr/month"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avtalstid",
+              "en": "Term"
+            },
+            "v": {
+              "sv": "2 år",
+              "en": "2 years"
+            }
+          },
+          {
+            "k": {
+              "sv": "Uppsägning",
+              "en": "Notice"
+            },
+            "v": {
+              "sv": "12 månader",
+              "en": "12 months"
+            },
+            "bad": 1
+          }
+        ],
+        "why": {
+          "sv": "12 månaders uppsägning i stället för 3. Vill ni flytta får ni betala ett helt år för ett tomt lager.",
+          "en": "12 months' notice instead of 3. If you want to move, you pay a whole year for an empty warehouse."
+        }
+      },
+      {
+        "title": {
+          "sv": "Frakt",
+          "en": "Shipping"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Leveranstid",
+              "en": "Delivery"
+            },
+            "v": {
+              "sv": "2 dagar",
+              "en": "2 days"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "39 kr/paket",
+              "en": "39 kr/parcel"
+            }
+          },
+          {
+            "k": {
+              "sv": "Om de är sena",
+              "en": "If late"
+            },
+            "v": {
+              "sv": "5 % rabatt",
+              "en": "5% discount"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Leveranstid",
+              "en": "Delivery"
+            },
+            "v": {
+              "sv": "2 dagar",
+              "en": "2 days"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "39 kr/paket",
+              "en": "39 kr/parcel"
+            }
+          },
+          {
+            "k": {
+              "sv": "Om de är sena",
+              "en": "If late"
+            },
+            "v": {
+              "sv": "Inget står",
+              "en": "Nothing stated"
+            },
+            "bad": 1
+          }
+        ],
+        "why": {
+          "sv": "Rabatten vid förseningar har försvunnit. Då kostar det dem ingenting att vara sena.",
+          "en": "The discount for delays has disappeared. Then it costs them nothing to be late."
+        }
+      },
+      {
+        "title": {
+          "sv": "Molntjänst för kundtjänsten",
+          "en": "Cloud service for customer service"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "8 000 kr/mån",
+              "en": "8,000 kr/month"
+            }
+          },
+          {
+            "k": {
+              "sv": "Data lagras",
+              "en": "Data stored"
+            },
+            "v": {
+              "sv": "Inom EU",
+              "en": "Within the EU"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avtalstid",
+              "en": "Term"
+            },
+            "v": {
+              "sv": "1 år",
+              "en": "1 year"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "8 000 kr/mån",
+              "en": "8,000 kr/month"
+            }
+          },
+          {
+            "k": {
+              "sv": "Data lagras",
+              "en": "Data stored"
+            },
+            "v": {
+              "sv": "Inom EU",
+              "en": "Within the EU"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avtalstid",
+              "en": "Term"
+            },
+            "v": {
+              "sv": "1 år",
+              "en": "1 year"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt stämmer. Skriv på.",
+          "en": "Everything matches. Sign it."
+        }
+      },
+      {
+        "title": {
+          "sv": "Influencer-samarbete",
+          "en": "Influencer deal"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Inlägg",
+              "en": "Posts"
+            },
+            "v": {
+              "sv": "3 st",
+              "en": "3"
+            }
+          },
+          {
+            "k": {
+              "sv": "Märkning",
+              "en": "Labelling"
+            },
+            "v": {
+              "sv": "”Reklam” i varje inlägg",
+              "en": "\"Ad\" in every post"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "30 000 kr",
+              "en": "30,000 kr"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Inlägg",
+              "en": "Posts"
+            },
+            "v": {
+              "sv": "3 st",
+              "en": "3"
+            }
+          },
+          {
+            "k": {
+              "sv": "Märkning",
+              "en": "Labelling"
+            },
+            "v": {
+              "sv": "”Reklam” i första inlägget",
+              "en": "\"Ad\" in the first post"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "30 000 kr",
+              "en": "30,000 kr"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Varje reklaminlägg måste märkas som reklam. Annars bryter ni mot marknadsföringslagen, och det är ert företag som får skulden.",
+          "en": "Every sponsored post must be labelled as an ad. Otherwise you break marketing law, and it's your company that gets the blame."
+        }
+      },
+      {
+        "title": {
+          "sv": "Villkor för kunder",
+          "en": "Customer terms"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Ångerrätt",
+              "en": "Right of return"
+            },
+            "v": {
+              "sv": "14 dagar (lag)",
+              "en": "14 days (by law)"
+            }
+          },
+          {
+            "k": {
+              "sv": "Frakt vid retur",
+              "en": "Return shipping"
+            },
+            "v": {
+              "sv": "Kunden betalar",
+              "en": "The customer pays"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Ångerrätt",
+              "en": "Right of return"
+            },
+            "v": {
+              "sv": "7 dagar",
+              "en": "7 days"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Frakt vid retur",
+              "en": "Return shipping"
+            },
+            "v": {
+              "sv": "Kunden betalar",
+              "en": "The customer pays"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Vid köp på nätet har konsumenter minst 14 dagars ångerrätt enligt lag. Ett avtal kan inte ta bort den.",
+          "en": "Consumers buying online have at least 14 days to change their mind by law. A contract can't remove that."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En affärsjurist läser inte avtal från början till slut för nöjes skull. Hen jämför det som står med det man faktiskt kom överens om, och letar där fällorna brukar sitta: pengar, tider, ansvar, och vad som händer om något går fel.",
+      "en": "A business lawyer doesn't read contracts start to finish for fun. They compare what's written with what was actually agreed, and look where traps usually hide: money, deadlines, liability, and what happens if something goes wrong."
+    }
+  },
+  "aj2": {
+    "g": "bins",
+    "n": {
+      "sv": "Får vi spara det?",
+      "en": "Can we keep it?"
+    },
+    "conn": {
+      "sv": "…undrar varför en app vill ha tillgång till dina kontakter för att visa väder.",
+      "en": "…wonder why an app wants your contacts just to show the weather."
+    },
+    "how": {
+      "sv": "Företaget sparar mängder av uppgifter om kunder och sökande. Dra varje sak dit den hör enligt dataskyddsreglerna (GDPR). (Förenklat.)",
+      "en": "The company stores loads of data about customers and applicants. Drag each item where it belongs under the data protection rules (GDPR). (Simplified.)"
+    },
+    "bins": [
+      {
+        "id": "yes",
+        "n": {
+          "sv": "Ja, det behövs",
+          "en": "Yes, it's needed"
+        },
+        "c": "#14b37d"
+      },
+      {
+        "id": "ok",
+        "n": {
+          "sv": "Bara om kunden sagt ja",
+          "en": "Only if the customer agreed"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "no",
+        "n": {
+          "sv": "Nej, radera",
+          "en": "No, delete it"
+        },
+        "c": "#ef5f50"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Kundens adress, för att skicka paketet",
+          "en": "The customer's address, to send the parcel"
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Behövs för att leverera. Självklart okej.",
+          "en": "Needed to deliver. Obviously fine."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kvitton och fakturor i sju år",
+          "en": "Receipts and invoices for seven years"
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Bokföringslagen kräver att de sparas i sju år.",
+          "en": "The Bookkeeping Act requires them to be kept for seven years."
+        }
+      },
+      {
+        "t": {
+          "sv": "Mejladressen, för nyhetsbrev",
+          "en": "Email address, for newsletters"
+        },
+        "a": "ok",
+        "k": {
+          "sv": "Reklam via mejl kräver att kunden har sagt ja.",
+          "en": "Marketing emails need the customer's consent."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kundens personnummer, vid alla köp",
+          "en": "The customer's personal ID number, on every purchase"
+        },
+        "a": "no",
+        "k": {
+          "sv": "Behövs inte för att sälja skor. Samla bara in det som behövs.",
+          "en": "Not needed to sell shoes. Only collect what's needed."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hela kortnumret, efter att köpet är klart",
+          "en": "The full card number, after the purchase is done"
+        },
+        "a": "no",
+        "k": {
+          "sv": "Betalföretaget sköter det. Ni ska inte ha kortnummer liggande.",
+          "en": "The payment provider handles that. You shouldn't have card numbers lying around."
+        }
+      },
+      {
+        "t": {
+          "sv": "Jobbansökningar från tre år sedan",
+          "en": "Job applications from three years ago"
+        },
+        "a": "no",
+        "k": {
+          "sv": "Rekryteringen är klar sedan länge. Radera, om inte personen sagt ja till att vara kvar.",
+          "en": "The hiring finished long ago. Delete them, unless the person agreed to stay on file."
+        }
+      },
+      {
+        "t": {
+          "sv": "Platsdata från appen, för att visa närmaste butik",
+          "en": "Location data from the app, to show the nearest shop"
+        },
+        "a": "ok",
+        "k": {
+          "sv": "Platsen är känslig. Bara om kunden slagit på det själv.",
+          "en": "Location is sensitive. Only if the customer turned it on."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "GDPR handlar om en enkel tanke: samla bara det du behöver, spara det inte längre än nödvändigt, och var ärlig med varför. Det låter självklart, men i ett stort företag finns det alltid någon som sparar allt ”för säkerhets skull”.",
+      "en": "GDPR comes down to one simple idea: collect only what you need, keep it no longer than necessary, and be honest about why. Sounds obvious, but in a big company there's always someone saving everything \"just in case\"."
+    }
+  },
+  "aj3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Vi skriver på nu!",
+      "en": "We're signing now!"
+    },
+    "conn": {
+      "sv": "…säger till en kompis att läsa villkoren innan hen köper en begagnad mobil av en främling.",
+      "en": "…tell a friend to read the terms before buying a used phone from a stranger."
+    },
+    "how": {
+      "sv": "Vd:n vill skriva på med en ny leverantör i Kina i dag. Avtalet säger inget om vad som händer om varorna är trasiga. Välj vad du säger. Mätaren visar om vd:n lyssnar.",
+      "en": "The CEO wants to sign with a new supplier in China today. The contract says nothing about what happens if the goods are faulty. Choose what to say. The meter shows whether the CEO is listening."
+    },
+    "meter": {
+      "n": {
+        "sv": "Lyssnar",
+        "en": "Listening"
+      },
+      "start": 35,
+      "lo": {
+        "sv": "Kör över dig",
+        "en": "Overrules you"
+      },
+      "hi": {
+        "sv": "Väntar en dag",
+        "en": "Waits a day"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Vd: ”Priset är 20 % lägre. Väntar vi går de till någon annan. Vi skriver på nu.”",
+          "en": "CEO: \"The price is 20% lower. If we wait, they'll go to someone else. We sign now.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Bra pris! Jag behöver bara lägga till en sak om trasiga varor.”",
+              "en": "\"Great price! I just need to add one thing about faulty goods.\""
+            },
+            "r": {
+              "sv": "”…Okej. Hur lång tid tar det?”",
+              "en": "\"…Okay. How long will it take?\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Nej. Det här avtalet är dåligt.”",
+              "en": "\"No. This contract is bad.\""
+            },
+            "r": {
+              "sv": "”Det är mitt beslut, inte ditt.”",
+              "en": "\"That's my decision, not yours.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Gör som du vill, men det är inte mitt fel sen.”",
+              "en": "\"Do what you want, but it's not my fault later.\""
+            },
+            "r": {
+              "sv": "”Tack för hjälpen…”",
+              "en": "\"Thanks for the help…\""
+            },
+            "d": -20
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Vd: ”Men vad är egentligen risken?”",
+          "en": "CEO: \"But what's the actual risk?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Om en container med 5 000 jackor är trasig står vi för hela kostnaden, ungefär 2 miljoner.”",
+              "en": "\"If a container of 5,000 jackets is faulty, we carry the whole cost, about 2 million.\""
+            },
+            "r": {
+              "sv": "”Två miljoner? Okej. Det är ett argument.”",
+              "en": "\"Two million? Okay. That's an argument.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Det finns juridiska risker med otydliga ansvarsklausuler.”",
+              "en": "\"There are legal risks with unclear liability clauses.\""
+            },
+            "r": {
+              "sv": "”Säg det på svenska.”",
+              "en": "\"Say that in normal language.\""
+            },
+            "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Det kan gå hur som helst.”",
+              "en": "\"Anything could happen.\""
+            },
+            "r": {
+              "sv": "”Det kan det alltid.”",
+              "en": "\"It always can.\""
+            },
+            "d": -10
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Vd: ”Så vad vill du göra?”",
+          "en": "CEO: \"So what do you want to do?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Jag skickar en mening till dem i kväll. Säger de ja skriver vi på i morgon.”",
+              "en": "\"I'll send them one sentence tonight. If they say yes, we sign tomorrow.\""
+            },
+            "r": {
+              "sv": "”En dag. Inte mer.”",
+              "en": "\"One day. No more.\""
+            },
+            "d": 20
+          },
+          {
+            "t": {
+              "sv": "”Vi borde göra om hela avtalet.”",
+              "en": "\"We should redo the whole contract.\""
+            },
+            "r": {
+              "sv": "”Då förlorar vi affären.”",
+              "en": "\"Then we lose the deal.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Vi kan teckna en försäkring i stället.”",
+              "en": "\"We could take out insurance instead.\""
+            },
+            "r": {
+              "sv": "”Kanske. Vad kostar den?”",
+              "en": "\"Maybe. What does it cost?\""
+            },
+            "d": 5
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "En affärsjurist som bara säger nej blir inte tillfrågad nästa gång. Den som översätter risken till kronor och kommer med en snabb lösning får vara med och bestämma.",
+      "en": "A business lawyer who only says no won't be asked next time. The one who turns the risk into money and brings a quick fix gets a say."
+    }
+  }
+}

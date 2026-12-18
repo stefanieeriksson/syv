@@ -1,0 +1,476 @@
+{
+  "ut1": {
+    "g": "data",
+    "n": {
+      "sv": "Vad hände?",
+      "en": "What happened?"
+    },
+    "title": {
+      "sv": "Gratis sommarlovskort, förra sommaren",
+      "en": "The free summer bus pass, last summer"
+    },
+    "conn": {
+      "sv": "…kollar statistiken i ett spel för att se om den nya strategin faktiskt funkar.",
+      "en": "…check the stats in a game to see whether a new strategy actually works."
+    },
+    "how": {
+      "sv": "Byt vy med knapparna och svara på frågorna. Fråga dig: vad visar siffrorna, och vad visar de inte?",
+      "en": "Switch view with the buttons and answer the questions. Ask yourself: what do the numbers show, and what don't they?"
+    },
+    "views": [
+      {
+        "n": {
+          "sv": "Resor per vecka",
+          "en": "Trips per week"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Sommaren före",
+              "en": "Summer before"
+            },
+            "v": 41000
+          },
+          {
+            "l": {
+              "sv": "Med gratiskort",
+              "en": "With free pass"
+            },
+            "v": 96000,
+            "hi": 1
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Resor per ungdom",
+          "en": "Trips per teenager"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Angered",
+              "en": "Angered"
+            },
+            "v": 14
+          },
+          {
+            "l": {
+              "sv": "Hisingen",
+              "en": "Hisingen"
+            },
+            "v": 11
+          },
+          {
+            "l": {
+              "sv": "Centrum",
+              "en": "City centre"
+            },
+            "v": 6
+          },
+          {
+            "l": {
+              "sv": "Askim",
+              "en": "Askim"
+            },
+            "v": 5
+          }
+        ],
+        "note": {
+          "sv": "Hur många resor varje ung person gjorde, i snitt, under sommarlovet.",
+          "en": "How many trips each young person made on average during the summer holidays."
+        }
+      },
+      {
+        "n": {
+          "sv": "Sommarjobb",
+          "en": "Summer jobs"
+        },
+        "unit": "%",
+        "bars": [
+          {
+            "l": {
+              "sv": "Göteborg, med kort",
+              "en": "Gothenburg, with pass"
+            },
+            "v": 34
+          },
+          {
+            "l": {
+              "sv": "Jämförbar stad, utan kort",
+              "en": "Comparable city, no pass"
+            },
+            "v": 31
+          }
+        ]
+      }
+    ],
+    "qs": [
+      {
+        "view": 0,
+        "q": {
+          "sv": "Åkte unga mer med gratiskortet?",
+          "en": "Did young people travel more with the free pass?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja, mer än dubbelt så mycket",
+              "en": "Yes, more than twice as much"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Lite mer",
+              "en": "A bit more"
+            }
+          },
+          {
+            "t": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Från 41 000 till 96 000 resor i veckan. Tydligt.",
+          "en": "From 41,000 to 96,000 trips a week. Clear."
+        }
+      },
+      {
+        "view": 1,
+        "q": {
+          "sv": "Vilka använde kortet mest?",
+          "en": "Who used the pass most?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Unga i centrum",
+              "en": "Teens in the centre"
+            }
+          },
+          {
+            "t": {
+              "sv": "Unga som bor långt från centrum",
+              "en": "Teens who live far from the centre"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Alla lika mycket",
+              "en": "Everyone equally"
+            }
+          }
+        ],
+        "why": {
+          "sv": "I Angered och på Hisingen är avstånden längre, och många familjer har mindre pengar. Där gjorde kortet störst skillnad.",
+          "en": "In Angered and Hisingen distances are longer and many families have less money. That's where the pass made the biggest difference."
+        }
+      },
+      {
+        "view": 2,
+        "claim": {
+          "sv": "”Gratiskortet gav fler sommarjobb!”",
+          "en": "\"The free pass created more summer jobs!\""
+        },
+        "q": {
+          "sv": "Visar siffrorna det?",
+          "en": "Do the numbers show that?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja, 3 procentenheter fler",
+              "en": "Yes, 3 percentage points more"
+            }
+          },
+          {
+            "t": {
+              "sv": "Nej, skillnaden är för liten för att säga något säkert",
+              "en": "No, the difference is too small to say anything for sure"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Nej, kortet gav färre jobb",
+              "en": "No, the pass cost jobs"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Tre procentenheter kan bero på helt andra saker, som att det fanns fler jobb i Göteborg just det året. En utredare säger ”vi vet inte” när det är sant.",
+          "en": "Three points could be down to completely different things, like there being more jobs in Gothenburg that year. An analyst says \"we don't know\" when that's true."
+        }
+      },
+      {
+        "view": 0,
+        "q": {
+          "sv": "Betyder fler resor att unga fick det bättre?",
+          "en": "Do more trips mean young people were better off?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja, självklart",
+              "en": "Yes, obviously"
+            }
+          },
+          {
+            "t": {
+              "sv": "Inte nödvändigtvis. Vi måste fråga dem.",
+              "en": "Not necessarily. We need to ask them."
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Siffror visar vad folk gör, inte vad det betydde för dem. Därför åker du till fritidsgården.",
+          "en": "Numbers show what people do, not what it meant to them. That's why you're going to the youth centre."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En utredare skiljer på vad man vet, vad man tror och vad man inte vet, och skriver alla tre. Den ärligaste meningen i en rapport är ofta ”det här kan vi inte säga något säkert om”.",
+      "en": "An analyst separates what we know, what we think and what we don't know, and writes all three down. The most honest sentence in a report is often \"we can't say anything certain about this\"."
+    }
+  },
+  "ut2": {
+    "g": "affinity",
+    "n": {
+      "sv": "Vad sa de?",
+      "en": "What did they say?"
+    },
+    "conn": {
+      "sv": "…sammanfattar vad alla i gruppchatten tycker om var ni ska ses, fast alla skriver olika saker.",
+      "en": "…sum up what everyone in the group chat thinks about where to meet, even though they all say different things."
+    },
+    "how": {
+      "sv": "Det här sa ungdomarna på fritidsgården. Tryck på en lapp och sen på högen där den hör hemma.",
+      "en": "This is what the teenagers at the youth centre said. Tap a note, then the pile where it belongs."
+    },
+    "piles": [
+      {
+        "id": "ut",
+        "n": {
+          "sv": "Kom ut mer",
+          "en": "Got out more"
+        },
+        "c": "#7fe0c2"
+      },
+      {
+        "id": "jobb",
+        "n": {
+          "sv": "Jobb och plugg",
+          "en": "Work and study"
+        },
+        "c": "#9fc2ff"
+      },
+      {
+        "id": "pengar",
+        "n": {
+          "sv": "Pengar hemma",
+          "en": "Money at home"
+        },
+        "c": "#ffd34d"
+      },
+      {
+        "id": "inget",
+        "n": {
+          "sv": "Ingen skillnad",
+          "en": "No difference"
+        },
+        "c": "#ffa3cf"
+      }
+    ],
+    "notes": [
+      {
+        "t": {
+          "sv": "”Vi åkte till Saltholmen typ varje vecka.”",
+          "en": "\"We went to Saltholmen like every week.\""
+        },
+        "a": "ut"
+      },
+      {
+        "t": {
+          "sv": "”Jag kunde träffa kompisar som bor på andra sidan stan.”",
+          "en": "\"I could meet friends who live on the other side of town.\""
+        },
+        "a": "ut"
+      },
+      {
+        "t": {
+          "sv": "”Annars hade jag bara suttit hemma och gamat.”",
+          "en": "\"Otherwise I'd have just sat at home gaming.\""
+        },
+        "a": "ut"
+      },
+      {
+        "t": {
+          "sv": "”Jag kunde ta sommarjobbet i Mölndal.”",
+          "en": "\"I could take the summer job in Mölndal.\""
+        },
+        "a": "jobb"
+      },
+      {
+        "t": {
+          "sv": "”Jag gick på sommarskola och behövde inte fråga mamma om pengar till bussen.”",
+          "en": "\"I went to summer school and didn't have to ask mum for bus money.\""
+        },
+        "a": "jobb"
+      },
+      {
+        "t": {
+          "sv": "”Mina föräldrar slapp köpa kort till tre barn.”",
+          "en": "\"My parents didn't have to buy passes for three kids.\""
+        },
+        "a": "pengar"
+      },
+      {
+        "t": {
+          "sv": "”Det blev 1 500 kr kvar till annat hemma.”",
+          "en": "\"There was 1,500 kr left over for other things at home.\""
+        },
+        "a": "pengar"
+      },
+      {
+        "t": {
+          "sv": "”Jag cyklar ändå överallt.”",
+          "en": "\"I cycle everywhere anyway.\""
+        },
+        "a": "inget"
+      },
+      {
+        "t": {
+          "sv": "”Vi var i stugan hela sommaren.”",
+          "en": "\"We were at the summer house all summer.\""
+        },
+        "a": "inget"
+      }
+    ],
+    "pro": {
+      "sv": "Citat är inte statistik, men de visar varför siffrorna ser ut som de gör. En utredare sorterar, räknar hur ofta varje sak kommer upp, och väljer citat som är typiska, inte bara de som låter bäst.",
+      "en": "Quotes aren't statistics, but they show why the numbers look the way they do. An analyst sorts them, counts how often each thing comes up, and picks quotes that are typical, not just the ones that sound best."
+    }
+  },
+  "ut3": {
+    "g": "weigh",
+    "n": {
+      "sv": "Rekommendationen",
+      "en": "The recommendation"
+    },
+    "conn": {
+      "sv": "…ska föreslå för klassen hur pengarna från kakförsäljningen ska användas, och vet att alla inte kommer att hålla med.",
+      "en": "…have to suggest to the class how to spend the bake sale money, knowing not everyone will agree."
+    },
+    "how": {
+      "sv": "Rapporten ska sluta med en rekommendation. Ställ in vad som är viktigast, se vilket alternativ som vinner, och välj. Politikerna bestämmer, men du ger dem underlaget.",
+      "en": "The report has to end with a recommendation. Set what matters most, see which option wins, and choose. The politicians decide, but you give them the evidence."
+    },
+    "crit": [
+      {
+        "k": "behov",
+        "n": {
+          "sv": "Når dem som behöver det mest",
+          "en": "Reaches those who need it most"
+        }
+      },
+      {
+        "k": "kost",
+        "n": {
+          "sv": "Lägre kostnad",
+          "en": "Lower cost"
+        }
+      },
+      {
+        "k": "enkel",
+        "n": {
+          "sv": "Enkelt att sköta",
+          "en": "Simple to run"
+        }
+      },
+      {
+        "k": "ratt",
+        "n": {
+          "sv": "Känns rättvist för alla",
+          "en": "Feels fair to everyone"
+        }
+      }
+    ],
+    "opts": [
+      {
+        "n": {
+          "sv": "Gratis för alla 13–18",
+          "en": "Free for all 13–18s"
+        },
+        "v": {
+          "behov": 3,
+          "kost": 1,
+          "enkel": 5,
+          "ratt": 5
+        },
+        "tag": {
+          "sv": "40 miljoner om året, inga ansökningar",
+          "en": "40 million a year, no applications"
+        },
+        "after": {
+          "sv": "Enkelt och populärt. Men en stor del av pengarna går till unga som hade klarat sig ändå.",
+          "en": "Simple and popular. But a big part of the money goes to teens who'd have been fine anyway."
+        }
+      },
+      {
+        "n": {
+          "sv": "Bara för familjer med låg inkomst",
+          "en": "Only for low-income families"
+        },
+        "v": {
+          "behov": 5,
+          "kost": 4,
+          "enkel": 1,
+          "ratt": 2
+        },
+        "tag": {
+          "sv": "Billigare, men alla måste ansöka",
+          "en": "Cheaper, but everyone has to apply"
+        },
+        "after": {
+          "sv": "Pengarna hamnar rätt. Men ansökningar kostar att hantera, och många som har rätt till kortet söker aldrig.",
+          "en": "The money goes to the right place. But applications cost money to handle, and many who'd qualify never apply."
+        }
+      },
+      {
+        "n": {
+          "sv": "Fler fritidsgårdar i stället",
+          "en": "More youth centres instead"
+        },
+        "v": {
+          "behov": 4,
+          "kost": 3,
+          "enkel": 3,
+          "ratt": 3
+        },
+        "tag": {
+          "sv": "Pengarna till aktiviteter nära hemmet",
+          "en": "The money goes on activities close to home"
+        },
+        "after": {
+          "sv": "Bra för dem som bor nära. Men ungdomarna sa själva att det bästa var att komma ut ur stadsdelen.",
+          "en": "Good for those who live nearby. But the teenagers themselves said the best part was getting out of the area."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En utredare visar vad varje alternativ kostar och ger, och säger tydligt vilka värderingar som avgör valet. Själva valet är politikernas. Det är därför utredningen kan lita på, oavsett vem som vinner valet.",
+      "en": "An analyst shows what each option costs and delivers, and is clear about which values decide the choice. The choice itself belongs to the politicians. That's why the analysis can be trusted, whoever wins the election."
+    }
+  }
+}

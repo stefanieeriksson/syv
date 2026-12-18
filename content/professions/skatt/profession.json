@@ -1,0 +1,170 @@
+{
+  "playable": true,
+  "t": "Skatterådgivare",
+  "sub": {
+    "sv": "Rätt skatt, inte en krona för mycket",
+    "en": "The right tax, not a krona too much"
+  },
+  "sec": "pengar",
+  "r": "CEI",
+  "s": [
+    "desk",
+    "data",
+    "people"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Hjälpa företag och privatpersoner att göra rätt med skatten: vilka avdrag som gäller, hur man startar ett företag, vad som händer när man säljer något. Och säga nej när någon vill fuska.",
+    "en": "Help companies and individuals get their tax right: which deductions apply, how to start a business, what happens when you sell something. And say no when someone wants to cheat."
+  },
+  "workplaces": [
+    "revision",
+    "skatteverket",
+    "bank"
+  ],
+  "hobbies": [
+    "fantasy",
+    "job",
+    "debate"
+  ],
+  "gear": "calc",
+  "pay": {
+    "sv": "Runt 33 000 kr som ny, 42 000–55 000 kr med erfarenhet.",
+    "en": "Around 33,000 kr as a new starter, 42,000–55,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Kontorstider, utom på våren. Mars till maj är högsäsong med deklarationer och sena kvällar.",
+    "en": "Office hours, except in spring. March to May is peak season with tax returns and late evenings."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Matematik 3b eller 3c och Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Mathematics 3b or 3c and Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Ekonomprogrammet med redovisning och skatterätt (3 år)",
+            "en": "Economics with accounting and tax law (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Skatterådgivare på en redovisnings- eller revisionsbyrå",
+            "en": "Tax adviser at an accounting or audit firm"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Affärsjuridiska programmet (3 år)",
+            "en": "Business law (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Skattejurist på en byrå eller ett företag",
+            "en": "Tax specialist at a firm or company"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Ekonom eller jurist, några år på Skatteverket",
+            "en": "An economist or lawyer, a few years at the Tax Agency"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Byt sida: hjälp företagen i stället för att granska dem",
+            "en": "Switch sides: help companies instead of auditing them"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "revisor",
+    "ekonom",
+    "affjur",
+    "controller",
+    "lon"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "ekonomprogrammet med skatt",
+      "en": "economics with tax"
+    },
+    "p": [
+      {
+        "to": "revisor",
+        "e": 0,
+        "x": {
+          "sv": "Granska att företagens siffror stämmer.",
+          "en": "Check that companies' figures add up."
+        }
+      },
+      {
+        "to": "affjur",
+        "e": 0,
+        "x": {
+          "sv": "Avtal och regler, med skatten som specialitet.",
+          "en": "Contracts and rules, with tax as a speciality."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Handläggare på Skatteverket",
+          "en": "Officer at the Swedish Tax Agency"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Samma regler, fast från andra sidan bordet.",
+          "en": "The same rules, from the other side of the table."
+        }
+      },
+      {
+        "to": "controller",
+        "e": 0,
+        "x": {
+          "sv": "Controller: siffrorna inifrån ett företag.",
+          "en": "Controller: the numbers from inside a company."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Egen byrå",
+          "en": "Your own firm"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Många skatterådgivare startar eget efter några år.",
+          "en": "Many tax advisers start their own firm after a few years."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

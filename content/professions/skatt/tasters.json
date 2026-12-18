@@ -1,0 +1,407 @@
+{
+  "sr1": {
+    "g": "bins",
+    "n": {
+      "sv": "Avdrag eller inte?",
+      "en": "Deductible or not?"
+    },
+    "conn": {
+      "sv": "…delar upp en kostnad med kompisar: vad var gemensamt, och vad var bara ditt?",
+      "en": "…split costs with friends: what was shared, and what was just yours?"
+    },
+    "how": {
+      "sv": "Leila har egen frisörsalong. Här är hennes kvitton. Dra varje kvitto dit det hör. (Förenklat.)",
+      "en": "Leila runs her own hair salon. Here are her receipts. Drag each one where it belongs. (Simplified.)"
+    },
+    "bins": [
+      {
+        "id": "yes",
+        "n": {
+          "sv": "Avdrag",
+          "en": "Deductible"
+        },
+        "c": "#14b37d"
+      },
+      {
+        "id": "part",
+        "n": {
+          "sv": "Delvis",
+          "en": "Partly"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "no",
+        "n": {
+          "sv": "Inget avdrag",
+          "en": "Not deductible"
+        },
+        "c": "#ef5f50"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Hyran för salongen",
+          "en": "Rent for the salon"
+        },
+        "a": "yes",
+        "k": {
+          "sv": "En självklar kostnad för firman.",
+          "en": "An obvious business cost."
+        }
+      },
+      {
+        "t": {
+          "sv": "Saxar, kammar och hårfärg",
+          "en": "Scissors, combs and hair dye"
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Verktyg och material för jobbet.",
+          "en": "Tools and materials for the job."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kurs i en ny klippteknik",
+          "en": "A course in a new cutting technique"
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Utbildning för jobbet hon redan har.",
+          "en": "Training for the job she already does."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kaffe och kakor till kunderna i salongen",
+          "en": "Coffee and biscuits for customers in the salon"
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Enkel förtäring till kunder i lokalen räknas som en vanlig kostnad.",
+          "en": "Simple refreshments for customers on the premises count as a normal cost."
+        }
+      },
+      {
+        "t": {
+          "sv": "Mobilen, som hon använder privat och för bokningar",
+          "en": "Her phone, used privately and for bookings"
+        },
+        "a": "part",
+        "k": {
+          "sv": "Bara den del som gäller jobbet.",
+          "en": "Only the part that's for work."
+        }
+      },
+      {
+        "t": {
+          "sv": "Bilen, som hon kör både privat och till grossisten",
+          "en": "Her car, driven privately and to the wholesaler"
+        },
+        "a": "part",
+        "k": {
+          "sv": "Hon får dra av för jobbresorna, inte för allt.",
+          "en": "She can deduct the work trips, not everything."
+        }
+      },
+      {
+        "t": {
+          "sv": "Svarta byxor och tröja att jobba i",
+          "en": "Black trousers and a top to work in"
+        },
+        "a": "no",
+        "k": {
+          "sv": "Vanliga kläder går att ha privat. Inget avdrag.",
+          "en": "Normal clothes can be worn privately. Not deductible."
+        }
+      },
+      {
+        "t": {
+          "sv": "Middag med en leverantör på restaurang",
+          "en": "Dinner with a supplier at a restaurant"
+        },
+        "a": "no",
+        "k": {
+          "sv": "Mat vid affärsmiddagar ger inget avdrag på inkomstskatten (bara lite av momsen).",
+          "en": "Food at business dinners isn't deductible from income tax (only part of the VAT)."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Grundregeln är enkel: kostnader för att tjäna pengar i firman får dras av, det privata får det inte. Det svåra är allt som är både och, och där bygger skatterådgivaren sin expertis.",
+      "en": "The basic rule is simple: costs of earning money in the business are deductible, private ones aren't. The hard part is everything that's a bit of both, and that's where a tax adviser's expertise lies."
+    }
+  },
+  "sr2": {
+    "g": "dialog",
+    "n": {
+      "sv": "Lite kontanter vid sidan av",
+      "en": "A bit of cash on the side"
+    },
+    "conn": {
+      "sv": "…säger nej till en kompis som vill att du ljuger för hens föräldrar, utan att ni blir ovänner.",
+      "en": "…say no to a friend who wants you to lie to their parents, without falling out."
+    },
+    "how": {
+      "sv": "Café-ägaren Sanna föreslår att hon inte slår in alla kontantköp i kassan. ”Alla gör det.” Välj vad du säger. Mätaren visar om hon väljer att göra rätt.",
+      "en": "Café owner Sanna suggests not ringing up all the cash sales. \"Everyone does it.\" Choose what to say. The meter shows whether she chooses to do the right thing."
+    },
+    "meter": {
+      "n": {
+        "sv": "Gör rätt",
+        "en": "Does it right"
+      },
+      "start": 40,
+      "lo": {
+        "sv": "Fuskar",
+        "en": "Cheats"
+      },
+      "hi": {
+        "sv": "Gör rätt",
+        "en": "Plays fair"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Sanna: ”Det är bara några tusen i månaden. Ingen märker något.”",
+          "en": "Sanna: \"It's only a few thousand a month. Nobody will notice.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det är skattefusk, och jag kan inte hjälpa dig med det.”",
+              "en": "\"That's tax fraud, and I can't help you with it.\""
+            },
+            "r": {
+              "sv": "”Okej, okej. Lugn.”",
+              "en": "\"Okay, okay. Calm down.\""
+            },
+            "d": 10
+          },
+          {
+            "t": {
+              "sv": "”Varför vill du göra så? Går caféet dåligt?”",
+              "en": "\"Why do you want to do that? Is the café struggling?\""
+            },
+            "r": {
+              "sv": "”…Hyran gick upp 30 procent. Jag vet inte hur jag ska klara det.”",
+              "en": "\"…The rent went up 30 percent. I don't know how I'll manage.\""
+            },
+            "d": 20
+          },
+          {
+            "t": {
+              "sv": "”Jag har inte hört det där.”",
+              "en": "\"I didn't hear that.\""
+            },
+            "r": {
+              "sv": "”Bra, då kör vi.”",
+              "en": "\"Great, let's do it then.\""
+            },
+            "d": -25
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Sanna: ”Men alla andra gör ju det.”",
+          "en": "Sanna: \"But everyone else does it.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Skatteverket gör kontrollköp och jämför med kassan. De som åker fast får betala mycket mer i efterhand.”",
+              "en": "\"The Tax Agency makes test purchases and compares them with the till. People who get caught pay much more afterwards.\""
+            },
+            "r": {
+              "sv": "”Kontrollköp? Det visste jag inte.”",
+              "en": "\"Test purchases? I didn't know that.\""
+            },
+            "d": 20
+          },
+          {
+            "t": {
+              "sv": "”Det gör de inte, och de som gör det förstör för dig som är ärlig.”",
+              "en": "\"They don't, and those who do ruin it for honest people like you.\""
+            },
+            "r": {
+              "sv": "”Hm. Det är ju sant att de kan ta lägre priser…”",
+              "en": "\"Hm. It's true they can charge lower prices…\""
+            },
+            "d": 10
+          },
+          {
+            "t": {
+              "sv": "”Det är din risk.”",
+              "en": "\"That's your risk.\""
+            },
+            "r": {
+              "sv": "”Precis. Min risk.”",
+              "en": "\"Exactly. My risk.\""
+            },
+            "d": -15
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Sanna: ”Så vad ska jag göra då?”",
+          "en": "Sanna: \"So what am I supposed to do?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Vi tittar på priser och kostnader tillsammans nästa vecka. Det finns lagliga sätt att spara.”",
+              "en": "\"Let's look at prices and costs together next week. There are legal ways to save.\""
+            },
+            "r": {
+              "sv": "”Okej. Det gör vi.”",
+              "en": "\"Okay. Let's do that.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Höj priserna.”",
+              "en": "\"Raise your prices.\""
+            },
+            "r": {
+              "sv": "”Lätt för dig att säga.”",
+              "en": "\"Easy for you to say.\""
+            },
+            "d": 0
+          },
+          {
+            "t": {
+              "sv": "”Lägg ner caféet.”",
+              "en": "\"Close the café.\""
+            },
+            "r": {
+              "sv": "”Tack. Verkligen.”",
+              "en": "\"Thanks. Really.\""
+            },
+            "d": -20
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "En skatterådgivare säger alltid nej till fusk, för det skulle kunna kosta hen jobbet och byrån dess rykte. Men de bästa frågar också varför kunden vill fuska. Ofta finns ett riktigt problem bakom, och det går att lösa på lagliga sätt.",
+      "en": "A tax adviser always says no to fraud, because it could cost them their job and the firm its reputation. But the best ones also ask why the client wants to cheat. There's often a real problem behind it, and it can be solved legally."
+    }
+  },
+  "sr3": {
+    "g": "weigh",
+    "n": {
+      "sv": "Vilken sorts företag?",
+      "en": "Which kind of company?"
+    },
+    "conn": {
+      "sv": "…väljer mellan att starta ett UF-företag själv eller med kompisar.",
+      "en": "…choose between starting a school company alone or with friends."
+    },
+    "how": {
+      "sv": "Ahmed ska starta eget som snickare. Ställ in vad som är viktigast för honom, se vilken företagsform som vinner, och välj.",
+      "en": "Ahmed is starting up as a carpenter. Set what matters most to him, see which company type wins, and choose."
+    },
+    "crit": [
+      {
+        "k": "risk",
+        "n": {
+          "sv": "Liten personlig risk",
+          "en": "Low personal risk"
+        }
+      },
+      {
+        "k": "enkel",
+        "n": {
+          "sv": "Enkelt att sköta",
+          "en": "Simple to run"
+        }
+      },
+      {
+        "k": "start",
+        "n": {
+          "sv": "Billigt att starta",
+          "en": "Cheap to start"
+        }
+      },
+      {
+        "k": "vaxa",
+        "n": {
+          "sv": "Lätt att växa och anställa",
+          "en": "Easy to grow and hire"
+        }
+      }
+    ],
+    "opts": [
+      {
+        "n": {
+          "sv": "Enskild firma",
+          "en": "Sole trader"
+        },
+        "v": {
+          "risk": 1,
+          "enkel": 5,
+          "start": 5,
+          "vaxa": 2
+        },
+        "tag": {
+          "sv": "Nästan gratis att starta, men du ansvarar med allt du äger",
+          "en": "Almost free to start, but you're liable with everything you own"
+        },
+        "after": {
+          "sv": "Lätt att komma igång. Men om en kund stämmer honom för ett fuktskadat badrum kan det kosta honom lägenheten.",
+          "en": "Easy to get going. But if a client sues him over a water-damaged bathroom, it could cost him his flat."
+        }
+      },
+      {
+        "n": {
+          "sv": "Aktiebolag",
+          "en": "Limited company"
+        },
+        "v": {
+          "risk": 5,
+          "enkel": 2,
+          "start": 2,
+          "vaxa": 5
+        },
+        "tag": {
+          "sv": "Kräver 25 000 kr i aktiekapital och mer bokföring",
+          "en": "Needs 25,000 kr in share capital and more bookkeeping"
+        },
+        "after": {
+          "sv": "Mer pappersarbete, men går det illa är det bolagets pengar som står på spel, inte hans egna. Bra om han vill anställa.",
+          "en": "More paperwork, but if things go wrong it's the company's money at stake, not his own. Good if he wants to hire."
+        }
+      },
+      {
+        "n": {
+          "sv": "Handelsbolag med en kompis",
+          "en": "Partnership with a friend"
+        },
+        "v": {
+          "risk": 1,
+          "enkel": 3,
+          "start": 4,
+          "vaxa": 3
+        },
+        "tag": {
+          "sv": "Ni delar jobbet, och ansvarar för varandras skulder",
+          "en": "You share the work, and you're liable for each other's debts"
+        },
+        "after": {
+          "sv": "Funkar om ni litar fullständigt på varandra. Om kompisen tar ett lån för bolaget ansvarar Ahmed också.",
+          "en": "Works if you trust each other completely. If the friend takes out a loan for the business, Ahmed is liable too."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Det finns inget rätt svar, bara rätt svar för just den här personen. En skatterådgivare frågar: hur stor är risken i jobbet, hur mycket vill du växa, och hur mycket pappersarbete orkar du?",
+      "en": "There's no right answer, only the right answer for this person. A tax adviser asks: how risky is the work, how much do you want to grow, and how much paperwork can you face?"
+    }
+  }
+}

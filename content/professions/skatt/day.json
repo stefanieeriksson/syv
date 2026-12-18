@@ -1,0 +1,199 @@
+{
+  "who": {
+    "sv": "Skatterådgivare på en redovisningsbyrå i Mölndal, i mars",
+    "en": "Tax adviser at an accounting firm in Mölndal, in March"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "Mars. Inkorgen har 46 mejl från småföretagare. Alla har ämnesraden ”Snabb fråga”.",
+        "en": "March. Your inbox has 46 emails from small business owners. All of them have the subject line \"Quick question\"."
+      },
+      "pet": {
+        "sv": "Snabb fråga: vad är skatt på en räkmacka?",
+        "en": "Quick question: what's the tax on a prawn sandwich?"
+      },
+      "c": [
+        [
+          {
+            "sv": "Svara på de korta först, så blir högen mindre",
+            "en": "Answer the short ones first to shrink the pile"
+          },
+          "mail",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Tjugo mejl borta före tio. Men en av de ”snabba” frågorna visar sig ta två timmar.",
+            "en": "Twenty emails gone before ten. But one of the \"quick\" questions turns out to take two hours."
+          }
+        ],
+        [
+          {
+            "sv": "Leta upp dem med deadline i veckan",
+            "en": "Find the ones with a deadline this week"
+          },
+          "clock",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "Smart. En kund måste betala in skatt på fredag, och det visste han inte.",
+            "en": "Smart. One client has to pay tax by Friday, and he didn't know."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sr1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "office",
+      "x": {
+        "sv": "Telefonen. Johan, som har en firma med bilverkstad: ”Kan jag dra av min semesterresa till Thailand? Jag tänkte på jobbet hela tiden.”",
+        "en": "The phone. Johan, who runs a car repair business: \"Can I deduct my holiday to Thailand? I was thinking about work the whole time.\""
+      },
+      "pet": {
+        "sv": "Jag tänker också på jobbet. Mitt jobb är att äta. Avdrag?",
+        "en": "I think about work too. My job is eating. Deduction?"
+      },
+      "c": [
+        [
+          {
+            "sv": "Säg nej direkt, och förklara varför",
+            "en": "Say no straight away, and explain why"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "En semester är privat, hur mycket man än tänker. Han skrattar lite. Han visste nog.",
+            "en": "A holiday is private, however much you think about work. He laughs a bit. He probably knew."
+          }
+        ],
+        [
+          {
+            "sv": "Fråga om han gjorde något för jobbet där",
+            "en": "Ask if he did anything for work there"
+          },
+          "eye",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "”Jag tittade på en verkstad…” En dags studiebesök blir inte en jobbresa på två veckor. Men frågan var rätt.",
+            "en": "\"I looked at a garage…\" A one-day visit doesn't make a two-week holiday a business trip. But it was the right question."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sr2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch i köket på byrån. En kollega: ”Visste du att Skatteverket vill granska Café Linnés kassa?” Det är din kund.",
+        "en": "Lunch in the office kitchen. A colleague: \"Did you know the Tax Agency wants to audit Café Linné's till?\" They're your client."
+      },
+      "pet": {
+        "sv": "Café? Kanelbullar? Jag kan granska dem. En i taget.",
+        "en": "A café? Cinnamon buns? I can audit them. One at a time."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ring kunden direkt efter lunch",
+            "en": "Call the client straight after lunch"
+          },
+          "phone",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Hon är rädd. Du förklarar att en granskning inte är en anklagelse, och att ni går igenom allt tillsammans.",
+            "en": "She's scared. You explain an audit isn't an accusation, and that you'll go through everything together."
+          }
+        ],
+        [
+          {
+            "sv": "Ät klart, och läs brevet från Skatteverket först",
+            "en": "Finish lunch, and read the Tax Agency's letter first"
+          },
+          "doc",
+          {
+            "e": 2
+          },
+          "C",
+          {
+            "sv": "Bra att veta vad det gäller innan du ringer. Det är en vanlig kontroll, inget dramatiskt.",
+            "en": "Good to know what it's about before you call. It's a routine check, nothing dramatic."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sr3"
+    },
+    {
+      "tm": "18:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. Det är mars, så du jobbade till sex. I juli är byrån nästan tom.",
+        "en": "The tram home. It's March, so you worked until six. In July the office is almost empty."
+      },
+      "pet": {
+        "sv": "Mars: jobb. Juli: glass. Jag gillar juli.",
+        "en": "March: work. July: ice cream. I like July."
+      },
+      "c": [
+        [
+          {
+            "sv": "Planera sommarens långa semester",
+            "en": "Plan the long summer holiday"
+          },
+          "sun",
+          {
+            "e": 4
+          },
+          "A",
+          {
+            "sv": "Fyra veckor i juli. Ingen ringer om skatt i juli.",
+            "en": "Four weeks in July. Nobody calls about tax in July."
+          }
+        ],
+        [
+          {
+            "sv": "Svara på några mejl till",
+            "en": "Answer a few more emails"
+          },
+          "mail",
+          {
+            "s": 2,
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Högen krymper. Du med.",
+            "en": "The pile shrinks. So do you."
+          }
+        ]
+      ]
+    }
+  ]
+}

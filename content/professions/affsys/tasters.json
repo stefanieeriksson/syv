@@ -1,0 +1,612 @@
+{
+  "as1": {
+    "g": "timeline",
+    "n": {
+      "sv": "Från order till pengar",
+      "en": "From order to cash"
+    },
+    "conn": {
+      "sv": "…förklarar för en kompis hur ett paket kommer från en nätbutik till din dörr.",
+      "en": "…explain to a friend how a parcel gets from an online shop to your door."
+    },
+    "how": {
+      "sv": "I affärssystemet hänger allt ihop. Tryck på stegen i den ordning de sker, från att kunden beställer tills pengarna finns på kontot.",
+      "en": "In the business system everything is connected. Tap the steps in the order they happen, from the customer ordering until the money is in the bank."
+    },
+    "ev": [
+      {
+        "sv": "En rörfirma beställer 200 kopparrör på nätet",
+        "en": "A plumbing firm orders 200 copper pipes online"
+      },
+      {
+        "sv": "Systemet kollar att kunden betalat sina gamla fakturor",
+        "en": "The system checks the customer has paid their old invoices"
+      },
+      {
+        "sv": "Lagret får en plocklista i handdatorn",
+        "en": "The warehouse gets a pick list on the handheld"
+      },
+      {
+        "sv": "Rören packas och följesedeln skrivs ut",
+        "en": "The pipes are packed and the delivery note is printed"
+      },
+      {
+        "sv": "Lastbilen kör, och lagersaldot minskar med 200",
+        "en": "The lorry leaves, and stock goes down by 200"
+      },
+      {
+        "sv": "Fakturan skapas och skickas automatiskt",
+        "en": "The invoice is created and sent automatically"
+      },
+      {
+        "sv": "Kunden betalar och bokföringen uppdateras",
+        "en": "The customer pays and the books are updated"
+      }
+    ],
+    "pro": {
+      "sv": "Det här flödet heter order-to-cash, och det är kärnan i nästan varje företag. En affärssystemkonsult ser till att varje steg startar nästa automatiskt. Går ett steg fel, till exempel att lagersaldot inte minskar, blir allt efteråt fel också.",
+      "en": "This flow is called order-to-cash, and it's the core of almost every company. A business systems consultant makes sure each step automatically triggers the next. If one step goes wrong, like stock not going down, everything after it goes wrong too."
+    }
+  },
+  "as2": {
+    "g": "check",
+    "n": {
+      "sv": "Grunddatan",
+      "en": "The master data"
+    },
+    "conn": {
+      "sv": "…märker att en kompis sparat ditt nummer med fel siffra, och förstår varför du aldrig får sms.",
+      "en": "…notice a friend saved your number with one wrong digit, and realise why you never get their texts."
+    },
+    "how": {
+      "sv": "Artiklarna ska föras över till det nya systemet. Till vänster: leverantörens produktblad. Till höger: det som lagts in. Stämmer det? OK. Fel? Stoppa, och tryck på raden.",
+      "en": "The products are being moved into the new system. Left: the supplier's product sheet. Right: what was entered. Matches? OK. Wrong? Stop it, and tap the line."
+    },
+    "refN": {
+      "sv": "Leverantörens produktblad",
+      "en": "Supplier's product sheet"
+    },
+    "cardN": {
+      "sv": "I nya systemet",
+      "en": "In the new system"
+    },
+    "cards": [
+      {
+        "title": {
+          "sv": "Kopparrör 15 mm",
+          "en": "Copper pipe 15 mm"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "meter",
+              "en": "metre"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "89 kr",
+              "en": "89 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "meter",
+              "en": "metre"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "0 kr",
+              "en": "0 kr"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Pris 0 kr. Varje order skulle bli gratis. Precis det felet du hittade i morse.",
+          "en": "Price 0 kr. Every order would be free. Exactly the bug you found this morning."
+        }
+      },
+      {
+        "title": {
+          "sv": "Rörböj 90°",
+          "en": "Pipe bend 90°"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "styck",
+              "en": "piece"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "24 kr",
+              "en": "24 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "styck",
+              "en": "piece"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "24 kr",
+              "en": "24 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt stämmer.",
+          "en": "Everything matches."
+        }
+      },
+      {
+        "title": {
+          "sv": "Isolering, rulle",
+          "en": "Insulation, roll"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "rulle (10 m)",
+              "en": "roll (10 m)"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "340 kr",
+              "en": "340 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "meter",
+              "en": "metre"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "340 kr",
+              "en": "340 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Fel enhet: den som beställer 10 meter får tio rullar, alltså 100 meter.",
+          "en": "Wrong unit: someone ordering 10 metres gets ten rolls, which is 100 metres."
+        }
+      },
+      {
+        "title": {
+          "sv": "Blandare, kök",
+          "en": "Kitchen mixer tap"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "styck",
+              "en": "piece"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "1 290 kr",
+              "en": "1,290 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "styck",
+              "en": "piece"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "1 290 kr",
+              "en": "1,290 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "12 %",
+              "en": "12%"
+            },
+            "bad": 1
+          }
+        ],
+        "why": {
+          "sv": "12 % moms gäller bland annat livsmedel. En blandare har 25 %. Fel moms ger problem med Skatteverket.",
+          "en": "12% VAT applies to things like food. A mixer tap has 25%. The wrong VAT causes trouble with the Tax Agency."
+        }
+      },
+      {
+        "title": {
+          "sv": "Gängtejp",
+          "en": "Thread tape"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "rulle",
+              "en": "roll"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "19 kr",
+              "en": "19 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Enhet",
+              "en": "Unit"
+            },
+            "v": {
+              "sv": "rulle",
+              "en": "roll"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pris",
+              "en": "Price"
+            },
+            "v": {
+              "sv": "19 kr",
+              "en": "19 kr"
+            }
+          },
+          {
+            "k": {
+              "sv": "Moms",
+              "en": "VAT"
+            },
+            "v": {
+              "sv": "25 %",
+              "en": "25%"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt stämmer.",
+          "en": "Everything matches."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Ett affärssystem är aldrig bättre än datan i det. Konsulter lägger ofta mer tid på att städa grunddatan än på att ställa in själva systemet, för ett fel i ett register sprider sig till varje order, faktura och rapport.",
+      "en": "A business system is never better than the data in it. Consultants often spend more time cleaning master data than configuring the system itself, because one error in a register spreads to every order, invoice and report."
+    }
+  },
+  "as3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Handdatorn",
+      "en": "The handheld"
+    },
+    "conn": {
+      "sv": "…lär farmor att använda en ny app, och hon säger att den gamla var bättre.",
+      "en": "…teach your grandma to use a new app, and she says the old one was better."
+    },
+    "how": {
+      "sv": "Jonny har jobbat på lagret i 18 år. Nu ska han plocka med handdator i stället för papperslappar. Välj vad du säger. Mätaren visar om han vill prova.",
+      "en": "Jonny has worked in the warehouse for 18 years. Now he's supposed to pick with a handheld scanner instead of paper slips. Choose what to say. The meter shows whether he's willing to try."
+    },
+    "meter": {
+      "n": {
+        "sv": "Vill prova",
+        "en": "Willing to try"
+      },
+      "start": 30,
+      "lo": {
+        "sv": "Vägrar",
+        "en": "Refuses"
+      },
+      "hi": {
+        "sv": "Kör igång",
+        "en": "Gets going"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Jonny: ”Jag har aldrig plockat fel med papper. Varför ska jag byta?”",
+          "en": "Jonny: \"I've never picked wrong with paper. Why should I switch?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Du är nog den bästa plockaren här. Kan du hjälpa mig att hitta vad som inte funkar med den?”",
+              "en": "\"You're probably the best picker here. Could you help me find what doesn't work with it?\""
+            },
+            "r": {
+              "sv": "”…Jaha. Ja, jag kan ju kolla.”",
+              "en": "\"…Oh. Well, I could have a look.\""
+            },
+            "d": 30
+          },
+          {
+            "t": {
+              "sv": "”För att ledningen har bestämt det.”",
+              "en": "\"Because management decided.\""
+            },
+            "r": {
+              "sv": "”Klart de har.”",
+              "en": "\"Of course they did.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Den är jättelätt, du fattar på fem minuter.”",
+              "en": "\"It's dead easy, you'll get it in five minutes.\""
+            },
+            "r": {
+              "sv": "”Och om jag inte gör det?”",
+              "en": "\"And if I don't?\""
+            },
+            "d": -5
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Jonny: ”Knapparna är för små. Jag har handskar på mig.”",
+          "en": "Jonny: \"The buttons are too small. I wear gloves.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Bra poäng. Jag gör knapparna större i dag.”",
+              "en": "\"Good point. I'll make the buttons bigger today.\""
+            },
+            "r": {
+              "sv": "”Kan du det? Okej.”",
+              "en": "\"You can do that? Okay.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Ta av handskarna när du skannar.”",
+              "en": "\"Take your gloves off when you scan.\""
+            },
+            "r": {
+              "sv": "”Det är fyra grader här inne.”",
+              "en": "\"It's four degrees in here.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Det är standard, det går inte att ändra.”",
+              "en": "\"That's standard, it can't be changed.\""
+            },
+            "r": {
+              "sv": "”Då blir det papper.”",
+              "en": "\"Paper it is, then.\""
+            },
+            "d": -10
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Jonny: ”Om det strular första dagen, vem ringer jag?”",
+          "en": "Jonny: \"If it messes up on day one, who do I call?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Mig. Jag står här i lagret hela första veckan.”",
+              "en": "\"Me. I'll be here in the warehouse the whole first week.\""
+            },
+            "r": {
+              "sv": "”Okej. Då kör vi.”",
+              "en": "\"Okay. Let's do it.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Supporten. Numret står i manualen.”",
+              "en": "\"Support. The number is in the manual.\""
+            },
+            "r": {
+              "sv": "”Den på 60 sidor?”",
+              "en": "\"The 60-page one?\""
+            },
+            "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Det kommer inte att strula.”",
+              "en": "\"It won't mess up.\""
+            },
+            "r": {
+              "sv": "”Det säger alla.”",
+              "en": "\"Everyone says that.\""
+            },
+            "d": -5
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "De flesta systembyten som misslyckas gör det inte för att tekniken är dålig, utan för att de som ska använda systemet inte vill. En bra konsult gör de mest skeptiska till testare: de hittar felen, och sen blir de systemets bästa försvarare.",
+      "en": "Most system switches that fail don't fail because of bad tech, but because the people who have to use it don't want to. A good consultant turns the biggest sceptics into testers: they find the bugs, and then they become the system's best defenders."
+    }
+  }
+}
