@@ -1,0 +1,132 @@
+/* css/themes.css: the five skins tried in Test mode (js/look.js sets data-skin on <html>); loaded last. Light only. */
+/* How a skin works: it sets the colour tokens and a few shape variables below, and the shared rules after them use
+   those. "Darkish in places" = a block that redefines the tokens for itself (see Nattskift). Without data-skin, nothing
+   here applies except the light-only line. */
+:root{color-scheme:light}
+
+/* ---------- shared rules for every skin ---------- */
+:root[data-skin] body{font-family:var(--fb);background:var(--bg) var(--bgimg,none)}
+:root[data-skin] body :not(svg,svg *){font-family:inherit}
+:root[data-skin] body :is(h1,h2,h3,h4,.h1,.h2,.h3,.h4,.disp,.btn,.sign,.stc b,.jct b,.jtitle,.bigv,#tabs a,#profbtn,.seg button,.wstep b,.wqa b,.wbk,.wn,.pmh b,.back,.ot b,.pname .h2){font-family:var(--fd)}
+:root[data-skin] :is(h1,h2,h3,h4,.h1,.h2,.h3,.h4,.disp,.jtitle){font-weight:var(--fdw,700);letter-spacing:var(--fdls,-.02em);text-transform:var(--fdtt,none)}
+:root[data-skin] :is(.panel,.jc,.stc,.jhero,.fact,.ppcard,.rpr,.pv,.brc,.bnc,.pki,.hchip,.hcard,.scq,.orow,.meter,.ch .fr,.rate,.wstep,.wqa,.wb1,.wb2,.wbub,.tmode,#prof,.modal .box,.grl li,.wptip){border-radius:var(--r);border-width:var(--bwd);border-color:var(--cardb,var(--line));box-shadow:var(--sh)}
+:root[data-skin] :is(.jc,.stc,.orow,.pv,.wstep,.wqa):hover{box-shadow:var(--shh,var(--sh));transform:var(--hov,translateY(-2px))}
+:root[data-skin] .btn{border-radius:var(--rb);border-width:var(--bwd);box-shadow:var(--bsh,none)}
+:root[data-skin] .btn:active{box-shadow:none}
+:root[data-skin] .btn.pri{background:var(--pri);border-color:var(--pri);color:var(--prit);box-shadow:var(--bsh,none)}
+:root[data-skin] .btn.yel{box-shadow:var(--bsh,none)}
+:root[data-skin] :is(.chip,.pill){border-radius:var(--rc)}
+:root[data-skin] .th{border-radius:var(--rt);box-shadow:none;filter:var(--thf,none)}
+:root[data-skin] .seg{border-radius:var(--rb);border-width:var(--bwd)}
+:root[data-skin] .seg button{border-radius:calc(var(--rb) - 2px)}
+:root[data-skin] .seg button[aria-pressed=true]{background:var(--pri);color:var(--prit);box-shadow:none}
+:root[data-skin] input[type=range]{accent-color:var(--acc)}
+:root[data-skin] .hero{background:var(--herobg);color:var(--herot);box-shadow:none;border-radius:var(--r)}
+:root[data-skin] .hero::after{display:none}
+:root[data-skin] .stc.more{background:var(--pri);border-color:var(--pri);color:var(--prit)}
+:root[data-skin] .stc.more span{color:var(--prit)}
+:root[data-skin] .ptitle .h2{color:var(--ink)}
+/* header */
+:root[data-skin] .top{background:var(--hdr);color:var(--hdrt);border-bottom:var(--hdrb);box-shadow:var(--hdrsh,none)}
+:root[data-skin] .sign{color:var(--signc);font-weight:var(--signw,800);font-style:var(--signs,normal);letter-spacing:var(--signls,-.025em);text-transform:var(--signtt,none)}
+:root[data-skin] .sign:hover{color:var(--signh,var(--signc))}
+:root[data-skin] #tabs a{color:var(--tab)}
+:root[data-skin] #tabs a:hover{background:var(--tabhb);color:var(--tabh)}
+:root[data-skin] #tabs a[aria-current=page]{background:var(--taba);color:var(--tabat);box-shadow:var(--tabash,none)}
+:root[data-skin] #profbtn{color:var(--tab);border-color:var(--tabbd)}
+:root[data-skin] .ring{background:conic-gradient(var(--ringc) calc(var(--p)*1%),var(--ringb) 0)}
+
+/* ---------- 1. Magasin (studio): editorial, warm paper, serif headings, thin rules, no shadows ---------- */
+:root[data-skin=studio]{
+  --fd:Fraunces,Georgia,serif;--fb:Inter,system-ui,sans-serif;--fdw:600;--fdls:-.015em;
+  --bg:#f3eee5;--card:#fffdf8;--card2:#f7f1e6;--ink:#1d1b18;--mute:#6b6358;--line:#e0d6c5;--shade:transparent;
+  --acc:#b8452c;--blue:#b8452c;--blueD:#8a3220;--yel:#e3a93a;--pri:#1d1b18;--prit:#fffdf8;
+  --r:6px;--rb:4px;--rc:4px;--rt:4px;--bwd:1px;--sh:none;--shh:0 10px 24px -18px rgba(29,27,24,.5);--hov:translateY(-1px);
+  --thf:saturate(.72) contrast(.95);
+  --herobg:#1d1b18;--herot:#fffdf8;
+  --hdr:#f3eee5;--hdrt:#1d1b18;--hdrb:1px solid #1d1b18;--signc:#1d1b18;--signh:#b8452c;--signs:italic;--signw:600;--signls:-.01em;
+  --tab:#4a443c;--tabh:#1d1b18;--tabhb:transparent;--taba:transparent;--tabat:#1d1b18;--tabash:inset 0 -2px 0 #b8452c;--tabbd:#cfc4b2;
+  --ringc:#b8452c;--ringb:#e0d6c5}
+:root[data-skin=studio] .sign{font-size:28px}
+:root[data-skin=studio] #tabs a[aria-current=page]{border-radius:0}
+:root[data-skin=studio] .jtitle,:root[data-skin=studio] .h1{font-style:italic}
+:root[data-skin=studio] .stc b,:root[data-skin=studio] .jct b{font-weight:600}
+:root[data-skin=studio] .chip{background:transparent}
+
+/* ---------- 2. Nattskift (natt): grey page, near-black header and hero blocks, lime and violet ---------- */
+:root[data-skin=natt]{
+  --fd:'Space Grotesk',system-ui,sans-serif;--fb:Manrope,system-ui,sans-serif;--fdw:700;--fdls:-.03em;
+  --bg:#e8e9ee;--card:#ffffff;--card2:#f3f4f7;--ink:#0f1115;--mute:#5b6070;--line:#d8dae1;--shade:transparent;
+  --acc:#5b3df5;--blue:#5b3df5;--blueD:#3b22c9;--yel:#c8f560;--pri:#0f1115;--prit:#c8f560;
+  --r:16px;--rb:12px;--rc:8px;--rt:12px;--bwd:1px;--cardb:transparent;
+  --sh:0 1px 2px rgba(15,17,21,.06),0 10px 28px -16px rgba(15,17,21,.22);--shh:0 1px 2px rgba(15,17,21,.08),0 18px 36px -16px rgba(15,17,21,.32);
+  --herobg:#0f1115;--herot:#f4f5f7;
+  --hdr:#0f1115;--hdrt:#fff;--hdrb:0;--signc:#c8f560;--signh:#fff;--signls:-.04em;
+  --tab:#a7acba;--tabh:#fff;--tabhb:rgba(255,255,255,.08);--taba:#c8f560;--tabat:#0f1115;--tabbd:rgba(255,255,255,.18);
+  --ringc:#c8f560;--ringb:rgba(255,255,255,.16)}
+/* darkish blocks: the job hero, the "more" card, the welcome box's first panel */
+:root[data-skin=natt] :is(.jhero,.stc.more,.wb2){--ink:#f4f5f7;--mute:#a7acba;--card:#171a21;--card2:#1f232c;--line:#2b303b;background:#0f1115;color:#f4f5f7}
+:root[data-skin=natt] .jhero{border:0}
+:root[data-skin=natt] .stc.more{--prit:#c8f560}
+:root[data-skin=natt] .stc em{background:#c8f560;color:#0f1115}
+:root[data-skin=natt] .chip{background:#eceef2;border-color:transparent}
+:root[data-skin=natt] .wstep .wic{background:#0f1115;color:#c8f560}
+
+/* ---------- 3. Skylt (skylt): poster and signage, black lines, square corners, signal orange and yellow ---------- */
+:root[data-skin=skylt]{
+  --fd:Archivo,'Arial Narrow',sans-serif;--fb:Archivo,system-ui,sans-serif;--fdw:800;--fdls:-.01em;
+  --bg:#ffffff;--card:#ffffff;--card2:#f2f2f0;--ink:#0a0a0a;--mute:#4f4f4f;--line:#0a0a0a;--shade:#0a0a0a;
+  --acc:#ff4f00;--blue:#d63f00;--blueD:#a83200;--yel:#ffd600;--pri:#ff4f00;--prit:#0a0a0a;
+  --r:0px;--rb:0px;--rc:0px;--rt:0px;--bwd:2px;--sh:none;--shh:5px 5px 0 #0a0a0a;--hov:translate(-2px,-2px);
+  --herobg:#ffd600;--herot:#0a0a0a;
+  --hdr:#ffd600;--hdrt:#0a0a0a;--hdrb:3px solid #0a0a0a;--signc:#0a0a0a;--signh:#0a0a0a;--signtt:uppercase;--signw:900;--signls:-.02em;
+  --tab:#0a0a0a;--tabh:#0a0a0a;--tabhb:rgba(0,0,0,.08);--taba:#0a0a0a;--tabat:#ffd600;--tabbd:#0a0a0a;
+  --ringc:#0a0a0a;--ringb:rgba(0,0,0,.15)}
+:root[data-skin=skylt] :is(.h1,.h2,.jtitle,.ptitle .h2,.wbk){text-transform:uppercase;font-stretch:112%;letter-spacing:-.015em}
+:root[data-skin=skylt] .stc b,:root[data-skin=skylt] .jct b{font-stretch:108%;font-weight:800}
+:root[data-skin=skylt] .btn{font-weight:800;text-transform:uppercase;letter-spacing:.02em;font-size:15px}
+:root[data-skin=skylt] .btn:hover{box-shadow:3px 3px 0 #0a0a0a;transform:translate(-1px,-1px)}
+:root[data-skin=skylt] .chip{border-width:1.5px;border-color:#0a0a0a;background:#fff}
+:root[data-skin=skylt] .stc{border-left:8px solid var(--sc)}
+:root[data-skin=skylt] #tabs a{text-transform:uppercase;font-weight:800;font-size:14px;letter-spacing:.03em}
+:root[data-skin=skylt] .sign{font-size:26px}
+
+/* ---------- 4. Mjuk (mjuk): calm app look, no borders, big soft shadows, rounded, teal ---------- */
+:root[data-skin=mjuk]{
+  --fd:'Plus Jakarta Sans',system-ui,sans-serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;--fdw:800;--fdls:-.025em;
+  --bg:#f5f5f2;--card:#ffffff;--card2:#f1f1ed;--ink:#1c1c1e;--mute:#6e6e73;--line:#e6e6e1;--shade:transparent;
+  --acc:#0f766e;--blue:#0f766e;--blueD:#0b5a54;--yel:#f6c453;--pri:#0f766e;--prit:#ffffff;
+  --r:22px;--rb:999px;--rc:999px;--rt:16px;--bwd:1px;--cardb:transparent;
+  --sh:0 1px 2px rgba(0,0,0,.04),0 14px 34px -20px rgba(0,0,0,.24);--shh:0 2px 4px rgba(0,0,0,.05),0 22px 44px -20px rgba(0,0,0,.3);--hov:translateY(-3px);
+  --thf:saturate(.85);
+  --herobg:linear-gradient(135deg,#0f766e,#14958a);--herot:#fff;
+  --hdr:rgba(255,255,255,.86);--hdrt:#1c1c1e;--hdrb:1px solid #e6e6e1;--signc:#1c1c1e;--signh:#0f766e;--signls:-.03em;
+  --tab:#6e6e73;--tabh:#1c1c1e;--tabhb:#f1f1ed;--taba:#e3f1ef;--tabat:#0f766e;--tabbd:#e6e6e1;
+  --ringc:#0f766e;--ringb:#e6e6e1}
+:root[data-skin=mjuk] .top{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+:root[data-skin=mjuk] #tabs a{border-radius:999px}
+:root[data-skin=mjuk] .chip{border-color:transparent;background:#efefea}
+:root[data-skin=mjuk] .wstep .wic{border-radius:50%}
+
+/* ---------- 5. Riso (riso): zine print, cream paper, fluoro pink and riso blue, offset shadows ---------- */
+:root[data-skin=riso]{
+  --fd:Syne,system-ui,sans-serif;--fb:'Work Sans',system-ui,sans-serif;--fdw:800;--fdls:-.02em;
+  --bg:#f6f0e1;--card:#fffaf0;--card2:#f1e8d4;--ink:#1b2a6b;--mute:#4d5a8f;--line:#1b2a6b;--shade:#ff48b0;
+  --acc:#ff48b0;--blue:#1b5fd1;--blueD:#1b2a6b;--yel:#ffe14d;--pink:#ff48b0;--pri:#1b2a6b;--prit:#ffe14d;
+  --bgimg:radial-gradient(rgba(27,42,107,.07) 1px,transparent 1.3px) 0 0/7px 7px;
+  --r:12px;--rb:10px;--rc:999px;--rt:10px;--bwd:2px;--sh:4px 4px 0 #ff48b0;--shh:6px 6px 0 #ff48b0;--hov:translate(-2px,-2px) rotate(var(--tilt,-.4deg));
+  --bsh:3px 3px 0 #1b2a6b;
+  --herobg:#ff48b0;--herot:#1b2a6b;
+  --hdr:#ff48b0;--hdrt:#1b2a6b;--hdrb:2px solid #1b2a6b;--signc:#1b2a6b;--signh:#fffaf0;--signls:-.03em;
+  --tab:#1b2a6b;--tabh:#1b2a6b;--tabhb:rgba(255,255,255,.3);--taba:#fffaf0;--tabat:#1b2a6b;--tabash:2px 2px 0 #1b2a6b;--tabbd:#1b2a6b;
+  --ringc:#1b2a6b;--ringb:rgba(255,255,255,.45)}
+:root[data-skin=riso] .th{mix-blend-mode:multiply}
+:root[data-skin=riso] .chip{border-color:#1b2a6b;background:#fffaf0}
+:root[data-skin=riso] .stc:nth-child(3n+2),:root[data-skin=riso] .jc:nth-child(3n+2){--sh:4px 4px 0 #1b5fd1;--shh:6px 6px 0 #1b5fd1}
+:root[data-skin=riso] .stc:nth-child(3n),:root[data-skin=riso] .jc:nth-child(3n){--sh:4px 4px 0 #ffd43b;--shh:6px 6px 0 #ffd43b}
+:root[data-skin=riso] .wstep .wic{background:#1b2a6b;color:#ffe14d}
+
+/* keep the sector chips in their sector colour in every skin */
+:root[data-skin] .chip.sect{background:var(--sc);border-color:var(--sc);color:#fff}
+:root[data-skin] .cart .chip.sect{background:rgba(255,255,255,.92);border-color:#fff;color:var(--sd)}
+:root[data-skin=natt] .jhero .chip:not(.sect){background:#1f232c;color:#f4f5f7}

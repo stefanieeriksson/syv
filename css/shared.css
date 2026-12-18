@@ -1,6 +1,6 @@
 /* css/shared.css: shared blocks: hero, cards, chips, buttons, stickers */
 /* shared blocks */
-.hero{position:relative;display:flex;align-items:center;gap:16px;padding:clamp(18px,3vw,30px);border-radius:17px;background:var(--hc,#2c62e3) radial-gradient(rgba(255,255,255,.16) 2px,transparent 2.2px) 0 0/18px 18px;color:#fff;box-shadow:0 3px 0 color-mix(in srgb,var(--hc,#2c62e3) 60%,#000);margin-bottom:18px;overflow:hidden}
+.hero{position:relative;display:flex;align-items:center;gap:16px;padding:clamp(18px,3vw,30px);border-radius:17px;background:var(--hc,var(--acc,#2c62e3)) radial-gradient(rgba(255,255,255,.16) 2px,transparent 2.2px) 0 0/18px 18px;color:#fff;box-shadow:0 3px 0 color-mix(in srgb,var(--hc,var(--acc,#2c62e3)) 60%,#000);margin-bottom:18px;overflow:hidden}
 .hero::after{content:"";position:absolute;right:-40px;bottom:-60px;width:260px;height:160px;border-radius:50%;border:14px solid rgba(255,255,255,.15)}
 .hero .ht{flex:1;position:relative;z-index:1}.hero .lede{color:#fff;opacity:.95;font-weight:600;font-size:17px;max-width:62ch;margin-top:8px}
 .hero .hgull{flex:none;width:clamp(96px,16vw,160px);position:relative;z-index:1;animation:bob 3.4s ease-in-out infinite}

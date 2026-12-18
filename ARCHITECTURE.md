@@ -12,7 +12,7 @@ order. Their top-level names are shared through `window`: the art file fills `wi
 
 ```
 index.html              The page shell: header (gull button, wordmark, tabs, profile), #view, #toast.
-                        Links the 9 style files in order and loads js/boot.js. No game code in here.
+                        Links the 11 style files in order and loads js/boot.js. No game code in here.
 css/                    Loaded in this order; later files win when two rules are equally specific.
   base.css              The design brief (voice, idea, picture) as a comment, colour tokens, base page styles.
   header.css            Top bar: gull, destination-sign wordmark, nav, profile menu.
@@ -24,6 +24,8 @@ css/                    Loaded in this order; later files win when two rules are
   pages.css             Swipe, hobbies, scenarios, overview and the gull page.
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
+  welcome.css           The Settings menu's Test mode switch and pickers, and the welcome popup (four variants).
+  themes.css            The five skins tried in Test mode (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
     index.json          Every profession id, in order: the 16 playable ones, then the 43 neighbour jobs. This order is
@@ -37,7 +39,9 @@ content/                The game's content, as files anyone can edit (see docs/a
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces.
 js/
-  boot.js               Has js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
+  look.js               window.LOOK: Test mode (nh.test), the skin (nh.skin) and the welcome variant (nh.wel). Loaded
+                        first by boot.js so the skin is on from the start; a skin only applies while Test mode is on.
+  boot.js               Has js/look.js run, then js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
   content.js            The content loader (browser and node): reads the files, builds window.NS in the shape the
                         app uses and window.STICKERS (sticker id -> SVG); fills in the reverse links.
   analytics.js          window.pageView(view, id): sends each view, day and taster to Google Analytics as a page view
@@ -105,7 +109,8 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/workplace/<id>`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en). `nh.map` and `nh.routes` are retired (they chose between two versions of the map
+- **Settings:** `nh.lang` (sv/en); `nh.test`, `nh.skin`, `nh.wel` (Test mode, js/look.js). `S.wel` = the welcome popup
+  has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 
 ## The data model (window.NS)

@@ -1,0 +1,50 @@
+/* css/welcome.css: the Settings gear and menu (Test mode switch, look and welcome pickers) and the welcome popup's four variants */
+#profbtn{padding:5px 12px}
+#profbtn .ic{width:20px;height:20px}
+.tmode{display:flex;align-items:flex-start;gap:10px;margin:14px 0 8px;padding:10px 12px;border-radius:10px;background:var(--card2);border:1.5px solid var(--line);cursor:pointer}
+.tmode input{position:absolute;opacity:0;pointer-events:none}
+.tmode .sw{flex:none;position:relative;width:38px;height:22px;border-radius:999px;background:var(--line);margin-top:2px;transition:background .15s}
+.tmode .sw::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+.tmode input:checked+.sw{background:var(--acc,#2c62e3)}
+.tmode input:checked+.sw::after{transform:translateX(16px)}
+.tmode input:focus-visible+.sw{outline:3px solid var(--yel);outline-offset:2px}
+.tmode b{display:block}.tmode small{display:block;color:var(--mute);font-size:13px;line-height:1.3}
+.tbox{display:grid;gap:6px;margin:0 0 12px;padding:2px 0 4px}
+.tbox .lab{margin:6px 0 0}
+.seg.grid3,.seg.grid2{display:grid;grid-template-columns:repeat(3,1fr)}.seg.grid2{grid-template-columns:repeat(2,1fr)}
+.seg.grid3 button,.seg.grid2 button{font-size:14px;min-height:36px;padding:4px 6px}
+#prof{max-height:calc(100vh - 80px);overflow:auto}
+
+/* welcome popup */
+.modal.wel .box{max-width:760px;padding:28px 30px 24px;position:relative;gap:10px;text-align:left}
+.modal.wel .wx{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;border-radius:8px;background:none;font-size:26px;line-height:1;color:var(--mute)}
+.modal.wel .wx:hover{background:var(--card2)}
+.modal.wel .h1{font-size:clamp(30px,4vw,42px)}
+.modal.wel .cta{margin-top:12px}
+/* variant 1: three steps */
+.wsteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.wstep{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink)}
+.wstep:not([disabled]):hover{border-color:var(--acc,#2c62e3);transform:translateY(-2px)}
+.wstep[disabled]{opacity:.7;cursor:default}
+.wstep .wn{position:absolute;top:12px;right:14px;font:800 30px/1 'Bricolage Grotesque',sans-serif;color:var(--line)}
+.wstep .wic{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--acc,#2c62e3);color:#fff}
+.wstep b{font:700 20px/1.1 'Bricolage Grotesque',sans-serif}.wstep span:last-child{font-size:14.5px;color:var(--mute);font-weight:600;line-height:1.35}
+.wstep .pill{font-size:11px;padding:1px 7px;vertical-align:middle}
+/* variant 2: the gull talks */
+.wg{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:center}
+.wgull{background:linear-gradient(#bfe4ff,#eaf6ff);border-radius:14px;padding:12px}.wgull svg{display:block;width:100%;animation:bob 3s ease-in-out infinite}
+.wbub{position:relative;background:var(--card2);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;font-size:17px}
+.wbub::before{content:"";position:absolute;left:-9px;top:40%;width:16px;height:16px;background:inherit;border-left:1.5px solid var(--line);border-bottom:1.5px solid var(--line);transform:rotate(45deg)}
+/* variant 3: one question */
+.wq{display:grid;gap:10px;margin-top:12px}
+.wqa{display:grid;gap:2px;text-align:left;padding:14px 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink)}
+.wqa b{font:700 19px/1.2 'Bricolage Grotesque',sans-serif}.wqa span{color:var(--mute);font-weight:600;font-size:14.5px}
+.wqa:not([disabled]):hover,.wqa:focus-visible{border-color:var(--acc,#2c62e3);background:color-mix(in srgb,var(--acc,#2c62e3) 8%,var(--card))}
+.wqa[disabled]{opacity:.55;cursor:default}
+/* variant 4: the bridge */
+.wbro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:10px;align-items:end;margin-top:14px}
+.wb1,.wb2{padding:16px;border-radius:12px;background:var(--card2);border:1.5px solid var(--line);min-height:150px}
+.wb2{background:color-mix(in srgb,var(--acc,#2c62e3) 10%,var(--card));border-color:color-mix(in srgb,var(--acc,#2c62e3) 35%,var(--line))}
+.wbk{display:block;font:800 28px/1 'Bricolage Grotesque',sans-serif;margin-bottom:8px}
+.wbm{display:grid;justify-items:center;gap:6px;text-align:center;color:var(--acc,#2c62e3);padding-bottom:20px}.wbm svg{width:100%}.wbm b{color:var(--ink);font-size:15px}
+@media(max-width:700px){.wsteps,.wbro{grid-template-columns:1fr}.wg{grid-template-columns:1fr}.wgull{max-width:180px;margin:0 auto}.wbub::before{display:none}}

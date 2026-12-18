@@ -2,7 +2,7 @@
 /* map */
 .jobpick{display:flex;align-items:center;gap:10px;margin:0 0 10px}.jobpick .lab{margin:0;flex:none}
 .chip.pk{font-size:15px;padding:7px 13px;min-height:40px;box-shadow:0 3px 0 var(--shade);cursor:pointer}
-.chip.pk.on{background:var(--sc,#2c62e3);border-color:var(--sc,#2c62e3);color:#fff}
+.chip.pk.on{background:var(--sc,var(--acc,#2c62e3));border-color:var(--sc,var(--acc,#2c62e3));color:#fff}
 .chip.pk small{opacity:.7}
 @media(max-width:600px){.jobpick{flex-direction:column;align-items:stretch}}
 .mapwrap{overflow-x:auto;border-radius:16px;border:2px solid var(--line);background:var(--land);box-shadow:0 3px 0 var(--shade);scrollbar-width:thin}

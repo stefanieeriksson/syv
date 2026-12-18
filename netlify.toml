@@ -1,5 +1,5 @@
 # netlify.toml: how Netlify publishes the game.
-# Deploys are triggered by hand on Netlify (see WORKFLOW.md), from main.
+# Deploys are triggered by hand on Netlify (see WORKFLOW.md), from main. The preview branch builds by itself (free).
 # Only the files the game needs are published: tests/, tools/ and the docs stay out.
 [build]
   command = "rm -rf dist && mkdir dist && cp -r index.html js css content dist/"
@@ -10,3 +10,8 @@
   for = "/*"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# No automatic production deploys (Dec 2026, same as Språkvind): a push or merge to main is cancelled here.
+# Stefanie deploys by hand on Netlify. Branch deploys (the free "preview" branch) still build.
+[context.production]
+  ignore = "exit 0"

@@ -1,3 +1,19 @@
+**STOP: no coding before Stefanie has said OK (her rule, carried over from Språkvind, Dec 2026). This wins over everything else in this repo.**
+
+- Starting to code needs her clear OK in the chat for that piece of work: editing files, commits, pushes and branches,
+  however small. An idea, a question or "can we…" is not an OK: discuss it, ask, then wait. Her OK covers what was agreed
+  and nothing more.
+- Background coding (agents, forks, subagents, scheduled jobs) without her OK is just as forbidden.
+- **Test only what is necessary.** Only what the change touched; never what she says is already tested.
+  Layout, theme, colours, design, texts and docs: no tests at all, she looks at them on the preview.
+  `python3 tests/smoke.py` **never runs without her permission**, not parts of it either. `node tools/check.js` only when
+  content files changed. A quick `node --check` of a changed script is fine.
+- **Never write a test for a Test mode feature** (Settings → Test mode): we are still working out how it should behave.
+  Tests come when a feature has left Test mode.
+- **Don't lie:** never say something is pushed, merged or on `main` without checking (`git fetch`, look at the remote).
+  Show the push output.
+- She works in English on the preview, but the game is for Swedish students: Swedish stays first in every text.
+
 # Notes for Claude working on Vad passar mig?
 
 Read `WORKFLOW.md` first: how changes go from here to the live site.
@@ -39,7 +55,7 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
    and add it to ARCHITECTURE.md. A new script goes in `SCRIPTS` in `js/boot.js`, at the right place in the order;
    a new style file gets a `<link>` in `index.html` (order matters: later files override earlier ones).
    Content files (JSON, SVG) have no header: JSON can't hold comments, so the docs describe them.
-2. Before every commit: `node tools/check.js` and `python3 tests/smoke.py` must both pass.
+2. Checks: see the top of this file (only what the change touched; the smoke test only with her permission).
    `check.js` checks the content files (valid JSON, folders vs `index.json`, required fields, declared files exist)
    and the links between them (unknown job, workplace, hobby, scene, taster, engine …), and names the file;
    the smoke test opens every page and plays every day in a headless browser.
@@ -59,6 +75,22 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
    `profession.json` goes in `docs/profession-schema.md` (and in `NEED` in `tools/check.js` if every profession must
    have it). Profession order in `content/professions/index.json` matters: it is the order of `NS.jobs` / `NS.more`,
    which the swipe deck shuffles from and workplace and hobby job lists follow; add new ones at the end.
+
+## Settings and Test mode (Dec 2026)
+
+The header has a Settings gear (it replaced "Profil"): the gull's name, language, Test mode and starting over.
+Test mode (`nh.test`) shows what we are trying out: the **look** (`nh.skin`: original plus five skins in
+`css/themes.css`, set as `data-skin` on `<html>` by `js/look.js`; only applied while Test mode is on) and the
+**welcome page** variant (`nh.wel`, four variants, shown on a first visit and from Settings). The game is light only
+(`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.
+Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can change it.
+
+## The revamp (try/revamp, Dec 2026)
+
+Work in progress on the `try/revamp` branch, shown on the preview only: Settings and Test mode, the skins and the
+welcome page (step 1); a new navigation NU (Om mig: scenarios and hobbies on one page) / UTFORSKA (Yrkesfamiljer,
+Svep, Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
+It goes to `main` only when Stefanie says so.
 
 ## Where this is heading
 

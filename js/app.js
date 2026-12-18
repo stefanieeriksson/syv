@@ -20,6 +20,17 @@ try{ LANG = localStorage.getItem(LKEY) === 'en' ? 'en' : 'sv'; }catch(e){}
 const tx = v => v == null ? '' : (typeof v === 'object' && !Array.isArray(v) && 'sv' in v) ? v[LANG] : v;
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
+ 'set':['Inställningar','Settings'],'set.test':['Testläge','Test mode'],'set.testN':['Visar det vi provar just nu: utseenden och välkomstsidor.','Shows what we are trying out: looks and welcome pages.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],'set.welShow':['Visa välkomstsidan','Show the welcome page'],
+ 'sk.original':['Original','Original'],'sk.studio':['Magasin','Magazine'],'sk.natt':['Nattskift','Night shift'],'sk.skylt':['Skylt','Signage'],'sk.mjuk':['Mjuk','Soft'],'sk.riso':['Riso','Riso'],
+ 'wv.steg':['Tre steg','Three steps'],'wv.gosta':['Truten pratar','The gull talks'],'wv.fraga':['En fråga','One question'],'wv.bro':['Bron','The bridge'],
+ 'w.t':['Vad passar mig?','What suits me?'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
+ 'w.now':['Nu','Now'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
+ 'w.exp':['Utforska','Explore'],'w.expT':['Yrken som hänger ihop, svep, och spela en dag på jobbet.','Jobs that hang together, swiping, and playing a day at work.'],
+ 'w.gap':['Vägen dit','The way there'],'w.gapT':['Dina betyg mot förra årets antagning. Var kommer du in, och vad saknas?','Your grades against last year’s admissions. Where do you get in, and what is missing?'],
+ 'w.go':['Börja med Nu','Start with Now'],'w.skip':['Jag kikar runt själv','I’ll look around myself'],'w.soon':['snart','soon'],
+ 'w.g1':['Hej! Jag är {0}, en trut. Jag har sett många jobb uppifrån.','Hi! I am {0}, a gull. I have seen a lot of jobs from above.'],'w.g2':['Ingen här kommer att säga åt dig vad du ska bli. Men vi kan ta reda på vad du verkar gilla, och hur du tar dig dit.','Nobody here will tell you what to become. But we can find out what you seem to like, and how to get there.'],'w.g3':['Börjar vi med dig?','Shall we start with you?'],'w.gGo':['Kör!','Let’s go!'],
+ 'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
+ 'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
  'prof':['Profil','Profile'],'prof.lang':['Språk','Language'],'prof.name':['Din trut heter','Your gull is called'],'prof.rename':['Byt namn','Rename'],'prof.reset':['Börja om från noll','Start over from scratch'],'prof.sure':['Tryck igen för att radera allt','Tap again to erase everything'],'prof.badges':['Klistermärken','Stickers'],'prof.see':['Se truten','See your gull'],
  'map.t':['Kartan','The map'],
  'map.show':['Visa var jobbet finns','Show where a job is'],'map.all':['Alla','All'],
@@ -646,13 +657,26 @@ function renderChrome(){
   const nav = [['map', 'map', 'nav.map'], ['swipe', 'cards', 'nav.swipe'], ['hobbies', 'star', 'nav.hob'], ['scenarios', 'talk', 'nav.scen'], ['overview', 'grid', 'nav.over']];
   const links = nav.map(n => '<a href="#' + n[0] + '" data-v="' + n[0] + '">' + ic(n[1]) + '<span>' + t(n[2]) + '</span></a>').join('');
   $('#tabs').innerHTML = links;
-  $('#profbtn').innerHTML = ic('user') + '<span>' + t('prof') + '</span><b>' + LANG.toUpperCase() + '</b>';
+  $('#profbtn').innerHTML = GEAR + '<span>' + t('set') + '</span>';
+  $('#profbtn').setAttribute('aria-label', t('set'));
   $('#toast').setAttribute('aria-label', t('nav.pet'));
 }
+const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
+const LK = window.LOOK || {skins:['original'], welcomes:['steg'], test:false, skin:'original', welcome:'steg', setTest(){}, setSkin(){}, setWelcome(){}, shownWelcome(){ return 'steg'; }};
 function profMenu(open){
   const m = $('#prof');
   if(!open){ m.hidden = true; $('#profbtn').setAttribute('aria-expanded', 'false'); return; }
-  m.innerHTML = '<div class="pmh">' + gullSVG('happy', true) + '<div><small>' + t('prof.name') + '</small><b>' + esc(S.name || 'Gösta') + '</b></div></div><label class="lab">' + ic('globe') + t('prof.lang') + '</label><div class="seg lang"><button type="button" data-lang="sv" aria-pressed="' + (LANG === 'sv') + '">Svenska</button><button type="button" data-lang="en" aria-pressed="' + (LANG === 'en') + '">English</button></div><div class="pml"><button type="button" class="btn sm" data-rename>' + t('prof.rename') + '</button><a class="btn sm" href="#pet">' + t('prof.see') + ' · ' + S.badges.length + '/' + N.badges.length + '</a></div><button type="button" class="btn sm danger" data-reset>' + t('prof.reset') + '</button>';
+  let h = '<div class="pmh">' + gullSVG('happy', true) + '<div><small>' + t('prof.name') + '</small><b>' + esc(S.name || 'Gösta') + '</b></div></div>';
+  h += '<div class="pml"><button type="button" class="btn sm" data-rename>' + t('prof.rename') + '</button><a class="btn sm" href="#pet">' + t('prof.see') + ' · ' + S.badges.length + '/' + N.badges.length + '</a></div>';
+  h += '<label class="lab">' + ic('globe') + t('prof.lang') + '</label><div class="seg lang"><button type="button" data-lang="sv" aria-pressed="' + (LANG === 'sv') + '">Svenska</button><button type="button" data-lang="en" aria-pressed="' + (LANG === 'en') + '">English</button></div>';
+  h += '<label class="tmode"><input type="checkbox" data-test' + (LK.test ? ' checked' : '') + '><span class="sw" aria-hidden="true"></span><span><b>' + t('set.test') + '</b><small>' + t('set.testN') + '</small></span></label>';
+  if(LK.test){
+    h += '<div class="tbox"><span class="lab">' + t('set.look') + '</span><div class="seg grid3">' + LK.skins.map(k => '<button type="button" data-skn="' + k + '" aria-pressed="' + (LK.skin === k) + '">' + t('sk.' + k) + '</button>').join('') + '</div>';
+    h += '<span class="lab">' + t('set.wel') + '</span><div class="seg grid2">' + LK.welcomes.map(k => '<button type="button" data-wv="' + k + '" aria-pressed="' + (LK.welcome === k) + '">' + t('wv.' + k) + '</button>').join('') + '</div>';
+    h += '<button type="button" class="btn sm" data-welshow>' + t('set.welShow') + '</button></div>';
+  }
+  h += '<button type="button" class="btn sm danger" data-reset>' + t('prof.reset') + '</button>';
+  m.innerHTML = h;
   m.hidden = false; $('#profbtn').setAttribute('aria-expanded', 'true');
 }
 function setLang(l){ LANG = l; try{ localStorage.setItem(LKEY, l); }catch(e){} renderChrome(); renderMini(); renderSide(); const y = window.scrollY; route(); window.scrollTo(0, y); profMenu(true); }
@@ -660,6 +684,10 @@ function setLang(l){ LANG = l; try{ localStorage.setItem(LKEY, l); }catch(e){} r
 document.addEventListener('click', e => {
   if(e.target.closest('#profbtn')){ profMenu($('#prof').hidden); return; }
   const lb = e.target.closest('[data-lang]'); if(lb){ setLang(lb.dataset.lang); return; }
+  if(e.target.closest('[data-test]')){ LK.setTest(e.target.closest('[data-test]').checked); profMenu(true); return; }
+  const skb = e.target.closest('[data-skn]'); if(skb){ LK.setSkin(skb.dataset.skn); profMenu(true); return; }
+  const wvb = e.target.closest('[data-wv]'); if(wvb){ LK.setWelcome(wvb.dataset.wv); profMenu(true); return; }
+  if(e.target.closest('[data-welshow]')){ profMenu(false); welcome(); return; }
   if(!e.target.closest('#prof') && !$('#prof').hidden) profMenu(false);
   if(e.target.closest('#prof a')) profMenu(false);
   const g = e.target.closest('[data-gear]');
@@ -668,7 +696,7 @@ document.addEventListener('click', e => {
   if(e.target.closest('#petfig')){ say(pick(tx(N.petLines.poke)), pick(['smug', 'shock', 'happy'])); return; }
     if(e.target.closest('[data-rename]')){ profMenu(false); nameModal(); return; }
   const rs = e.target.closest('[data-reset]');
-  if(rs){ if(rs.dataset.sure){ S = fresh(); save(); profMenu(false); location.hash = '#map'; route(); renderSide(); renderMini(); nameModal(); } else { rs.dataset.sure = 1; rs.textContent = t('prof.sure'); } return; }
+  if(rs){ if(rs.dataset.sure){ S = fresh(); save(); profMenu(false); location.hash = '#map'; route(); renderSide(); renderMini(); welcome(); } else { rs.dataset.sure = 1; rs.textContent = t('prof.sure'); } return; }
 });
 document.addEventListener('keydown', e => {
   if(e.key === 'Escape' && !$('#prof').hidden) profMenu(false);
@@ -683,13 +711,38 @@ function nameModal(){
   m.querySelector('form').onsubmit = ev => { ev.preventDefault(); S.name = inp.value.trim().slice(0, 20) || 'Gösta'; save(); m.remove(); renderMini(); renderSide(); say(t('p.hi', S.name), 'happy'); };
 }
 
+/* ---------- welcome page (a popup on the first visit; four variants to try, see js/look.js) ---------- */
+// Where each step leads. Step 2 of the revamp points these at the new pages.
+const GO = {now:'#scenarios', explore:'#map', gap:''};
+function welcome(){
+  const old = document.querySelector('.modal.wel'); if(old) old.remove();
+  const v = LK.shownWelcome(), m = document.createElement('div'); m.className = 'modal wel'; m.dataset.variant = v;
+  const step = (k, icn, n) => '<button type="button" class="wstep" data-wgo="' + k + '"' + (GO[k] ? '' : ' disabled') + '><span class="wn">' + n + '</span><span class="wic">' + ic(icn) + '</span><b>' + t('w.' + k.replace('explore', 'exp')) + (GO[k] ? '' : ' <small class="pill">' + t('w.soon') + '</small>') + '</b><span>' + t('w.' + k.replace('explore', 'exp') + 'T') + '</span></button>';
+  let h = '';
+  if(v === 'gosta'){
+    h = '<div class="wg"><div class="wgull">' + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div><div class="wbub"><p>' + t('w.g1', esc(S.name || 'Gösta')) + '</p><p>' + t('w.g2') + '</p><p><b>' + t('w.g3') + '</b></p></div></div><div class="cta center"><button type="button" class="btn pri big" data-wgo="now">' + t('w.gGo') + '</button><button type="button" class="btn" data-wgo="">' + t('w.skip') + '</button></div>';
+  } else if(v === 'fraga'){
+    h = '<h2 class="h2">' + t('w.q') + '</h2><div class="wq">' + [['now', 'w.q1'], ['explore', 'w.q2'], ['gap', 'w.q3']].map(a => '<button type="button" class="wqa" data-wgo="' + a[0] + '"' + (GO[a[0]] ? '' : ' disabled') + '><b>' + t(a[1]) + '</b><span>' + t(a[1] + 't') + '</span></button>').join('') + '</div><div class="cta center"><button type="button" class="btn sm" data-wgo="">' + t('w.skip') + '</button></div>';
+  } else if(v === 'bro'){
+    h = '<h2 class="h2">' + t('w.t') + '</h2><div class="wbro"><div class="wb1"><span class="wbk">' + t('w.bNow') + '</span><p>' + t('w.bNowT') + '</p></div><div class="wbm"><svg viewBox="0 0 200 60" aria-hidden="true"><path d="M4 50 Q100 -10 196 50" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M4 50H196" stroke="currentColor" stroke-width="4"/>' + [40, 70, 100, 130, 160].map(x => '<path d="M' + x + ' 50V' + (50 - 46 * (1 - Math.pow((x - 100) / 96, 2)) + 4) + '" stroke="currentColor" stroke-width="3"/>').join('') + '</svg><b>' + t('w.bMid') + '</b></div><div class="wb2"><span class="wbk">' + t('w.bLater') + '</span><p>' + t('w.bLaterT') + '</p></div></div><div class="cta center"><button type="button" class="btn pri big" data-wgo="now">' + t('w.bGo') + '</button><button type="button" class="btn" data-wgo="">' + t('w.skip') + '</button></div>';
+  } else {
+    h = '<h2 class="h1">' + t('w.t') + '</h2><p class="lede">' + t('w.l') + '</p><div class="wsteps">' + step('now', 'user', 1) + step('explore', 'grid', 2) + step('gap', 'pin', 3) + '</div><div class="cta center"><button type="button" class="btn pri big" data-wgo="now">' + t('w.go') + '</button><button type="button" class="btn" data-wgo="">' + t('w.skip') + '</button></div>';
+  }
+  m.innerHTML = '<div class="box" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button>' + h + '</div>';
+  document.body.appendChild(m);
+  const close = to => { m.remove(); if(!S.wel){ S.wel = 1; save(); } if(to) location.hash = to; if(!S.name) nameModal(); };
+  m.addEventListener('click', e => { const b = e.target.closest('[data-wgo]'); if(b) close(GO[b.dataset.wgo] || ''); else if(e.target === m) close(''); });
+  const k = e => { if(e.key === 'Escape'){ document.removeEventListener('keydown', k); if(m.isConnected) close(''); } }; document.addEventListener('keydown', k);
+  const f = m.querySelector('.btn.pri,.wqa'); if(f) f.focus();
+}
+
 /* ---------- boot ---------- */
 function start(d){
   load(d);
   renderChrome();
   window.addEventListener('hashchange', route);
   renderMini(); renderSide(); route();
-  if(!S.name) nameModal();
+  if(!S.wel) welcome(); else if(!S.name) nameModal();
   try{ window.claude?.hot?.snapshot?.(() => ({S})); }catch(e){}
 }
 if(window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data ?? {});
