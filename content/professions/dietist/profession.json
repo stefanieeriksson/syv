@@ -1,0 +1,35 @@
+{
+  "playable": false,
+  "t": "Dietist",
+  "sub": {
+    "sv": "Mat som behandling",
+    "en": "Dietitian"
+  },
+  "sec": "vard",
+  "r": "ISC",
+  "s": [
+    "people",
+    "data",
+    "desk"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Använda mat som behandling: vid diabetes, ätstörningar, cancer eller allergier. Räkna, förklara och göra planer som folk faktiskt orkar följa.",
+    "en": "Use food as treatment: for diabetes, eating disorders, cancer or allergies. Calculate, explain and make plans people can actually stick to."
+  },
+  "route": {
+    "sv": "Dietistprogrammet, 3–3,5 år (Göteborg, Uppsala eller Umeå)",
+    "en": "The dietitian programme, 3–3.5 years (Gothenburg, Uppsala or Umeå)"
+  },
+  "workplaces": [
+    "sahlgrenska",
+    "vardcentral"
+  ],
+  "hobbies": [
+    "cook",
+    "gym"
+  ],
+  "p": "fysio",
+  "gem": 1,
+  "sticker": "sticker.svg"
+}

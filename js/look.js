@@ -1,10 +1,11 @@
 // js/look.js: Test mode and the things it lets us try: the look (skin, css/themes.css) and the welcome page variant.
 // Runs first (js/boot.js), before the content loads, so the skin is on the page from the start. Fills window.LOOK.
-// Saved in localStorage: nh.test ('1' = Test mode on), nh.skin (skin id), nh.wel (welcome variant id).
+// Saved in localStorage: nh.test ('1' = Test mode on), nh.skin (skin id), nh.wel (welcome variant id), nh.jobv (job page layout).
 // A skin is only applied while Test mode is on; with it off everyone sees the original look.
 (function () {
   const SKINS = ['original', 'tidtabell', 'nord', 'kvall'];
   const WELCOMES = ['steg', 'gosta', 'fraga', 'bro'];
+  const JOBVS = ['a', 'b', 'c']; // job page layouts: original, compact (facts in a side column), story (a peek at the day first, long parts folded)
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.
   const FONTS = {
     tidtabell: 'family=Schibsted+Grotesk:wght@400..800',
@@ -27,6 +28,10 @@
   const L = {
     skins: SKINS,
     welcomes: WELCOMES,
+    jobvs: JOBVS,
+    jobv: JOBVS.includes(get('nh.jobv', '')) ? get('nh.jobv', '') : 'a',
+    setJobv(id) { if (!JOBVS.includes(id)) return; L.jobv = id; put('nh.jobv', id); },
+    shownJobv() { return L.test ? L.jobv : 'a'; },
     test: get('nh.test', '') === '1',
     skin: SKINS.includes(get('nh.skin', '')) ? get('nh.skin', '') : 'original',
     welcome: WELCOMES.includes(get('nh.wel', '')) ? get('nh.wel', '') : 'steg',

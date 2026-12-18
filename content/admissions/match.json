@@ -233,5 +233,75 @@
   ],
   "lon": [
     "lönead"
+  ],
+  "sjukskot": [
+    "sjuksköterske",
+    "!röntgen"
+  ],
+  "kriminolog": [
+    "kriminolog"
+  ],
+  "fysio": [
+    "fysioterapeut"
+  ],
+  "arkitekt": [
+    "^arkitekt",
+    "arkitektur",
+    "!landskap"
+  ],
+  "kommunikator": [
+    "kommunikat",
+    "\\bpr\\b",
+    "informatör",
+    "marknadsför",
+    "!kommunikationsteknik",
+    "!datakommunikation",
+    "!datornätverk",
+    "!beteendevetensk",
+    "!landskap",
+    "!ingenjör",
+    "!musikvetenskap",
+    "!pedagogik"
+  ],
+  "apotekare": [
+    "apotekar"
+  ],
+  "receptarie": [
+    "receptarie"
+  ],
+  "grundlar": [
+    "grundlärar",
+    "!fritidshem"
+  ],
+  "forskolar": [
+    "förskollärar"
+  ],
+  "tandlak": [
+    "tandläkar"
+  ],
+  "arbter": [
+    "arbetsterapeut"
+  ],
+  "veterinar": [
+    "veterinär"
+  ],
+  "optiker": [
+    "optiker"
+  ],
+  "journalist": [
+    "journalist"
+  ],
+  "dietist": [
+    "dietist",
+    "kostvetar"
+  ],
+  "lantmatare": [
+    "lantmät"
+  ],
+  "produktdes": [
+    "produktdesign",
+    "industridesign",
+    "teknisk design",
+    "design och produktutveckling"
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "playable": false,
+  "t": "Veterinär",
+  "sub": {
+    "sv": "Läkare för djur",
+    "en": "Vet"
+  },
+  "sec": "hav",
+  "r": "IRS",
+  "s": [
+    "things",
+    "people",
+    "ideas"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Undersöka, operera och behandla djur, från katter och hundar till kor och hästar. Och prata med ägarna, som ofta är mer oroliga än djuret.",
+    "en": "Examine, operate on and treat animals, from cats and dogs to cows and horses. And talk to the owners, who are often more worried than the animal."
+  },
+  "route": {
+    "sv": "Veterinärprogrammet, 5,5 år, bara i Uppsala (SLU). Hård konkurrens, men högskoleprovet är en väg in.",
+    "en": "The veterinary programme, 5.5 years, only in Uppsala (SLU). Tough competition, but the SweSAT is a way in."
+  },
+  "workplaces": [
+    "djursjukhus"
+  ],
+  "hobbies": [
+    "animals"
+  ],
+  "sticker": "sticker.svg"
+}

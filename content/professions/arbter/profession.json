@@ -1,0 +1,37 @@
+{
+  "playable": false,
+  "t": "Arbetsterapeut",
+  "sub": {
+    "sv": "Gör vardagen möjlig igen",
+    "en": "Occupational therapist"
+  },
+  "sec": "vard",
+  "r": "SRA",
+  "s": [
+    "people",
+    "things",
+    "moving"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Hjälpa någon efter en stroke, en olycka eller med en funktionsnedsättning att klara vardagen: laga mat, klä på sig, jobba. Med träning, smarta hjälpmedel och ombyggda hem.",
+    "en": "Help someone after a stroke, an accident or with a disability to manage everyday life: cooking, dressing, working. With training, clever aids and adapted homes."
+  },
+  "route": {
+    "sv": "Arbetsterapeutprogrammet, 3 år (t.ex. Göteborg, Lund, Umeå eller Jönköping)",
+    "en": "The occupational therapy programme, 3 years (e.g. Gothenburg, Lund, Umeå or Jönköping)"
+  },
+  "workplaces": [
+    "sahlgrenska",
+    "vardcentral",
+    "fysio"
+  ],
+  "hobbies": [
+    "fix",
+    "cook",
+    "siblings"
+  ],
+  "p": "fysio",
+  "gem": 1,
+  "sticker": "sticker.svg"
+}

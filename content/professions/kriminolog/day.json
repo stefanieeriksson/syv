@@ -1,0 +1,246 @@
+{
+  "who": {
+    "sv": "Kriminolog och analytiker, Polisregion Väst, Göteborg",
+    "en": "Criminologist and analyst, Police Region West, Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "08:15",
+      "sc": "office",
+      "x": {
+        "sv": "En rubrik i morse: ”Brottsligheten exploderar i Göteborg”. Din chef vill veta om det stämmer innan pressträffen klockan tio.",
+        "en": "A headline this morning: \"Crime explodes in Gothenburg\". Your boss wants to know if it's true before the ten o'clock press conference."
+      },
+      "pet": {
+        "sv": "Exploderar? Jag hörde ingen smäll.",
+        "en": "Explodes? I didn't hear a bang."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gräv i statistiken först",
+            "en": "Dig into the statistics first"
+          },
+          "chart",
+          {
+            "s": 3,
+            "e": -3
+          },
+          "I",
+          {
+            "sv": "Anmälningarna har ökat, mest bedrägerier, för att det blivit lättare att anmäla digitalt. Fler anmälningar är inte samma sak som fler brott.",
+            "en": "Reports are up, mostly fraud, because it got easier to report online. More reports isn't the same as more crime."
+          }
+        ],
+        [
+          {
+            "sv": "Säg direkt att det låter överdrivet",
+            "en": "Say straight away it sounds exaggerated"
+          },
+          "talk",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Chefen vill ha siffror, inte känsla. Du får göra jobbet ändå, nu på halva tiden.",
+            "en": "The boss wants numbers, not a feeling. You still have to do the work, now in half the time."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "kr1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med kommunen och ett bostadsbolag. En mörk gångtunnel i Bergsjön har blivit ett ställe där folk blir rånade.",
+        "en": "Meeting with the council and a housing company. A dark underpass in Bergsjön has become a place where people get robbed."
+      },
+      "pet": {
+        "sv": "Mörka tunnlar. Jag flyger över dem. Problem löst.",
+        "en": "Dark tunnels. I fly over them. Problem solved."
+      },
+      "c": [
+        [
+          {
+            "sv": "Föreslå belysning, klippta buskar och en kamera",
+            "en": "Suggest lighting, trimmed bushes and a camera"
+          },
+          "sun",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "R",
+          {
+            "sv": "Billigt, och det funkar ofta: färre ställen att gömma sig, fler som ser. Brottsprevention är ofta tråkigt konkret.",
+            "en": "Cheap, and it often works: fewer places to hide, more people who can see. Crime prevention is often boringly concrete."
+          }
+        ],
+        [
+          {
+            "sv": "Föreslå fler poliser där på kvällarna",
+            "en": "Suggest more police there in the evenings"
+          },
+          "people",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Det finns inte poliser till det varje kväll. Och när de går flyttar problemen ofta tillbaka. Bra att testa, men inte ensamt.",
+            "en": "There aren't police for that every evening. And when they leave, the problems often come back. Worth trying, but not alone."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med Jonas, polis i yttre tjänst. ”Ni som sitter med Excel, ni vet inte hur det är på riktigt.”",
+        "en": "Lunch with Jonas, a street cop. \"You lot with your spreadsheets, you don't know what it's really like.\""
+      },
+      "pet": {
+        "sv": "Excel. Låter som en fågelart.",
+        "en": "Excel. Sounds like a bird species."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga vad han ser ute på gatan",
+            "en": "Ask what he sees out on the street"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Han berättar om en grupp som byter plats efter varje insats. Det står inte i någon tabell. Du skriver ner allt.",
+            "en": "He tells you about a group that moves after every operation. It isn't in any table. You write it all down."
+          }
+        ],
+        [
+          {
+            "sv": "Visa honom grafen över fredagskvällarna",
+            "en": "Show him the graph of Friday nights"
+          },
+          "chart",
+          {
+            "s": 1,
+            "p": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Han blir tyst. Sen: ”Den där kurvan är mina fredagar.” Ni förstår varandra bättre nu.",
+            "en": "He goes quiet. Then: \"That curve is my Fridays.\" You understand each other better now."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "kr2"
+    },
+    {
+      "tm": "14:00",
+      "sc": "office",
+      "x": {
+        "sv": "En reporter ringer: ”Fungerar hårdare straff? Ja eller nej, jag har deadline om en timme.”",
+        "en": "A reporter calls: \"Do harsher sentences work? Yes or no, my deadline is in an hour.\""
+      },
+      "pet": {
+        "sv": "Ja eller nej. Mitt favoritformat. Typ ”macka: ja”.",
+        "en": "Yes or no. My favourite format. Like \"sandwich: yes\"."
+      },
+      "c": [
+        [
+          {
+            "sv": "Förklara vad forskningen visar, på en minut",
+            "en": "Explain what the research shows, in one minute"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -3
+          },
+          "I",
+          {
+            "sv": "Forskningen visar att risken att åka fast spelar större roll än hur långt straffet är. Hon skriver det. Ibland är jobbet att säga ”det är mer komplicerat”, men begripligt.",
+            "en": "Research shows the risk of getting caught matters more than how long the sentence is. She writes it. Sometimes the job is saying \"it's more complicated\", but clearly."
+          }
+        ],
+        [
+          {
+            "sv": "Hänvisa till pressavdelningen",
+            "en": "Refer her to the press office"
+          },
+          "phone",
+          {
+            "s": 1,
+            "e": 1
+          },
+          "C",
+          {
+            "sv": "Korrekt enligt rutinen. Men då skrivs texten utan någon som kan forskningen.",
+            "en": "Correct by the routine. But then the article gets written without anyone who knows the research."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "kr3"
+    },
+    {
+      "tm": "16:45",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. Du har läst 400 polisanmälningar den här veckan.",
+        "en": "The tram home. You've read 400 police reports this week."
+      },
+      "pet": {
+        "sv": "400? Jag har läst en meny. Halva.",
+        "en": "400? I've read a menu. Half of one."
+      },
+      "c": [
+        [
+          {
+            "sv": "Lyssna på en true crime-podd",
+            "en": "Listen to a true crime podcast"
+          },
+          "phone",
+          {
+            "e": -1
+          },
+          "A",
+          {
+            "sv": "Du hör tre faktafel på tio minuter och stänger av. Yrkesskada.",
+            "en": "You hear three factual errors in ten minutes and switch it off. Occupational hazard."
+          }
+        ],
+        [
+          {
+            "sv": "Titta ut genom fönstret",
+            "en": "Look out of the window"
+          },
+          "sun",
+          {
+            "e": 5
+          },
+          "S",
+          {
+            "sv": "Göteborg är mest folk på väg hem till middag. Det glömmer man lätt i det här jobbet.",
+            "en": "Gothenburg is mostly people on their way home to dinner. Easy to forget in this job."
+          }
+        ]
+      ]
+    }
+  ]
+}

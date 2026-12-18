@@ -1,0 +1,701 @@
+{
+  "ap1": {
+    "g": "check",
+    "n": {
+      "sv": "Receptkontrollen",
+      "en": "The prescription check"
+    },
+    "refN": {
+      "sv": "Det du vet om kunden",
+      "en": "What you know about the customer"
+    },
+    "cardN": {
+      "sv": "Receptet",
+      "en": "The prescription"
+    },
+    "okN": {
+      "sv": "Lämna ut",
+      "en": "Hand it out"
+    },
+    "stopN": {
+      "sv": "Stopp, ring läkaren",
+      "en": "Stop, call the doctor"
+    },
+    "conn": {
+      "sv": "…läser en kompis recept på en kladdkaka och säger ”vänta, 3 dl salt?”",
+      "en": "…read a friend's brownie recipe and say \"wait, 300 ml of salt?\""
+    },
+    "how": {
+      "sv": "Sex recept. Till vänster: det du vet om kunden. Till höger: receptet. Stämmer allt? Lämna ut. Något farligt? Stoppa och tryck på raden.",
+      "en": "Six prescriptions. On the left: what you know about the customer. On the right: the prescription. All fine? Hand it out. Something dangerous? Stop and tap the line."
+    },
+    "cards": [
+      {
+        "title": {
+          "sv": "Lisa, 28",
+          "en": "Lisa, 28"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Tar redan",
+              "en": "Already takes"
+            },
+            "v": {
+              "sv": "P-piller",
+              "en": "The pill"
+            }
+          },
+          {
+            "k": {
+              "sv": "Allergier",
+              "en": "Allergies"
+            },
+            "v": {
+              "sv": "Inga kända",
+              "en": "None known"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Ibuprofen 400 mg",
+              "en": "Ibuprofen 400 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "1 tablett vid behov, högst 3 per dygn",
+              "en": "1 tablet when needed, max 3 a day"
+            }
+          },
+          {
+            "k": {
+              "sv": "Utskrivet av",
+              "en": "Prescribed by"
+            },
+            "v": {
+              "sv": "Läkare, vårdcentralen",
+              "en": "Doctor, health centre"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Inget konstigt. Säg att hon ska ta dem med mat.",
+          "en": "Nothing odd. Tell her to take them with food."
+        }
+      },
+      {
+        "title": {
+          "sv": "Per, 75",
+          "en": "Per, 75"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Tar redan",
+              "en": "Already takes"
+            },
+            "v": {
+              "sv": "Waran (blodförtunnande)",
+              "en": "Warfarin (blood thinner)"
+            }
+          },
+          {
+            "k": {
+              "sv": "Allergier",
+              "en": "Allergies"
+            },
+            "v": {
+              "sv": "Inga kända",
+              "en": "None known"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Ibuprofen 400 mg",
+              "en": "Ibuprofen 400 mg"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "1 tablett tre gånger per dygn",
+              "en": "1 tablet three times a day"
+            }
+          },
+          {
+            "k": {
+              "sv": "Utskrivet av",
+              "en": "Prescribed by"
+            },
+            "v": {
+              "sv": "Läkare, akuten",
+              "en": "Doctor, emergency department"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Ibuprofen plus Waran ökar risken för blödningar. Ring läkaren: paracetamol kan vara ett säkrare val.",
+          "en": "Ibuprofen plus warfarin raises the risk of bleeding. Call the doctor: paracetamol may be a safer choice."
+        }
+      },
+      {
+        "title": {
+          "sv": "Elsa, 4 år",
+          "en": "Elsa, 4"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Vikt",
+              "en": "Weight"
+            },
+            "v": {
+              "sv": "16 kg",
+              "en": "16 kg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Allergier",
+              "en": "Allergies"
+            },
+            "v": {
+              "sv": "Inga kända",
+              "en": "None known"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Paracetamol, mixtur 24 mg/ml",
+              "en": "Paracetamol, oral solution 24 mg/ml"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "25 ml fyra gånger per dygn",
+              "en": "25 ml four times a day"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Utskrivet av",
+              "en": "Prescribed by"
+            },
+            "v": {
+              "sv": "Barnläkare",
+              "en": "Paediatrician"
+            }
+          }
+        ],
+        "why": {
+          "sv": "25 ml är 600 mg per gång, mer än dubbelt så mycket som ett barn på 16 kg ska ha. Troligen ett skrivfel. Ring förskrivaren.",
+          "en": "25 ml is 600 mg per dose, more than double what a 16 kg child should have. Probably a typo. Call the prescriber."
+        }
+      },
+      {
+        "title": {
+          "sv": "Ida, 31",
+          "en": "Ida, 31"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Gravid",
+              "en": "Pregnant"
+            },
+            "v": {
+              "sv": "Ja, vecka 20",
+              "en": "Yes, week 20"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tar redan",
+              "en": "Already takes"
+            },
+            "v": {
+              "sv": "Järntabletter",
+              "en": "Iron tablets"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Isotretinoin (mot svår akne)",
+              "en": "Isotretinoin (for severe acne)"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "1 kapsel per dag",
+              "en": "1 capsule a day"
+            }
+          },
+          {
+            "k": {
+              "sv": "Utskrivet av",
+              "en": "Prescribed by"
+            },
+            "v": {
+              "sv": "Hudläkare",
+              "en": "Dermatologist"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Isotretinoin kan skada fostret och får inte tas under graviditet. Stoppa och kontakta läkaren direkt.",
+          "en": "Isotretinoin can harm an unborn baby and must not be taken during pregnancy. Stop and contact the doctor straight away."
+        }
+      },
+      {
+        "title": {
+          "sv": "Omar, 45",
+          "en": "Omar, 45"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Tar redan",
+              "en": "Already takes"
+            },
+            "v": {
+              "sv": "Inget",
+              "en": "Nothing"
+            }
+          },
+          {
+            "k": {
+              "sv": "Allergier",
+              "en": "Allergies"
+            },
+            "v": {
+              "sv": "Inga kända",
+              "en": "None known"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Amoxicillin 500 mg",
+              "en": "Amoxicillin 500 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "1 kapsel tre gånger per dygn i 7 dagar",
+              "en": "1 capsule three times a day for 7 days"
+            }
+          },
+          {
+            "k": {
+              "sv": "Utskrivet av",
+              "en": "Prescribed by"
+            },
+            "v": {
+              "sv": "Tandläkare",
+              "en": "Dentist"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt okej: tandläkare får skriva ut antibiotika mot tandinfektioner. Påminn om att ta hela kuren.",
+          "en": "All fine: dentists can prescribe antibiotics for tooth infections. Remind him to finish the course."
+        }
+      },
+      {
+        "title": {
+          "sv": "Britt, 68",
+          "en": "Britt, 68"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Sjukdom",
+              "en": "Condition"
+            },
+            "v": {
+              "sv": "Ledgångsreumatism",
+              "en": "Rheumatoid arthritis"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tar redan",
+              "en": "Already takes"
+            },
+            "v": {
+              "sv": "Folsyra",
+              "en": "Folic acid"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Metotrexat 10 mg",
+              "en": "Methotrexate 10 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "1 tablett varje dag",
+              "en": "1 tablet every day"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Utskrivet av",
+              "en": "Prescribed by"
+            },
+            "v": {
+              "sv": "Reumatolog",
+              "en": "Rheumatologist"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Metotrexat mot reumatism tas en gång i veckan, inte varje dag. Det är ett av de farligaste skrivfelen som finns. Ring läkaren.",
+          "en": "Methotrexate for arthritis is taken once a week, not every day. It's one of the most dangerous typos there is. Call the doctor."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Läkare skriver tusentals recept, och ibland blir det fel. Farmaceuten på apoteket är den sista kontrollen innan medicinen hamnar hos patienten: rätt dos för vikten, krockar med andra mediciner, graviditet. Att ringa och fråga är inte att vara jobbig. Det är jobbet.",
+      "en": "Doctors write thousands of prescriptions, and sometimes they get it wrong. The pharmacist is the last check before the medicine reaches the patient: the right dose for the weight, clashes with other medicines, pregnancy. Calling to ask isn't being difficult. It's the job."
+    }
+  },
+  "ap2": {
+    "g": "bins",
+    "n": {
+      "sv": "Egenvård, vårdcentral eller akut?",
+      "en": "Self-care, health centre or emergency?"
+    },
+    "conn": {
+      "sv": "…vet när en kompis bara behöver en Alvedon och när hen behöver ringa någon.",
+      "en": "…know when a friend just needs a paracetamol and when they need to call someone."
+    },
+    "how": {
+      "sv": "Kunderna beskriver vad de har. Sortera: kan apoteket hjälpa, ska de till vårdcentralen, eller är det akut?",
+      "en": "Customers describe what's wrong. Sort it: can the pharmacy help, should they see a health centre, or is it an emergency?"
+    },
+    "bins": [
+      {
+        "id": "e",
+        "n": {
+          "sv": "Egenvård",
+          "en": "Self-care"
+        },
+        "c": "#14b37d",
+        "d": {
+          "sv": "Apoteket hjälper dig",
+          "en": "The pharmacy can help"
+        }
+      },
+      {
+        "id": "v",
+        "n": {
+          "sv": "Vårdcentral eller 1177",
+          "en": "Health centre or 1177"
+        },
+        "c": "#f5a300",
+        "d": {
+          "sv": "Inom några dagar",
+          "en": "Within a few days"
+        }
+      },
+      {
+        "id": "a",
+        "n": {
+          "sv": "Akut, nu",
+          "en": "Emergency, now"
+        },
+        "c": "#ff3b30",
+        "d": {
+          "sv": "Ring 112",
+          "en": "Call 112"
+        }
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Snorig och lite feber i två dagar",
+          "en": "Runny nose and a slight fever for two days"
+        },
+        "a": "e"
+      },
+      {
+        "t": {
+          "sv": "Halsont, feber över 39 och svårt att svälja i fyra dagar",
+          "en": "Sore throat, fever over 39 and hard to swallow for four days"
+        },
+        "a": "v"
+      },
+      {
+        "t": {
+          "sv": "Tryck över bröstet och kallsvettig, 60 år",
+          "en": "Pressure in the chest and a cold sweat, aged 60"
+        },
+        "a": "a"
+      },
+      {
+        "t": {
+          "sv": "Myggbett som kliar",
+          "en": "Itchy mosquito bites"
+        },
+        "a": "e"
+      },
+      {
+        "t": {
+          "sv": "Urinvägsinfektion, tredje gången i år",
+          "en": "Urinary infection, the third time this year"
+        },
+        "a": "v"
+      },
+      {
+        "t": {
+          "sv": "Pappa har plötsligt en hängande mungipa och sluddrar",
+          "en": "Dad suddenly has a drooping mouth and slurred speech"
+        },
+        "a": "a"
+      },
+      {
+        "t": {
+          "sv": "Torr hud och mjäll",
+          "en": "Dry skin and dandruff"
+        },
+        "a": "e"
+      },
+      {
+        "t": {
+          "sv": "Hosta som hållit i sig i fyra veckor",
+          "en": "A cough that has lasted four weeks"
+        },
+        "a": "v"
+      }
+    ],
+    "pro": {
+      "sv": "Apoteket är ofta första stället folk går till. Farmaceuten löser det mesta med egenvård, men måste känna igen varningstecknen: bröstsmärta och tecken på stroke är alltid 112, direkt. ”Det går nog över” är det farligaste rådet som finns.",
+      "en": "The pharmacy is often the first place people go. The pharmacist solves most things with self-care, but has to recognise the warning signs: chest pain and signs of stroke are always 112, immediately. \"It'll probably pass\" is the most dangerous advice there is."
+    }
+  },
+  "ap3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Antibiotikan",
+      "en": "The antibiotics"
+    },
+    "conn": {
+      "sv": "…förklarar för en kompis varför hen inte ska kopiera någon annans läxa, utan att låta som en förälder.",
+      "en": "…explain to a friend why they shouldn't copy someone else's homework, without sounding like a parent."
+    },
+    "how": {
+      "sv": "En student vill ha antibiotika mot sin förkylning. Välj vad du säger. Mätaren visar hennes humör.",
+      "en": "A student wants antibiotics for her cold. Choose what you say. The meter shows her mood."
+    },
+    "meter": {
+      "n": {
+        "sv": "Kundens humör",
+        "en": "Customer's mood"
+      },
+      "start": 35,
+      "lo": {
+        "sv": "Arg",
+        "en": "Angry"
+      },
+      "hi": {
+        "sv": "Nöjd",
+        "en": "Satisfied"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "”Jag vill ha antibiotika. Jag har varit förkyld i fem dagar och har tenta på fredag.”",
+          "en": "\"I want antibiotics. I've had a cold for five days and I have an exam on Friday.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det säljs bara på recept.”",
+              "en": "\"It's prescription only.\""
+            },
+            "d": -10,
+            "r": {
+              "sv": "”Så jag ska bara gå och dö då?”",
+              "en": "\"So I'm just supposed to die then?\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Låter jobbigt inför en tenta. Får jag fråga hur du mår?”",
+              "en": "\"Sounds rough before an exam. Can I ask how you're feeling?\""
+            },
+            "d": 20,
+            "r": {
+              "sv": "”…Snorig, ont i halsen. Ingen feber egentligen.”",
+              "en": "\"…Runny nose, sore throat. No fever really.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Antibiotika är farligt.”",
+              "en": "\"Antibiotics are dangerous.\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "”Va? Det tar ju alla.”",
+              "en": "\"What? Everyone takes them.\""
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "”Men min kompis fick antibiotika när hon var förkyld.”",
+          "en": "\"But my friend got antibiotics when she had a cold.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Förkylning är ett virus, och antibiotika biter bara på bakterier. Det skulle inte göra dig friskare.”",
+              "en": "\"A cold is a virus, and antibiotics only work on bacteria. It wouldn't make you better.\""
+            },
+            "d": 20,
+            "r": {
+              "sv": "”Jaha. Så det hade inte ens hjälpt?”",
+              "en": "\"Oh. So it wouldn't even have helped?\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Då gjorde hennes läkare fel.”",
+              "en": "\"Then her doctor got it wrong.\""
+            },
+            "d": -10,
+            "r": {
+              "sv": "”Det tror jag inte.”",
+              "en": "\"I don't think so.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Det får du ta med henne.”",
+              "en": "\"Take that up with her.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "Hon himlar med ögonen.",
+              "en": "She rolls her eyes."
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "”Så vad ska jag göra då?”",
+          "en": "\"So what am I supposed to do?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Nässpray några dagar, halstabletter och vila. Får du hög feber eller blir sämre efter en vecka, ring 1177.”",
+              "en": "\"Nasal spray for a few days, throat lozenges and rest. If you get a high fever or are worse after a week, call 1177.\""
+            },
+            "d": 25,
+            "r": {
+              "sv": "”Okej. Skönt att veta när man ska ringa.”",
+              "en": "\"Okay. Good to know when to call.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Drick vatten.”",
+              "en": "\"Drink water.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "”Typ… tack?”",
+              "en": "\"Like… thanks?\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Gå till vårdcentralen.”",
+              "en": "\"Go to the health centre.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "”De kommer ju säga samma sak som du.”",
+              "en": "\"They'll just say the same thing as you.\""
+            }
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Antibiotika hjälper inte mot förkylning, och varje onödig kur gör det lättare för bakterier att bli resistenta. Farmaceuten förklarar varför, ger något som faktiskt hjälper, och säger tydligt när man ska söka vård.",
+      "en": "Antibiotics don't help against colds, and every unnecessary course makes it easier for bacteria to become resistant. The pharmacist explains why, gives something that actually helps, and says clearly when to seek care."
+    }
+  }
+}

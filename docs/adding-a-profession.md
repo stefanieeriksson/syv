@@ -1,5 +1,7 @@
 # Adding or changing a profession
 
+> Writing a playable day? Read [what-makes-a-day-work.md](what-makes-a-day-work.md) first: it is the quality bar.
+
 This guide is for anyone: a counsellor or teacher editing texts, or a Claude chat that has only this repo
 (https://github.com/stefanieeriksson/syv). Follow it top to bottom. For what each field means, see
 [profession-schema.md](profession-schema.md).

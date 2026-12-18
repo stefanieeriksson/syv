@@ -1,0 +1,225 @@
+{
+  "playable": true,
+  "t": "Sjuksköterska",
+  "sub": {
+    "sv": "Vårdens ryggrad, dygnet runt",
+    "en": "Nurse"
+  },
+  "sec": "vard",
+  "r": "SIR",
+  "s": [
+    "people",
+    "moving",
+    "ideas"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Ha koll på patienterna hela passet: mediciner, värden, sår och oro. Märka när någon blir sämre innan det syns, och säga till.",
+    "en": "Keep track of the patients all shift: medicines, readings, wounds and worries. Notice when someone gets worse before it shows, and speak up."
+  },
+  "workplaces": [
+    "ostra",
+    "sahlgrenska",
+    "molndalsjh",
+    "vardcentral"
+  ],
+  "hobbies": [
+    "friends",
+    "siblings",
+    "gym",
+    "coach"
+  ],
+  "gear": "stetho",
+  "pay": {
+    "sv": "Runt 37 000 kr som ny, 44 000–50 000 kr med erfarenhet och specialisering. Natt och helg ger tillägg.",
+    "en": "Around 37,000 kr as a new graduate, 44,000–50,000 kr with experience and a specialisation. Nights and weekends pay extra."
+  },
+  "hours": {
+    "sv": "Dag, kväll, natt och helg på sjukhus, ofta schema i treskift. Vårdcentral och skola har kontorstider.",
+    "en": "Days, evenings, nights and weekends in hospital, often on a rotating schedule. Health centres and schools have office hours."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Matematik 2, Naturkunskap 2 och Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Maths 2, Science 2 and Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Sjuksköterskeprogrammet (3 år, t.ex. Göteborgs universitet eller Högskolan Väst)",
+            "en": "The nursing programme (3 years, e.g. University of Gothenburg or University West)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Legitimerad sjuksköterska: jobba direkt",
+            "en": "Registered nurse: start working right away"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: läs Matematik 2 och Naturkunskap 2",
+            "en": "Komvux: take Maths 2 and Science 2"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Sjuksköterskeprogrammet",
+            "en": "The nursing programme"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Legitimerad sjuksköterska",
+            "en": "Registered nurse"
+          }
+        }
+      ]
+    },
+    {
+      "k": "voc",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Vård- och omsorgsprogrammet: jobba som undersköterska",
+            "en": "Health and social care programme: work as an assistant nurse"
+          },
+          "ty": "work"
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Sjuksköterskeprogrammet, med vårdvana",
+            "en": "The nursing programme, with care experience"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Legitimerad sjuksköterska",
+            "en": "Registered nurse"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Sjuksköterska (3 år) och jobba några år",
+            "en": "Nurse (3 years) and work a few years"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Specialistutbildning (1–1,5 år): ambulans, anestesi, barn, barnmorska …",
+            "en": "Specialist training (1–1.5 years): ambulance, anaesthesia, children, midwife …"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Specialistsjuksköterska",
+            "en": "Specialist nurse"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "ambulans",
+    "barnmorska",
+    "rontgen",
+    "lakare",
+    "arbter"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "sjuksköterskeprogrammet",
+      "en": "the nursing programme"
+    },
+    "p": [
+      {
+        "to": "ambulans",
+        "e": 2,
+        "x": {
+          "sv": "Ett års specialistutbildning, sen sitter du i ambulansen.",
+          "en": "One year of specialist training, then you're in the ambulance."
+        }
+      },
+      {
+        "to": "barnmorska",
+        "e": 2,
+        "x": {
+          "sv": "Ett och ett halvt år till, sen förlossningen.",
+          "en": "Another year and a half, then the delivery ward."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Skolsköterska",
+          "en": "School nurse"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Elevhälsan på en skola. Kontorstider och samma elever i flera år.",
+          "en": "Student health at a school. Office hours and the same students for years."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Distriktssköterska",
+          "en": "District nurse"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Vårdcentral och hembesök, och du får skriva ut vissa läkemedel.",
+          "en": "Health centre and home visits, and you can prescribe some medicines."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Sjuksköterska i Läkare utan gränser",
+          "en": "Nurse with Doctors Without Borders"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Några års erfarenhet, sen kan du jobba i katastrofområden.",
+          "en": "A few years' experience, then you can work in disaster areas."
+        }
+      },
+      {
+        "to": "lakare",
+        "e": 2,
+        "x": {
+          "sv": "En del byter till läkarprogrammet med vårdvanan i bagaget.",
+          "en": "Some switch to medicine with their care experience."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

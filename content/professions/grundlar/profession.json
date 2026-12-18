@@ -1,0 +1,176 @@
+{
+  "playable": true,
+  "t": "Grundlärare",
+  "sub": {
+    "sv": "Lär barn läsa, skriva och räkna",
+    "en": "Primary school teacher"
+  },
+  "sec": "skola",
+  "r": "SAE",
+  "s": [
+    "people",
+    "ideas",
+    "moving"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Undervisa 6–12-åringar i nästan alla ämnen, se exakt var varje barn kör fast, och hålla ihop en klass på 24 personer, ett regnigt rastvakt-pass och ett föräldramejl i taget.",
+    "en": "Teach 6–12-year-olds almost every subject, see exactly where each child gets stuck, and hold together a class of 24, one rainy break duty and one parent email at a time."
+  },
+  "workplaces": [
+    "grundskola",
+    "gu"
+  ],
+  "hobbies": [
+    "siblings",
+    "coach",
+    "draw"
+  ],
+  "gear": "crayon",
+  "pay": {
+    "sv": "Runt 36 000 kr som ny, 40 000–45 000 kr med erfarenhet.",
+    "en": "Around 36,000 kr as a new graduate, 40,000–45,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Skoldagen plus planering och bedömning. Långa lov, men mycket jobb runt dem.",
+    "en": "The school day plus planning and assessment. Long holidays, but lots of work around them."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus vissa kurser, oftast Matematik 2 och Samhällskunskap 1b. Det beror på inriktning. Kolla antagning.se.",
+    "en": "Basic eligibility plus some courses, usually Maths 2 and Social Studies 1b. It depends on the track. Check antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Grundlärarprogrammet F–3 eller 4–6 (4 år)",
+            "en": "Primary teacher programme, years F–3 or 4–6 (4 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Lärarlegitimation: egen klass",
+            "en": "Teaching licence: your own class"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Jobba som elevassistent eller i fritids",
+            "en": "Work as a teaching assistant or at after-school care"
+          },
+          "ty": "work"
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Grundlärarprogrammet, med erfarenhet",
+            "en": "The primary teacher programme, with experience"
+          },
+          "gate": 1
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Grundlärare",
+            "en": "Primary teacher"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: läs Matematik 2 eller Samhällskunskap",
+            "en": "Komvux: take Maths 2 or Social Studies"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Grundlärarprogrammet",
+            "en": "The primary teacher programme"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Grundlärare",
+            "en": "Primary teacher"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "larare",
+    "fritids",
+    "forskolar",
+    "spec",
+    "syv"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "grundlärarprogrammet",
+      "en": "the primary teacher programme"
+    },
+    "p": [
+      {
+        "to": "spec",
+        "e": 2,
+        "x": {
+          "sv": "Efter några år: hjälp barnen som behöver mest stöd.",
+          "en": "After a few years: help the children who need the most support."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Läromedelsförfattare",
+          "en": "Textbook author"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Skriv böckerna och apparna som andra lärare använder.",
+          "en": "Write the books and apps other teachers use."
+        }
+      },
+      {
+        "to": "fritids",
+        "e": 1,
+        "x": {
+          "sv": "Närliggande: fritidshemmet efter skoltid.",
+          "en": "Next door: after-school care."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Rektor",
+          "en": "Head teacher"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Leda en hel skola, efter några år som lärare och en rektorsutbildning.",
+          "en": "Lead a whole school, after some years teaching and a head teacher course."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,33 @@
+{
+  "playable": false,
+  "t": "Tandläkare",
+  "sub": {
+    "sv": "Tänder, käkar och nervösa patienter",
+    "en": "Dentist"
+  },
+  "sec": "vard",
+  "r": "IRS",
+  "s": [
+    "things",
+    "people",
+    "ideas"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Undersöka, laga och dra ut tänder, hitta sjukdomar i munnen och få nervösa patienter att våga sitta kvar i stolen.",
+    "en": "Examine, fix and pull teeth, spot disease in the mouth and help nervous patients stay in the chair."
+  },
+  "route": {
+    "sv": "Tandläkarprogrammet, 5 år (Göteborg, Malmö eller Huddinge)",
+    "en": "The dentistry programme, 5 years (Gothenburg, Malmö or Huddinge)"
+  },
+  "workplaces": [
+    "tandvard"
+  ],
+  "hobbies": [
+    "fix",
+    "draw"
+  ],
+  "p": "lakare",
+  "sticker": "sticker.svg"
+}

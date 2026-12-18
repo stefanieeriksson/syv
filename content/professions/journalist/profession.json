@@ -1,0 +1,34 @@
+{
+  "playable": false,
+  "t": "Journalist",
+  "sub": {
+    "sv": "Granskar makten och berättar vad som händer",
+    "en": "Journalist"
+  },
+  "sec": "kultur",
+  "r": "AIS",
+  "s": [
+    "people",
+    "ideas",
+    "moving"
+  ],
+  "fc": "crowded",
+  "does": {
+    "sv": "Ta reda på vad som faktiskt hänt, kolla det med flera källor, och berätta det så att folk förstår: i text, video, poddar eller direktsändning.",
+    "en": "Find out what actually happened, check it with several sources, and tell it so people understand: in text, video, podcasts or live."
+  },
+  "route": {
+    "sv": "Journalistprogrammet, 3 år (t.ex. Göteborg, Stockholm eller Sundsvall), eller en journalistlinje på folkhögskola",
+    "en": "The journalism programme, 3 years (e.g. Gothenburg, Stockholm or Sundsvall), or a journalism course at a folk high school"
+  },
+  "workplaces": [
+    "redaktion"
+  ],
+  "hobbies": [
+    "video",
+    "debate",
+    "youtube"
+  ],
+  "p": "kommunikator",
+  "sticker": "sticker.svg"
+}

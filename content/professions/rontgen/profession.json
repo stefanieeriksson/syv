@@ -2,17 +2,31 @@
   "playable": false,
   "t": "Röntgensjuksköterska",
   "sec": "vard",
-  "p": "lakare",
+  "p": "sjukskot",
   "r": "SRI",
-  "s": ["people", "things", "moving"],
+  "s": [
+    "people",
+    "things",
+    "moving"
+  ],
   "fc": "sun",
-  "sub": {"sv": "Bilder inuti kroppen", "en": "Radiography nurse"},
+  "sub": {
+    "sv": "Bilder inuti kroppen",
+    "en": "Radiography nurse"
+  },
   "does": {
     "sv": "Ta röntgen-, CT- och MR-bilder – och hålla nervösa patienter lugna medan du gör det.",
     "en": "Take X-ray, CT and MRI images, and keep nervous patients calm while you do it."
   },
-  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
-  "workplaces": ["molndalsjh", "sahlgrenska", "ostra"],
+  "route": {
+    "sv": "Röntgensjuksköterskeprogrammet, 3 år (t.ex. Göteborg, Jönköping, Linköping eller Växjö)",
+    "en": "The radiography nursing programme, 3 years (e.g. Gothenburg, Jönköping, Linköping or Växjö)"
+  },
+  "workplaces": [
+    "molndalsjh",
+    "sahlgrenska",
+    "ostra"
+  ],
   "hobbies": [],
   "sticker": "sticker.svg"
 }

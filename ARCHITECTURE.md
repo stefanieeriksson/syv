@@ -12,7 +12,7 @@ order. Their top-level names are shared through `window`: the art file fills `wi
 
 ```
 index.html              The page shell: header (gull button, wordmark, tabs, profile), #view, #toast.
-                        Links the 11 style files in order and loads js/boot.js. No game code in here.
+                        Links the 13 style files in order and loads js/boot.js. No game code in here.
 css/                    Loaded in this order; later files win when two rules are equally specific.
   base.css              The design brief (voice, idea, picture) as a comment, colour tokens, base page styles.
   header.css            Top bar: gull, destination-sign wordmark, nav, profile menu.
@@ -20,11 +20,12 @@ css/                    Loaded in this order; later files win when two rules are
   map.css               The tram map with its workplace buildings, the tooltip, the workplace page.
   job.css               The job page: hero, facts, ways in (journey planner), pivots, branches, the grade calculator.
   day.css               The day player: moments, choices, meters, rating, the tram ticket.
-  games.css             The taster mini-games (all engines) and drag and drop.
+  games.css             The taster mini-games (the original engines) and drag and drop.
+  games2.css            The engines in js/games/more.js.
   pages.css             Swipe, hobbies, scenarios, overview and the gull page.
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
-  explore.css           The revamp's pages: Nu (about me), the Utforska tabs, the job-family graph and its group list.
+  explore.css           The revamp's pages (and the job page's "getting in" box and Test mode layouts): Nu (about me), the Utforska tabs, the job-family graph and its group list.
   welcome.css           The Settings menu's Test mode switch and pickers, and the welcome popup (four variants).
   themes.css            The looks tried in Test mode (Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
@@ -58,7 +59,8 @@ js/
                         sky by clock time, scene backdrops (400x220), icons (24x24), forecast icons, the gull
                         (with gear), workplace buildings (60x60).
   games/
-    games.js            window.GAMES: the 32 taster engines, their strings (STR) and helpers; GAMES._S is the string
+    more.js             Six more engines (check, body, rehab, floorplan, data, post), added to window.GAMES (Dec 2026).
+    games.js            window.GAMES: the 32 original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
                         admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),

@@ -1,0 +1,407 @@
+{
+  "ps1": {
+    "g": "dialog",
+    "n": {
+      "sv": "Första samtalet",
+      "en": "The first session"
+    },
+    "conn": {
+      "sv": "…märker att en kompis inte vill prata, och låter bli att ge råd direkt.",
+      "en": "…notice a friend doesn't want to talk, and hold back from giving advice straight away."
+    },
+    "how": {
+      "sv": "Noah vill inte riktigt vara här. Välj vad du säger. Mätaren visar hur öppen han blir.",
+      "en": "Noah doesn't really want to be here. Choose what you say. The meter shows how open he gets."
+    },
+    "meter": {
+      "n": {
+        "sv": "Öppenhet",
+        "en": "Openness"
+      },
+      "start": 25,
+      "lo": {
+        "sv": "Stängd",
+        "en": "Closed"
+      },
+      "hi": {
+        "sv": "Öppen",
+        "en": "Open"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Noah: ”Mamma tyckte att jag skulle gå hit. Jag vet inte vad jag ska säga.”",
+          "en": "Noah: \"Mum thought I should come. I don't know what to say.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det är helt okej. Vi kan börja med hur dina nätter är.”",
+              "en": "\"That's completely fine. We could start with how your nights are.\""
+            },
+            "d": 20,
+            "r": {
+              "sv": "”…Jag somnar typ tre.”",
+              "en": "\"…I fall asleep at like three.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Berätta om din barndom.”",
+              "en": "\"Tell me about your childhood.\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "”Va? Seriöst?”",
+              "en": "\"What? Seriously?\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Din mamma verkar orolig för dig.”",
+              "en": "\"Your mum seems worried about you.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "”Hon är orolig för allt.”",
+              "en": "\"She worries about everything.\""
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "”Alla andra fattar allt i skolan. Utom jag.”",
+          "en": "\"Everyone else gets everything at school. Except me.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Så det känns som att du ligger efter alla andra?”",
+              "en": "\"So it feels like you're behind everyone else?\""
+            },
+            "d": 20,
+            "r": {
+              "sv": "”Typ… ja. Fast jag hade A i matte i nian.”",
+              "en": "\"Kind of… yeah. Even though I got an A in maths in year nine.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Det tror jag inte alls.”",
+              "en": "\"I don't believe that at all.\""
+            },
+            "d": -10,
+            "r": {
+              "sv": "”Du känner ju inte mig.”",
+              "en": "\"You don't even know me.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Har du testat att plugga mer?”",
+              "en": "\"Have you tried studying more?\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "”…Ja. Hela tiden. Det är därför jag inte sover.”",
+              "en": "\"…Yes. All the time. That's why I don't sleep.\""
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "”Jag vill bara att det ska sluta snurra i huvudet.”",
+          "en": "\"I just want it to stop spinning in my head.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det låter som något vi kan jobba med. Vill du komma tillbaka nästa vecka?”",
+              "en": "\"That sounds like something we can work on. Would you like to come back next week?\""
+            },
+            "d": 25,
+            "r": {
+              "sv": "”Ja. Okej. Samma tid?”",
+              "en": "\"Yeah. Okay. Same time?\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Testa en meditationsapp.”",
+              "en": "\"Try a meditation app.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "”Har testat. Hjälper inte.”",
+              "en": "\"Tried it. Doesn't help.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Du måste ta det lugnt.”",
+              "en": "\"You need to take it easy.\""
+            },
+            "d": -10,
+            "r": {
+              "sv": "Han rycker på axlarna och tittar ner.",
+              "en": "He shrugs and looks down."
+            }
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Första samtalet handlar om relationen. En psykolog lyssnar, säger tillbaka det hon hört och väntar med råd. Om personen känner sig förstådd kommer hen tillbaka, och då kan behandlingen börja.",
+      "en": "The first session is about the relationship. A psychologist listens, reflects back what she heard and holds off on advice. If the person feels understood they come back, and then treatment can start."
+    }
+  },
+  "ps2": {
+    "g": "bins",
+    "n": {
+      "sv": "Vad händer i dig?",
+      "en": "What's going on in you?"
+    },
+    "conn": {
+      "sv": "…märker att du blir arg och hungrig samtidigt, och fattar att det ena hänger ihop med det andra.",
+      "en": "…notice you're angry and hungry at the same time, and realise one is connected to the other."
+    },
+    "how": {
+      "sv": "Noah berättar om måndagens prov. Sortera det han säger: är det en tanke, en känsla, något i kroppen eller något han gör?",
+      "en": "Noah talks about Monday's test. Sort what he says: is it a thought, a feeling, something in his body or something he does?"
+    },
+    "bins": [
+      {
+        "id": "t",
+        "n": {
+          "sv": "Tanke",
+          "en": "Thought"
+        },
+        "c": "#8b4dff",
+        "d": {
+          "sv": "Det han säger till sig själv",
+          "en": "What he tells himself"
+        }
+      },
+      {
+        "id": "k",
+        "n": {
+          "sv": "Känsla",
+          "en": "Feeling"
+        },
+        "c": "#ff5a4e",
+        "d": {
+          "sv": "Ett ord: rädd, arg, ledsen …",
+          "en": "One word: scared, angry, sad …"
+        }
+      },
+      {
+        "id": "b",
+        "n": {
+          "sv": "Kroppen",
+          "en": "Body"
+        },
+        "c": "#f5a300",
+        "d": {
+          "sv": "Det som händer fysiskt",
+          "en": "What happens physically"
+        }
+      },
+      {
+        "id": "g",
+        "n": {
+          "sv": "Beteende",
+          "en": "Behaviour"
+        },
+        "c": "#14b37d",
+        "d": {
+          "sv": "Det han gör",
+          "en": "What he does"
+        }
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "”Alla kommer se att jag inte kan.”",
+          "en": "\"Everyone will see I can't do it.\""
+        },
+        "a": "t"
+      },
+      {
+        "t": {
+          "sv": "Panik",
+          "en": "Panic"
+        },
+        "a": "k"
+      },
+      {
+        "t": {
+          "sv": "Hjärtat slår hårt och händerna skakar",
+          "en": "His heart pounds and his hands shake"
+        },
+        "a": "b"
+      },
+      {
+        "t": {
+          "sv": "Stannar hemma från provet",
+          "en": "Stays home from the test"
+        },
+        "a": "g"
+      },
+      {
+        "t": {
+          "sv": "”Om jag misslyckas är mitt liv kört.”",
+          "en": "\"If I fail, my life is over.\""
+        },
+        "a": "t"
+      },
+      {
+        "t": {
+          "sv": "Skam",
+          "en": "Shame"
+        },
+        "a": "k"
+      },
+      {
+        "t": {
+          "sv": "Ont i magen hela morgonen",
+          "en": "Stomach ache all morning"
+        },
+        "a": "b"
+      },
+      {
+        "t": {
+          "sv": "Pluggar till klockan tre på natten",
+          "en": "Studies until three in the morning"
+        },
+        "a": "g"
+      }
+    ],
+    "pro": {
+      "sv": "I KBT, en vanlig behandling, delar man upp en jobbig situation så här. Det gör den mindre och visar var man kan bryta cirkeln: att stanna hemma lindrar ångesten idag, men gör nästa prov ännu läskigare.",
+      "en": "In CBT, a common treatment, you break a hard situation down like this. It makes it smaller and shows where to break the circle: staying home eases the anxiety today, but makes the next test even scarier."
+    }
+  },
+  "ps3": {
+    "g": "clues",
+    "n": {
+      "sv": "Vad är det som pågår?",
+      "en": "What's going on?"
+    },
+    "picks": 3,
+    "conn": {
+      "sv": "…märker att en kompis har slutat höra av sig, och frågar istället för att anta.",
+      "en": "…notice a friend has stopped getting in touch, and ask instead of assuming."
+    },
+    "how": {
+      "sv": "Maja, 18, är trött, har slutat träffa vänner och dansa. Ställ tre frågor. Sen gör du en första bedömning.",
+      "en": "Maja, 18, is tired and has stopped seeing friends and dancing. Ask three questions. Then make a first assessment."
+    },
+    "clues": [
+      {
+        "t": {
+          "sv": "Hur länge har det varit så här?",
+          "en": "How long has it been like this?"
+        },
+        "ic": "clock",
+        "k": {
+          "sv": "Sedan i våras. Snart sju månader.",
+          "en": "Since the spring. Almost seven months."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hur sover du?",
+          "en": "How are you sleeping?"
+        },
+        "ic": "sleep",
+        "k": {
+          "sv": "Elva timmar, men vaknar trött ändå.",
+          "en": "Eleven hours, but still wakes up tired."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hur går det i skolan?",
+          "en": "How's school?"
+        },
+        "ic": "doc",
+        "k": {
+          "sv": "Betygen har gått från A till E.",
+          "en": "Her grades have dropped from A to E."
+        }
+      },
+      {
+        "t": {
+          "sv": "Har något hänt?",
+          "en": "Has anything happened?"
+        },
+        "ic": "heart",
+        "k": {
+          "sv": "Farmor dog i våras. De stod varandra nära.",
+          "en": "Her grandmother died in the spring. They were close."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vad ser du fram emot?",
+          "en": "What are you looking forward to?"
+        },
+        "ic": "sun",
+        "k": {
+          "sv": "”Ingenting, typ.”",
+          "en": "\"Nothing, really.\""
+        }
+      },
+      {
+        "t": {
+          "sv": "Dricker du alkohol?",
+          "en": "Do you drink alcohol?"
+        },
+        "ic": "drop",
+        "k": {
+          "sv": "Nej.",
+          "en": "No."
+        }
+      }
+    ],
+    "dx": [
+      {
+        "t": {
+          "sv": "En vanlig tung period som går över av sig själv",
+          "en": "An ordinary rough patch that'll pass on its own"
+        }
+      },
+      {
+        "t": {
+          "sv": "Hon kan vara deprimerad och behöver en ordentlig bedömning",
+          "en": "She may be depressed and needs a proper assessment"
+        },
+        "ok": 1
+      },
+      {
+        "t": {
+          "sv": "Hon behöver bara skärpa sig",
+          "en": "She just needs to pull herself together"
+        }
+      },
+      {
+        "t": {
+          "sv": "Det är ADHD",
+          "en": "It's ADHD"
+        }
+      }
+    ],
+    "dxPro": {
+      "sv": "De flesta psykologer skulle landa i:",
+      "en": "Most psychologists would land on:"
+    },
+    "pro": {
+      "sv": "En psykolog ställer inte diagnos på tre frågor, men tre frågor kan visa att det behövs en ordentlig bedömning. Månader i stället för veckor, och att det påverkar allt, är skillnaden mot en tung vecka. Känner du själv igen dig? Prata med elevhälsan eller ungdomsmottagningen.",
+      "en": "A psychologist doesn't diagnose from three questions, but three questions can show a proper assessment is needed. Months rather than weeks, and it affecting everything, is the difference from a rough week. Recognise yourself? Talk to your school's student health team or a youth clinic."
+    }
+  }
+}

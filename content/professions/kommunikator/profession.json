@@ -1,0 +1,210 @@
+{
+  "playable": true,
+  "t": "Kommunikatör",
+  "sub": {
+    "sv": "Ser till att rätt folk hör rätt sak",
+    "en": "Communications officer"
+  },
+  "sec": "kultur",
+  "r": "AES",
+  "s": [
+    "people",
+    "ideas",
+    "desk"
+  ],
+  "fc": "cloud",
+  "does": {
+    "sv": "Ta reda på vad folk behöver höra, och få det att nå fram: kampanjer, sociala medier, pressmeddelanden och svar när det blåser. Mät vad som funkade och gör om.",
+    "en": "Work out what people need to hear, and get it through: campaigns, social media, press releases and answers when a storm hits. Measure what worked and do it again."
+  },
+  "workplaces": [
+    "byra",
+    "vasttrafik",
+    "sahlgrenska",
+    "liseberg",
+    "volvogroup"
+  ],
+  "hobbies": [
+    "tiktok",
+    "video",
+    "memes",
+    "youtube"
+  ],
+  "gear": "shades",
+  "pay": {
+    "sv": "Runt 33 000 kr som ny, 42 000–50 000 kr med erfarenhet.",
+    "en": "Around 33,000 kr as a new graduate, 42,000–50,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Mest kontorstider. När det blir kris kan telefonen ringa när som helst.",
+    "en": "Mostly office hours. In a crisis the phone can ring at any time."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet. Vissa program kräver mer, t.ex. Samhällskunskap eller Engelska 6. Kolla antagning.se.",
+    "en": "Basic eligibility. Some programmes need more, e.g. Social Studies or English 6. Check antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Medie- och kommunikationsvetenskap eller PR, kandidat (3 år)",
+            "en": "Media and communication or PR, bachelor's (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Kommunikatör på myndighet, företag eller byrå",
+            "en": "Communications officer at an agency, company or consultancy"
+          }
+        }
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: digital marknadsförare eller kommunikatör (1,5–2 år)",
+            "en": "YH: digital marketer or communicator (1.5–2 years)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Jobb på byrå eller i ett företag",
+            "en": "A job at an agency or a company"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Driv sociala medier åt en förening eller ett eget konto",
+            "en": "Run social media for a club or your own account"
+          },
+          "ty": "work"
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Bygg en portfolio med det som funkade",
+            "en": "Build a portfolio of what worked"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Juniorjobb på en byrå",
+            "en": "A junior job at an agency"
+          }
+        }
+      ]
+    },
+    {
+      "k": "folk",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Folkhögskola med journalistik eller media",
+            "en": "Folk high school with journalism or media"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Kommunikation, kandidat",
+            "en": "Communication, bachelor's"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Kommunikatör",
+            "en": "Communications officer"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "journalist",
+    "projled",
+    "ux",
+    "event",
+    "hr"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "kommunikationsutbildningen",
+      "en": "a communications degree"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Pressekreterare",
+          "en": "Press secretary"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Talesperson åt en politiker eller myndighet.",
+          "en": "Spokesperson for a politician or agency."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Content creator",
+          "en": "Content creator"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Gör innehållet själv: video, text, bild.",
+          "en": "Make the content yourself: video, text, images."
+        }
+      },
+      {
+        "to": "journalist",
+        "e": 1,
+        "x": {
+          "sv": "Andra sidan av samma bord: granska istället för att berätta.",
+          "en": "The other side of the same table: scrutinise instead of tell."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Marknadsförare",
+          "en": "Marketer"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Samma verktyg, men målet är att sälja.",
+          "en": "Same tools, but the goal is to sell."
+        }
+      },
+      {
+        "to": "ux",
+        "e": 1,
+        "x": {
+          "sv": "Skriv texterna i appar och på webben så att folk hittar rätt.",
+          "en": "Write the text in apps and on the web so people find their way."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

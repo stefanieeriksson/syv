@@ -17,8 +17,15 @@ content/professions/<id>/
 `{"sv": "Svensk text", "en": "English text"}`. Both are required (`node tools/check.js` says which one is missing).
 Titles (`t`) are the exception: they are plain Swedish and shown in both languages.
 
-**Placeholders.** Pay (`pay`), the outlook (`fc`) and admission cut-offs (`cut`) are rough example values for now.
-Write something reasonable; don't spend time making them precise. Real figures come in a later phase.
+**Placeholders.** Pay (`pay`) and the outlook (`fc`) are rough example values for now. `cut` (an example cut-off) is no
+longer shown: job pages and Vägen dit use the real UHR cut-offs in `content/admissions/` (set `"cut": null` on new
+professions). Write something reasonable; don't spend time making them precise.
+
+**Engines added in Dec 2026** (in `js/games/more.js`): `check` (stop or OK: compare a card with a reference, tap the
+wrong line), `body` (pick tests, tap where on the body the problem starts), `rehab` (choose the training load week by
+week), `floorplan` (place rooms on a grid to meet wishes), `data` (switch views of a bar chart and answer questions,
+including headline claims), `post` (build a social post, publish, see reach, engagement and clicks). Copy a taster that
+uses the engine to see its settings.
 
 ## profession.json
 
@@ -94,7 +101,7 @@ A moment:
 
 - `tm` the clock time (it also sets the sky).
 - `sc` the backdrop: `staff`, `class`, `canteen`, `meeting`, `office`, `home`, `ward`, `testhall`, `factory`,
-  `street`, `car`, `tram`, `court`, `preschool`, `engine`, `site`, `lab`, `deck`. (A new backdrop is a drawing in
+  `street`, `car`, `tram`, `court`, `preschool`, `engine`, `site`, `lab`, `deck`, `pharmacy`, `physio`, `drafting`. (A new backdrop is a drawing in
   `js/art/art.js`: ask Claude.)
 - a choice is a list of five things: `[label text, icon, effects, RIASEC letter, reply text]`.
   - icons: `mail`, `tool`, `talk`, `flag`, `people`, `food`, `pen`, `clock`, `phone`, `laptop`, `sleep`, `heart`,
@@ -122,19 +129,19 @@ A taster belongs to the profession whose day uses it. An entirely new kind of ga
 | Engine | Used by (taster, name, profession) |
 |---|---|
 | seats | `l1` Placeringen (larare) |
-| attention | `l2` Håll klassen vaken (larare) |
+| attention | `l2` Håll klassen vaken (larare), `fs2` Samlingen (forskolar) |
 | support | `l3` En uppgift, fyra elever (larare) |
 | planner | `s1` Fredag 08:00 (socionom) |
 | tram | `s2` Rätt hjälp, rätt hållplats (socionom) |
-| dialog | `s3` Samtalet (socionom), `k3` Förhandla om tröjorna (ekonom), `ju3` Förhöret (jurist), `bs2` Utbrottet (barnskot), `hr3` Det svåra samtalet (hr) |
-| lanes | `d1` Väntrummet på akuten (lakare), `p2` Radion går varm (polis), `pl2` Kaosmorgonen (projled) |
-| clues | `d2` Vad är det för fel? (lakare), `gk3` Varför blev batchen fel? (ingenjor), `sj2` Varför skakar det? (sjoing) |
+| dialog | `s3` Samtalet (socionom), `k3` Förhandla om tröjorna (ekonom), `ju3` Förhöret (jurist), `bs2` Utbrottet (barnskot), `hr3` Det svåra samtalet (hr), `ps1` Första samtalet (psykolog), `fy3` Varför blev det inte av? (fysio), `ap3` Antibiotikan (apotekare), `gl3` Bråket på rasten (grundlar), `fs1` Inskolningen (forskolar) |
+| lanes | `d1` Väntrummet på akuten (lakare), `p2` Radion går varm (polis), `pl2` Kaosmorgonen (projled), `sk2` Ringklockorna (sjukskot) |
+| clues | `d2` Vad är det för fel? (lakare), `gk3` Varför blev batchen fel? (ingenjor), `sj2` Varför skakar det? (sjoing), `ps3` Vad är det som pågår? (psykolog), `kr3` Varför ökar det? (kriminolog), `gl2` Vad är det som går fel? (grundlar) |
 | stitch | `d3` Sy ihop såret (lakare) |
 | line | `e1` Flaskhalsen (ingenjor) |
 | circuit | `e2` Koppla kameran (ingenjor) |
 | bike | `e3` Designa skolcykeln (ingenjor) |
-| spot | `gb1` Granska ritningen (ingenjor), `ju1` Det finstilta (jurist), `hr2` Den skeva annonsen (hr) |
-| bins | `gb2` Rätt material på rätt plats (ingenjor), `ju2` Bevisen (jurist), `sv1` Önskelistan (systemvet), `hr1` Rätt person, rätt plats (hr), `pl3` Vem gör vad? (projled) |
+| spot | `gb1` Granska ritningen (ingenjor), `ju1` Det finstilta (jurist), `hr2` Den skeva annonsen (hr), `ar2` Kan alla bo här? (arkitekt), `ko3` Pressmeddelandet (kommunikator), `gl1` Högläsningen (grundlar) |
+| bins | `gb2` Rätt material på rätt plats (ingenjor), `ju2` Bevisen (jurist), `sv1` Önskelistan (systemvet), `hr1` Rätt person, rätt plats (hr), `pl3` Vem gör vad? (projled), `ps2` Vad händer i dig? (psykolog), `sk3` Rapporten till läkaren (sjukskot), `ap2` Egenvård, vårdcentral eller akut? (apotekare), `fs3` Vad lär de sig? (forskolar) |
 | gantt | `gb3` Spårbytet (ingenjor), `pl1` Tidsplanen (projled) |
 | dose | `gk2` Späd lösningen (ingenjor) |
 | gauges | `gk1` Reaktorn (ingenjor), `sj1` Maskinrummet (sjoing) |
@@ -142,7 +149,7 @@ A taster belongs to the profession whose day uses it. An entirely new kind of ga
 | timeline | `p3` Skriv rapporten (polis), `sj3` Starta huvudmotorn (sjoing) |
 | cafe | `k1` Bullförsäljningen (ekonom) |
 | receipts | `k2` Kvittokollen (ekonom) |
-| survey | `b1` Fixa enkäten (beteende), `ha2` Klarspråk (handlagg) |
+| survey | `b1` Fixa enkäten (beteende), `ha2` Klarspråk (handlagg), `kr2` Trygghetsenkäten (kriminolog) |
 | nudge | `b2` Nudge-matsalen (beteende) |
 | affinity | `b3` Lapparna från fokusgruppen (beteende) |
 | pack | `bs3` Packa utflykten (barnskot), `el3` Packa servicebilen (elektriker) |
@@ -151,8 +158,14 @@ A taster belongs to the profession whose day uses it. An entirely new kind of ga
 | wire | `sv3` Koppla ihop systemen (systemvet), `el1` Koppla uttaget (elektriker) |
 | stamp | `ha1` Bostadsbidraget (handlagg), `ik3` Fakturakollen (inkop) |
 | breakers | `el2` Elcentralen (elektriker) |
-| weigh | `ik2` Tre offerter (inkop) |
+| weigh | `ik2` Tre offerter (inkop), `ar3` Fasaden (arkitekt) |
 | haggle | `ik1` Förhandlingen (inkop) |
+| check | `sk1` Läkemedelsrundan (sjukskot), `ap1` Receptkontrollen (apotekare) |
+| data | `kr1` Mönstret (kriminolog), `ko2` Vad funkade egentligen? (kommunikator) |
+| body | `fy1` Var sitter felet? (fysio) |
+| rehab | `fy2` Rehabplanen (fysio) |
+| floorplan | `ar1` Planlösningen (arkitekt) |
+| post | `ko1` Publicera (kommunikator) |
 
 ## The sticker
 

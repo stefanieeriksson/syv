@@ -38,7 +38,7 @@ const UI = {
  'nu.sc':['Hur tänker du?','How you think'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
  'nu.hob':['Fritiden','Free time'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
  'nu.fut':['Sen då?','Later on'],'nu.futL':['Inga måsten. Men det hjälper oss att visa rätt saker i Vägen dit.','No musts. But it helps us show the right things in The way there.'],
- 'nu.next':['Klart: utforska yrken','Done: explore jobs'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: sen då','Next: later on'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
+ 'nu.next':['Klart: utforska yrken','Done: explore jobs'],'j.peekGo':['Spela hela dagen','Play the whole day'],'j.foldRoutes':['Vägar in','Ways in'],'j.foldPiv':['Samma utbildning, andra dörrar','Same training, other doors'],'j.foldWhere':['Var jobbar man?','Where do you work?'],'set.jobv':['Yrkessidan','Job page'],'jv.a':['Original','Original'],'jv.b':['Kompakt','Compact'],'jv.c':['Berättelse','Story'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: sen då','Next: later on'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
  'f.home':['Var bor du nu?','Where do you live now?'],
  'f.move':['Kan du tänka dig att flytta för att plugga?','Could you move to study?'],'f.move0':['Nej, helst inte','No, rather not'],'f.move1':['Kanske, inte för långt','Maybe, not too far'],'f.move2':['Ja, gärna!','Yes, happily!'],
  'f.study':['Hur länge orkar du plugga efter gymnasiet?','How long could you study after school?'],'f.study0':['Helst inte alls','Rather not at all'],'f.study1':['Upp till 2 år','Up to 2 years'],'f.study2':['3–4 år','3–4 years'],'f.study3':['5 år eller mer','5 years or more'],
@@ -324,30 +324,39 @@ function vWP(id){
 /* job */
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
-  let h = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>';
-  h += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + (j.gem ? gemChip() : '') + '</div>';
+  // The page is built in parts, so Test mode can try other orders and layouts (LK.shownJobv(): a original, b compact, c story).
+  let back = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>', hero = '', where = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
+  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + (j.gem ? gemChip() : '') + '</div>';
   if(anchor){ const ds = daysOf(id);
-    if(ds.length > 1) h += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
-    else { const d = S.days[id]; h += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(j.t))) + '</a></div>'; } }
-  h += '</div></section>';
+    if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
+    else { const d = S.days[id]; hero += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(j.t))) + '</a></div>'; } }
+  hero += '</div></section>';
   const ws = wpsFor(id), w0 = ws[0];
-  h += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.exB', '<a href="#wp-' + w0.id + '">' + esc(tx(w0.n)) + '</a>') + '</b>' + (ws.length > 1 ? ' ' + t('j.alsoB') + ' ' + ws.slice(1).map(w => '<a href="#wp-' + w.id + '">' + esc(tx(w.n)) + '</a>').join(', ') + '.' : '') + '</div></div>';
-  h += '<ul class="wlist wpl">' + ws.map(w => '<li><a href="#wp-' + w.id + '">' + A.bld(w.ty, w.sec, 'wli') + '<b>' + esc(tx(w.n)) + '</b></a><span>' + (w.g ? t('wp.gen') : '') + '</span></li>').join('') + '</ul>';
-  h += '</section>';
-  h += '<div class="facts">';
-  if(anchor) h += '<div class="fact f1">' + ic('chart') + '<b>' + t('j.pay') + '</b>' + esc(tx(j.pay)) + '<small>' + t('j.payN') + '</small></div><div class="fact f2">' + ic('clock') + '<b>' + t('j.hours') + '</b>' + esc(tx(j.hours)) + '</div><div class="fact f3">' + ic('doc') + '<b>' + t('j.need') + '</b>' + esc(tx(j.req)) + '</div>';
-  else { h += '<div class="fact f1">' + ic('next') + '<b>' + t('j.way') + '</b>' + esc(tx(j.route)) + '</div>'; if(j.p) h += '<div class="fact f2">' + ic('play') + '<b>' + t('j.close') + '</b><a href="#job-' + j.p + '">' + esc(N.jobs[j.p].t) + '</a>, ' + t('j.closeP') + '</div>'; }
-  h += '</div>';
+  where += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.exB', '<a href="#wp-' + w0.id + '">' + esc(tx(w0.n)) + '</a>') + '</b>' + (ws.length > 1 ? ' ' + t('j.alsoB') + ' ' + ws.slice(1).map(w => '<a href="#wp-' + w.id + '">' + esc(tx(w.n)) + '</a>').join(', ') + '.' : '') + '</div></div>';
+  where += '<ul class="wlist wpl">' + ws.map(w => '<li><a href="#wp-' + w.id + '">' + A.bld(w.ty, w.sec, 'wli') + '<b>' + esc(tx(w.n)) + '</b></a><span>' + (w.g ? t('wp.gen') : '') + '</span></li>').join('') + '</ul>';
+  where += '</section>';
+  facts += '<div class="facts">';
+  if(anchor) facts += '<div class="fact f1">' + ic('chart') + '<b>' + t('j.pay') + '</b>' + esc(tx(j.pay)) + '<small>' + t('j.payN') + '</small></div><div class="fact f2">' + ic('clock') + '<b>' + t('j.hours') + '</b>' + esc(tx(j.hours)) + '</div><div class="fact f3">' + ic('doc') + '<b>' + t('j.need') + '</b>' + esc(tx(j.req)) + '</div>';
+  else { facts += '<div class="fact f1">' + ic('next') + '<b>' + t('j.way') + '</b>' + esc(tx(j.route)) + '</div>'; if(j.p) facts += '<div class="fact f2">' + ic('play') + '<b>' + t('j.close') + '</b><a href="#job-' + j.p + '">' + esc(N.jobs[j.p].t) + '</a>, ' + t('j.closeP') + '</div>'; }
+  facts += '</div>';
   if(anchor){
-    if(j.perk) h += perkHTML(j.perk);
-    if(id === 'ingenjor') h += branchHTML();
-    if(j.grow) h += growHTML(j.grow);
-    h += routesHTML(j);
-    if(j.piv) h += pivHTML(j);
-    h += '<p class="gapnote">' + ic('pin') + '<a href="#vagen">' + t('nav.gap') + '</a>: ' + t('gap.l') + '</p>';
-    h += '<section class="sec"><h2 class="h2">' + t('j.nb', esc(j.t)) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
-  } else h += '<p class="note">' + t('j.fcN') + '</p>';
-  return h;
+    if(j.perk) extra += perkHTML(j.perk);
+    if(id === 'ingenjor') extra += branchHTML();
+    if(j.grow) extra += growHTML(j.grow);
+    routes = routesHTML(j);
+    if(j.piv) piv = pivHTML(j);
+    nbs = '<section class="sec"><h2 class="h2">' + t('j.nb', esc(j.t)) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
+  } else note = '<p class="note">' + t('j.fcN') + '</p>';
+  const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
+  const v = LK.shownJobv ? LK.shownJobv() : 'a';
+  if(v === 'b') return back + hero + '<div class="jcols"><div class="jmain">' + where + extra + routes + piv + nbs + note + '</div><aside class="jside">' + facts + getin + '</aside></div>';
+  if(v === 'c'){
+    const day = anchor && N.days[id], m = day && day.steps.find(x => x.x);
+    const peek = m ? '<section class="sec jpeek panel"><span class="jpt">' + esc(m.tm) + '</span><p>' + esc(tx(m.x)) + '</p><a class="btn yel" href="#day-' + id + '">' + ic('play') + t('j.peekGo') + '</a></section>' : '';
+    const fold = (title, inner) => inner ? '<details class="sec jfold"><summary class="h2">' + title + '</summary>' + inner + '</details>' : '';
+    return back + hero + peek + getin + facts + fold(t('j.foldRoutes'), routes) + fold(t('j.foldPiv'), piv) + fold(t('j.foldWhere'), where) + extra + nbs + note;
+  }
+  return back + hero + where + facts + extra + getin + routes + piv + nbs + note;
 }
 /* ---------- ways in (routes): a journey planner ---------- */
 const SEGC = {study:'#2c62e3', work:'#14b37d', prep:'#f08a2c', abroad:'#e2558f'};
@@ -862,7 +871,9 @@ function profMenu(open){
   if(LK.test){
     h += '<div class="tbox"><span class="lab">' + t('set.look') + '</span><div class="seg grid3">' + LK.skins.map(k => '<button type="button" data-skn="' + k + '" aria-pressed="' + (LK.skin === k) + '">' + t('sk.' + k) + '</button>').join('') + '</div>';
     h += '<span class="lab">' + t('set.wel') + '</span><div class="seg grid2">' + LK.welcomes.map(k => '<button type="button" data-wv="' + k + '" aria-pressed="' + (LK.welcome === k) + '">' + t('wv.' + k) + '</button>').join('') + '</div>';
-    h += '<button type="button" class="btn sm" data-welshow>' + t('set.welShow') + '</button></div>';
+    h += '<button type="button" class="btn sm" data-welshow>' + t('set.welShow') + '</button>';
+    if(LK.jobvs) h += '<span class="lab">' + t('set.jobv') + '</span><div class="seg grid3">' + LK.jobvs.map(k => '<button type="button" data-jv="' + k + '" aria-pressed="' + (LK.jobv === k) + '">' + t('jv.' + k) + '</button>').join('') + '</div>';
+    h += '</div>';
   }
   h += '<button type="button" class="btn sm danger" data-reset>' + t('prof.reset') + '</button>';
   m.innerHTML = h;
@@ -876,6 +887,7 @@ document.addEventListener('click', e => {
   if(e.target.closest('[data-test]')){ LK.setTest(e.target.closest('[data-test]').checked); profMenu(true); return; }
   const skb = e.target.closest('[data-skn]'); if(skb){ LK.setSkin(skb.dataset.skn); profMenu(true); return; }
   const wvb = e.target.closest('[data-wv]'); if(wvb){ LK.setWelcome(wvb.dataset.wv); profMenu(true); return; }
+  const jvb = e.target.closest('[data-jv]'); if(jvb){ LK.setJobv(jvb.dataset.jv); profMenu(true); if(V === 'job') route(); return; }
   if(e.target.closest('[data-welshow]')){ profMenu(false); welcome(); return; }
   if(!e.target.closest('#prof') && !$('#prof').hidden) profMenu(false);
   if(e.target.closest('#prof a')) profMenu(false);

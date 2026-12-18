@@ -24,7 +24,12 @@
     nodata: ['Antagningssiffrorna är inte inlagda än. De kommer från UHR:s statistik och läggs in här när de är hämtade.', 'The admission figures are not in yet. They come from UHR’s statistics and show up here once fetched.'],
     count: ['{0} program', '{0} programmes'], empty: ['Inget program matchar filtren.', 'No programme matches the filters.'], more: ['Visa {0} till', 'Show {0} more'],
     other: ['Övriga program', 'Other programmes'],
-    basar: ['Basår: ett extra år som ger dig behörigheten', 'Foundation year: one extra year that makes you eligible']
+    basar: ['Basår: ett extra år som ger dig behörigheten', 'Foundation year: one extra year that makes you eligible'],
+    jT: ['Komma in', 'Getting in'], jNone: ['Inga högskoleprogram i antagningsstatistiken leder direkt hit. Vägen in går på annat sätt: se vägarna nedan.', 'No university programme in the admission statistics leads straight here. The way in is different: see the routes below.'],
+    jN: ['{0} program på {1} orter leder hit. Förra hösten (urval 2):', '{0} programmes in {1} towns lead here. Last autumn (urval 2):'],
+    jRange: ['Meritvärde (BI): från {0} till {1}, mitten {2}', 'Merit rating (BI): from {0} to {1}, middle {2}'], jAll: ['På {0} av dem kom alla behöriga in.', 'At {0} of them, every eligible applicant got in.'], jAllAll: ['Alla behöriga kom in på alla program.', 'Every eligible applicant got in everywhere.'],
+    jHp: ['Högskoleprovet: mitten {0}', 'The SweSAT: middle {0}'], jYou: ['Med {0} i meritvärde är du säker på {1}, på gränsen på {2} och under på {3} av dem.', 'With a merit rating of {0} you are safe at {1}, on the edge at {2} and below at {3} of them.'],
+    jNear: ['{0} av dem ligger i {1}.', '{0} of them are in {1}.'], jSee: ['Se alla program i Vägen dit', 'See every programme in The way there'], jMe: ['Du', 'You']
   };
   let C = null; // the context from app.js
   const L = () => C.LANG === 'en' ? 1 : 0;
@@ -38,7 +43,7 @@
     LOADING = true;
     const get = f => fetch('content/admissions/' + f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
     Promise.all([get('programs.json'), get('map.json')])
-      .then(d => { DATA = d[0]; MAP = d[1]; }).catch(e => { FAIL = String(e); }).finally(() => { LOADING = false; if (window.location.hash === '#vagen') redraw(); });
+      .then(d => { DATA = d[0]; MAP = d[1]; }).catch(e => { FAIL = String(e); }).finally(() => { LOADING = false; if (window.location.hash === '#vagen') redraw(); const g = document.getElementById('gjsum'); if (g && DATA) g.innerHTML = jobBox(g.dataset.job); });
   }
   // One group's verdict (BI with the meritvärde, HP with the högskoleprov result) for one programme.
   function verdict(p, g, mine) {
@@ -153,6 +158,31 @@
     if (keepList && DATA) { const g = document.getElementById('glist'); if (g) { g.innerHTML = list(); return; } }
     const y = window.scrollY; v.innerHTML = view(); window.scrollTo(0, y);
   }
+  // The "getting in" box on a job page: the real cut-offs for the programmes that lead to this job.
+  function jobBox(id) {
+    const ps = DATA.p.filter(p => (p.j || []).includes(id)), L = DATA.latest;
+    let h = '<h2 class="h2">' + s('jT') + '</h2>';
+    if (!ps.length) return h + '<p class="muted">' + s('jNone') + '</p>';
+    const bi = ps.map(p => p.k[L] && p.k[L].BI).filter(v => typeof v === 'number').sort((a, b) => a - b);
+    const hp = ps.map(p => p.k[L] && p.k[L].HP).filter(v => typeof v === 'number').sort((a, b) => a - b);
+    const aa = ps.filter(p => p.k[L] && ALLIN(p.k[L].BI)).length, towns = new Set(ps.map(p => p.o)).size;
+    const med = a => a[Math.floor(a.length / 2)];
+    h += '<p>' + s('jN', [ps.length, towns]) + '</p>';
+    if (bi.length) {
+      const X = v => ((v - 10) / 12.5 * 100).toFixed(1) + '%';
+      h += '<div class="gjsc" aria-hidden="true"><span class="band" style="left:' + X(bi[0]) + ';width:calc(' + X(bi[bi.length - 1]) + ' - ' + X(bi[0]) + ')"></span><i class="md" style="left:' + X(med(bi)) + '"></i>' + (C.S.mv ? '<b class="me" style="left:' + X(Math.min(22.5, Math.max(10, C.S.mv))) + '">' + s('jMe') + '</b>' : '') + '<small style="left:0">10</small><small style="left:100%">22,5</small></div>';
+      h += '<ul class="gjl"><li>' + s('jRange', [fmt(bi[0], 2), fmt(bi[bi.length - 1], 2), fmt(med(bi), 2)]) + '</li>';
+      if (hp.length) h += '<li>' + s('jHp', fmt(med(hp), 2)) + '</li>';
+      if (aa) h += '<li>' + s('jAll', aa) + '</li>';
+      h += '</ul>';
+    } else h += '<p>' + s('jAllAll') + '</p>';
+    if (C.S.mv) { const c = { safe: 0, edge: 0, under: 0 }; ps.forEach(p => { const v = best(p).top; if (!v) return; if (v.st === 'safe' || v.st === 'allIn') c.safe++; else if (v.st === 'edge') c.edge++; else if (v.st === 'under') c.under++; });
+      h += '<p>' + s('jYou', [fmt(C.S.mv, 1), c.safe, c.edge, c.under]) + '</p>'; }
+    const home = C.S.fut && C.S.fut.home, reg = home && (C.N.regions || []).find(r => r.id === home);
+    if (reg) h += '<p class="muted">' + s('jNear', [ps.filter(p => p.r === home).length, C.esc(C.tx(reg.n))]) + '</p>';
+    return h + '<a class="btn sm" href="#vagen" data-gapjob="' + id + '">' + s('jSee') + '</a>';
+  }
+  window.gapJob = (id, ctx) => { C = ctx; if (DATA) return '<section class="sec gjsum panel">' + jobBox(id) + '</section>'; load(); return '<section class="sec gjsum panel" id="gjsum" data-job="' + id + '"><p class="muted">' + s('loading') + '</p></section>'; };
   window.gapView = ctx => { C = ctx; return view(); };
   window.bindGap = () => {};
   document.addEventListener('input', e => {
@@ -169,6 +199,8 @@
     if (!C || location.hash !== '#vagen' || !e.target.matches('select[data-gf]')) return;
     F[e.target.dataset.gf] = e.target.value; redraw(true);
   });
+  // A job page's "see every programme" link opens The way there filtered to that job.
+  document.addEventListener('click', e => { const j = e.target.closest('[data-gapjob]'); if (j) { F.job = j.dataset.gapjob; F.sec = ''; F.q = ''; F.reg = []; F.sort = 'close'; } }, true);
   document.addEventListener('click', e => {
     if (!C || location.hash !== '#vagen') return;
     const r = e.target.closest('[data-greg]');

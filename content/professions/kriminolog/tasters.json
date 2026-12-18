@@ -1,0 +1,578 @@
+{
+  "kr1": {
+    "g": "data",
+    "n": {
+      "sv": "Mönstret",
+      "en": "The pattern"
+    },
+    "title": {
+      "sv": "Anmälda cykelstölder i Göteborg, i fjol",
+      "en": "Reported bike thefts in Gothenburg, last year"
+    },
+    "conn": {
+      "sv": "…listar ut när din lillebror brukar sno chips ur skåpet: du letar efter mönstret, inte gissar.",
+      "en": "…work out when your little brother raids the crisps: you look for the pattern instead of guessing."
+    },
+    "how": {
+      "sv": "Byt vy med knapparna och svara på frågorna. Titta noga på staplarna, och på vad de faktiskt visar.",
+      "en": "Switch view with the buttons and answer the questions. Look closely at the bars, and at what they actually show."
+    },
+    "views": [
+      {
+        "n": {
+          "sv": "Per klockslag",
+          "en": "By time of day"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "00–03",
+              "en": "00–03"
+            },
+            "v": 210
+          },
+          {
+            "l": {
+              "sv": "03–06",
+              "en": "03–06"
+            },
+            "v": 90
+          },
+          {
+            "l": {
+              "sv": "06–09",
+              "en": "06–09"
+            },
+            "v": 520
+          },
+          {
+            "l": {
+              "sv": "09–12",
+              "en": "09–12"
+            },
+            "v": 380
+          },
+          {
+            "l": {
+              "sv": "12–15",
+              "en": "12–15"
+            },
+            "v": 430
+          },
+          {
+            "l": {
+              "sv": "15–18",
+              "en": "15–18"
+            },
+            "v": 880
+          },
+          {
+            "l": {
+              "sv": "18–21",
+              "en": "18–21"
+            },
+            "v": 1040
+          },
+          {
+            "l": {
+              "sv": "21–24",
+              "en": "21–24"
+            },
+            "v": 610
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Per veckodag",
+          "en": "By weekday"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Mån",
+              "en": "Mon"
+            },
+            "v": 560
+          },
+          {
+            "l": {
+              "sv": "Tis",
+              "en": "Tue"
+            },
+            "v": 520
+          },
+          {
+            "l": {
+              "sv": "Ons",
+              "en": "Wed"
+            },
+            "v": 540
+          },
+          {
+            "l": {
+              "sv": "Tor",
+              "en": "Thu"
+            },
+            "v": 600
+          },
+          {
+            "l": {
+              "sv": "Fre",
+              "en": "Fri"
+            },
+            "v": 870
+          },
+          {
+            "l": {
+              "sv": "Lör",
+              "en": "Sat"
+            },
+            "v": 820
+          },
+          {
+            "l": {
+              "sv": "Sön",
+              "en": "Sun"
+            },
+            "v": 420
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Per plats",
+          "en": "By place"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Centralen",
+              "en": "Central station"
+            },
+            "v": 1460
+          },
+          {
+            "l": {
+              "sv": "Chalmers",
+              "en": "Chalmers"
+            },
+            "v": 950
+          },
+          {
+            "l": {
+              "sv": "Haga",
+              "en": "Haga"
+            },
+            "v": 410
+          },
+          {
+            "l": {
+              "sv": "Frölunda torg",
+              "en": "Frölunda torg"
+            },
+            "v": 380
+          },
+          {
+            "l": {
+              "sv": "Majorna",
+              "en": "Majorna"
+            },
+            "v": 330
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Haga per år",
+          "en": "Haga by year"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "2023",
+              "en": "2023"
+            },
+            "v": 5
+          },
+          {
+            "l": {
+              "sv": "2024",
+              "en": "2024"
+            },
+            "v": 7
+          }
+        ],
+        "note": {
+          "sv": "Bara stölder av elcyklar, Haga.",
+          "en": "Only e-bike thefts, Haga."
+        }
+      }
+    ],
+    "qs": [
+      {
+        "view": 0,
+        "q": {
+          "sv": "När stjäls flest cyklar?",
+          "en": "When are most bikes stolen?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Mitt i natten",
+              "en": "In the middle of the night"
+            }
+          },
+          {
+            "t": {
+              "sv": "Eftermiddag och kväll, 15–21",
+              "en": "Afternoon and evening, 15–21"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "På morgonen",
+              "en": "In the morning"
+            }
+          }
+        ],
+        "why": {
+          "sv": "15–21, när folk lämnar cykeln vid stationen och går hem eller ut. Inte mitt i natten, som många tror.",
+          "en": "15–21, when people leave their bike at the station and head home or out. Not the middle of the night, as many think."
+        }
+      },
+      {
+        "view": 2,
+        "q": {
+          "sv": "Kommunen har råd med ett bevakat cykelgarage. Var ska det stå?",
+          "en": "The council can afford one guarded bike garage. Where should it go?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Vid Centralen",
+              "en": "At the central station"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "I Majorna, där det är lugnast",
+              "en": "In Majorna, where it's quietest"
+            }
+          },
+          {
+            "t": {
+              "sv": "Spelar ingen roll",
+              "en": "It doesn't matter"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Flest stölder, flest cyklar, störst effekt. Lägg resurserna där brotten faktiskt sker.",
+          "en": "Most thefts, most bikes, biggest effect. Put resources where crime actually happens."
+        }
+      },
+      {
+        "view": 3,
+        "claim": {
+          "sv": "”Elcykelstölderna i Haga har ökat med 40 %!”",
+          "en": "\"E-bike thefts in Haga up 40%!\""
+        },
+        "q": {
+          "sv": "Stämmer rubriken?",
+          "en": "Is the headline right?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja, en kraftig ökning",
+              "en": "Yes, a sharp rise"
+            }
+          },
+          {
+            "t": {
+              "sv": "Tekniskt sant, men det är från 5 till 7 stölder",
+              "en": "Technically true, but it's from 5 to 7 thefts"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Nej, siffran är påhittad",
+              "en": "No, the figure is made up"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Procent på små tal ser dramatiskt ut. Från 5 till 7 är +40 %, men kan lika gärna vara slump. Kolla alltid de riktiga antalen.",
+          "en": "Percentages on small numbers look dramatic. 5 to 7 is +40%, but could easily be chance. Always check the real counts."
+        }
+      },
+      {
+        "view": 1,
+        "q": {
+          "sv": "Fredag och lördag sticker ut. Vad är den bästa förklaringen?",
+          "en": "Friday and Saturday stand out. What's the best explanation?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Fler är ute på kvällen och cyklar står kvar över natten",
+              "en": "More people are out in the evening and bikes are left overnight"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Tjuvar jobbar bara helger",
+              "en": "Thieves only work weekends"
+            }
+          },
+          {
+            "t": {
+              "sv": "Det är slumpen",
+              "en": "It's chance"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Brott följer hur folk rör sig. Fler tillfällen, fler brott. Det kallas rutinaktivitetsteorin.",
+          "en": "Crime follows how people move. More opportunities, more crime. It's called routine activity theory."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En kriminolog börjar med frågan ”vad visar siffrorna egentligen?”. Antal anmälningar är inte antal brott, procent på små tal ljuger gärna, och brott följer nästan alltid hur vanligt folk rör sig.",
+      "en": "A criminologist starts with \"what do the numbers actually show?\". Reports aren't crimes, percentages on small numbers love to lie, and crime nearly always follows how ordinary people move around."
+    }
+  },
+  "kr2": {
+    "g": "survey",
+    "n": {
+      "sv": "Trygghetsenkäten",
+      "en": "The safety survey"
+    },
+    "conn": {
+      "sv": "…skriver en omröstning i klassens chatt och märker att frågan bestämmer svaret.",
+      "en": "…write a poll in the class chat and notice the question decides the answer."
+    },
+    "how": {
+      "sv": "Kommunen ska fråga 5 000 invånare hur trygga de känner sig. Tre frågor styr svaren. Tryck på en dålig fråga och välj en bättre.",
+      "en": "The council is asking 5,000 residents how safe they feel. Three questions push the answers. Tap a bad question and pick a better one."
+    },
+    "qs": [
+      {
+        "t": {
+          "sv": "Hur trygg känner du dig när du går ensam ute en sen kväll där du bor?",
+          "en": "How safe do you feel walking alone late in the evening where you live?"
+        }
+      },
+      {
+        "t": {
+          "sv": "Visst är det otryggt i centrum på kvällarna?",
+          "en": "Isn't the city centre unsafe in the evenings?"
+        },
+        "bad": {
+          "sv": "Den säger vad du ska svara.",
+          "en": "It tells you what to answer."
+        },
+        "fix": [
+          {
+            "sv": "Hur trygg eller otrygg känner du dig i centrum på kvällarna?",
+            "en": "How safe or unsafe do you feel in the city centre in the evenings?"
+          },
+          {
+            "sv": "Är centrum farligt på kvällarna?",
+            "en": "Is the centre dangerous in the evenings?"
+          },
+          {
+            "sv": "Hur otryggt är centrum på kvällarna?",
+            "en": "How unsafe is the centre in the evenings?"
+          }
+        ],
+        "ok": 0
+      },
+      {
+        "t": {
+          "sv": "Har du utsatts för brott och anmält det till polisen?",
+          "en": "Have you been a victim of crime and reported it to the police?"
+        },
+        "bad": {
+          "sv": "Två frågor i en. Den som inte anmälde vet inte vad hen ska svara.",
+          "en": "Two questions in one. Someone who didn't report it doesn't know what to answer."
+        },
+        "fix": [
+          {
+            "sv": "Har du blivit rånad och misshandlad det senaste året?",
+            "en": "Have you been robbed and assaulted in the last year?"
+          },
+          {
+            "sv": "Har du utsatts för något brott det senaste året?",
+            "en": "Have you been a victim of any crime in the last year?"
+          },
+          {
+            "sv": "Anmäler du alltid brott?",
+            "en": "Do you always report crimes?"
+          }
+        ],
+        "ok": 1
+      },
+      {
+        "t": {
+          "sv": "Hur ofta ser du personer som ser kriminella ut?",
+          "en": "How often do you see people who look like criminals?"
+        },
+        "bad": {
+          "sv": "Ingen kan se ut som kriminell. Frågan mäter fördomar, inte otrygghet.",
+          "en": "Nobody can look like a criminal. The question measures prejudice, not unsafety."
+        },
+        "fix": [
+          {
+            "sv": "Hur ofta ser du misstänkta personer?",
+            "en": "How often do you see suspicious people?"
+          },
+          {
+            "sv": "Hur ofta ser du farliga personer?",
+            "en": "How often do you see dangerous people?"
+          },
+          {
+            "sv": "Hur ofta ser du klotter, nedskräpning eller trasig belysning där du bor?",
+            "en": "How often do you see graffiti, litter or broken lights where you live?"
+          }
+        ],
+        "ok": 2
+      },
+      {
+        "t": {
+          "sv": "Hur nöjd är du med polisens arbete i ditt område?",
+          "en": "How satisfied are you with police work in your area?"
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Polisens och Brås trygghetsmätningar skrivs om och testas länge innan de skickas ut. En vinklad fråga kan få en hel stadsdel att se farligare eller tryggare ut än den är, och då hamnar pengarna fel.",
+      "en": "The police's and Brå's safety surveys are rewritten and tested for a long time before they go out. One slanted question can make a whole district look more or less dangerous than it is, and then the money goes to the wrong place."
+    }
+  },
+  "kr3": {
+    "g": "clues",
+    "n": {
+      "sv": "Varför ökar det?",
+      "en": "Why is it rising?"
+    },
+    "picks": 3,
+    "conn": {
+      "sv": "…listar ut varför ditt wifi blivit segt på kvällarna: du kollar en sak i taget.",
+      "en": "…work out why your wifi got slow in the evenings: you check one thing at a time."
+    },
+    "how": {
+      "sv": "Anmälda bilinbrott i Västra Frölunda har ökat med 30 % i år. Kolla tre saker. Sen bestämmer du vad som troligen ligger bakom.",
+      "en": "Reported car break-ins in Västra Frölunda are up 30% this year. Check three things. Then decide what's most likely behind it."
+    },
+    "clues": [
+      {
+        "t": {
+          "sv": "Har det blivit lättare att anmäla?",
+          "en": "Has reporting got easier?"
+        },
+        "ic": "doc",
+        "k": {
+          "sv": "Nej, samma sätt som i fjol.",
+          "en": "No, same as last year."
+        }
+      },
+      {
+        "t": {
+          "sv": "Har något nytt byggts?",
+          "en": "Has anything new been built?"
+        },
+        "ic": "home",
+        "k": {
+          "sv": "Ett parkeringshus vid köpcentret öppnade i mars. Inga kameror, dålig belysning.",
+          "en": "A car park by the shopping centre opened in March. No cameras, poor lighting."
+        }
+      },
+      {
+        "t": {
+          "sv": "Var sker inbrotten?",
+          "en": "Where do the break-ins happen?"
+        },
+        "ic": "pin",
+        "k": {
+          "sv": "Sex av tio i det nya parkeringshuset.",
+          "en": "Six out of ten in the new car park."
+        }
+      },
+      {
+        "t": {
+          "sv": "Har befolkningen ökat?",
+          "en": "Has the population grown?"
+        },
+        "ic": "people",
+        "k": {
+          "sv": "Ja, med 2 %.",
+          "en": "Yes, by 2%."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vad tas från bilarna?",
+          "en": "What gets taken from the cars?"
+        },
+        "ic": "eye",
+        "k": {
+          "sv": "Mest verktyg och katalysatorer.",
+          "en": "Mostly tools and catalytic converters."
+        }
+      },
+      {
+        "t": {
+          "sv": "När på dygnet?",
+          "en": "What time of day?"
+        },
+        "ic": "clock",
+        "k": {
+          "sv": "Mest mellan 01 och 04.",
+          "en": "Mostly between 1 and 4 am."
+        }
+      }
+    ],
+    "dx": [
+      {
+        "t": {
+          "sv": "Ett gäng har flyttat in i området",
+          "en": "A gang has moved into the area"
+        }
+      },
+      {
+        "t": {
+          "sv": "Ett nytt, obevakat parkeringshus har blivit ett lätt mål",
+          "en": "A new, unguarded car park has become an easy target"
+        },
+        "ok": 1
+      },
+      {
+        "t": {
+          "sv": "Folk anmäler mer nu",
+          "en": "People report more now"
+        }
+      },
+      {
+        "t": {
+          "sv": "Fler invånare betyder fler brott",
+          "en": "More residents means more crime"
+        }
+      }
+    ],
+    "dxPro": {
+      "sv": "De flesta analytiker skulle landa i:",
+      "en": "Most analysts would land on:"
+    },
+    "pro": {
+      "sv": "Ofta är svaret tråkigare än rubrikerna: ett nytt ställe där det är lätt att göra brott och svårt att bli sedd. Då är lösningen också konkret: belysning, kameror, vakter. En kriminolog letar efter förklaringen som data faktiskt stödjer.",
+      "en": "The answer is often duller than the headlines: a new place where crime is easy and getting seen is hard. Then the fix is concrete too: lighting, cameras, guards. A criminologist looks for the explanation the data actually supports."
+    }
+  }
+}

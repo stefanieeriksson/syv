@@ -1,0 +1,219 @@
+{
+  "playable": true,
+  "t": "Fysioterapeut",
+  "sub": {
+    "sv": "Får folk att röra sig igen",
+    "en": "Physiotherapist"
+  },
+  "sec": "vard",
+  "r": "RSI",
+  "s": [
+    "people",
+    "moving",
+    "things"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Undersöka var smärtan egentligen kommer ifrån och bygga en träningsplan som får folk tillbaka: till jobbet, till planen, eller upp ur stolen själva.",
+    "en": "Work out where pain really comes from and build a training plan that gets people back: to work, to the pitch, or out of the chair on their own."
+  },
+  "workplaces": [
+    "fysio",
+    "vardcentral",
+    "sahlgrenska",
+    "molndalsjh"
+  ],
+  "hobbies": [
+    "gym",
+    "football",
+    "coach"
+  ],
+  "gear": "whistle",
+  "pay": {
+    "sv": "Runt 33 000 kr som ny, 38 000–42 000 kr med erfarenhet. Med egen mottagning kan det bli mer, eller mindre.",
+    "en": "Around 33,000 kr as a new graduate, 38,000–42,000 kr with experience. With your own clinic it can be more, or less."
+  },
+  "hours": {
+    "sv": "Mest dagtid. Idrottsfysioterapeuter jobbar ofta kvällar och helger med laget.",
+    "en": "Mostly daytime. Sports physios often work evenings and weekends with the team."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus vissa naturvetenskapliga kurser och matte från gymnasiet. Exakt vilka står på antagning.se.",
+    "en": "Basic eligibility plus some science courses and maths from upper secondary. Which ones exactly is on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Fysioterapeutprogrammet (3 år, t.ex. Göteborg, Lund eller Umeå)",
+            "en": "The physiotherapy programme (3 years, e.g. Gothenburg, Lund or Umeå)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Legitimerad fysioterapeut",
+            "en": "Registered physiotherapist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: läs kurserna som saknas",
+            "en": "Komvux: take the missing courses"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Fysioterapeutprogrammet",
+            "en": "The physiotherapy programme"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Legitimerad fysioterapeut",
+            "en": "Registered physiotherapist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Jobba som personlig tränare eller ledare i en klubb",
+            "en": "Work as a personal trainer or a club coach"
+          },
+          "ty": "work"
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Fysioterapeutprogrammet, med träningskunskap",
+            "en": "The physiotherapy programme, with training know-how"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Fysioterapeut",
+            "en": "Physiotherapist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Fysioterapeut och jobba några år",
+            "en": "Physiotherapist and work a few years"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Specialisering, t.ex. idrottsmedicin",
+            "en": "Specialise, e.g. sports medicine"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Idrottsfysioterapeut i ett elitlag",
+            "en": "Sports physio for an elite team"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "arbter",
+    "lakare",
+    "sjukskot",
+    "dietist"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "fysioterapeutprogrammet",
+      "en": "the physiotherapy programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Idrottsfysioterapeut",
+          "en": "Sports physio"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Med laget på planen, på bänken och i omklädningsrummet.",
+          "en": "With the team on the pitch, on the bench and in the changing room."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Ergonom på ett företag",
+          "en": "Workplace ergonomist"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Se till att folk inte går sönder av jobbet: lyft, skärmar, scheman.",
+          "en": "Make sure work doesn't break people: lifting, screens, schedules."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Fysioterapeut på barnhabiliteringen",
+          "en": "Physio in children's habilitation"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Barn med funktionsnedsättningar: lek, hjälpmedel och träning.",
+          "en": "Children with disabilities: play, aids and training."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Egen mottagning",
+          "en": "Your own clinic"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Starta eget. Du blir också företagare.",
+          "en": "Start your own. You'll be a business owner too."
+        }
+      },
+      {
+        "to": "arbter",
+        "e": 2,
+        "x": {
+          "sv": "Närliggande yrke, men en egen utbildning.",
+          "en": "A neighbouring job, but its own programme."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

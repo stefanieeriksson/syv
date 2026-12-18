@@ -71,6 +71,8 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
    cut-off (`cut`) on job pages is no longer shown (revamp): Vägen dit uses **real** cut-offs from UHR
    (`content/admissions/programs.json`, built by `tools/build_admissions.py`; how to refresh: WORKFLOW.md).
 6. Write for 16–19-year-olds: short, concrete, a bit funny, never preachy. Swedish that sounds like a person.
+   Before writing or changing a day in the life, read `docs/what-makes-a-day-work.md`: a new day must never feel weaker
+   than the existing ones.
 
 7. Keep content in `content/`, code in `js/`. Don't put texts or job data back into JS. A new field in
    `profession.json` goes in `docs/profession-schema.md` (and in `NEED` in `tools/check.js` if every profession must

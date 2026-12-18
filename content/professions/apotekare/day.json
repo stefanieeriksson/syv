@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "Apotekare på apoteket i Nordstan",
+    "en": "Pharmacist at the pharmacy in Nordstan"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "pharmacy",
+      "x": {
+        "sv": "Före öppning. Tre läkemedel är restnoterade: leverantören har slut. Sju kunder har dem på recept.",
+        "en": "Before opening. Three medicines are out of stock at the supplier. Seven customers have them on prescription."
+      },
+      "pet": {
+        "sv": "Slut. Som räkorna på buffén. Jag känner smärtan.",
+        "en": "Out of stock. Like the prawns at the buffet. I feel the pain."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ring kunderna och erbjud ett likvärdigt utbyte",
+            "en": "Call the customers and offer an equivalent swap"
+          },
+          "phone",
+          {
+            "p": 3,
+            "e": -4
+          },
+          "S",
+          {
+            "sv": "Fem kan byta direkt, två behöver ett nytt recept. Ingen står utan medicin. Det här är en stor del av jobbet numera.",
+            "en": "Five can switch straight away, two need a new prescription. Nobody goes without. This is a big part of the job these days."
+          }
+        ],
+        [
+          {
+            "sv": "Vänta och se om leveransen kommer imorgon",
+            "en": "Wait and see if the delivery comes tomorrow"
+          },
+          "clock",
+          {
+            "e": 1
+          },
+          "C",
+          {
+            "sv": "Den kom inte. Nu står kunderna i disken och är oroliga, och du gör samma jobb med kö.",
+            "en": "It didn't. Now the customers are at the counter worried, and you do the same job with a queue."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ap1"
+    },
+    {
+      "tm": "11:00",
+      "sc": "pharmacy",
+      "x": {
+        "sv": "Nio i kön. En kvinna vill prata om sin mammas tolv olika mediciner. ”Hon blir så yr.”",
+        "en": "Nine in the queue. A woman wants to talk about her mum's twelve different medicines. \"She gets so dizzy.\""
+      },
+      "pet": {
+        "sv": "Tolv mediciner. Jag tar en bulle om dagen. Ibland två.",
+        "en": "Twelve medicines. I take one bun a day. Sometimes two."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta henne till rummet bredvid och gå igenom listan",
+            "en": "Take her to the side room and go through the list"
+          },
+          "list",
+          {
+            "p": 3,
+            "s": 1,
+            "e": -4
+          },
+          "I",
+          {
+            "sv": "Ni hittar två mediciner som sänker blodtrycket och gör samma sak. Hon tar det med läkaren. Kön fick vänta, men det var värt det.",
+            "en": "You find two medicines that both lower blood pressure. She'll take it to the doctor. The queue had to wait, but it was worth it."
+          }
+        ],
+        [
+          {
+            "sv": "Svara snabbt och be henne prata med läkaren",
+            "en": "Answer quickly and ask her to talk to the doctor"
+          },
+          "talk",
+          {
+            "p": 1,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Kön rör sig. Frågorna stannar kvar hos henne, och mamman är yr en vecka till.",
+            "en": "The queue moves. Her questions stay with her, and her mum is dizzy for another week."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ap2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med en kurskompis som jobbar på AstraZeneca i Mölndal. ”Kom till industrin, där tjänar man mer!”",
+        "en": "Lunch with a classmate who works at AstraZeneca in Mölndal. \"Come over to industry, the pay's better!\""
+      },
+      "pet": {
+        "sv": "Industrin. Har de räkmackor?",
+        "en": "Industry. Do they have prawn sandwiches?"
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga vad hen faktiskt gör där",
+            "en": "Ask what they actually do there"
+          },
+          "eye",
+          {
+            "p": 2,
+            "e": 1
+          },
+          "I",
+          {
+            "sv": "Hen kontrollerar att varje tablett innehåller exakt rätt mängd. Samma utbildning, helt annat jobb.",
+            "en": "They check every tablet contains exactly the right amount. Same degree, completely different job."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att du gillar att möta människor",
+            "en": "Say you like meeting people"
+          },
+          "heart",
+          {
+            "p": 2,
+            "e": 2
+          },
+          "S",
+          {
+            "sv": "”Det märks”, säger hen. Och det är ett riktigt bra skäl att stanna.",
+            "en": "\"It shows\", they say. And that's a really good reason to stay."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ap3"
+    },
+    {
+      "tm": "18:10",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. 140 recept idag, och du har sagt ”ta dem med mat” ungefär 60 gånger.",
+        "en": "The tram home. 140 prescriptions today, and you've said \"take them with food\" about 60 times."
+      },
+      "pet": {
+        "sv": "Ta dem med mat. Det är mitt motto för allt.",
+        "en": "Take them with food. That's my motto for everything."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ring mormor och fråga hur hon tar sina mediciner",
+            "en": "Call your gran and ask how she takes her medicines"
+          },
+          "phone",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Hon tar blodtrycksmedicinen på kvällen ”för att det passar”. Ni pratar en stund. Yrkesskada, men på ett bra sätt.",
+            "en": "She takes her blood pressure pills in the evening \"because it suits her\". You chat for a while. Occupational hazard, the good kind."
+          }
+        ],
+        [
+          {
+            "sv": "Lurar på, ingen mer medicin idag",
+            "en": "Headphones on, no more medicine today"
+          },
+          "game",
+          {
+            "e": 5
+          },
+          "A",
+          {
+            "sv": "En hel spårvagnsresa utan ett enda läkemedelsnamn. Lyx.",
+            "en": "A whole tram ride without a single medicine name. Luxury."
+          }
+        ]
+      ]
+    }
+  ]
+}

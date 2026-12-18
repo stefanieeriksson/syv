@@ -1,0 +1,245 @@
+{
+  "who": {
+    "sv": "Psykolog på Ungdomsmottagningen, Göteborg",
+    "en": "Psychologist at the youth clinic, Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "office",
+      "x": {
+        "sv": "En ny tid är bokad: Noah, 17. I bokningen står ”kan inte sova, ångest inför skolan”.",
+        "en": "A new appointment is booked: Noah, 17. The booking says \"can't sleep, anxious about school\"."
+      },
+      "pet": {
+        "sv": "Ångest. Jag har det när måsarna på Liseberg tar sista våfflan.",
+        "en": "Anxiety. I get that when the gulls at Liseberg take the last waffle."
+      },
+      "c": [
+        [
+          {
+            "sv": "Läs allt som finns innan han kommer",
+            "en": "Read everything there is before he arrives"
+          },
+          "doc",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Du är förberedd. Men du påminner dig om att möta Noah, inte journalen.",
+            "en": "You're prepared. But you remind yourself to meet Noah, not the file."
+          }
+        ],
+        [
+          {
+            "sv": "Möt honom utan förutfattade meningar",
+            "en": "Meet him with no preconceptions"
+          },
+          "heart",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Du läser det viktigaste och låter resten komma från honom. Det är hans berättelse.",
+            "en": "You read the essentials and let the rest come from him. It's his story."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ps1"
+    },
+    {
+      "tm": "10:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Teamträff med kurator och barnmorska. En 15-åring har berättat att hennes pojkvän, 19, kollar hennes mobil och bestämmer vem hon får träffa.",
+        "en": "Team meeting with the counsellor and the midwife. A 15-year-old has told you her boyfriend, 19, checks her phone and decides who she's allowed to see."
+      },
+      "pet": {
+        "sv": "…jag är tyst den här gången.",
+        "en": "…I'll stay quiet this time."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gör en orosanmälan till socialtjänsten, och berätta för henne först",
+            "en": "Report the concern to social services, and tell her first"
+          },
+          "doc",
+          {
+            "p": 2,
+            "s": 1,
+            "e": -5
+          },
+          "C",
+          {
+            "sv": "Ni måste anmäla när ni tror att ett barn far illa, det är lag. Du förklarar varför innan anmälan går iväg. Det gör stor skillnad för henne.",
+            "en": "You have to report when you think a child is at risk, it's the law. You explain why before the report goes. It makes a big difference to her."
+          }
+        ],
+        [
+          {
+            "sv": "Vänta och bygg förtroende med henne först",
+            "en": "Wait and build trust with her first"
+          },
+          "heart",
+          {
+            "p": 2,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Förståeligt, men anmälningsplikten gäller direkt. Teamet hjälper dig: ni pratar med henne idag och anmäler idag.",
+            "en": "Understandable, but the duty to report applies straight away. The team helps you: you talk to her today and report today."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ps2"
+    },
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. Fyra samtal i förmiddags, två till efter lunch.",
+        "en": "Lunch. Four sessions this morning, two more after lunch."
+      },
+      "pet": {
+        "sv": "Fyra samtal? Jag pratade med en pommes. Den svarade inte.",
+        "en": "Four sessions? I talked to a chip. It didn't answer."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå en promenad utan mobilen",
+            "en": "Go for a walk without your phone"
+          },
+          "sun",
+          {
+            "e": 5
+          },
+          "S",
+          {
+            "sv": "Huvudet behöver tömmas för att orka lyssna igen. Det här är en del av jobbet.",
+            "en": "Your head needs emptying to be able to listen again. This is part of the job."
+          }
+        ],
+        [
+          {
+            "sv": "Svara på mejl medan du äter",
+            "en": "Answer emails while you eat"
+          },
+          "mail",
+          {
+            "s": 2,
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Inkorgen är tom. Batteriet också.",
+            "en": "The inbox is empty. So is your battery."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "13:30",
+      "sc": "office",
+      "x": {
+        "sv": "Theo, 19: ”Jag tror jag har ADHD. Alla i klassen har det. Kan jag få en utredning?”",
+        "en": "Theo, 19: \"I think I have ADHD. Everyone in my class has it. Can I get assessed?\""
+      },
+      "pet": {
+        "sv": "Jag har ADHD. Eller så har jag sett en bulle.",
+        "en": "I have ADHD. Or I've seen a bun."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gör en noggrann första bedömning: skola, hemma, sömn, barndom",
+            "en": "Do a careful first assessment: school, home, sleep, childhood"
+          },
+          "list",
+          {
+            "p": 3,
+            "e": -4
+          },
+          "I",
+          {
+            "sv": "En riktig utredning tar flera möten och tester. Ibland är det ADHD, ibland stress, sömnbrist eller oro. Det är därför man utreder ordentligt.",
+            "en": "A real assessment takes several meetings and tests. Sometimes it's ADHD, sometimes stress, lack of sleep or worry. That's why you assess properly."
+          }
+        ],
+        [
+          {
+            "sv": "Skriv en remiss till psykiatrin direkt",
+            "en": "Refer him to psychiatry straight away"
+          },
+          "mail",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Kön är lång, och det kanske inte ens är ADHD. Du hade kunnat hjälpa honom att sortera först.",
+            "en": "The queue is long, and it might not even be ADHD. You could have helped him sort things out first."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ps3"
+    },
+    {
+      "tm": "16:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. Du har lyssnat på sex personers svåraste saker idag.",
+        "en": "The tram home. You've listened to six people's hardest things today."
+      },
+      "pet": {
+        "sv": "Jag lyssnar på dig. Mest för att du har en kanelbulle.",
+        "en": "I'm listening to you. Mostly because you have a cinnamon bun."
+      },
+      "c": [
+        [
+          {
+            "sv": "Musik i lurarna, och släpp jobbet",
+            "en": "Music in your ears, and let work go"
+          },
+          "game",
+          {
+            "e": 5
+          },
+          "A",
+          {
+            "sv": "Du sjunger lite för högt. Ingen bryr sig. Perfekt.",
+            "en": "You sing a bit too loud. Nobody cares. Perfect."
+          }
+        ],
+        [
+          {
+            "sv": "Fundera på om du sa rätt till Noah",
+            "en": "Wonder whether you said the right thing to Noah"
+          },
+          "talk",
+          {
+            "e": -4
+          },
+          "S",
+          {
+            "sv": "Du tar upp det med din handledare imorgon. Psykologer får också hjälp, det är en del av jobbet.",
+            "en": "You'll bring it up with your supervisor tomorrow. Psychologists get support too, it's part of the job."
+          }
+        ]
+      ]
+    }
+  ]
+}

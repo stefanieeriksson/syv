@@ -1,0 +1,33 @@
+{
+  "playable": false,
+  "t": "Receptarie",
+  "sub": {
+    "sv": "Recepten i disken",
+    "en": "Prescriptionist"
+  },
+  "sec": "vard",
+  "r": "CSI",
+  "s": [
+    "people",
+    "data",
+    "desk"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Lämna ut läkemedel och ge råd på apoteket, med samma koll på doser och krockar som en apotekare, efter en kortare utbildning.",
+    "en": "Hand out medicines and give advice at the pharmacy, with the same eye for doses and clashes as a pharmacist, after a shorter degree."
+  },
+  "route": {
+    "sv": "Receptarieprogrammet, 3 år (t.ex. Göteborg, Uppsala, Umeå eller Malmö)",
+    "en": "The prescriptionist programme, 3 years (e.g. Gothenburg, Uppsala, Umeå or Malmö)"
+  },
+  "workplaces": [
+    "apotek"
+  ],
+  "hobbies": [
+    "friends",
+    "translate"
+  ],
+  "p": "apotekare",
+  "sticker": "sticker.svg"
+}

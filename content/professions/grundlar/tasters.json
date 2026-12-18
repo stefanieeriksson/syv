@@ -1,0 +1,374 @@
+{
+  "gl1": {
+    "g": "spot",
+    "n": {
+      "sv": "Högläsningen",
+      "en": "Reading aloud"
+    },
+    "conn": {
+      "sv": "…hör att lillasyster säger ”spagetti” på fel sätt hela tiden, och fattar varför.",
+      "en": "…hear your little sister keep saying \"spaghetti\" wrong, and work out why."
+    },
+    "how": {
+      "sv": "Ella läser högt. Texten nedan är det hon faktiskt sa. Tryck på orden där hon läste fel, och se om det finns ett mönster.",
+      "en": "Ella reads aloud. The text below is what she actually said. Tap the words where she read it wrong, and look for a pattern."
+    },
+    "title": {
+      "sv": "Ella läser: ”Bollen i dammen” (rätt text: Bollen hoppar ner i dammen. Där bor en and.)",
+      "en": "Ella reads: \"The ball in the pond\" (the real Swedish text: Bollen hoppar ner i dammen. Där bor en and.)"
+    },
+    "doc": [
+      {
+        "t": {
+          "sv": "Dollen",
+          "en": "Dollen"
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Det står ”Bollen”. Hon vänder på b och d.",
+          "en": "It says \"Bollen\". She flips b and d."
+        }
+      },
+      {
+        "t": {
+          "sv": "hoppar",
+          "en": "hoppar"
+        }
+      },
+      {
+        "t": {
+          "sv": "ner",
+          "en": "ner"
+        }
+      },
+      {
+        "t": {
+          "sv": "i",
+          "en": "i"
+        }
+      },
+      {
+        "t": {
+          "sv": "bammen.",
+          "en": "bammen."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Det står ”dammen”. Samma sak igen: d blir b.",
+          "en": "It says \"dammen\". Same again: d becomes b."
+        }
+      },
+      {
+        "t": {
+          "sv": "Där",
+          "en": "Där"
+        }
+      },
+      {
+        "t": {
+          "sv": "bor",
+          "en": "bor"
+        }
+      },
+      {
+        "t": {
+          "sv": "en",
+          "en": "en"
+        }
+      },
+      {
+        "t": {
+          "sv": "anb.",
+          "en": "anb."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Det står ”and”. Mönstret håller: b och d byter plats.",
+          "en": "It says \"and\". The pattern holds: b and d swap."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Att vända på b och d är vanligt hos sjuåringar, för bokstäverna är varandras spegelbilder. Läraren letar efter mönstret i felen, inte bara antalet, och tränar sen just det: till exempel med ”b har magen fram”.",
+      "en": "Swapping b and d is common at seven, because the letters mirror each other. The teacher looks for the pattern in the mistakes, not just how many, and then trains exactly that: for example \"b has its tummy in front\"."
+    }
+  },
+  "gl2": {
+    "g": "clues",
+    "n": {
+      "sv": "Vad är det som går fel?",
+      "en": "What's going wrong?"
+    },
+    "picks": 3,
+    "conn": {
+      "sv": "…hjälper en kompis med matten och märker att hen gör samma fel varje gång, inte slarvfel.",
+      "en": "…help a friend with maths and notice they make the same mistake every time, not careless ones."
+    },
+    "how": {
+      "sv": "Leo har fått flera tal fel på provet. Titta på tre saker. Sen bestämmer du vad det är han inte har förstått.",
+      "en": "Leo got several sums wrong on the test. Look at three things. Then decide what it is he hasn't understood."
+    },
+    "clues": [
+      {
+        "t": {
+          "sv": "Titta på 12 + 15",
+          "en": "Look at 12 + 15"
+        },
+        "ic": "eye",
+        "k": {
+          "sv": "Han skrev 27. Rätt.",
+          "en": "He wrote 27. Correct."
+        }
+      },
+      {
+        "t": {
+          "sv": "Titta på 23 + 19",
+          "en": "Look at 23 + 19"
+        },
+        "ic": "eye",
+        "k": {
+          "sv": "Han skrev 32. Rätt är 42.",
+          "en": "He wrote 32. The answer is 42."
+        }
+      },
+      {
+        "t": {
+          "sv": "Titta på 45 + 38",
+          "en": "Look at 45 + 38"
+        },
+        "ic": "eye",
+        "k": {
+          "sv": "Han skrev 73. Rätt är 83.",
+          "en": "He wrote 73. The answer is 83."
+        }
+      },
+      {
+        "t": {
+          "sv": "Be honom förklara högt",
+          "en": "Ask him to explain out loud"
+        },
+        "ic": "talk",
+        "k": {
+          "sv": "”Tre plus nio är tolv, jag skriver två. Sen två plus ett är tre.”",
+          "en": "\"Three plus nine is twelve, I write two. Then two plus one is three.\""
+        }
+      },
+      {
+        "t": {
+          "sv": "Fråga hur han sov",
+          "en": "Ask how he slept"
+        },
+        "ic": "sleep",
+        "k": {
+          "sv": "”Bra!”",
+          "en": "\"Good!\""
+        }
+      },
+      {
+        "t": {
+          "sv": "Titta på 30 + 40",
+          "en": "Look at 30 + 40"
+        },
+        "ic": "eye",
+        "k": {
+          "sv": "Han skrev 70. Rätt.",
+          "en": "He wrote 70. Correct."
+        }
+      }
+    ],
+    "dx": [
+      {
+        "t": {
+          "sv": "Han slarvar",
+          "en": "He's careless"
+        }
+      },
+      {
+        "t": {
+          "sv": "Han tappar bort tiotalet när entalen blir mer än 9",
+          "en": "He loses the extra ten when the ones add up to more than 9"
+        },
+        "ok": 1
+      },
+      {
+        "t": {
+          "sv": "Han kan inte plus",
+          "en": "He can't add"
+        }
+      },
+      {
+        "t": {
+          "sv": "Han var trött",
+          "en": "He was tired"
+        }
+      }
+    ],
+    "dxPro": {
+      "sv": "De flesta lärare skulle landa i:",
+      "en": "Most teachers would land on:"
+    },
+    "pro": {
+      "sv": "Felen är inte slumpmässiga: allt som inte kräver tiotalsövergång blir rätt, allt som kräver det blir fel. När läraren ser mönstret vet hon exakt vad hon ska öva på, med tiokamrater och klossar, istället för ”räkna fler tal”.",
+      "en": "The mistakes aren't random: everything without carrying is right, everything with carrying is wrong. When the teacher sees the pattern she knows exactly what to practise, with blocks and number bonds to ten, instead of \"do more sums\"."
+    }
+  },
+  "gl3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Bråket på rasten",
+      "en": "The fight at break"
+    },
+    "conn": {
+      "sv": "…medlar när två kompisar är sura på varandra och båda tycker att de har rätt.",
+      "en": "…mediate when two friends are angry at each other and both think they're right."
+    },
+    "how": {
+      "sv": "Omar och Elsa bråkar om fotbollen. Välj vad du säger. Mätaren visar stämningen.",
+      "en": "Omar and Elsa are fighting about the football. Choose what you say. The meter shows the mood."
+    },
+    "meter": {
+      "n": {
+        "sv": "Stämningen",
+        "en": "The mood"
+      },
+      "start": 20,
+      "lo": {
+        "sv": "Krig",
+        "en": "War"
+      },
+      "hi": {
+        "sv": "Fred",
+        "en": "Peace"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Elsa: ”Omar tog bollen fast det var vår tur!” Omar: ”Ni hade den HELA förra rasten!”",
+          "en": "Elsa: \"Omar took the ball even though it was our turn!\" Omar: \"You had it the WHOLE of last break!\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Stopp. Elsa först, sen Omar. Alla får prata klart.”",
+              "en": "\"Stop. Elsa first, then Omar. Everyone gets to finish.\""
+            },
+            "d": 25,
+            "r": {
+              "sv": "De tystnar. Elsa börjar, Omar väntar. Knappt.",
+              "en": "They go quiet. Elsa starts, Omar waits. Just about."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Nu får ingen ha bollen.”",
+              "en": "\"Now nobody gets the ball.\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "Nu är alla fyra arga. På dig.",
+              "en": "Now all four are angry. At you."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Omar, ge tillbaka den.”",
+              "en": "\"Omar, give it back.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "”Du tar alltid hennes sida!”",
+              "en": "\"You always take her side!\""
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Omar: ”Det är aldrig någon som frågar mig om jag vill vara med.”",
+          "en": "Omar: \"Nobody ever asks me if I want to play.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det låter jobbigt. Elsa, visste du det?”",
+              "en": "\"That sounds hard. Elsa, did you know that?\""
+            },
+            "d": 20,
+            "r": {
+              "sv": "Elsa: ”…Nej. Vi trodde du inte ville.”",
+              "en": "Elsa: \"…No. We thought you didn't want to.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Det är inget skäl att ta bollen.”",
+              "en": "\"That's no reason to take the ball.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "Omar sparkar i gruset.",
+              "en": "Omar kicks the gravel."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Vi pratar om det sen.”",
+              "en": "\"We'll talk about it later.\""
+            },
+            "d": -10,
+            "r": {
+              "sv": "Det blir aldrig sen.",
+              "en": "Later never comes."
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Elsa: ”Men vem ska ha bollen då?”",
+          "en": "Elsa: \"So who gets the ball then?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Vad tycker ni är rättvist?”",
+              "en": "\"What do you think is fair?\""
+            },
+            "d": 25,
+            "r": {
+              "sv": "De kommer på ett schema själva, och Omar får vara målvakt först.",
+              "en": "They come up with a rota themselves, and Omar gets to be goalkeeper first."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Jag bestämmer: Elsas lag.”",
+              "en": "\"I decide: Elsa's team.\""
+            },
+            "d": -10,
+            "r": {
+              "sv": "Det funkar idag. Imorgon är det samma bråk.",
+              "en": "It works today. Tomorrow it's the same fight."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Singla slant.”",
+              "en": "\"Toss a coin.\""
+            },
+            "d": 5,
+            "r": {
+              "sv": "Rättvist, men ingen lärde sig något.",
+              "en": "Fair, but nobody learned anything."
+            }
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "En grundlärare löser konflikter flera gånger om dagen. Låt alla prata klart, leta efter det som egentligen är problemet, och låt barnen hitta lösningen själva. Det de lär sig på rasten är lika viktigt som det de lär sig i klassrummet.",
+      "en": "A primary teacher sorts out conflicts several times a day. Let everyone finish, look for what the real problem is, and let the children find the solution themselves. What they learn at break matters as much as what they learn in class."
+    }
+  }
+}

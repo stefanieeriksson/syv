@@ -1,0 +1,34 @@
+{
+  "playable": false,
+  "t": "Optiker",
+  "sub": {
+    "sv": "Ser till att du ser",
+    "en": "Optician"
+  },
+  "sec": "vard",
+  "r": "IRC",
+  "s": [
+    "people",
+    "things",
+    "desk"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Undersöka syn och ögon, prova ut glasögon och linser, och upptäcka när något i ögat måste skickas vidare till en läkare.",
+    "en": "Test eyesight and eye health, fit glasses and lenses, and spot when something in the eye needs a doctor."
+  },
+  "route": {
+    "sv": "Optikerprogrammet, 3 år (Göteborg, Kalmar eller Solna)",
+    "en": "The optometry programme, 3 years (Gothenburg, Kalmar or Solna)"
+  },
+  "workplaces": [
+    "optik"
+  ],
+  "hobbies": [
+    "fashion",
+    "gaming"
+  ],
+  "p": "lakare",
+  "gem": 1,
+  "sticker": "sticker.svg"
+}

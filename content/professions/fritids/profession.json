@@ -4,15 +4,33 @@
   "sec": "skola",
   "p": "larare",
   "r": "SA",
-  "s": ["people", "moving", "outdoor"],
+  "s": [
+    "people",
+    "moving",
+    "outdoor"
+  ],
   "fc": "sun",
-  "sub": {"sv": "Eftermiddagarna på lågstadiet", "en": "After-school teacher"},
+  "sub": {
+    "sv": "Eftermiddagarna på lågstadiet",
+    "en": "After-school teacher"
+  },
   "does": {
     "sv": "Styr eftermiddagarna för 6–12-åringar: lekar, projekt, bråk och mellanmål.",
     "en": "Run the afternoons for 6–12-year-olds: games, projects, fights and snacks."
   },
-  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
-  "workplaces": ["fritidsgard", "forskola", "grundskola"],
-  "hobbies": ["football", "siblings", "coach"],
+  "route": {
+    "sv": "Grundlärarprogrammet med inriktning fritidshem, 3 år (t.ex. Göteborg, Stockholm eller Karlstad)",
+    "en": "The primary teacher programme, after-school track, 3 years (e.g. Gothenburg, Stockholm or Karlstad)"
+  },
+  "workplaces": [
+    "fritidsgard",
+    "forskola",
+    "grundskola"
+  ],
+  "hobbies": [
+    "football",
+    "siblings",
+    "coach"
+  ],
   "sticker": "sticker.svg"
 }

@@ -1,0 +1,337 @@
+{
+  "fs1": {
+    "g": "dialog",
+    "n": {
+      "sv": "Inskolningen",
+      "en": "Settling in"
+    },
+    "conn": {
+      "sv": "…lugnar en orolig förälder när lillebror ska på sitt första kalas.",
+      "en": "…calm down a worried parent before your little brother goes to his first party."
+    },
+    "how": {
+      "sv": "Liams pappa ska lämna honom för första gången. Välj vad du säger. Mätaren visar hur trygg pappan känner sig.",
+      "en": "Liam's dad is leaving him for the first time. Choose what you say. The meter shows how safe the dad feels."
+    },
+    "meter": {
+      "n": {
+        "sv": "Pappans trygghet",
+        "en": "Dad's sense of safety"
+      },
+      "start": 20,
+      "lo": {
+        "sv": "Panik",
+        "en": "Panic"
+      },
+      "hi": {
+        "sv": "Trygg",
+        "en": "Safe"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Pappan: ”Han har aldrig varit ifrån oss. Tänk om han gråter hela dagen?”",
+          "en": "Dad: \"He's never been away from us. What if he cries all day?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det är vanligt att gråta lite. Vi går i hans takt, och du är med de första dagarna.”",
+              "en": "\"A bit of crying is normal. We'll go at his pace, and you'll be here the first few days.\""
+            },
+            "d": 25,
+            "r": {
+              "sv": "”Okej. Jag får vara med?”",
+              "en": "\"Okay. I get to stay?\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Alla barn klarar det.”",
+              "en": "\"All children manage.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "”Men han är inte alla barn.”",
+              "en": "\"But he isn't all children.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Han slutar nog gråta när du gått.”",
+              "en": "\"He'll probably stop crying once you've gone.\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "Pappan tar ett hårdare tag om Liam.",
+              "en": "The dad holds Liam tighter."
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "”Ska jag smita iväg när han inte ser? Så blir det lättare?”",
+          "en": "\"Should I sneak off when he isn't looking? Would that be easier?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Säg hejdå ordentligt. Han ska kunna lita på att du kommer tillbaka.”",
+              "en": "\"Say a proper goodbye. He needs to trust that you'll come back.\""
+            },
+            "d": 20,
+            "r": {
+              "sv": "”Det är nog värre för mig än för honom.”",
+              "en": "\"It's probably harder for me than for him.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Ja, smit när han leker.”",
+              "en": "\"Yes, slip out while he's playing.\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "Liam vänder sig om. Pappa är borta. Nu blir det riktigt jobbigt.",
+              "en": "Liam turns round. Dad's gone. Now it gets really hard."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Gör som du vill.”",
+              "en": "\"Do whatever you like.\""
+            },
+            "d": -10,
+            "r": {
+              "sv": "Han ser ännu mer osäker ut.",
+              "en": "He looks even less sure."
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "”Kan jag ringa och höra hur det går?”",
+          "en": "\"Can I call and see how it's going?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Absolut. Och jag skickar en bild när han leker.”",
+              "en": "\"Of course. And I'll send a photo when he's playing.\""
+            },
+            "d": 25,
+            "r": {
+              "sv": "Pappan ler för första gången idag.",
+              "en": "The dad smiles for the first time today."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Helst inte, vi har mycket att göra.”",
+              "en": "\"Rather not, we're very busy.\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "”Okej…” Han tittar på klockan hela vägen ut.",
+              "en": "\"Okay…\" He checks the time all the way out."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Om det är viktigt.”",
+              "en": "\"If it's important.\""
+            },
+            "d": 0,
+            "r": {
+              "sv": "Han vet inte om det räknas som viktigt.",
+              "en": "He isn't sure whether it counts as important."
+            }
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Inskolning handlar lika mycket om föräldrarna som om barnet. En trygg förälder gör ett tryggt barn. Förskolläraren tar det i barnets takt, säger hejdå ordentligt och håller föräldern uppdaterad.",
+      "en": "Settling in is as much about the parents as the child. A calm parent makes a calm child. The preschool teacher goes at the child's pace, insists on a proper goodbye and keeps the parent posted."
+    }
+  },
+  "fs2": {
+    "g": "attention",
+    "n": {
+      "sv": "Samlingen",
+      "en": "Circle time"
+    },
+    "secs": 35,
+    "conn": {
+      "sv": "…försöker berätta något för tio småkusiner på julafton och tappar dem efter tio sekunder.",
+      "en": "…try to tell ten little cousins something on Christmas Eve and lose them after ten seconds."
+    },
+    "how": {
+      "sv": "Tio barn, 3–5 år, på samlingen. De tappar fokus snabbt. Tryck på ett barn för att fånga det, eller använd knapparna.",
+      "en": "Ten children aged 3–5 at circle time. They lose focus fast. Tap a child to win them back, or use the buttons."
+    },
+    "acts": [
+      {
+        "id": "namn",
+        "n": {
+          "sv": "Säg barnets namn i en ramsa",
+          "en": "Say a child's name in a rhyme"
+        },
+        "cd": 5,
+        "boost": "low3"
+      },
+      {
+        "id": "sak",
+        "n": {
+          "sv": "Plocka fram en sak ur påsen",
+          "en": "Pull something out of the bag"
+        },
+        "cd": 9,
+        "boost": "all15"
+      },
+      {
+        "id": "sang",
+        "n": {
+          "sv": "Sång med rörelser",
+          "en": "A song with actions"
+        },
+        "cd": 14,
+        "boost": "all30"
+      }
+    ],
+    "pro": {
+      "sv": "Små barn orkar koncentrera sig ungefär lika många minuter som de är år gamla. En bra samling är kort, har saker att titta på och känna på, och låter barnen röra sig.",
+      "en": "Small children can concentrate for roughly as many minutes as they are years old. A good circle time is short, has things to look at and touch, and lets the children move."
+    }
+  },
+  "fs3": {
+    "g": "bins",
+    "n": {
+      "sv": "Vad lär de sig?",
+      "en": "What are they learning?"
+    },
+    "conn": {
+      "sv": "…ser att lillasyster lär sig räkna när hon delar godis rättvist.",
+      "en": "…notice your little sister learning to count while she shares out sweets fairly."
+    },
+    "how": {
+      "sv": "Du har antecknat vad som hände idag. Sortera: vilken del av läroplanen lär sig barnen av det?",
+      "en": "You've noted down what happened today. Sort it: which part of the curriculum are the children learning?"
+    },
+    "bins": [
+      {
+        "id": "m",
+        "n": {
+          "sv": "Matematik",
+          "en": "Maths"
+        },
+        "c": "#2f6bff",
+        "d": {
+          "sv": "Antal, former, sortera",
+          "en": "Numbers, shapes, sorting"
+        }
+      },
+      {
+        "id": "s",
+        "n": {
+          "sv": "Språk",
+          "en": "Language"
+        },
+        "c": "#ff4fa3",
+        "d": {
+          "sv": "Ord, rim, berätta",
+          "en": "Words, rhymes, stories"
+        }
+      },
+      {
+        "id": "n",
+        "n": {
+          "sv": "Naturvetenskap",
+          "en": "Science"
+        },
+        "c": "#14b37d",
+        "d": {
+          "sv": "Varför händer det?",
+          "en": "Why does it happen?"
+        }
+      },
+      {
+        "id": "v",
+        "n": {
+          "sv": "Samspel",
+          "en": "Getting along"
+        },
+        "c": "#f5a300",
+        "d": {
+          "sv": "Turas om, hjälpa, känslor",
+          "en": "Taking turns, helping, feelings"
+        }
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Tre barn räknar kottar och bråkar om vem som har flest",
+          "en": "Three kids count pine cones and argue about who has most"
+        },
+        "a": "m"
+      },
+      {
+        "t": {
+          "sv": "Sara rimmar på allas namn vid lunchen",
+          "en": "Sara makes rhymes on everyone's name at lunch"
+        },
+        "a": "s"
+      },
+      {
+        "t": {
+          "sv": "De bygger en damm och tittar på vad vattnet gör",
+          "en": "They build a dam and watch what the water does"
+        },
+        "a": "n"
+      },
+      {
+        "t": {
+          "sv": "Två barn turas om med gungan utan att en vuxen säger något",
+          "en": "Two kids take turns on the swing without an adult saying anything"
+        },
+        "a": "v"
+      },
+      {
+        "t": {
+          "sv": "Ali sorterar bilarna från minst till störst",
+          "en": "Ali sorts the cars from smallest to biggest"
+        },
+        "a": "m"
+      },
+      {
+        "t": {
+          "sv": "De leker affär och skriver ”kvitton” med krumelurer",
+          "en": "They play shop and write \"receipts\" in squiggles"
+        },
+        "a": "s"
+      },
+      {
+        "t": {
+          "sv": "”Varför flyter pinnen men inte stenen?”",
+          "en": "\"Why does the stick float but not the stone?\""
+        },
+        "a": "n"
+      },
+      {
+        "t": {
+          "sv": "Ett barn tröstar ett annat som ramlat",
+          "en": "One child comforts another who fell over"
+        },
+        "a": "v"
+      }
+    ],
+    "pro": {
+      "sv": "Det som ser ut som lek är undervisning. Förskolläraren ser vad barnen lär sig, skriver ner det och planerar nästa steg utifrån läroplanen. Det är det som skiljer jobbet från barnvakt.",
+      "en": "What looks like play is teaching. The preschool teacher sees what the children are learning, writes it down and plans the next step from the curriculum. That's what makes the job different from babysitting."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "playable": false,
+  "t": "Lantmätare",
+  "sub": {
+    "sv": "Vet var gränsen går",
+    "en": "Land surveyor"
+  },
+  "sec": "teknik",
+  "r": "RIC",
+  "s": [
+    "outdoor",
+    "data",
+    "things"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Mäta upp marken med GPS och drönare, rita kartor och avgöra var tomtgränser går. Hälften ute i terrängen, hälften vid skärmen med juridik och kartor.",
+    "en": "Measure land with GPS and drones, draw maps and decide where property lines go. Half out in the field, half at a screen with law and maps."
+  },
+  "route": {
+    "sv": "Lantmätarprogrammet, 3 år, eller civilingenjör i lantmäteri, 5 år (t.ex. Lund, Gävle eller Karlstad)",
+    "en": "The surveying programme, 3 years, or an MSc in surveying, 5 years (e.g. Lund, Gävle or Karlstad)"
+  },
+  "workplaces": [
+    "lantmateriet",
+    "stadsbygg"
+  ],
+  "hobbies": [
+    "gaming",
+    "fix"
+  ],
+  "p": "ingenjor",
+  "gem": 1,
+  "sticker": "sticker.svg"
+}

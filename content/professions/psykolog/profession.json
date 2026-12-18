@@ -1,18 +1,229 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Psykolog",
-  "sec": "forsk",
-  "p": "beteende",
-  "r": "SI",
-  "s": ["people", "ideas"],
-  "fc": "sun",
-  "sub": {"sv": "Samtal som hjälper", "en": "Psychologist"},
-  "does": {
-    "sv": "Bedöm och behandla psykisk ohälsa genom samtal och metod.",
-    "en": "Assess and treat mental health problems through conversation and method."
+  "sub": {
+    "sv": "Samtal som hjälper",
+    "en": "Psychologist"
   },
-  "route": {"sv": "5 år plus 1 år PTP", "en": "5 years plus 1 year of supervised practice"},
-  "workplaces": ["gu", "kriminalvarden", "polisen", "ostra", "sahlgrenska", "vardcentral", "ungdomsmott"],
-  "hobbies": [],
-  "sticker": "sticker.svg"
+  "sec": "forsk",
+  "r": "SIA",
+  "s": [
+    "people",
+    "ideas",
+    "desk"
+  ],
+  "fc": "sun",
+  "sticker": "sticker.svg",
+  "does": {
+    "sv": "Ta reda på vad någon mår dåligt av, och behandla det med samtal och beprövade metoder. Lyssna mer än du pratar, och märka det som inte sägs.",
+    "en": "Find out what's making someone feel bad, and treat it with conversation and proven methods. Listen more than you talk, and notice what isn't said."
+  },
+  "workplaces": [
+    "ungdomsmott",
+    "vardcentral",
+    "sahlgrenska",
+    "ostra",
+    "gu",
+    "kriminalvarden",
+    "polisen"
+  ],
+  "hobbies": [
+    "friends",
+    "siblings",
+    "debate"
+  ],
+  "gear": "notebook",
+  "pay": {
+    "sv": "Runt 33 000 kr under det betalda praktikåret (PTP). Som legitimerad psykolog runt 45 000–50 000 kr.",
+    "en": "Around 33,000 kr during the paid practice year (PTP). As a licensed psychologist around 45,000–50,000 kr."
+  },
+  "hours": {
+    "sv": "Mest dagtid. På psykiatrisk akut finns kvällar och jour.",
+    "en": "Mostly daytime. Psychiatric emergency care has evenings and on-call."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus vissa kurser, oftast matte och samhällskunskap. Kolla programmet på antagning.se. Poängen är höga, men många kommer in via högskoleprovet.",
+    "en": "Basic eligibility plus some courses, usually maths and social studies. Check the programme on antagning.se. The cut-offs are high, but many get in through the SweSAT."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Psykologprogrammet (5 år, t.ex. Göteborg, Lund, Umeå eller Karlstad)",
+            "en": "The psychology programme (5 years, e.g. Gothenburg, Lund, Umeå or Karlstad)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "PTP: ett års betald praktik",
+            "en": "PTP: one year of paid practice"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Legitimerad psykolog",
+            "en": "Licensed psychologist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Höj betygen på komvux, eller skriv högskoleprovet flera gånger",
+            "en": "Raise your grades at komvux, or take the SweSAT several times"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Psykologprogrammet",
+            "en": "The psychology programme"
+          },
+          "gate": 1
+        },
+        {
+          "y": 7,
+          "l": {
+            "sv": "Legitimerad psykolog",
+            "en": "Licensed psychologist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Beteendevetare eller socionom (3–3,5 år)",
+            "en": "Behavioural science or social work (3–3.5 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Jobba med människor några år",
+            "en": "Work with people for a few years"
+          },
+          "ty": "work"
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Psykologprogrammet, med erfarenhet",
+            "en": "The psychology programme, with experience"
+          }
+        }
+      ]
+    },
+    {
+      "k": "abroad",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Plugga psykologi utomlands, t.ex. i Danmark",
+            "en": "Study psychology abroad, e.g. in Denmark"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Få utbildningen prövad i Sverige",
+            "en": "Have your degree assessed in Sweden"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Psykolog här",
+            "en": "A psychologist here"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "beteende",
+    "kurator",
+    "socionom",
+    "syv"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "psykologprogrammet",
+      "en": "the psychology programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Skolpsykolog",
+          "en": "School psychologist"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Elevhälsan: utredningar, stöd till lärare och elever.",
+          "en": "Student health: assessments, support for teachers and students."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Organisationspsykolog",
+          "en": "Organisational psychologist"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Ledarskap, grupper och arbetsmiljö på företag.",
+          "en": "Leadership, teams and work environment in companies."
+        }
+      },
+      {
+        "to": "hr",
+        "e": 1,
+        "x": {
+          "sv": "Rekrytering och tester, med psykologkunskap i botten.",
+          "en": "Recruitment and tests, with psychology at the core."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Idrottspsykolog",
+          "en": "Sport psychologist"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Nerver, fokus och comebacks för idrottare.",
+          "en": "Nerves, focus and comebacks for athletes."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Neuropsykolog",
+          "en": "Neuropsychologist"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Specialist på hur hjärnan påverkar beteendet, t.ex. efter en skada.",
+          "en": "Specialist in how the brain affects behaviour, e.g. after an injury."
+        }
+      }
+    ]
+  }
 }

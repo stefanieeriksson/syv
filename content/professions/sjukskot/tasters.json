@@ -1,0 +1,1003 @@
+{
+  "sk1": {
+    "g": "check",
+    "n": {
+      "sv": "Läkemedelsrundan",
+      "en": "The medication round"
+    },
+    "conn": {
+      "sv": "…kollar att det verkligen är din beställning innan du tar påsen från disken.",
+      "en": "…check it's really your order before you grab the bag from the counter."
+    },
+    "how": {
+      "sv": "Sex patienter. Jämför läkarens ordination med det du håller i handen vid sängen. Stämmer allt? Ge den. Något fel? Stoppa, och tryck på raden som är fel.",
+      "en": "Six patients. Compare the doctor's prescription with what you're holding at the bedside. All correct? Give it. Something wrong? Stop, and tap the line that's wrong."
+    },
+    "refN": {
+      "sv": "Ordinationen",
+      "en": "The prescription"
+    },
+    "cardN": {
+      "sv": "Vid sängen",
+      "en": "At the bedside"
+    },
+    "okN": {
+      "sv": "Ge läkemedlet",
+      "en": "Give the medicine"
+    },
+    "stopN": {
+      "sv": "Stopp!",
+      "en": "Stop!"
+    },
+    "cards": [
+      {
+        "title": {
+          "sv": "Sal 1, säng 1",
+          "en": "Room 1, bed 1"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Patient",
+              "en": "Patient"
+            },
+            "v": {
+              "sv": "Gunnel Ek, 1946",
+              "en": "Gunnel Ek, 1946"
+            }
+          },
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Furosemid (vätskedrivande)",
+              "en": "Furosemide (water pill)"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "40 mg",
+              "en": "40 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tid",
+              "en": "Time"
+            },
+            "v": {
+              "sv": "08:00",
+              "en": "08:00"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "Tablett",
+              "en": "Tablet"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Armbandet",
+              "en": "Wristband"
+            },
+            "v": {
+              "sv": "Gunnel Ek, 1946",
+              "en": "Gunnel Ek, 1946"
+            }
+          },
+          {
+            "k": {
+              "sv": "Burken",
+              "en": "The box"
+            },
+            "v": {
+              "sv": "Furosemid 40 mg",
+              "en": "Furosemide 40 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Antal",
+              "en": "How many"
+            },
+            "v": {
+              "sv": "1 tablett",
+              "en": "1 tablet"
+            }
+          },
+          {
+            "k": {
+              "sv": "Klockan",
+              "en": "The time"
+            },
+            "v": {
+              "sv": "08:05",
+              "en": "08:05"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "I munnen, med vatten",
+              "en": "By mouth, with water"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt stämmer: rätt patient, läkemedel, dos, tid och sätt. Ge den.",
+          "en": "All correct: right patient, medicine, dose, time and route. Give it."
+        }
+      },
+      {
+        "title": {
+          "sv": "Sal 1, säng 2",
+          "en": "Room 1, bed 2"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Patient",
+              "en": "Patient"
+            },
+            "v": {
+              "sv": "Ali Hassan, 1958",
+              "en": "Ali Hassan, 1958"
+            }
+          },
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Paracetamol",
+              "en": "Paracetamol"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "1 g",
+              "en": "1 g"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tid",
+              "en": "Time"
+            },
+            "v": {
+              "sv": "08:00",
+              "en": "08:00"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "Tablett",
+              "en": "Tablet"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Armbandet",
+              "en": "Wristband"
+            },
+            "v": {
+              "sv": "Ali Hassan, 1958",
+              "en": "Ali Hassan, 1958"
+            }
+          },
+          {
+            "k": {
+              "sv": "Burken",
+              "en": "The box"
+            },
+            "v": {
+              "sv": "Paracetamol 500 mg",
+              "en": "Paracetamol 500 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Antal",
+              "en": "How many"
+            },
+            "v": {
+              "sv": "4 tabletter",
+              "en": "4 tablets"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Klockan",
+              "en": "The time"
+            },
+            "v": {
+              "sv": "08:10",
+              "en": "08:10"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "I munnen, med vatten",
+              "en": "By mouth, with water"
+            }
+          }
+        ],
+        "why": {
+          "sv": "4 × 500 mg = 2 g, dubbla dosen. 1 g är 2 tabletter. Huvudräkning räddar levrar.",
+          "en": "4 × 500 mg = 2 g, double the dose. 1 g is 2 tablets. Mental maths saves livers."
+        }
+      },
+      {
+        "title": {
+          "sv": "Sal 3, säng 1",
+          "en": "Room 3, bed 1"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Patient",
+              "en": "Patient"
+            },
+            "v": {
+              "sv": "Karin Lund, 1939",
+              "en": "Karin Lund, 1939"
+            }
+          },
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Waran (blodförtunnande)",
+              "en": "Warfarin (blood thinner)"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "2,5 mg",
+              "en": "2.5 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tid",
+              "en": "Time"
+            },
+            "v": {
+              "sv": "08:00",
+              "en": "08:00"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "Tablett",
+              "en": "Tablet"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Armbandet",
+              "en": "Wristband"
+            },
+            "v": {
+              "sv": "Karin Lindh, 1941",
+              "en": "Karin Lindh, 1941"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Burken",
+              "en": "The box"
+            },
+            "v": {
+              "sv": "Waran 2,5 mg",
+              "en": "Warfarin 2.5 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Antal",
+              "en": "How many"
+            },
+            "v": {
+              "sv": "1 tablett",
+              "en": "1 tablet"
+            }
+          },
+          {
+            "k": {
+              "sv": "Klockan",
+              "en": "The time"
+            },
+            "v": {
+              "sv": "08:15",
+              "en": "08:15"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "I munnen, med vatten",
+              "en": "By mouth, with water"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Fel patient! Karin Lund och Karin Lindh ligger i samma sal. Därför läser man armbandet varje gång, även när man ”vet”.",
+          "en": "Wrong patient! Karin Lund and Karin Lindh are in the same room. That's why you read the wristband every time, even when you \"know\"."
+        }
+      },
+      {
+        "title": {
+          "sv": "Sal 4",
+          "en": "Room 4"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Patient",
+              "en": "Patient"
+            },
+            "v": {
+              "sv": "Erik Ström, 1977",
+              "en": "Erik Ström, 1977"
+            }
+          },
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Insulin, snabbverkande",
+              "en": "Insulin, fast-acting"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "6 enheter",
+              "en": "6 units"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tid",
+              "en": "Time"
+            },
+            "v": {
+              "sv": "Till frukosten",
+              "en": "With breakfast"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "Under huden",
+              "en": "Under the skin"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Armbandet",
+              "en": "Wristband"
+            },
+            "v": {
+              "sv": "Erik Ström, 1977",
+              "en": "Erik Ström, 1977"
+            }
+          },
+          {
+            "k": {
+              "sv": "Pennan",
+              "en": "The pen"
+            },
+            "v": {
+              "sv": "Insulin, snabbverkande",
+              "en": "Insulin, fast-acting"
+            }
+          },
+          {
+            "k": {
+              "sv": "Inställt",
+              "en": "Set to"
+            },
+            "v": {
+              "sv": "6 enheter",
+              "en": "6 units"
+            }
+          },
+          {
+            "k": {
+              "sv": "Frukosten",
+              "en": "Breakfast"
+            },
+            "v": {
+              "sv": "Mår illa, vill inte äta något",
+              "en": "Feels sick, won't eat anything"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "Under huden på magen",
+              "en": "Under the skin on the belly"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Snabbverkande insulin utan mat kan ge farligt lågt blodsocker. Mät blodsockret och prata med läkaren först. Att läsa situationen är också att läsa ordinationen.",
+          "en": "Fast-acting insulin without food can cause dangerously low blood sugar. Measure his blood sugar and talk to the doctor first. Reading the situation is part of reading the prescription."
+        }
+      },
+      {
+        "title": {
+          "sv": "Sal 5",
+          "en": "Room 5"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Patient",
+              "en": "Patient"
+            },
+            "v": {
+              "sv": "Maja Berg, 2001",
+              "en": "Maja Berg, 2001"
+            }
+          },
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Amoxicillin (antibiotika)",
+              "en": "Amoxicillin (antibiotic)"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "750 mg",
+              "en": "750 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tid",
+              "en": "Time"
+            },
+            "v": {
+              "sv": "08:00",
+              "en": "08:00"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "Tablett",
+              "en": "Tablet"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Armbandet",
+              "en": "Wristband"
+            },
+            "v": {
+              "sv": "Maja Berg, 2001",
+              "en": "Maja Berg, 2001"
+            }
+          },
+          {
+            "k": {
+              "sv": "Burken",
+              "en": "The box"
+            },
+            "v": {
+              "sv": "Amoxicillin 750 mg",
+              "en": "Amoxicillin 750 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Antal",
+              "en": "How many"
+            },
+            "v": {
+              "sv": "1 tablett",
+              "en": "1 tablet"
+            }
+          },
+          {
+            "k": {
+              "sv": "Journalen",
+              "en": "Her records"
+            },
+            "v": {
+              "sv": "Varning: penicillinallergi",
+              "en": "Warning: penicillin allergy"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "I munnen, med vatten",
+              "en": "By mouth, with water"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Amoxicillin är ett penicillin. Allergin står i journalen, men den hade missats. Stoppa och ring läkaren.",
+          "en": "Amoxicillin is a penicillin. The allergy is in her records, but it had been missed. Stop and call the doctor."
+        }
+      },
+      {
+        "title": {
+          "sv": "Sal 6",
+          "en": "Room 6"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Patient",
+              "en": "Patient"
+            },
+            "v": {
+              "sv": "Olle Nyström, 1952",
+              "en": "Olle Nyström, 1952"
+            }
+          },
+          {
+            "k": {
+              "sv": "Läkemedel",
+              "en": "Medicine"
+            },
+            "v": {
+              "sv": "Morfin (smärtlindring)",
+              "en": "Morphine (pain relief)"
+            }
+          },
+          {
+            "k": {
+              "sv": "Dos",
+              "en": "Dose"
+            },
+            "v": {
+              "sv": "5 mg vid behov",
+              "en": "5 mg when needed"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tid",
+              "en": "Time"
+            },
+            "v": {
+              "sv": "När han har ont",
+              "en": "When he's in pain"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "Under huden",
+              "en": "Under the skin"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Armbandet",
+              "en": "Wristband"
+            },
+            "v": {
+              "sv": "Olle Nyström, 1952",
+              "en": "Olle Nyström, 1952"
+            }
+          },
+          {
+            "k": {
+              "sv": "Sprutan",
+              "en": "The syringe"
+            },
+            "v": {
+              "sv": "Morfin 5 mg",
+              "en": "Morphine 5 mg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Smärtan",
+              "en": "His pain"
+            },
+            "v": {
+              "sv": "7 av 10, efter operationen",
+              "en": "7 out of 10, after surgery"
+            }
+          },
+          {
+            "k": {
+              "sv": "Senast",
+              "en": "Last dose"
+            },
+            "v": {
+              "sv": "För fyra timmar sen",
+              "en": "Four hours ago"
+            }
+          },
+          {
+            "k": {
+              "sv": "Hur",
+              "en": "How"
+            },
+            "v": {
+              "sv": "Under huden",
+              "en": "Under the skin"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt stämmer, och han har ont. ”Vid behov” betyder att du bedömer när. Ge den, och följ upp om en halvtimme.",
+          "en": "All correct, and he's in pain. \"When needed\" means you judge when. Give it, and follow up in half an hour."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Sjuksköterskor kollar ”de fem R:en” varje gång: rätt patient, rätt läkemedel, rätt dos, rätt tid och rätt sätt. Det är inte misstro mot någon. Det är så man slipper göra fel när man är trött, stressad och blir avbruten trettio gånger.",
+      "en": "Nurses check \"the five rights\" every time: right patient, right medicine, right dose, right time and right route. It isn't distrust. It's how you avoid mistakes when you're tired, stressed and interrupted thirty times."
+    }
+  },
+  "sk2": {
+    "g": "lanes",
+    "n": {
+      "sv": "Ringklockorna",
+      "en": "The call bells"
+    },
+    "theme": "er",
+    "qn": {
+      "sv": "Det ringer",
+      "en": "Bells ringing"
+    },
+    "every": 3000,
+    "conn": {
+      "sv": "…har tre kompisar som skriver samtidigt och måste välja vem som behöver svar nu.",
+      "en": "…have three friends messaging at once and have to choose who needs an answer now."
+    },
+    "how": {
+      "sv": "Klockorna ringer, en i taget. Tryck på en och sen på hur bråttom det är. Allt måste inte du göra själv.",
+      "en": "The bells ring one at a time. Tap one, then how urgent it is. You don't have to do everything yourself."
+    },
+    "lanes": [
+      {
+        "id": "r",
+        "c": "#ff3b30",
+        "n": {
+          "sv": "Nu, spring",
+          "en": "Now, run"
+        }
+      },
+      {
+        "id": "o",
+        "c": "#ff8a1f",
+        "n": {
+          "sv": "Inom fem minuter",
+          "en": "Within five minutes"
+        }
+      },
+      {
+        "id": "y",
+        "c": "#8b4dff",
+        "n": {
+          "sv": "Undersköterskan tar det",
+          "en": "The assistant nurse takes it"
+        }
+      },
+      {
+        "id": "g",
+        "c": "#14b37d",
+        "n": {
+          "sv": "När du hinner",
+          "en": "When you have time"
+        }
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Sal 2: ”Jag har så ont i bröstet.”",
+          "en": "Room 2: \"My chest hurts so much.\""
+        },
+        "a": "r",
+        "k": {
+          "sv": "Bröstsmärta går alltid först, tills ni vet att det inte är hjärtat.",
+          "en": "Chest pain always comes first, until you know it isn't the heart."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sal 1: vill ha mer kaffe",
+          "en": "Room 1: wants more coffee"
+        },
+        "a": "y",
+        "k": {
+          "sv": "Viktigt för honom, men inte din uppgift just nu.",
+          "en": "Matters to him, but not your job right now."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sal 4: droppet piper, påsen är tom",
+          "en": "Room 4: the drip is beeping, the bag is empty"
+        },
+        "a": "o",
+        "k": {
+          "sv": "Byt påse snart, men ingen fara på en minut.",
+          "en": "Change the bag soon, but no danger for a minute."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sal 3: förvirrad man försöker kliva ur sängen, har fallit förut",
+          "en": "Room 3: confused man trying to climb out of bed, has fallen before"
+        },
+        "a": "r",
+        "k": {
+          "sv": "Ett fall kan bli en bruten höft. Spring.",
+          "en": "A fall can mean a broken hip. Run."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sal 6: behöver hjälp till toaletten",
+          "en": "Room 6: needs help to the toilet"
+        },
+        "a": "y",
+        "k": {
+          "sv": "Undersköterskan är proffs på det här. Delegera.",
+          "en": "The assistant nurse is a pro at this. Delegate."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sal 5: blodsocker 3,1, svettig och skakig",
+          "en": "Room 5: blood sugar 3.1, sweaty and shaky"
+        },
+        "a": "r",
+        "k": {
+          "sv": "Lågt blodsocker kan gå snabbt. Socker nu.",
+          "en": "Low blood sugar can turn fast. Sugar now."
+        }
+      },
+      {
+        "t": {
+          "sv": "Telefonen: dottern undrar hur pappa mår",
+          "en": "Phone: a daughter wondering how her dad is"
+        },
+        "a": "g",
+        "k": {
+          "sv": "Ring tillbaka efter rundan, och gör det verkligen.",
+          "en": "Call back after the round, and actually do it."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sal 1: säger att det kliar och är rött kring infarten",
+          "en": "Room 1: says it's itchy and red around the IV"
+        },
+        "a": "o",
+        "k": {
+          "sv": "Kan vara en infektion. Titta snart.",
+          "en": "Could be an infection. Check soon."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En sjuksköterska prioriterar hela tiden: livshotande först, sen det som kan bli värre, sen resten. Och hon gör inte allt själv. Att delegera till undersköterskan är inte lathet, det är så avdelningen hinner med.",
+      "en": "A nurse prioritises all the time: life-threatening first, then what could get worse, then the rest. And she doesn't do it all herself. Delegating to the assistant nurse isn't laziness, it's how the ward keeps up."
+    }
+  },
+  "sk3": {
+    "g": "bins",
+    "n": {
+      "sv": "Rapporten till läkaren",
+      "en": "The report to the doctor"
+    },
+    "conn": {
+      "sv": "…ringer någon och måste förklara snabbt vad som hänt, utan att börja med vad du åt till frukost.",
+      "en": "…call someone and have to explain quickly what happened, without starting with what you had for breakfast."
+    },
+    "how": {
+      "sv": "Fru Ali blir sämre och du ringer läkaren. Sortera det du ska säga enligt SBAR: Situation, Bakgrund, Aktuellt, Rekommendation.",
+      "en": "Mrs Ali is getting worse and you call the doctor. Sort what you'll say using SBAR: Situation, Background, Assessment, Recommendation."
+    },
+    "bins": [
+      {
+        "id": "s",
+        "n": {
+          "sv": "S: Situation",
+          "en": "S: Situation"
+        },
+        "c": "#ff5a4e",
+        "d": {
+          "sv": "Vem och vad händer nu",
+          "en": "Who, and what's happening now"
+        }
+      },
+      {
+        "id": "b",
+        "n": {
+          "sv": "B: Bakgrund",
+          "en": "B: Background"
+        },
+        "c": "#2f6bff",
+        "d": {
+          "sv": "Varför hon är här",
+          "en": "Why she's here"
+        }
+      },
+      {
+        "id": "a",
+        "n": {
+          "sv": "A: Aktuellt",
+          "en": "A: Assessment"
+        },
+        "c": "#f5a300",
+        "d": {
+          "sv": "Värdena och din bedömning",
+          "en": "The readings and your judgement"
+        }
+      },
+      {
+        "id": "r",
+        "n": {
+          "sv": "R: Rekommendation",
+          "en": "R: Recommendation"
+        },
+        "c": "#14b37d",
+        "d": {
+          "sv": "Vad du vill ska hända",
+          "en": "What you want to happen"
+        }
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Jag ringer om Fatima Ali, 71, på sal 2. Hon har svårt att andas.",
+          "en": "I'm calling about Fatima Ali, 71, in room 2. She's struggling to breathe."
+        },
+        "a": "s"
+      },
+      {
+        "t": {
+          "sv": "Det har blivit värre den senaste timmen.",
+          "en": "It has got worse over the last hour."
+        },
+        "a": "s"
+      },
+      {
+        "t": {
+          "sv": "Hon kom in i går med feber och har KOL sen tidigare.",
+          "en": "She came in yesterday with a fever and already has COPD."
+        },
+        "a": "b"
+      },
+      {
+        "t": {
+          "sv": "Hon har fått antibiotika sedan i går kväll.",
+          "en": "She's been on antibiotics since last night."
+        },
+        "a": "b"
+      },
+      {
+        "t": {
+          "sv": "Andning 28 i minuten, syremättnad 89 % med 2 liter syrgas, puls 114.",
+          "en": "Breathing 28 a minute, oxygen 89% on 2 litres, pulse 114."
+        },
+        "a": "a"
+      },
+      {
+        "t": {
+          "sv": "Jag bedömer att hon blir sämre.",
+          "en": "My assessment is that she's getting worse."
+        },
+        "a": "a"
+      },
+      {
+        "t": {
+          "sv": "Jag vill att du kommer och tittar på henne inom 15 minuter.",
+          "en": "I want you to come and see her within 15 minutes."
+        },
+        "a": "r"
+      },
+      {
+        "t": {
+          "sv": "Ska vi ta nya blodprover och en lungröntgen?",
+          "en": "Should we take new blood tests and a chest X-ray?"
+        },
+        "a": "r"
+      }
+    ],
+    "pro": {
+      "sv": "SBAR är hur vården pratar när det är bråttom. Den som ringer ska kunna säga allt viktigt på en minut, och avsluta med vad hon vill. ”Jag vill att du kommer” är inte att vara jobbig. Det är att ta ansvar för patienten.",
+      "en": "SBAR is how healthcare talks when it's urgent. The caller should say everything important in a minute, and end with what she wants. \"I want you to come\" isn't being pushy. It's taking responsibility for the patient."
+    }
+  }
+}

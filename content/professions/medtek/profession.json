@@ -4,15 +4,30 @@
   "sec": "teknik",
   "p": "lakare",
   "r": "RIC",
-  "s": ["things", "moving"],
+  "s": [
+    "things",
+    "moving"
+  ],
   "fc": "sun",
-  "sub": {"sv": "Sjukhusets maskiner", "en": "Medical device engineer"},
+  "sub": {
+    "sv": "Sjukhusets maskiner",
+    "en": "Medical device engineer"
+  },
   "does": {
     "sv": "Håller sjukhusets maskiner vid liv: respiratorer, röntgen, pumpar.",
     "en": "Keep the hospital's machines alive: ventilators, scanners, pumps."
   },
-  "route": {"sv": "Högskoleingenjör (3 år) eller YH", "en": "Bachelor of engineering (3 years) or YH"},
-  "workplaces": ["molndalsjh", "sahlgrenska", "teknikkonsult"],
-  "hobbies": ["fix"],
+  "route": {
+    "sv": "Civilingenjör eller högskoleingenjör i medicinsk teknik, 3–5 år (t.ex. Göteborg, Linköping eller Umeå)",
+    "en": "MSc or BSc in medical engineering, 3–5 years (e.g. Gothenburg, Linköping or Umeå)"
+  },
+  "workplaces": [
+    "molndalsjh",
+    "sahlgrenska",
+    "teknikkonsult"
+  ],
+  "hobbies": [
+    "fix"
+  ],
   "sticker": "sticker.svg"
 }

@@ -1,0 +1,229 @@
+{
+  "playable": true,
+  "t": "Arkitekt",
+  "sub": {
+    "sv": "Ritar husen vi ska leva i",
+    "en": "Architect"
+  },
+  "sec": "kultur",
+  "r": "AIR",
+  "s": [
+    "ideas",
+    "desk",
+    "things"
+  ],
+  "fc": "cloud",
+  "does": {
+    "sv": "Rita hus och lägenheter som funkar för dem som ska bo där, går att bygga för pengarna och klarar alla regler. Hälften är skiss och form, hälften förhandling.",
+    "en": "Design buildings and flats that work for the people who'll live there, can be built for the money and meet every rule. Half sketching and form, half negotiation."
+  },
+  "workplaces": [
+    "arkitekt",
+    "stadsbygg",
+    "bygg",
+    "teknikkonsult",
+    "chalmers"
+  ],
+  "hobbies": [
+    "draw",
+    "gaming",
+    "video"
+  ],
+  "gear": "glasses",
+  "pay": {
+    "sv": "Runt 36 000 kr som ny, 45 000–55 000 kr med erfarenhet.",
+    "en": "Around 36,000 kr as a new graduate, 45,000–55,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Mest kontorstider. Inför en tävling eller ett bygglov kan det bli sena kvällar.",
+    "en": "Mostly office hours. Before a competition or a planning application it can mean late evenings."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus oftast Matematik 3. Flera skolor har också ett arbetsprov: du skickar in skisser och modeller. Kolla antagning.se.",
+    "en": "Basic eligibility plus usually Maths 3. Several schools also have a work test: you send in sketches and models. Check antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Arkitektur, kandidat (3 år, t.ex. Chalmers, LTH eller KTH)",
+            "en": "Architecture, bachelor's (3 years, e.g. Chalmers, LTH or KTH)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Master i arkitektur (2 år)",
+            "en": "Master's in architecture (2 years)"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Arkitekt",
+            "en": "Architect"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Civilingenjör, arkitektur och teknik (5 år, Chalmers)",
+            "en": "MSc Eng, architecture and engineering (5 years, Chalmers)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Arkitekt med ingenjörskoll",
+            "en": "An architect with engineering know-how"
+          }
+        }
+      ]
+    },
+    {
+      "k": "folk",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Folkhögskola med konst- eller arkitekturlinje",
+            "en": "Folk high school with an art or architecture course"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Bygg en portfolio inför arbetsprovet",
+            "en": "Build a portfolio for the work test"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Arkitektutbildningen",
+            "en": "Architecture school"
+          },
+          "gate": 1
+        },
+        {
+          "y": 7,
+          "l": {
+            "sv": "Arkitekt",
+            "en": "Architect"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Högskoleingenjör i byggteknik (3 år)",
+            "en": "BSc Eng in building engineering (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Jobba på ett konsultföretag",
+            "en": "Work at a consultancy"
+          },
+          "ty": "work"
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Byggnadsingenjör nära arkitekterna, eller plugga vidare",
+            "en": "A building engineer close to the architects, or study on"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "ingenjor",
+    "landskap",
+    "produktdes",
+    "lantmatare",
+    "trafik"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "arkitektutbildningen",
+      "en": "architecture school"
+    },
+    "p": [
+      {
+        "to": "landskap",
+        "e": 2,
+        "x": {
+          "sv": "Parker och gårdar istället för hus: en egen utbildning, men nära.",
+          "en": "Parks and courtyards instead of buildings: its own programme, but close."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Stadsplanerare",
+          "en": "Urban planner"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Hela kvarter och stadsdelar, ofta på kommunen.",
+          "en": "Whole blocks and districts, often at the council."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Inredningsarkitekt",
+          "en": "Interior architect"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Rummen inifrån: butiker, kontor, restauranger.",
+          "en": "Rooms from the inside: shops, offices, restaurants."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "3D-visualiserare",
+          "en": "3D visualiser"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Gör husen verkliga i bilder innan de byggs.",
+          "en": "Makes buildings real in images before they're built."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Miljödesigner för spel",
+          "en": "Environment designer for games"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Städer och världar som aldrig ska byggas på riktigt.",
+          "en": "Cities and worlds that will never really be built."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

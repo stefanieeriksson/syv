@@ -1,0 +1,467 @@
+{
+  "fy1": {
+    "g": "body",
+    "n": {
+      "sv": "Var sitter felet?",
+      "en": "Where does it come from?"
+    },
+    "conn": {
+      "sv": "…märker att det är fel kabel och inte fel laddare när mobilen inte laddar.",
+      "en": "…notice it's the cable and not the charger when your phone won't charge."
+    },
+    "how": {
+      "sv": "Tre patienter. Det röda visar var det gör ont, men det är inte alltid där felet sitter. Välj två undersökningar, och tryck sen på kroppen där problemet börjar.",
+      "en": "Three patients. The red shows where it hurts, but that isn't always where the problem is. Pick two checks, then tap the body where the problem starts."
+    },
+    "cases": [
+      {
+        "who": {
+          "sv": "Sara, 23, löpare.",
+          "en": "Sara, 23, runner."
+        },
+        "story": {
+          "sv": "Ont på utsidan av höger knä efter fem kilometer. Inget slag, ingen svullnad.",
+          "en": "Pain on the outside of her right knee after five kilometres. No knock, no swelling."
+        },
+        "hurt": [
+          "kneeL"
+        ],
+        "picks": 2,
+        "tests": [
+          {
+            "t": {
+              "sv": "Tryck på knät",
+              "en": "Press on the knee"
+            },
+            "ic": "eye",
+            "k": {
+              "sv": "Ömt på utsidan, ovanför leden.",
+              "en": "Tender on the outside, above the joint."
+            }
+          },
+          {
+            "t": {
+              "sv": "Be henne stå på ett ben och böja knät",
+              "en": "Ask her to stand on one leg and bend the knee"
+            },
+            "ic": "run",
+            "k": {
+              "sv": "Knät viker inåt och höften sjunker.",
+              "en": "The knee caves in and the hip drops."
+            }
+          },
+          {
+            "t": {
+              "sv": "Fråga om skorna",
+              "en": "Ask about her shoes"
+            },
+            "ic": "check",
+            "k": {
+              "sv": "Nya skor för en månad sen.",
+              "en": "New shoes a month ago."
+            }
+          },
+          {
+            "t": {
+              "sv": "Testa höftmusklerna",
+              "en": "Test the hip muscles"
+            },
+            "ic": "bolt",
+            "k": {
+              "sv": "Tydligt svagare på höger sida.",
+              "en": "Clearly weaker on the right side."
+            }
+          }
+        ],
+        "a": "hipL",
+        "why": {
+          "sv": "Det gör ont i knät, men felet sitter i höften: svaga sätesmuskler låter knät vika in. Träna höften, så släpper knät.",
+          "en": "It hurts in the knee, but the problem is in the hip: weak glutes let the knee cave in. Train the hip and the knee settles."
+        }
+      },
+      {
+        "who": {
+          "sv": "Oskar, 45, jobbar vid datorn.",
+          "en": "Oskar, 45, works at a computer."
+        },
+        "story": {
+          "sv": "Huvudvärk varje eftermiddag och ont mellan skulderbladen.",
+          "en": "A headache every afternoon and pain between his shoulder blades."
+        },
+        "hurt": [
+          "head",
+          "upperback"
+        ],
+        "picks": 2,
+        "tests": [
+          {
+            "t": {
+              "sv": "Titta på hur han sitter",
+              "en": "Look at how he sits"
+            },
+            "ic": "laptop",
+            "k": {
+              "sv": "Hakan framskjuten, axlarna framåt, skärmen för lågt.",
+              "en": "Chin pushed forward, shoulders rounded, screen too low."
+            }
+          },
+          {
+            "t": {
+              "sv": "Böj och vrid nacken",
+              "en": "Bend and turn the neck"
+            },
+            "ic": "undo",
+            "k": {
+              "sv": "Stel, och det gör ont i ytterlägena.",
+              "en": "Stiff, and it hurts at the end of the range."
+            }
+          },
+          {
+            "t": {
+              "sv": "Fråga om sömnen",
+              "en": "Ask about sleep"
+            },
+            "ic": "sleep",
+            "k": {
+              "sv": "Sover okej.",
+              "en": "Sleeps fine."
+            }
+          },
+          {
+            "t": {
+              "sv": "Känn på käken",
+              "en": "Feel the jaw"
+            },
+            "ic": "eye",
+            "k": {
+              "sv": "Inget särskilt.",
+              "en": "Nothing special."
+            }
+          }
+        ],
+        "a": "neck",
+        "why": {
+          "sv": "Nacken. Ett framskjutet huvud belastar nacken hela dagen och ger huvudvärk. Skärmhöjd, pauser och nackövningar.",
+          "en": "The neck. A forward head loads the neck all day and causes headaches. Screen height, breaks and neck exercises."
+        }
+      },
+      {
+        "who": {
+          "sv": "Lina, 16, handboll.",
+          "en": "Lina, 16, handball."
+        },
+        "story": {
+          "sv": "Ont i vänster axel när hon skjuter. Ingen skada hon minns.",
+          "en": "Pain in her left shoulder when she shoots. No injury she can remember."
+        },
+        "hurt": [
+          "shoulderR"
+        ],
+        "picks": 2,
+        "tests": [
+          {
+            "t": {
+              "sv": "Testa axelns rörlighet",
+              "en": "Test the shoulder's movement"
+            },
+            "ic": "undo",
+            "k": {
+              "sv": "Full rörlighet, men det knäpper högt upp.",
+              "en": "Full movement, but it clicks up high."
+            }
+          },
+          {
+            "t": {
+              "sv": "Titta på skulderbladet bakifrån",
+              "en": "Look at the shoulder blade from behind"
+            },
+            "ic": "eye",
+            "k": {
+              "sv": "Skulderbladet sticker ut när hon lyfter armen.",
+              "en": "The shoulder blade sticks out when she lifts her arm."
+            }
+          },
+          {
+            "t": {
+              "sv": "Fråga hur mycket hon tränar",
+              "en": "Ask how much she trains"
+            },
+            "ic": "clock",
+            "k": {
+              "sv": "Sex dagar i veckan sen i höstas.",
+              "en": "Six days a week since the autumn."
+            }
+          },
+          {
+            "t": {
+              "sv": "Känn på armbågen",
+              "en": "Feel the elbow"
+            },
+            "ic": "eye",
+            "k": {
+              "sv": "Inget ömt.",
+              "en": "Nothing tender."
+            }
+          }
+        ],
+        "a": "upperback",
+        "why": {
+          "sv": "Musklerna runt skulderbladet orkar inte hålla det på plats, så axeln kläms. Felet sitter i ryggen. Och sex dagar i veckan är mycket för en 16-åring.",
+          "en": "The muscles around the shoulder blade can't hold it in place, so the shoulder gets pinched. The problem is in the back. And six days a week is a lot for a 16-year-old."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Där det gör ont är inte alltid där felet sitter. En fysioterapeut tittar på hela kedjan: höften styr knät, skulderbladet styr axeln, hur du sitter styr nacken. Och hon frågar alltid om vardagen, för där finns ofta svaret.",
+      "en": "Where it hurts isn't always where the problem is. A physio looks at the whole chain: the hip steers the knee, the shoulder blade steers the shoulder, how you sit steers the neck. And she always asks about everyday life, because that's often where the answer is."
+    }
+  },
+  "fy2": {
+    "g": "rehab",
+    "n": {
+      "sv": "Rehabplanen",
+      "en": "The rehab plan"
+    },
+    "weeks": 8,
+    "goal": 80,
+    "maxPain": 40,
+    "cap0": 1,
+    "str0": 20,
+    "pain0": 30,
+    "conn": {
+      "sv": "…börjar träna inför ett lopp och märker att för mycket för tidigt ger ont, och för lite ger ingenting.",
+      "en": "…start training for a race and notice too much too soon hurts, and too little does nothing."
+    },
+    "how": {
+      "sv": "Elins knä ska bli starkt igen. Välj hur hårt hon tränar varje vecka och kör veckan. Staplarna är styrkan, den röda linjen smärtan.",
+      "en": "Elin's knee needs to get strong again. Choose how hard she trains each week and run the week. The bars are strength, the red line is pain."
+    },
+    "levels": [
+      {
+        "n": {
+          "sv": "Vila",
+          "en": "Rest"
+        },
+        "d": {
+          "sv": "Soffan",
+          "en": "The sofa"
+        }
+      },
+      {
+        "n": {
+          "sv": "Lätt",
+          "en": "Easy"
+        },
+        "d": {
+          "sv": "Cykla, balans",
+          "en": "Cycling, balance"
+        }
+      },
+      {
+        "n": {
+          "sv": "Medel",
+          "en": "Medium"
+        },
+        "d": {
+          "sv": "Knäböj, utfall",
+          "en": "Squats, lunges"
+        }
+      },
+      {
+        "n": {
+          "sv": "Tungt",
+          "en": "Hard"
+        },
+        "d": {
+          "sv": "Hopp, löpning",
+          "en": "Jumps, running"
+        }
+      }
+    ],
+    "say": {
+      "rest": {
+        "sv": "”Skönt. Men knät blir inte starkare av soffan.”",
+        "en": "\"Nice. But the sofa won't make my knee stronger.\""
+      },
+      "over": {
+        "sv": "”Aj! Knät svullnade efter träningen.” Ni får backa.",
+        "en": "\"Ow! The knee swelled up after training.\" Time to step back."
+      },
+      "push": {
+        "sv": "”Det tog emot, men det gick!” Hon är stolt.",
+        "en": "\"That was tough, but I did it!\" She's proud."
+      },
+      "easy": {
+        "sv": "”Lagom. Känns lite starkare.”",
+        "en": "\"About right. Feels a bit stronger.\""
+      },
+      "under": {
+        "sv": "”Lätt som en plätt. Lite för lätt, kanske?”",
+        "en": "\"Easy peasy. Maybe a bit too easy?\""
+      }
+    },
+    "pro": {
+      "sv": "Rehab handlar om att öka belastningen lagom mycket, vecka för vecka. Lite ont under träning är okej, men svullnad dagen efter betyder för mycket. För lite gör ingen nytta alls. Och det tar tid: ett korsband tar nästan ett år.",
+      "en": "Rehab is about raising the load just enough, week by week. A little pain during training is fine, but swelling the next day means too much. Too little does nothing at all. And it takes time: a cruciate ligament takes almost a year."
+    }
+  },
+  "fy3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Varför blev det inte av?",
+      "en": "Why didn't it happen?"
+    },
+    "conn": {
+      "sv": "…peppar en kompis som tänkte börja träna men aldrig kommer iväg, utan att tjata.",
+      "en": "…encourage a friend who meant to start training but never gets going, without nagging."
+    },
+    "how": {
+      "sv": "Ahmed är tillbaka. Han har inte gjort övningarna. Välj vad du säger. Mätaren visar hans motivation.",
+      "en": "Ahmed is back. He hasn't done the exercises. Choose what you say. The meter shows his motivation."
+    },
+    "meter": {
+      "n": {
+        "sv": "Motivation",
+        "en": "Motivation"
+      },
+      "start": 30,
+      "lo": {
+        "sv": "Ger upp",
+        "en": "Gives up"
+      },
+      "hi": {
+        "sv": "Kör!",
+        "en": "Let's go!"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Ahmed: ”Jag har inte gjort dem. Det hjälper ändå inte.”",
+          "en": "Ahmed: \"I haven't done them. They don't help anyway.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Då blir du inte bättre heller.”",
+              "en": "\"Then you won't get better either.\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "”Toppen. Då kan jag lika gärna gå hem.”",
+              "en": "\"Great. Then I might as well go home.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Okej. Vad var det som gjorde att det inte blev av?”",
+              "en": "\"Okay. What got in the way?\""
+            },
+            "d": 25,
+            "r": {
+              "sv": "”…De tar typ 20 minuter, och jag kommer hem sju.”",
+              "en": "\"…They take like 20 minutes, and I get home at seven.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Här är fem nya övningar istället.”",
+              "en": "\"Here are five new exercises instead.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "”Fem till? Jag gjorde ju inte ens de första.”",
+              "en": "\"Five more? I didn't even do the first ones.\""
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "”Och jag vet inte ens om jag gör dem rätt.”",
+          "en": "\"And I don't even know if I'm doing them right.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Visa mig, så kollar vi tillsammans.”",
+              "en": "\"Show me, and we'll check together.\""
+            },
+            "d": 20,
+            "r": {
+              "sv": "Han gör en. Den är nästan rätt. Han ser lättad ut.",
+              "en": "He does one. It's almost right. He looks relieved."
+            }
+          },
+          {
+            "t": {
+              "sv": "”Det står ju på pappret.”",
+              "en": "\"It's on the sheet.\""
+            },
+            "d": -10,
+            "r": {
+              "sv": "”Pappret ligger i bilen. Tror jag.”",
+              "en": "\"The sheet's in the car. I think.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Alla gör fel i början.”",
+              "en": "\"Everyone gets it wrong at first.\""
+            },
+            "d": 5,
+            "r": {
+              "sv": "”Okej… men hur vet jag då?”",
+              "en": "\"Okay… but how do I know, then?\""
+            }
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "”Men om jag bara har fem minuter?”",
+          "en": "\"But what if I only have five minutes?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Välj den viktigaste och gör den medan du borstar tänderna.”",
+              "en": "\"Pick the most important one and do it while you brush your teeth.\""
+            },
+            "d": 25,
+            "r": {
+              "sv": "”Den klarar jag. Två gånger om dagen, typ.”",
+              "en": "\"I can do that. Twice a day, like.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Fem minuter räcker inte.”",
+              "en": "\"Five minutes isn't enough.\""
+            },
+            "d": -15,
+            "r": {
+              "sv": "”Då gör jag inget alls.”",
+              "en": "\"Then I'll do nothing at all.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "”Då får du prioritera.”",
+              "en": "\"Then you'll have to prioritise.\""
+            },
+            "d": -5,
+            "r": {
+              "sv": "Han suckar och tittar på klockan.",
+              "en": "He sighs and looks at the clock."
+            }
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Fysioterapeuter använder motiverande samtal: fråga i stället för att tjata, ta reda på vad som stoppar, och gör planen så liten att den blir av. Den bästa övningen är den som faktiskt görs.",
+      "en": "Physios use motivational interviewing: ask instead of nagging, find out what's in the way, and make the plan so small that it actually happens. The best exercise is the one that gets done."
+    }
+  }
+}

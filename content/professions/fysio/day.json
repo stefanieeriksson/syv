@@ -1,0 +1,204 @@
+{
+  "who": {
+    "sv": "Fysioterapeut på en mottagning i Frölunda, plus kvällar med ett fotbollslag",
+    "en": "Physiotherapist at a clinic in Frölunda, plus evenings with a football team"
+  },
+  "steps": [
+    {
+      "tm": "07:45",
+      "sc": "physio",
+      "x": {
+        "sv": "Dagens första: Ahmed, 34, kontorsjobb, ont i ländryggen i tre veckor. ”Jag vill ha en röntgen. Och en spruta.”",
+        "en": "First up: Ahmed, 34, office job, lower back pain for three weeks. \"I want an X-ray. And an injection.\""
+      },
+      "pet": {
+        "sv": "En spruta. Jag föredrar en bulle.",
+        "en": "An injection. I'd prefer a bun."
+      },
+      "c": [
+        [
+          {
+            "sv": "Förklara att röntgen sällan hjälper, och att rörelse är bästa medicinen",
+            "en": "Explain an X-ray rarely helps, and that movement is the best medicine"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "I",
+          {
+            "sv": "Han är skeptisk men går med tre övningar och en promenadplan. Två veckor senare: ”Det är faktiskt bättre.”",
+            "en": "He's sceptical but leaves with three exercises and a walking plan. Two weeks later: \"It's actually better.\""
+          }
+        ],
+        [
+          {
+            "sv": "Skicka en remiss till röntgen så han blir nöjd",
+            "en": "Send him for an X-ray so he's happy"
+          },
+          "doc",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Svaret: ”åldersförändringar”. Han blir orolig och rör sig ännu mindre. Ibland gör en undersökning mer skada än nytta.",
+            "en": "The result: \"age-related changes\". He gets worried and moves even less. Sometimes a test does more harm than good."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "fy1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "physio",
+      "x": {
+        "sv": "Elin, 17, opererade korsbandet för åtta veckor sen. ”Jag ska spela match om två veckor, va?”",
+        "en": "Elin, 17, had her cruciate ligament operated on eight weeks ago. \"I'm playing a match in two weeks, right?\""
+      },
+      "pet": {
+        "sv": "Korsband låter som en fågelsjukdom.",
+        "en": "Cruciate ligament sounds like a bird disease."
+      },
+      "c": [
+        [
+          {
+            "sv": "Säg ärligt att det tar 9–12 månader, och gör en plan med delmål",
+            "en": "Say honestly it takes 9–12 months, and make a plan with milestones"
+          },
+          "flag",
+          {
+            "p": 3,
+            "e": -4
+          },
+          "S",
+          {
+            "sv": "Hon gråter först. Sen frågar hon vad hon kan göra varje vecka. Ni sätter delmål. Hon spelar igen nästa sommar.",
+            "en": "She cries at first. Then she asks what she can do each week. You set milestones. She's playing again next summer."
+          }
+        ],
+        [
+          {
+            "sv": "Säg ”vi får se” för att inte krossa henne",
+            "en": "Say \"we'll see\" so you don't crush her"
+          },
+          "heart",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Hon tränar för hårt i smyg och knät svullnar. Ärlighet med en plan är snällare än hopp utan.",
+            "en": "She trains too hard in secret and the knee swells. Honesty with a plan is kinder than hope without one."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "fy2"
+    },
+    {
+      "tm": "14:00",
+      "sc": "home",
+      "x": {
+        "sv": "Hembesök hos Gun, 88. Hon har ramlat två gånger i år och bor på tredje våningen utan hiss.",
+        "en": "Home visit to Gun, 88. She's fallen twice this year and lives on the third floor with no lift."
+      },
+      "pet": {
+        "sv": "Ramla kan jag. Flyga upp igen också.",
+        "en": "I can fall. Fly back up again too."
+      },
+      "c": [
+        [
+          {
+            "sv": "Öva att resa sig från golvet, och flytta mattorna",
+            "en": "Practise getting up from the floor, and move the rugs"
+          },
+          "home",
+          {
+            "h": 3,
+            "p": 2,
+            "e": -4
+          },
+          "R",
+          {
+            "sv": "Hon visar stolt att hon kan resa sig själv. Fall är den vanligaste anledningen till att äldre hamnar på sjukhus.",
+            "en": "She proudly shows she can get up on her own. Falls are the most common reason older people end up in hospital."
+          }
+        ],
+        [
+          {
+            "sv": "Ordna trygghetslarm och rullator direkt",
+            "en": "Arrange a safety alarm and a walker right away"
+          },
+          "phone",
+          {
+            "s": 1,
+            "p": 1,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Bra hjälpmedel, men benen blir inte starkare av dem. Hjälpmedel plus träning är vinsten.",
+            "en": "Good aids, but they don't make her legs stronger. Aids plus training is the win."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "fy3"
+    },
+    {
+      "tm": "18:00",
+      "sc": "street",
+      "x": {
+        "sv": "Kvällsträning med P17-laget. Tränaren vill köra sin vanliga uppvärmning: jogga och lite stretch.",
+        "en": "Evening practice with the under-17 team. The coach wants his usual warm-up: jogging and a bit of stretching."
+      },
+      "pet": {
+        "sv": "Stretch? Jag stretchar vingarna varje morgon. Inga skador än.",
+        "en": "Stretching? I stretch my wings every morning. No injuries yet."
+      },
+      "c": [
+        [
+          {
+            "sv": "Kör Knäkontroll, den skadeförebyggande uppvärmningen",
+            "en": "Run Knee Control, the injury-prevention warm-up"
+          },
+          "run",
+          {
+            "h": 3,
+            "p": 2,
+            "e": -3
+          },
+          "R",
+          {
+            "sv": "De tycker den är tråkig. Den minskar knäskador hos unga fotbollsspelare kraftigt. Du kör ändå.",
+            "en": "They think it's boring. It cuts knee injuries in young footballers a lot. You run it anyway."
+          }
+        ],
+        [
+          {
+            "sv": "Låt tränaren köra sin vanliga",
+            "en": "Let the coach do his usual one"
+          },
+          "sun",
+          {
+            "p": 1,
+            "e": 2
+          },
+          "S",
+          {
+            "sv": "Fred i laget ikväll. Men du vet vad forskningen säger, och tar upp det med honom på fika imorgon.",
+            "en": "Peace in the team tonight. But you know what the research says, and bring it up with him over coffee tomorrow."
+          }
+        ]
+      ]
+    }
+  ]
+}

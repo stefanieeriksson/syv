@@ -1,0 +1,181 @@
+{
+  "playable": true,
+  "t": "Apotekare",
+  "sub": {
+    "sv": "Läkemedelsexperten, sista kontrollen",
+    "en": "Pharmacist"
+  },
+  "sec": "vard",
+  "r": "ICS",
+  "s": [
+    "people",
+    "data",
+    "desk"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Kontrollera varje recept innan det lämnas ut, ge råd om egenvård, och veta när någon ska till läkaren istället. Eller jobba med att ta fram och kontrollera läkemedel i industrin.",
+    "en": "Check every prescription before it's handed out, give self-care advice, and know when someone needs a doctor instead. Or work on developing and testing medicines in industry."
+  },
+  "workplaces": [
+    "apotek",
+    "sahlgrenska",
+    "azn"
+  ],
+  "hobbies": [
+    "friends",
+    "translate",
+    "cook"
+  ],
+  "gear": "goggles",
+  "pay": {
+    "sv": "Runt 40 000 kr som ny, 45 000–55 000 kr med erfarenhet. I läkemedelsindustrin ofta mer.",
+    "en": "Around 40,000 kr as a new graduate, 45,000–55,000 kr with experience. Often more in the pharmaceutical industry."
+  },
+  "hours": {
+    "sv": "Apotek har öppet kvällar och helger, så schemat varierar. Sjukhus och industri har mest dagtid.",
+    "en": "Pharmacies are open evenings and weekends, so the schedule varies. Hospitals and industry are mostly daytime."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus naturvetenskapliga kurser, bland annat Kemi 2, Biologi 2 och Matematik 4 (eller motsvarande). Kolla antagning.se.",
+    "en": "Basic eligibility plus science courses, including Chemistry 2, Biology 2 and Maths 4 (or equivalent). Check antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Apotekarprogrammet (5 år, Göteborg, Uppsala eller Umeå)",
+            "en": "The pharmacy programme (5 years, Gothenburg, Uppsala or Umeå)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Legitimerad apotekare",
+            "en": "Licensed pharmacist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Receptarieprogrammet (3 år)",
+            "en": "The prescriptionist programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Legitimerad receptarie: jobba på apotek",
+            "en": "Licensed prescriptionist: work at a pharmacy"
+          },
+          "ty": "work"
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Bygg på till apotekare (2 år)",
+            "en": "Top up to pharmacist (2 years)"
+          }
+        }
+      ]
+    },
+    {
+      "k": "bas",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Saknar kemi eller matte? Naturvetenskapligt basår",
+            "en": "Missing chemistry or maths? A science foundation year"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Apotekarprogrammet",
+            "en": "The pharmacy programme"
+          },
+          "gate": 1
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Legitimerad apotekare",
+            "en": "Licensed pharmacist"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "receptarie",
+    "lakare",
+    "sjukskot",
+    "molbio",
+    "bma"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "apotekarprogrammet",
+      "en": "the pharmacy programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Läkemedelsindustrin",
+          "en": "The pharmaceutical industry"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Ta fram och kontrollera nya mediciner, t.ex. hos AstraZeneca i Mölndal.",
+          "en": "Develop and test new medicines, e.g. at AstraZeneca in Mölndal."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Sjukhusapotekare",
+          "en": "Hospital pharmacist"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Gå ronden med läkarna och se över patienternas mediciner.",
+          "en": "Join the doctors' rounds and review patients' medicines."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Läkemedelsverket",
+          "en": "The Medical Products Agency"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Granska om nya läkemedel är säkra nog att godkännas.",
+          "en": "Assess whether new medicines are safe enough to approve."
+        }
+      },
+      {
+        "to": "molbio",
+        "e": 2,
+        "x": {
+          "sv": "Forskning om hur läkemedel påverkar cellerna.",
+          "en": "Research into how medicines affect cells."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

@@ -4,15 +4,28 @@
   "sec": "skola",
   "p": "larare",
   "r": "SI",
-  "s": ["people", "ideas"],
+  "s": [
+    "people",
+    "ideas"
+  ],
   "fc": "sun",
-  "sub": {"sv": "När någon har fastnat", "en": "Special needs educator"},
+  "sub": {
+    "sv": "När någon har fastnat",
+    "en": "Special needs educator"
+  },
   "does": {
     "sv": "Lista ut varför en elev har fastnat – och ändra undervisningen så att hen inte är det längre.",
     "en": "Work out why a student is stuck, and change the teaching so they aren't."
   },
-  "route": {"sv": "Lärare plus 1,5 år", "en": "Teacher plus 1.5 years"},
-  "workplaces": ["gymnasieskola", "grundskola", "forskola"],
+  "route": {
+    "sv": "Lärare, några års erfarenhet, sen 1,5 år specialpedagogik",
+    "en": "A teacher, a few years' experience, then 1.5 years of special education"
+  },
+  "workplaces": [
+    "gymnasieskola",
+    "grundskola",
+    "forskola"
+  ],
   "hobbies": [],
   "sticker": "sticker.svg"
 }

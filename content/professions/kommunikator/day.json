@@ -1,0 +1,201 @@
+{
+  "who": {
+    "sv": "Kommunikatör på en byrå i Gamlestaden, kund: Göteborgs Stads sommarjobb för unga",
+    "en": "Communications officer at an agency in Gamlestaden, client: the City of Gothenburg's summer jobs for young people"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "office",
+      "x": {
+        "sv": "Ny kund: staden vill att fler 16–19-åringar söker sommarjobb. ”Vi har tryckt affischer, men ingen söker.”",
+        "en": "New client: the city wants more 16–19-year-olds to apply for summer jobs. \"We've printed posters, but nobody applies.\""
+      },
+      "pet": {
+        "sv": "Affischer. Jag har sett dem. Jag åt en.",
+        "en": "Posters. I've seen them. I ate one."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta reda på varför unga inte söker",
+            "en": "Find out why young people don't apply"
+          },
+          "talk",
+          {
+            "p": 2,
+            "s": 1,
+            "e": -3
+          },
+          "I",
+          {
+            "sv": "Många tror att man måste ha kontakter för att få jobb. Det är den tanken kampanjen ska ändra.",
+            "en": "Lots of them think you need contacts to get a job. That's the belief the campaign needs to change."
+          }
+        ],
+        [
+          {
+            "sv": "Börja skissa på ett coolt koncept direkt",
+            "en": "Start sketching a cool concept straight away"
+          },
+          "pen",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "A",
+          {
+            "sv": "Konceptet är snyggt. Men det svarar på fel fråga. Ni börjar om på onsdag.",
+            "en": "The concept looks great. But it answers the wrong question. You start again on Wednesday."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ko1"
+    },
+    {
+      "tm": "11:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Kunden vill ha med kommunalrådets citat och fyra logotyper i början av videon.",
+        "en": "The client wants the councillor's quote and four logos at the start of the video."
+      },
+      "pet": {
+        "sv": "Fyra logotyper. Jag har en. Den är jag.",
+        "en": "Four logos. I have one. It's me."
+      },
+      "c": [
+        [
+          {
+            "sv": "Föreslå att lägga det i texten under, inte i videon",
+            "en": "Suggest putting it in the caption, not the video"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "E",
+          {
+            "sv": "Kunden går med på det. Videon får vara en video, inte en blankett.",
+            "en": "The client agrees. The video gets to be a video, not a form."
+          }
+        ],
+        [
+          {
+            "sv": "Okej, det är kundens pengar",
+            "en": "Okay, it's the client's money"
+          },
+          "check",
+          {
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Videon börjar med sex sekunder logotyper. De flesta unga har skrollat vidare efter två.",
+            "en": "The video starts with six seconds of logos. Most young people have scrolled on after two."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ko2"
+    },
+    {
+      "tm": "14:00",
+      "sc": "office",
+      "x": {
+        "sv": "En kommentar har spridits: ”Stadens sommarjobb går bara till dem med kontakter.” 400 delningar och växer.",
+        "en": "A comment has spread: \"The city's summer jobs only go to people with contacts.\" 400 shares and growing."
+      },
+      "pet": {
+        "sv": "400 delningar. Jag har delat en räka. En gång.",
+        "en": "400 shares. I shared a prawn once."
+      },
+      "c": [
+        [
+          {
+            "sv": "Svara snabbt och sakligt: så går urvalet till",
+            "en": "Reply fast and factually: this is how selection works"
+          },
+          "talk",
+          {
+            "p": 2,
+            "s": 2,
+            "e": -5
+          },
+          "S",
+          {
+            "sv": "Fler ser svaret än kommentaren. Snabbt och ärligt lugnar oftast mer än tystnad.",
+            "en": "More people see the reply than the comment. Fast and honest usually calms things more than silence."
+          }
+        ],
+        [
+          {
+            "sv": "Vänta tills chefen och juristen har läst",
+            "en": "Wait until the boss and the lawyer have read it"
+          },
+          "clock",
+          {
+            "s": 1,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Säkrare, men svaret kommer imorgon. Då har tråden hunnit bli en nyhet.",
+            "en": "Safer, but the reply comes tomorrow. By then the thread has become news."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ko3"
+    },
+    {
+      "tm": "17:10",
+      "sc": "tram",
+      "x": {
+        "sv": "Mobilen plingar: kampanjvideon har 50 000 visningar.",
+        "en": "Your phone pings: the campaign video has 50,000 views."
+      },
+      "pet": {
+        "sv": "50 000! Jag vill vara med i nästa. Som mig själv.",
+        "en": "50,000! I want to be in the next one. As myself."
+      },
+      "c": [
+        [
+          {
+            "sv": "Kolla siffrorna hela vägen hem",
+            "en": "Check the numbers all the way home"
+          },
+          "chart",
+          {
+            "s": 2,
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Siffrorna ändras inte av att du tittar. Men du tittar ändå.",
+            "en": "The numbers don't change because you look. But you look anyway."
+          }
+        ],
+        [
+          {
+            "sv": "Lägg undan mobilen",
+            "en": "Put the phone away"
+          },
+          "sun",
+          {
+            "e": 5
+          },
+          "S",
+          {
+            "sv": "Imorgon ser du hur många som faktiskt sökte. Det är den siffran som räknas.",
+            "en": "Tomorrow you'll see how many actually applied. That's the number that counts."
+          }
+        ]
+      ]
+    }
+  ]
+}

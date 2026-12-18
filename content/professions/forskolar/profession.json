@@ -1,0 +1,174 @@
+{
+  "playable": true,
+  "t": "Förskollärare",
+  "sub": {
+    "sv": "Undervisning som ser ut som lek",
+    "en": "Preschool teacher"
+  },
+  "sec": "skola",
+  "r": "SAI",
+  "s": [
+    "people",
+    "moving",
+    "outdoor"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Ansvara för att barnen 1–5 år lär sig saker enligt läroplanen, genom lek, sång, ute och inne. Planera, se vad varje barn lär sig, skriva ner det, och vara trygg för både barn och föräldrar.",
+    "en": "Make sure children aged 1–5 learn things from the curriculum, through play, songs, outdoors and in. Plan, notice what each child is learning, write it down, and be someone both children and parents feel safe with."
+  },
+  "workplaces": [
+    "forskola"
+  ],
+  "hobbies": [
+    "siblings",
+    "coach",
+    "music",
+    "draw"
+  ],
+  "gear": "beanie",
+  "pay": {
+    "sv": "Runt 35 000 kr som ny, 38 000–43 000 kr med erfarenhet.",
+    "en": "Around 35,000 kr as a new graduate, 38,000–43,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Dagtid, ofta schema någonstans mellan 06:30 och 17:30. Planeringstid ingår.",
+    "en": "Daytime, often a rota somewhere between 6:30 and 17:30. Planning time is included."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla antagning.se.",
+    "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Förskollärarprogrammet (3,5 år)",
+            "en": "The preschool teacher programme (3.5 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3.5,
+          "l": {
+            "sv": "Legitimerad förskollärare",
+            "en": "Licensed preschool teacher"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Barn- och fritidsprogrammet, jobba som barnskötare",
+            "en": "Child and recreation programme, work as a nursery assistant"
+          },
+          "ty": "work"
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Förskollärarutbildning på deltid medan du jobbar",
+            "en": "Part-time preschool teacher training while you work"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Legitimerad förskollärare",
+            "en": "Licensed preschool teacher"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: läs Samhällskunskap 1b",
+            "en": "Komvux: take Social Studies 1b"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Förskollärarprogrammet",
+            "en": "The preschool teacher programme"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4.5,
+          "l": {
+            "sv": "Förskollärare",
+            "en": "Preschool teacher"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "barnskot",
+    "grundlar",
+    "fritids",
+    "spec"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "förskollärarprogrammet",
+      "en": "the preschool teacher programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Rektor för förskolan",
+          "en": "Preschool head"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Leda en hel förskola, efter några år och en rektorsutbildning.",
+          "en": "Run a whole preschool, after some years and a head teacher course."
+        }
+      },
+      {
+        "to": "spec",
+        "e": 2,
+        "x": {
+          "sv": "Hjälp barn som behöver extra stöd, efter påbyggnad.",
+          "en": "Help children who need extra support, after further training."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Pedagog på Universeum eller ett museum",
+          "en": "Educator at Universeum or a museum"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Visningar och workshops för förskolegrupper.",
+          "en": "Tours and workshops for preschool groups."
+        }
+      },
+      {
+        "to": "grundlar",
+        "e": 2,
+        "x": {
+          "sv": "Fortsätt till grundlärare för de lite äldre barnen.",
+          "en": "Move on to primary teaching for slightly older children."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

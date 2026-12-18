@@ -1,0 +1,239 @@
+// js/games/more.js: the taster engines added with the new professions (Dec 2026): check, body, rehab, floorplan, data, post
+/* Same contract as js/games/games.js: GAMES[g](el, cfg, ctx, done), ctx = {lang, tx, esc, icon, gull, every, after, say,
+   confetti}; done(summaryHTML) once. Strings for these engines live in T below (not in games.js's STR).
+   check     Stop or OK: compare a card with what it should say and stop the wrong ones (medication round, prescriptions, claims)
+   body      Where does it come from? Pick tests, then tap the body where the problem starts (physiotherapy)
+   rehab     The rehab plan: choose the load week by week; too much hurts, too little does nothing (physiotherapy)
+   floorplan Lay out a flat on a grid so the rooms meet the client's wishes (architecture)
+   data      Find the pattern: switch between views of a dataset and answer questions about it (criminology, comms)
+   post      Publish: build a post from parts, publish, see reach, engagement and clicks, adjust (communications) */
+(function(){
+var G = window.GAMES;
+var T = {
+ n:['{0} av {1}','{0} of {1}'], next:['Nästa','Next'], fin:['Klart','Done'],
+ ok:['Ser rätt ut','Looks right'], stop:['Stopp, något är fel','Stop, something is wrong'], tapRow:['Tryck på raden som är fel.','Tap the line that is wrong.'],
+ should:['Så ska det vara','What it should be'], hand:['Det du har framför dig','What is in front of you'], good:['Rätt!','Right!'], miss:['Inte riktigt.','Not quite.'],
+ caught:['{0} av {1} rätt','{0} of {1} right'], slipped:['Det här hade gått fel:','This would have gone wrong:'],
+ tests:['Undersök','Examine'], left:['{0} kvar','{0} left'], where:['Var sitter felet? Tryck på kroppen.','Where does it come from? Tap the body.'], caseN:['Patient {0} av {1}','Patient {0} of {1}'], found:['Rätt ställe!','Right place!'], wasAt:['Det satt i: {0}','It came from: {0}'],
+ week:['Vecka {0}','Week {0}'], run:['Kör veckan','Run the week'], pain:['Smärta','Pain'], strength:['Styrka','Strength'], goalR:['Mål: styrka {0} innan vecka {1}, smärtan under {2}','Goal: strength {0} by week {1}, pain under {2}'], reachedR:['Hon är tillbaka!','She is back!'], notYet:['Inte riktigt framme än.','Not quite there yet.'],
+ rooms:['Rummen','The rooms'], rotate:['Vrid','Rotate'], remove:['Ta bort','Remove'], street:['Gatan (bullrigt, norr)','The street (noisy, north)'], yard:['Gården (tyst, söder, sol)','The courtyard (quiet, south, sun)'], door:['Entré','Entrance'], wishes:['Kundens önskemål','The client\'s wishes'], placeFirst:['Välj ett rum, tryck sen i planen.','Pick a room, then tap the plan.'], noFit:['Får inte plats där.','Doesn\'t fit there.'], met:['{0} av {1} önskemål uppfyllda','{0} of {1} wishes met'],
+ q:['Fråga {0} av {1}','Question {0} of {1}'], answered:['{0} av {1} rätt','{0} of {1} right'],
+ publish:['Publicera','Publish'], again:['Justera och publicera igen','Adjust and publish again'], reach:['Räckvidd','Reach'], eng:['Engagemang','Engagement'], click:['Klick','Clicks'], comments:['Kommentarer','Comments'], goalP:['Mål: {0}','Goal: {0}'], hitGoal:['Målet nått!','Goal reached!'], tries:['Försök {0} av {1}','Try {0} of {1}'], best:['Bästa försöket: {0}','Best try: {0}'], pickAll:['Välj en sak i varje rad.','Pick one thing in each row.']
+};
+function S(X, k, a){ var s = (T[k] || [k, k])[X.lang === 'en' ? 1 : 0]; if(a != null) [].concat(a).forEach(function(v, i){ s = s.split('{' + i + '}').join(v); }); return s; }
+function e(X, v){ return X.esc(X.tx(v)); }
+
+/* ---------- check: stop or OK, card by card ---------- */
+G.check = function(el, c, X, done){
+  var i = 0, mode = 0, res = [], picked = null; // mode 0 decide, 1 tap the wrong row, 2 feedback
+  function card(){ return c.cards[i]; }
+  function rows(list, tappable, mark){ return '<table class="ckt">' + list.map(function(r, k){ var cls = mark && mark[k] ? ' ' + mark[k] : '';
+    return '<tr class="' + (tappable ? 'tap' : '') + cls + '"' + (tappable ? ' data-r="' + k + '" tabindex="0" role="button"' : '') + '><th>' + e(X, r.k) + '</th><td>' + e(X, r.v) + '</td></tr>'; }).join('') + '</table>'; }
+  function draw(){
+    var cd = card(), bad = cd.rows.map(function(r, k){ return r.bad ? k : -1; }).filter(function(k){ return k >= 0; });
+    var mark = null;
+    if(mode === 2){ mark = {}; bad.forEach(function(k){ mark[k] = 'bad'; }); if(picked != null && bad.indexOf(picked) < 0) mark[picked] = 'wrong'; }
+    var h = '<div class="ckg"><div class="ckh"><span>' + S(X, 'n', [i + 1, c.cards.length]) + '</span><b>' + e(X, cd.title) + '</b></div><div class="ckp' + (cd.ref ? ' two' : '') + '">';
+    if(cd.ref) h += '<div class="ckc ref"><h5>' + (c.refN ? e(X, c.refN) : S(X, 'should')) + '</h5>' + rows(cd.ref, false) + '</div>';
+    h += '<div class="ckc"><h5>' + (c.cardN ? e(X, c.cardN) : S(X, 'hand')) + '</h5>' + rows(cd.rows, mode === 1, mark) + '</div></div>';
+    if(mode === 0) h += '<div class="gact two"><button type="button" class="btn" data-ok>' + X.icon('check') + (c.okN ? e(X, c.okN) : S(X, 'ok')) + '</button><button type="button" class="btn danger" data-stop>' + X.icon('x') + (c.stopN ? e(X, c.stopN) : S(X, 'stop')) + '</button></div>';
+    else if(mode === 1) h += '<p class="fbk">' + S(X, 'tapRow') + '</p>';
+    else h += '<p class="fbk ' + (res[i] ? 'good' : 'bad') + '">' + (res[i] ? S(X, 'good') : S(X, 'miss')) + ' ' + e(X, cd.why) + '</p><div class="gact"><button type="button" class="btn pri" data-n>' + (i + 1 < c.cards.length ? S(X, 'next') : S(X, 'fin')) + '</button></div>';
+    el.innerHTML = h + '</div>';
+  }
+  function judge(ok){ var cd = card(), anyBad = cd.rows.some(function(r){ return r.bad; }); res[i] = ok; mode = 2; draw(); if(anyBad && ok) X.say(X.lang === 'en' ? 'Phew. Glad someone checks.' : 'Puh. Skönt att någon kollar.', 'happy'); }
+  el.onclick = function(ev){
+    var cd = card(), anyBad = cd.rows.some(function(r){ return r.bad; });
+    if(mode === 0 && ev.target.closest('[data-ok]')){ picked = null; judge(!anyBad); return; }
+    if(mode === 0 && ev.target.closest('[data-stop]')){ if(!anyBad){ picked = null; judge(false); } else { mode = 1; draw(); } return; }
+    var r = ev.target.closest('[data-r]'); if(mode === 1 && r){ picked = +r.dataset.r; judge(!!cd.rows[picked].bad); return; }
+    if(mode === 2 && ev.target.closest('[data-n]')){
+      if(i + 1 < c.cards.length){ i++; mode = 0; picked = null; draw(); return; }
+      var got = res.filter(Boolean).length, miss = c.cards.filter(function(k, j){ return !res[j] && k.rows.some(function(r){ return r.bad; }); });
+      if(got === c.cards.length) X.confetti(el);
+      el.innerHTML = '<div class="ckg"><p class="big2">' + got + ' / ' + c.cards.length + '</p></div>';
+      done('<p class="big2">' + got + ' / ' + c.cards.length + '</p><p>' + S(X, 'caught', [got, c.cards.length]) + '</p>' + (miss.length ? '<p><b>' + S(X, 'slipped') + '</b> ' + miss.map(function(k){ return e(X, k.title); }).join(', ') + '</p>' : ''));
+    }
+  };
+  el.onkeydown = function(ev){ var r = ev.target.closest && ev.target.closest('[data-r]'); if(r && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); r.click(); } };
+  draw();
+};
+
+/* ---------- body: pick tests, then tap where the problem starts ---------- */
+var ZONES = {head:[100, 30], neck:[100, 62], shoulderL:[70, 78], shoulderR:[130, 78], upperback:[100, 100], elbowL:[56, 128], elbowR:[144, 128], wristL:[48, 168], wristR:[152, 168], lowback:[100, 150], hipL:[84, 182], hipR:[116, 182], kneeL:[86, 250], kneeR:[114, 250], ankleL:[88, 318], ankleR:[112, 318], footL:[84, 340], footR:[116, 340]};
+var ZN = {head:['Huvudet','Head'], neck:['Nacken','Neck'], shoulderL:['Höger axel','Right shoulder'], shoulderR:['Vänster axel','Left shoulder'], upperback:['Övre ryggen','Upper back'], elbowL:['Höger armbåge','Right elbow'], elbowR:['Vänster armbåge','Left elbow'], wristL:['Höger handled','Right wrist'], wristR:['Vänster handled','Left wrist'], lowback:['Ländryggen','Lower back'], hipL:['Höger höft','Right hip'], hipR:['Vänster höft','Left hip'], kneeL:['Höger knä','Right knee'], kneeR:['Vänster knä','Left knee'], ankleL:['Höger fotled','Right ankle'], ankleR:['Vänster fotled','Left ankle'], footL:['Höger fot','Right foot'], footR:['Vänster fot','Left foot']};
+function zn(X, z){ return ZN[z][X.lang === 'en' ? 1 : 0]; }
+function bodySVG(hurt, pick, ans, fin){
+  var s = '<svg viewBox="0 0 200 360" class="bodyf" aria-hidden="false"><g fill="#ffd8bf" stroke="#c98d6a" stroke-width="2">' +
+    '<circle cx="100" cy="30" r="22"/><rect x="90" y="50" width="20" height="16" rx="6"/><path d="M64 70 Q100 60 136 70 L132 170 Q100 182 68 170 Z"/>' +
+    '<path d="M66 74 L44 172 L56 176 L78 92 Z"/><path d="M134 74 L156 172 L144 176 L122 92 Z"/><path d="M70 168 L80 340 L96 340 L100 190 Z"/><path d="M130 168 L120 340 L104 340 L100 190 Z"/></g>';
+  if(hurt) s += '<g class="hurt">' + hurt.map(function(z){ var p = ZONES[z]; return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="13" fill="#ef5f50" opacity=".28"/><circle cx="' + p[0] + '" cy="' + p[1] + '" r="6" fill="#ef5f50" opacity=".5"/>'; }).join('') + '</g>';
+  Object.keys(ZONES).forEach(function(z){ var p = ZONES[z], cls = fin ? (z === ans ? ' ans' : z === pick ? ' no' : '') : '';
+    s += '<g class="bz' + cls + '" data-z="' + z + '" tabindex="0" role="button"><circle cx="' + p[0] + '" cy="' + p[1] + '" r="11"/><title>' + z + '</title></g>'; });
+  return s + '</svg>';
+}
+G.body = function(el, c, X, done){
+  var i = 0, seen = [], pick = null, fin = false, score = 0;
+  function cs(){ return c.cases[i]; }
+  function draw(){
+    var k = cs(), left = k.picks - seen.length;
+    var h = '<div class="bdyg"><div class="bdl">' + bodySVG(k.hurt, pick, k.a, fin) + (fin ? '' : '<p class="muted small center">' + S(X, 'where') + '</p>') + '</div><div class="bdr"><span class="ckh"><span>' + S(X, 'caseN', [i + 1, c.cases.length]) + '</span></span><p class="bdst"><b>' + e(X, k.who) + '</b> ' + e(X, k.story) + '</p>';
+    h += '<h5>' + S(X, 'tests') + ' <small class="muted">' + S(X, 'left', Math.max(0, left)) + '</small></h5><div class="bdt">' + k.tests.map(function(t, j){ var on = seen.indexOf(j) >= 0;
+      return '<button type="button" class="clue' + (on ? ' on' : '') + '" data-t="' + j + '"' + (!on && (left <= 0 || fin) ? ' disabled' : '') + '>' + X.icon(t.ic || 'eye') + '<b>' + e(X, t.t) + '</b>' + (on ? '<span>' + e(X, t.k) + '</span>' : '') + '</button>'; }).join('') + '</div>';
+    if(fin) h += '<p class="fbk ' + (pick === k.a ? 'good' : 'bad') + '">' + (pick === k.a ? S(X, 'found') : S(X, 'wasAt', zn(X, k.a))) + ' ' + e(X, k.why) + '</p><div class="gact"><button type="button" class="btn pri" data-n>' + (i + 1 < c.cases.length ? S(X, 'next') : S(X, 'fin')) + '</button></div>';
+    el.innerHTML = h + '</div></div>';
+  }
+  el.onclick = function(ev){
+    var t = ev.target.closest('[data-t]'); if(t && !t.disabled && !fin){ var j = +t.dataset.t; if(seen.indexOf(j) < 0 && seen.length < cs().picks) seen.push(j); draw(); return; }
+    var z = ev.target.closest('[data-z]'); if(z && !fin){ pick = z.dataset.z; fin = true; if(pick === cs().a) score++; draw(); return; }
+    if(fin && ev.target.closest('[data-n]')){
+      if(i + 1 < c.cases.length){ i++; seen = []; pick = null; fin = false; draw(); return; }
+      if(score === c.cases.length) X.confetti(el);
+      done('<p class="big2">' + score + ' / ' + c.cases.length + '</p><p>' + S(X, 'caught', [score, c.cases.length]) + '</p>');
+    }
+  };
+  el.onkeydown = function(ev){ var z = ev.target.closest && ev.target.closest('[data-z]'); if(z && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); z.dispatchEvent(new MouseEvent('click', {bubbles:true})); } };
+  draw();
+};
+
+/* ---------- rehab: choose the load week by week ---------- */
+G.rehab = function(el, c, X, done){
+  var w = 0, cap = c.cap0 || 1, st = c.str0 || 20, pain = c.pain0 || 40, hist = [], lv = 1, fin = false, say = '';
+  function step(L){
+    var out;
+    if(L === 0){ st = Math.max(0, st - 4); pain = Math.max(0, pain - 15); out = 'rest'; }
+    else if(L > cap + 1){ pain = Math.min(100, pain + 35); st = Math.max(0, st - 2); out = 'over'; }
+    else if(L === cap + 1){ st += 6 + L * 4; pain = Math.max(0, pain - 5); cap++; out = 'push'; }
+    else { st += 2 + L * 2; pain = Math.max(0, pain - 12); out = L === cap ? 'easy' : 'under'; }
+    hist.push({L:L, st:Math.round(st), pain:Math.round(pain)}); say = c.say[out] ? X.tx(c.say[out]) : '';
+  }
+  function chart(){
+    var W = 300, H = 120, n = c.weeks, bw = W / n;
+    var s = '<svg viewBox="0 0 ' + W + ' ' + (H + 18) + '" class="rhc"><line x1="0" x2="' + W + '" y1="' + (H - c.goal / 100 * H) + '" y2="' + (H - c.goal / 100 * H) + '" class="gl"/>';
+    hist.forEach(function(h, k){ var bh = Math.min(100, h.st) / 100 * H; s += '<rect x="' + (k * bw + 6) + '" y="' + (H - bh) + '" width="' + (bw - 12) + '" height="' + bh + '" rx="3" class="sb"/>'; });
+    if(hist.length) s += '<polyline points="' + hist.map(function(h, k){ return (k * bw + bw / 2) + ',' + (H - h.pain / 100 * H); }).join(' ') + '" class="pl"/>' + hist.map(function(h, k){ return '<circle cx="' + (k * bw + bw / 2) + '" cy="' + (H - h.pain / 100 * H) + '" r="3.5" class="pd"/>'; }).join('');
+    for(var k = 0; k < n; k++) s += '<text x="' + (k * bw + bw / 2) + '" y="' + (H + 14) + '" text-anchor="middle">' + (k + 1) + '</text>';
+    return s + '</svg>';
+  }
+  function draw(){
+    var h = '<div class="rhg"><p class="muted small">' + S(X, 'goalR', [c.goal, c.weeks, c.maxPain]) + '</p><div class="rhm"><span><i class="sb"></i>' + S(X, 'strength') + ' <b>' + Math.round(st) + '</b></span><span><i class="pd"></i>' + S(X, 'pain') + ' <b>' + Math.round(pain) + '</b></span></div>' + chart();
+    if(say) h += '<p class="rhsay">' + X.esc(say) + '</p>';
+    if(!fin){ h += '<h5>' + S(X, 'week', w + 1) + '</h5><div class="seg rhl">' + c.levels.map(function(l, k){ return '<button type="button" data-l="' + k + '" aria-pressed="' + (lv === k) + '"><b>' + e(X, l.n) + '</b><small>' + e(X, l.d) + '</small></button>'; }).join('') + '</div><div class="gact"><button type="button" class="btn pri" data-run>' + S(X, 'run') + '</button></div>'; }
+    el.innerHTML = h + '</div>';
+  }
+  el.onclick = function(ev){
+    var b = ev.target.closest('[data-l]'); if(b && !fin){ lv = +b.dataset.l; draw(); return; }
+    if(ev.target.closest('[data-run]') && !fin){ step(lv); w++;
+      var ok = st >= c.goal && pain < c.maxPain;
+      if(ok || w >= c.weeks){ fin = true; draw(); if(ok) X.confetti(el);
+        done('<p class="big2">' + (ok ? S(X, 'reachedR') : S(X, 'notYet')) + '</p><p>' + S(X, 'strength') + ' ' + Math.round(st) + ' · ' + S(X, 'pain') + ' ' + Math.round(pain) + '</p>'); return; }
+      draw(); }
+  };
+  draw();
+};
+
+/* ---------- floorplan: place rooms on a grid to meet the wishes ---------- */
+G.floorplan = function(el, c, X, done){
+  var W = c.w, H = c.h, at = {}, rot = {}, sel = null, fin = false, msg = '';
+  function dims(r){ return rot[r.id] ? [r.hh, r.ww] : [r.ww, r.hh]; }
+  function cells(r, p){ var d = dims(r), out = []; for(var y = 0; y < d[1]; y++) for(var x = 0; x < d[0]; x++) out.push([p[0] + x, p[1] + y]); return out; }
+  function occ(skip){ var o = {}; c.rooms.forEach(function(r){ if(r.id === skip || !at[r.id]) return; cells(r, at[r.id]).forEach(function(q){ o[q[0] + ',' + q[1]] = r.id; }); }); return o; }
+  function fits(r, p){ var o = occ(r.id); return cells(r, p).every(function(q){ return q[0] >= 0 && q[1] >= 0 && q[0] < W && q[1] < H && !o[q[0] + ',' + q[1]]; }); }
+  function touches(r, edge){ if(!at[r.id]) return false; return cells(r, at[r.id]).some(function(q){ return (edge === 'top' && q[1] === 0) || (edge === 'bottom' && q[1] === H - 1) || (edge === 'left' && q[0] === 0) || (edge === 'right' && q[0] === W - 1); }); }
+  function adj(a, b){ if(!at[a.id] || !at[b.id]) return false; var B = {}; cells(b, at[b.id]).forEach(function(q){ B[q[0] + ',' + q[1]] = 1; });
+    return cells(a, at[a.id]).some(function(q){ return B[(q[0] + 1) + ',' + q[1]] || B[(q[0] - 1) + ',' + q[1]] || B[q[0] + ',' + (q[1] + 1)] || B[q[0] + ',' + (q[1] - 1)]; }); }
+  function R(id){ return c.rooms.filter(function(r){ return r.id === id; })[0]; }
+  function rule(u){
+    if(u.t === 'edge') return touches(R(u.a), u.e);
+    if(u.t === 'noedge') return !!at[u.a] && !touches(R(u.a), u.e);
+    if(u.t === 'adj') return adj(R(u.a), R(u.b));
+    if(u.t === 'apart') return !!at[u.a] && !!at[u.b] && !adj(R(u.a), R(u.b));
+    if(u.t === 'door') return !!at[u.a] && cells(R(u.a), at[u.a]).some(function(q){ return q[0] === c.door[0] && q[1] === c.door[1]; });
+    if(u.t === 'all') return c.rooms.every(function(r){ return at[r.id]; });
+    return false;
+  }
+  function draw(){
+    var o = occ(null), cs = 46, h = '<div class="fpg"><div class="fplan"><div class="fpedge top">' + S(X, 'street') + '</div><div class="fpgrid" style="grid-template-columns:repeat(' + W + ',' + cs + 'px);grid-template-rows:repeat(' + H + ',' + cs + 'px)">';
+    for(var y = 0; y < H; y++) for(var x = 0; x < W; x++){ var id = o[x + ',' + y], isDoor = c.door[0] === x && c.door[1] === y;
+      h += '<button type="button" class="fpc' + (isDoor ? ' door' : '') + '" data-x="' + x + '" data-y="' + y + '" aria-label="' + x + ',' + y + '"' + (fin ? ' disabled' : '') + '>' + (isDoor && !id ? '<small>' + S(X, 'door') + '</small>' : '') + '</button>'; }
+    c.rooms.forEach(function(r){ if(!at[r.id]) return; var d = dims(r), p = at[r.id];
+      h += '<button type="button" class="fpr" data-room="' + r.id + '" style="grid-column:' + (p[0] + 1) + ' / span ' + d[0] + ';grid-row:' + (p[1] + 1) + ' / span ' + d[1] + ';--rc:' + r.c + '"' + (fin ? ' disabled' : '') + '>' + e(X, r.n) + '</button>'; });
+    h += '</div><div class="fpedge bottom">' + S(X, 'yard') + '</div></div><div class="fpr2"><h5>' + S(X, 'rooms') + '</h5><div class="fptray">' + c.rooms.map(function(r){ var d = dims(r);
+      return '<button type="button" class="fpchip' + (sel === r.id ? ' on' : '') + (at[r.id] ? ' placed' : '') + '" data-pick="' + r.id + '" style="--rc:' + r.c + '"' + (fin ? ' disabled' : '') + '><i style="width:' + d[0] * 10 + 'px;height:' + d[1] * 10 + 'px"></i>' + e(X, r.n) + '</button>'; }).join('') + '</div>';
+    if(sel && !fin) h += '<div class="gact"><button type="button" class="btn sm" data-rot>' + S(X, 'rotate') + '</button>' + (at[sel] ? '<button type="button" class="btn sm" data-rm>' + S(X, 'remove') + '</button>' : '') + '</div>';
+    var met = c.rules.filter(rule).length;
+    h += '<h5>' + S(X, 'wishes') + ' <small class="muted">' + S(X, 'met', [met, c.rules.length]) + '</small></h5><ul class="fpw">' + c.rules.map(function(u){ var ok = rule(u); return '<li class="' + (ok ? 'ok' : '') + '">' + X.icon(ok ? 'check' : 'x') + e(X, u.n) + '</li>'; }).join('') + '</ul>';
+    if(msg) h += '<p class="fbk">' + msg + '</p>';
+    if(!fin) h += '<div class="gact"><button type="button" class="btn' + (met === c.rules.length ? ' pri' : '') + '" data-f>' + S(X, 'fin') + '</button></div>';
+    el.innerHTML = h + '</div></div>';
+  }
+  function finish(){ fin = true; sel = null; var met = c.rules.filter(rule).length; if(met === c.rules.length) X.confetti(el); draw(); done('<p class="big2">' + met + ' / ' + c.rules.length + '</p><p>' + S(X, 'met', [met, c.rules.length]) + '</p>'); }
+  el.onclick = function(ev){
+    if(fin) return; msg = '';
+    var p = ev.target.closest('[data-pick]'); if(p){ sel = sel === p.dataset.pick ? null : p.dataset.pick; draw(); return; }
+    var pr = ev.target.closest('[data-room]'); if(pr){ sel = pr.dataset.room; draw(); return; }
+    if(ev.target.closest('[data-rot]') && sel){ var r = R(sel); rot[sel] = !rot[sel]; if(at[sel] && !fits(r, at[sel])){ rot[sel] = !rot[sel]; msg = S(X, 'noFit'); } draw(); return; }
+    if(ev.target.closest('[data-rm]') && sel){ delete at[sel]; draw(); return; }
+    if(ev.target.closest('[data-f]')){ finish(); return; }
+    var cl = ev.target.closest('[data-x]'); if(cl){ if(!sel){ msg = S(X, 'placeFirst'); draw(); return; } var r2 = R(sel), q = [+cl.dataset.x, +cl.dataset.y];
+      if(fits(r2, q)){ at[sel] = q; sel = null; } else msg = S(X, 'noFit'); draw(); }
+  };
+  draw();
+};
+
+/* ---------- data: switch views of a dataset, answer questions ---------- */
+G.data = function(el, c, X, done){
+  var v = 0, qi = 0, ans = null, score = 0;
+  function chart(view){ var mx = Math.max.apply(null, view.bars.map(function(b){ return b.v; })) || 1;
+    return '<div class="dtc">' + view.bars.map(function(b){ return '<div class="dtb' + (b.hi ? ' hi' : '') + '"><span class="dtv">' + fmtN(X, b.v) + (view.unit ? ' ' + e(X, view.unit) : '') + '</span><i style="height:' + Math.max(2, b.v / mx * 100) + '%"></i><span class="dtl">' + e(X, b.l) + '</span></div>'; }).join('') + '</div>'; }
+  function draw(){
+    var q = c.qs[qi], view = c.views[v];
+    var h = '<div class="dtg">' + (c.title ? '<h5>' + e(X, c.title) + '</h5>' : '') + '<div class="seg dtt">' + c.views.map(function(w, k){ return '<button type="button" data-v="' + k + '" aria-pressed="' + (k === v) + '">' + e(X, w.n) + '</button>'; }).join('') + '</div>' + chart(view) + (view.note ? '<p class="note">' + e(X, view.note) + '</p>' : '');
+    h += '<div class="dtq"><span class="ckh"><span>' + S(X, 'q', [qi + 1, c.qs.length]) + '</span></span>' + (q.claim ? '<blockquote class="dtclaim">' + e(X, q.claim) + '</blockquote>' : '') + '<p class="gh">' + e(X, q.q) + '</p><div class="opts2">' + q.o.map(function(o, k){ var cls = ans == null ? '' : o.ok ? ' ok' : ans === k ? ' df' : ' dim';
+      return '<button type="button" class="opt' + cls + '" data-a="' + k + '"' + (ans != null ? ' disabled' : '') + '>' + e(X, o.t) + '</button>'; }).join('') + '</div>';
+    if(ans != null) h += '<p class="fbk">' + e(X, q.why) + '</p><div class="gact"><button type="button" class="btn pri" data-n>' + (qi + 1 < c.qs.length ? S(X, 'next') : S(X, 'fin')) + '</button></div>';
+    el.innerHTML = h + '</div></div>';
+  }
+  el.onclick = function(ev){
+    var b = ev.target.closest('[data-v]'); if(b){ v = +b.dataset.v; draw(); return; }
+    b = ev.target.closest('[data-a]'); if(b && ans == null){ ans = +b.dataset.a; if(c.qs[qi].o[ans].ok) score++; draw(); return; }
+    if(ans != null && ev.target.closest('[data-n]')){
+      if(qi + 1 < c.qs.length){ qi++; ans = null; if(c.qs[qi].view != null) v = c.qs[qi].view; draw(); return; }
+      if(score === c.qs.length) X.confetti(el);
+      done('<p class="big2">' + score + ' / ' + c.qs.length + '</p><p>' + S(X, 'answered', [score, c.qs.length]) + '</p>');
+    }
+  };
+  if(c.qs[0].view != null) v = c.qs[0].view;
+  draw();
+};
+function fmtN(X, v){ return (+v).toLocaleString(X.lang === 'en' ? 'en-GB' : 'sv-SE'); }
+
+/* ---------- post: build a post, publish, see the result, adjust ---------- */
+G.post = function(el, c, X, done){
+  var pick = {}, tries = 0, last = null, best = null, fin = false, maxT = c.tries || 2;
+  function calc(){ var r = c.base.reach, en = c.base.eng, cl = c.base.click, com = [];
+    c.slots.forEach(function(s){ var o = s.o[pick[s.id]]; r *= o.r || 1; en *= o.e || 1; cl *= o.c || 1; if(o.say) com.push(X.tx(o.say)); });
+    var reach = Math.round(r), eng = Math.round(reach * en / 100), click = Math.round(reach * cl / 100);
+    return {reach:reach, eng:eng, click:click, com:com}; }
+  function val(res){ return res[c.goal.k]; }
+  function meter(n, v, mx, goal){ return '<div class="pmet"><span>' + n + '</span><b>' + fmtN(X, v) + '</b><div class="mbar"><i style="width:' + Math.min(100, v / mx * 100) + '%"></i>' + (goal ? '<u style="left:' + Math.min(100, goal / mx * 100) + '%"></u>' : '') + '</div></div>'; }
+  function draw(){
+    var all = c.slots.every(function(s){ return pick[s.id] != null; });
+    var h = '<div class="psg"><div class="psb">' + e(X, c.brief) + '</div><p class="muted small">' + S(X, 'goalP', e(X, c.goal.n)) + ' · ' + S(X, 'tries', [Math.min(tries + 1, maxT), maxT]) + '</p>';
+    h += c.slots.map(function(s){ return '<div class="psl"><h5>' + e(X, s.n) + '</h5><div class="opts2 row">' + s.o.map(function(o, k){ return '<button type="button" class="opt' + (pick[s.id] === k ? ' sel' : '') + '" data-s="' + s.id + '" data-o="' + k + '"' + (fin ? ' disabled' : '') + '>' + e(X, o.t) + '</button>'; }).join('') + '</div></div>'; }).join('');
+    if(last){ var mx = c.scale || {}; h += '<div class="pres">' + meter(S(X, 'reach'), last.reach, mx.reach || 20000) + meter(S(X, 'eng'), last.eng, mx.eng || 2000, c.goal.k === 'eng' ? c.goal.v : 0) + meter(S(X, 'click'), last.click, mx.click || 800, c.goal.k === 'click' ? c.goal.v : 0) + (last.com.length ? '<h5>' + S(X, 'comments') + '</h5><ul class="pcom">' + last.com.map(function(t){ return '<li>' + X.esc(t) + '</li>'; }).join('') + '</ul>' : '') + '</div>'; }
+    if(!fin) h += '<div class="gact"><button type="button" class="btn pri" data-pub' + (all ? '' : ' disabled') + '>' + (tries ? S(X, 'again') : S(X, 'publish')) + '</button></div>' + (all ? '' : '<p class="muted small center">' + S(X, 'pickAll') + '</p>');
+    el.innerHTML = h + '</div>';
+  }
+  el.onclick = function(ev){
+    if(fin) return;
+    var b = ev.target.closest('[data-o]'); if(b){ pick[b.dataset.s] = +b.dataset.o; draw(); return; }
+    if(ev.target.closest('[data-pub]')){ last = calc(); tries++; if(!best || val(last) > val(best)) best = last;
+      var hit = val(last) >= c.goal.v;
+      if(hit || tries >= maxT){ fin = true; draw(); if(hit) X.confetti(el); else X.say(X.lang === 'en' ? 'The algorithm is a fickle bird. Like me.' : 'Algoritmen är en nyckfull fågel. Som jag.', 'smug');
+        done('<p class="big2">' + (val(best) >= c.goal.v ? S(X, 'hitGoal') : S(X, 'best', fmtN(X, val(best)))) + '</p><p>' + S(X, 'reach') + ' ' + fmtN(X, best.reach) + ' · ' + S(X, 'eng') + ' ' + fmtN(X, best.eng) + ' · ' + S(X, 'click') + ' ' + fmtN(X, best.click) + '</p>'); return; }
+      draw(); }
+  };
+  draw();
+};
+})();

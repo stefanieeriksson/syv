@@ -1,0 +1,250 @@
+{
+  "who": {
+    "sv": "Förskollärare på avdelningen Ekorren, en förskola i Kortedala",
+    "en": "Preschool teacher on the Squirrel group, a preschool in Kortedala"
+  },
+  "steps": [
+    {
+      "tm": "07:15",
+      "sc": "preschool",
+      "x": {
+        "sv": "Öppning. Idag börjar Liam, 1 år, sin inskolning. Hans pappa står i dörren och ser ut som att han inte sovit på en vecka.",
+        "en": "Opening time. Today Liam, 1, starts settling in. His dad is in the doorway looking like he hasn't slept for a week."
+      },
+      "pet": {
+        "sv": "Inskolning. Jag skolade in mig själv på Nordstan. Ingen märkte något.",
+        "en": "Settling in. I settled myself into Nordstan. Nobody noticed."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta emot pappan först, sen Liam",
+            "en": "Welcome the dad first, then Liam"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "En trygg förälder ger ett tryggt barn. Ni sätter er på golvet tillsammans.",
+            "en": "A calm parent makes a calm child. You sit on the floor together."
+          }
+        ],
+        [
+          {
+            "sv": "Ta emot Liam och börja leka direkt",
+            "en": "Greet Liam and start playing right away"
+          },
+          "game",
+          {
+            "p": 2,
+            "h": 1,
+            "e": -2
+          },
+          "A",
+          {
+            "sv": "Liam är nyfiken, men tittar efter pappa hela tiden. Pappan står kvar i hallen och vet inte vad han ska göra.",
+            "en": "Liam is curious, but keeps looking for his dad. The dad stays in the hall not knowing what to do."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "fs1"
+    },
+    {
+      "tm": "09:15",
+      "sc": "preschool",
+      "x": {
+        "sv": "Det här halvåret jobbar ni med vatten, enligt läroplanen. Vad gör ni idag?",
+        "en": "This term you're working on water, from the curriculum. What do you do today?"
+      },
+      "pet": {
+        "sv": "Vatten. Jag simmar i det, äter ur det, och bajsar … nej, glöm det.",
+        "en": "Water. I swim in it, eat from it, and poop … no, forget that."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ut till pölarna med burkar och förstoringsglas",
+            "en": "Out to the puddles with jars and magnifying glasses"
+          },
+          "drop",
+          {
+            "h": 3,
+            "p": 2,
+            "e": -3
+          },
+          "R",
+          {
+            "sv": "Blöta byxor, tre maskar och en hel del frågor. Barnen pratar om pölar hela veckan.",
+            "en": "Wet trousers, three worms and lots of questions. The kids talk about puddles all week."
+          }
+        ],
+        [
+          {
+            "sv": "Experiment inne: vad flyter och vad sjunker?",
+            "en": "An experiment indoors: what floats and what sinks?"
+          },
+          "eye",
+          {
+            "h": 2,
+            "p": 2,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "”Äpplet flyter men inte stenen!” Ni gör en tabell med bilder. Matte och naturvetenskap i samma lek.",
+            "en": "\"The apple floats but not the stone!\" You make a chart with pictures. Maths and science in the same game."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "fs2"
+    },
+    {
+      "tm": "11:30",
+      "sc": "preschool",
+      "x": {
+        "sv": "Kollegan Ahmed, barnskötare, undrar: ”Varför sitter du och skriver när du kan leka?”",
+        "en": "Your colleague Ahmed, a nursery assistant, asks: \"Why are you sitting writing when you could be playing?\""
+      },
+      "pet": {
+        "sv": "Jag skriver aldrig. Jag kommer ihåg allt. Typ allt.",
+        "en": "I never write anything down. I remember everything. Like, everything."
+      },
+      "c": [
+        [
+          {
+            "sv": "Förklara: anteckningarna visar vad barnen lär sig och vad ni ska göra sen",
+            "en": "Explain: the notes show what the kids are learning and what to do next"
+          },
+          "doc",
+          {
+            "s": 2,
+            "p": 1,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Han nickar. Det är just det som är förskollärarens extra ansvar: att undervisningen följer läroplanen.",
+            "en": "He nods. That's exactly the preschool teacher's extra responsibility: making sure the teaching follows the curriculum."
+          }
+        ],
+        [
+          {
+            "sv": "Lägg ner pennan och lek",
+            "en": "Put the pen down and play"
+          },
+          "game",
+          {
+            "p": 3,
+            "h": 1,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Roligt! Men på fredagens planering har du inget att gå på.",
+            "en": "Fun! But at Friday's planning meeting you've got nothing to go on."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "fs3"
+    },
+    {
+      "tm": "15:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Samtal med Noras föräldrar: ”Hon fyller fem. Kan hon läsa innan hon börjar skolan?”",
+        "en": "A meeting with Nora's parents: \"She's turning five. Can she read before she starts school?\""
+      },
+      "pet": {
+        "sv": "Läsa vid fem? Jag kunde äta en hel pizza vid fem. Veckor.",
+        "en": "Read at five? I could eat a whole pizza at five. Weeks old."
+      },
+      "c": [
+        [
+          {
+            "sv": "Visa vad hon lär sig i leken: rim, bokstäver i sitt namn, berättelser",
+            "en": "Show what she's learning through play: rhymes, letters in her name, stories"
+          },
+          "pen",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Föräldrarna ser bilderna från dokumentationen. ”Hon rimmar hemma också!” De går lugnare därifrån.",
+            "en": "The parents see the photos from your notes. \"She rhymes at home too!\" They leave feeling calmer."
+          }
+        ],
+        [
+          {
+            "sv": "Ge dem bokstavsövningar att göra hemma",
+            "en": "Give them letter worksheets to do at home"
+          },
+          "doc",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "De blir glada, men Nora tycker övningarna är tråkiga. Lek ger ofta mer än stencil i den här åldern.",
+            "en": "They're pleased, but Nora finds the worksheets boring. At this age play often gives more than worksheets."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "16:45",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. Sand i strumporna och ”Imse vimse spindel” på repeat i huvudet.",
+        "en": "The tram home. Sand in your socks and \"Incy Wincy Spider\" on repeat in your head."
+      },
+      "pet": {
+        "sv": "Imse vimse spindel. Nu har jag den också. Tack.",
+        "en": "Incy Wincy Spider. Now I've got it too. Thanks."
+      },
+      "c": [
+        [
+          {
+            "sv": "Nynna klart den, högt",
+            "en": "Hum it to the end, out loud"
+          },
+          "game",
+          {
+            "e": 4
+          },
+          "A",
+          {
+            "sv": "Ett barn i vagnen nynnar med. Yrkesskada, den bästa sorten.",
+            "en": "A kid on the tram hums along. Occupational hazard, the best kind."
+          }
+        ],
+        [
+          {
+            "sv": "Tänk på hur Liam hade det idag",
+            "en": "Think about how Liam got on today"
+          },
+          "heart",
+          {
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Han grät när pappa gick, och slutade efter tre minuter. Imorgon går det lättare.",
+            "en": "He cried when his dad left, and stopped after three minutes. Tomorrow will be easier."
+          }
+        ]
+      ]
+    }
+  ]
+}

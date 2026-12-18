@@ -1,0 +1,633 @@
+{
+  "ko1": {
+    "g": "post",
+    "n": {
+      "sv": "Publicera",
+      "en": "Publish"
+    },
+    "tries": 2,
+    "brief": {
+      "sv": "Staden vill att fler 16–19-åringar söker sommarjobb. Bygg inlägget och publicera. Du får justera en gång.",
+      "en": "The city wants more 16–19-year-olds to apply for summer jobs. Build the post and publish. You get to adjust once."
+    },
+    "goal": {
+      "k": "click",
+      "v": 400,
+      "n": {
+        "sv": "400 klick till ansökan",
+        "en": "400 clicks to the application"
+      }
+    },
+    "base": {
+      "reach": 8000,
+      "eng": 4,
+      "click": 1
+    },
+    "scale": {
+      "reach": 35000,
+      "eng": 4000,
+      "click": 800
+    },
+    "conn": {
+      "sv": "…lägger upp något och undrar varför ingen gillade det, fast det var roligt.",
+      "en": "…post something and wonder why nobody liked it, even though it was funny."
+    },
+    "how": {
+      "sv": "Välj en sak i varje rad och publicera. Titta på resultatet och kommentarerna, ändra det som inte funkade och försök igen.",
+      "en": "Pick one thing in each row and publish. Look at the results and the comments, change what didn't work and try again."
+    },
+    "slots": [
+      {
+        "id": "kanal",
+        "n": {
+          "sv": "Kanal",
+          "en": "Channel"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "TikTok",
+              "en": "TikTok"
+            },
+            "r": 1.6,
+            "e": 1.3,
+            "c": 0.8,
+            "say": {
+              "sv": "”Kul! Var är länken??”",
+              "en": "\"Fun! Where's the link??\""
+            }
+          },
+          {
+            "t": {
+              "sv": "Instagram",
+              "en": "Instagram"
+            },
+            "r": 1.2,
+            "e": 1.1,
+            "c": 1.0
+          },
+          {
+            "t": {
+              "sv": "LinkedIn",
+              "en": "LinkedIn"
+            },
+            "r": 0.3,
+            "e": 0.6,
+            "c": 0.7,
+            "say": {
+              "sv": "”Bra initiativ!” /En HR-chef, 54",
+              "en": "\"Great initiative!\" /An HR manager, 54"
+            }
+          },
+          {
+            "t": {
+              "sv": "Skolans nyhetsbrev",
+              "en": "The school newsletter"
+            },
+            "r": 0.5,
+            "e": 0.5,
+            "c": 2.2,
+            "say": {
+              "sv": "Få läste. Men de som läste klickade.",
+              "en": "Few read it. But those who did clicked."
+            }
+          }
+        ]
+      },
+      {
+        "id": "krok",
+        "n": {
+          "sv": "Rubriken",
+          "en": "The hook"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Sök stadens sommarjobb senast 15 februari",
+              "en": "Apply for the city's summer jobs by 15 February"
+            },
+            "r": 1.0,
+            "e": 0.8,
+            "c": 1.1,
+            "say": {
+              "sv": "”Ok.”",
+              "en": "\"Ok.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "Du behöver inga kontakter för att få sommarjobb",
+              "en": "You don't need contacts to get a summer job"
+            },
+            "r": 1.3,
+            "e": 1.5,
+            "c": 1.6,
+            "say": {
+              "sv": "”Vänta, behövs inga kontakter??”",
+              "en": "\"Wait, you don't need contacts??\""
+            }
+          },
+          {
+            "t": {
+              "sv": "SOMMARJOBB 2027!!! ANSÖKAN ÖPPEN!!!",
+              "en": "SUMMER JOBS 2027!!! APPLY NOW!!!"
+            },
+            "r": 0.9,
+            "e": 0.7,
+            "c": 0.9,
+            "say": {
+              "sv": "”Låter som en bluff”",
+              "en": "\"Sounds like a scam\""
+            }
+          }
+        ]
+      },
+      {
+        "id": "bild",
+        "n": {
+          "sv": "Bilden",
+          "en": "The image"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Logotyp och text",
+              "en": "Logo and text"
+            },
+            "r": 0.7,
+            "e": 0.6,
+            "c": 0.9
+          },
+          {
+            "t": {
+              "sv": "En 17-åring berättar om sitt första jobb",
+              "en": "A 17-year-old talks about her first job"
+            },
+            "r": 1.4,
+            "e": 1.6,
+            "c": 1.3,
+            "say": {
+              "sv": "”Hon går ju på min skola!”",
+              "en": "\"She's from my school!\""
+            }
+          },
+          {
+            "t": {
+              "sv": "Stockfoto med glada ungdomar",
+              "en": "Stock photo of happy teens"
+            },
+            "r": 0.9,
+            "e": 0.7,
+            "c": 0.9,
+            "say": {
+              "sv": "”Ingen ser ut så där på jobbet lol”",
+              "en": "\"Nobody looks like that at work lol\""
+            }
+          }
+        ]
+      },
+      {
+        "id": "tid",
+        "n": {
+          "sv": "När",
+          "en": "When"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Tisdag 08:00",
+              "en": "Tuesday 08:00"
+            },
+            "r": 0.8,
+            "e": 1,
+            "c": 1,
+            "say": {
+              "sv": "Alla satt i skolan.",
+              "en": "Everyone was in class."
+            }
+          },
+          {
+            "t": {
+              "sv": "Söndag 20:00",
+              "en": "Sunday 20:00"
+            },
+            "r": 1.3,
+            "e": 1,
+            "c": 1,
+            "say": {
+              "sv": "Söndag kväll: alla ligger och skrollar.",
+              "en": "Sunday night: everyone's lying in bed scrolling."
+            }
+          },
+          {
+            "t": {
+              "sv": "Fredag 16:00",
+              "en": "Friday 16:00"
+            },
+            "r": 0.7,
+            "e": 1,
+            "c": 1,
+            "say": {
+              "sv": "Alla var redan på väg ut.",
+              "en": "Everyone was already heading out."
+            }
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "En kommunikatör börjar med målet och målgruppen, inte med kanalen. Rätt budskap (”du behöver inga kontakter”) från rätt avsändare (någon i samma ålder) vid rätt tid slår en snygg logotyp varje gång. Sen mäter man, och gör om.",
+      "en": "A communicator starts with the goal and the audience, not the channel. The right message (\"you don't need contacts\") from the right person (someone the same age) at the right time beats a nice logo every time. Then you measure, and do it again."
+    }
+  },
+  "ko2": {
+    "g": "data",
+    "n": {
+      "sv": "Vad funkade egentligen?",
+      "en": "What actually worked?"
+    },
+    "title": {
+      "sv": "Fyra inlägg, en vecka",
+      "en": "Four posts, one week"
+    },
+    "conn": {
+      "sv": "…märker att inlägget med flest likes inte var det som fick folk att komma på festen.",
+      "en": "…notice the post with the most likes wasn't the one that got people to come to the party."
+    },
+    "how": {
+      "sv": "Byt mellan siffrorna och svara på frågorna. Målet var ansökningar, inte likes.",
+      "en": "Switch between the numbers and answer the questions. The goal was applications, not likes."
+    },
+    "views": [
+      {
+        "n": {
+          "sv": "Räckvidd",
+          "en": "Reach"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "A: Meme",
+              "en": "A: Meme"
+            },
+            "v": 42000
+          },
+          {
+            "l": {
+              "sv": "B: Video med Amir",
+              "en": "B: Video with Amir"
+            },
+            "v": 18000
+          },
+          {
+            "l": {
+              "sv": "C: Affisch",
+              "en": "C: Poster"
+            },
+            "v": 9000
+          },
+          {
+            "l": {
+              "sv": "D: Influencer",
+              "en": "D: Influencer"
+            },
+            "v": 30000
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Likes",
+          "en": "Likes"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "A: Meme",
+              "en": "A: Meme"
+            },
+            "v": 3100
+          },
+          {
+            "l": {
+              "sv": "B: Video med Amir",
+              "en": "B: Video with Amir"
+            },
+            "v": 1400
+          },
+          {
+            "l": {
+              "sv": "C: Affisch",
+              "en": "C: Poster"
+            },
+            "v": 200
+          },
+          {
+            "l": {
+              "sv": "D: Influencer",
+              "en": "D: Influencer"
+            },
+            "v": 2600
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Klick",
+          "en": "Clicks"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "A: Meme",
+              "en": "A: Meme"
+            },
+            "v": 120
+          },
+          {
+            "l": {
+              "sv": "B: Video med Amir",
+              "en": "B: Video with Amir"
+            },
+            "v": 640
+          },
+          {
+            "l": {
+              "sv": "C: Affisch",
+              "en": "C: Poster"
+            },
+            "v": 90
+          },
+          {
+            "l": {
+              "sv": "D: Influencer",
+              "en": "D: Influencer"
+            },
+            "v": 210
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Ansökningar",
+          "en": "Applications"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "A: Meme",
+              "en": "A: Meme"
+            },
+            "v": 8
+          },
+          {
+            "l": {
+              "sv": "B: Video med Amir",
+              "en": "B: Video with Amir"
+            },
+            "v": 95
+          },
+          {
+            "l": {
+              "sv": "C: Affisch",
+              "en": "C: Poster"
+            },
+            "v": 12
+          },
+          {
+            "l": {
+              "sv": "D: Influencer",
+              "en": "D: Influencer"
+            },
+            "v": 15
+          }
+        ]
+      }
+    ],
+    "qs": [
+      {
+        "view": 0,
+        "q": {
+          "sv": "Vilket inlägg nådde flest?",
+          "en": "Which post reached the most people?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "A: Memet",
+              "en": "A: The meme"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "B: Videon med Amir",
+              "en": "B: The video with Amir"
+            }
+          },
+          {
+            "t": {
+              "sv": "D: Influencern",
+              "en": "D: The influencer"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Memet nådde 42 000. Roligt sprids. Men nådde det rätt personer?",
+          "en": "The meme reached 42,000. Funny spreads. But did it reach the right people?"
+        }
+      },
+      {
+        "view": 3,
+        "claim": {
+          "sv": "Chefen: ”Memet var vår succé, 3 100 likes!”",
+          "en": "The boss: \"The meme was our hit, 3,100 likes!\""
+        },
+        "q": {
+          "sv": "Stämmer det?",
+          "en": "Is that right?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja, flest likes är bäst",
+              "en": "Yes, most likes is best"
+            }
+          },
+          {
+            "t": {
+              "sv": "Det fick mest uppmärksamhet, men bara 8 ansökningar",
+              "en": "It got the most attention, but only 8 applications"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Siffrorna är fel",
+              "en": "The numbers are wrong"
+            }
+          }
+        ],
+        "why": {
+          "sv": "För målet var memet sämst. Likes kallas ibland ”fåfängesiffror”: de känns bra men säger inte om folk gjorde något.",
+          "en": "For the goal, the meme was the worst. Likes are sometimes called \"vanity metrics\": they feel good but don't say whether anyone did anything."
+        }
+      },
+      {
+        "view": 3,
+        "q": {
+          "sv": "Var ska resten av budgeten läggas?",
+          "en": "Where should the rest of the budget go?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "På videon med Amir",
+              "en": "On the video with Amir"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "På memet",
+              "en": "On the meme"
+            }
+          },
+          {
+            "t": {
+              "sv": "På fler affischer",
+              "en": "On more posters"
+            }
+          }
+        ],
+        "why": {
+          "sv": "95 ansökningar av 18 000 som såg den. Satsa på det som leder till målet.",
+          "en": "95 applications from 18,000 who saw it. Back what leads to the goal."
+        }
+      },
+      {
+        "view": 2,
+        "q": {
+          "sv": "Varför tror du att videon med Amir funkade?",
+          "en": "Why do you think the video with Amir worked?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "En riktig person i samma ålder visar att det går",
+              "en": "A real person the same age shows it's possible"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Videor funkar alltid bäst",
+              "en": "Videos always work best"
+            }
+          },
+          {
+            "t": {
+              "sv": "Slumpen",
+              "en": "Chance"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Folk litar på någon som liknar dem själva. Det kallas socialt bevis.",
+          "en": "People trust someone like themselves. It's called social proof."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En kommunikatör mäter det som hör ihop med målet. Räckvidd och likes är bra att veta, men frågan är alltid: gjorde folk det vi ville? Ibland vinner det minst glamorösa inlägget.",
+      "en": "A communicator measures what's linked to the goal. Reach and likes are good to know, but the question is always: did people do what we wanted? Sometimes the least glamorous post wins."
+    }
+  },
+  "ko3": {
+    "g": "spot",
+    "n": {
+      "sv": "Pressmeddelandet",
+      "en": "The press release"
+    },
+    "conn": {
+      "sv": "…läser igenom ett viktigt sms innan du skickar det, och hittar fel datum.",
+      "en": "…read through an important text before sending it, and find the wrong date."
+    },
+    "how": {
+      "sv": "Pressmeddelandet ska ut om tio minuter. Tryck på allt som är fel eller krångligt.",
+      "en": "The press release goes out in ten minutes. Tap anything that's wrong or hard to read."
+    },
+    "title": {
+      "sv": "Fler unga ska få sommarjobb",
+      "en": "More young people to get summer jobs"
+    },
+    "doc": [
+      {
+        "t": {
+          "sv": "Göteborgs Stad lanserar en målgruppsanpassad kommunikationsinsats i syfte att öka andelen sökande ungdomar.",
+          "en": "The City of Gothenburg is launching a target-group-adapted communication initiative with the aim of increasing the proportion of youth applicants."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Byråkratsvenska. Skriv som du pratar: ”Vi vill att fler unga söker sommarjobb.”",
+          "en": "Bureaucratese. Write like you talk: \"We want more young people to apply for summer jobs.\""
+        }
+      },
+      {
+        "t": {
+          "sv": "Alla mellan 16 och 19 år som bor i Göteborg kan söka.",
+          "en": "Everyone aged 16 to 19 living in Gothenburg can apply."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sista dag att söka är den 30 februari.",
+          "en": "The last day to apply is 30 February."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Februari har inte 30 dagar. Ett fel datum sprids på minuter.",
+          "en": "February doesn't have 30 days. A wrong date spreads in minutes."
+        }
+      },
+      {
+        "t": {
+          "sv": "Förra året fick 4 200 unga ett sommarjobb.",
+          "en": "Last year 4,200 young people got a summer job."
+        }
+      },
+      {
+        "t": {
+          "sv": "Jobben finns bland annat inom äldreomsorg, parker, fritidsgårdar och kultur, där ungdomarna under handledning får möjlighet att utveckla sina kompetenser samtidigt som de bidrar till en meningsfull verksamhet i staden.",
+          "en": "The jobs are found in elderly care, parks, youth centres and culture, among others, where the young people under supervision get the opportunity to develop their competences while contributing to a meaningful activity in the city."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "En mening på över 30 ord. Dela upp den, annars läser ingen klart.",
+          "en": "A sentence of over 30 words. Split it, or nobody reads to the end."
+        }
+      },
+      {
+        "t": {
+          "sv": "Läs mer och sök på goteborg.se/sommarjobb.",
+          "en": "Read more and apply at goteborg.se/sommarjobb."
+        }
+      },
+      {
+        "t": {
+          "sv": "Frågor? Kontakta kommunikationsavdelningen.",
+          "en": "Questions? Contact the communications department."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Vem då? Journalister vill ha ett namn och ett telefonnummer.",
+          "en": "Who? Journalists want a name and a phone number."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Ett pressmeddelande läses på tio sekunder. Det viktigaste först, korta meningar, inga konstiga ord, rätt fakta och en människa att ringa. Klarspråk är inte fint: det är lag för myndigheter.",
+      "en": "A press release gets read in ten seconds. The key point first, short sentences, no odd words, correct facts and a person to call. Plain language isn't optional: for public bodies it's the law."
+    }
+  }
+}

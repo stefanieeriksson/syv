@@ -1,0 +1,381 @@
+{
+  "ar1": {
+    "g": "floorplan",
+    "n": {
+      "sv": "Planlösningen",
+      "en": "The floor plan"
+    },
+    "w": 6,
+    "h": 4,
+    "door": [
+      0,
+      1
+    ],
+    "conn": {
+      "sv": "…möblerar om ditt rum så att sängen inte hamnar under fönstret och du ändå når laddaren.",
+      "en": "…rearrange your room so the bed isn't under the window and you can still reach the charger."
+    },
+    "how": {
+      "sv": "En familj med ett barn ska bo här. Välj ett rum och tryck i planen där det ska ligga. Gatan är bullrig, gården är tyst och solig. Försök uppfylla alla önskemål.",
+      "en": "A family with one child will live here. Pick a room and tap the plan where it goes. The street is noisy, the courtyard quiet and sunny. Try to meet every wish."
+    },
+    "rooms": [
+      {
+        "id": "hall",
+        "n": {
+          "sv": "Hall",
+          "en": "Hall"
+        },
+        "ww": 1,
+        "hh": 2,
+        "c": "#b8a6f0"
+      },
+      {
+        "id": "bad",
+        "n": {
+          "sv": "Bad",
+          "en": "Bath"
+        },
+        "ww": 1,
+        "hh": 2,
+        "c": "#5cb6ff"
+      },
+      {
+        "id": "kok",
+        "n": {
+          "sv": "Kök",
+          "en": "Kitchen"
+        },
+        "ww": 2,
+        "hh": 2,
+        "c": "#ffd23f"
+      },
+      {
+        "id": "vardag",
+        "n": {
+          "sv": "Vardagsrum",
+          "en": "Living room"
+        },
+        "ww": 3,
+        "hh": 2,
+        "c": "#14b37d"
+      },
+      {
+        "id": "sov",
+        "n": {
+          "sv": "Sovrum",
+          "en": "Bedroom"
+        },
+        "ww": 2,
+        "hh": 2,
+        "c": "#ff9ab5"
+      },
+      {
+        "id": "barn",
+        "n": {
+          "sv": "Barnrum",
+          "en": "Kid's room"
+        },
+        "ww": 2,
+        "hh": 2,
+        "c": "#ff8a1f"
+      }
+    ],
+    "rules": [
+      {
+        "t": "all",
+        "n": {
+          "sv": "Alla rum får plats",
+          "en": "All the rooms fit"
+        }
+      },
+      {
+        "t": "door",
+        "a": "hall",
+        "n": {
+          "sv": "Hallen ligger vid entrén",
+          "en": "The hall is at the entrance"
+        }
+      },
+      {
+        "t": "adj",
+        "a": "bad",
+        "b": "hall",
+        "n": {
+          "sv": "Badrummet nås från hallen",
+          "en": "The bathroom opens off the hall"
+        }
+      },
+      {
+        "t": "edge",
+        "a": "vardag",
+        "e": "bottom",
+        "n": {
+          "sv": "Vardagsrummet får sol från gården",
+          "en": "The living room gets sun from the courtyard"
+        }
+      },
+      {
+        "t": "adj",
+        "a": "kok",
+        "b": "vardag",
+        "n": {
+          "sv": "Köket ligger intill vardagsrummet",
+          "en": "The kitchen is next to the living room"
+        }
+      },
+      {
+        "t": "edge",
+        "a": "kok",
+        "e": "top",
+        "n": {
+          "sv": "Köket har ett fönster (mot gatan går bra)",
+          "en": "The kitchen has a window (the street side is fine)"
+        }
+      },
+      {
+        "t": "noedge",
+        "a": "sov",
+        "e": "top",
+        "n": {
+          "sv": "Sovrummet ligger inte mot den bullriga gatan",
+          "en": "The bedroom isn't on the noisy street side"
+        }
+      },
+      {
+        "t": "adj",
+        "a": "barn",
+        "b": "sov",
+        "n": {
+          "sv": "Barnrummet ligger nära föräldrarna",
+          "en": "The kid's room is close to the parents"
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En arkitekt pusslar med ljus, ljud och flöden: var man kommer in, var man lagar mat, var man sover. Det finns sällan en perfekt lösning, bara en där de viktigaste önskemålen vinner. Och sen kommer reglerna om tillgänglighet och brandskydd …",
+      "en": "An architect juggles light, noise and flow: where you come in, where you cook, where you sleep. There's rarely a perfect solution, just one where the most important wishes win. And then come the rules on accessibility and fire safety …"
+    }
+  },
+  "ar2": {
+    "g": "spot",
+    "n": {
+      "sv": "Kan alla bo här?",
+      "en": "Can everyone live here?"
+    },
+    "paper": "plan",
+    "conn": {
+      "sv": "…märker att skolans nya rullstolsramp leder rakt in i en trappa.",
+      "en": "…notice the school's new wheelchair ramp leads straight into a staircase."
+    },
+    "how": {
+      "sv": "Läs beskrivningen av lägenheten. Alla bostäder ska gå att använda för den som sitter i rullstol. Tryck på det som inte klarar reglerna.",
+      "en": "Read the description of the flat. Every home must work for someone using a wheelchair. Tap whatever doesn't meet the rules."
+    },
+    "title": {
+      "sv": "Lägenhet 2 rok, plan 3",
+      "en": "2-room flat, 3rd floor"
+    },
+    "doc": [
+      {
+        "t": {
+          "sv": "Hiss från entréplan till alla våningar.",
+          "en": "A lift from the ground floor to every floor."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ytterdörren är 70 cm bred.",
+          "en": "The front door is 70 cm wide."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "För smal. En rullstol behöver en fri bredd på ungefär 80 cm.",
+          "en": "Too narrow. A wheelchair needs about 80 cm of free width."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hallen har plats för garderob och skohylla.",
+          "en": "The hall has room for a wardrobe and a shoe rack."
+        }
+      },
+      {
+        "t": {
+          "sv": "Badrummet är 1,4 × 1,6 meter.",
+          "en": "The bathroom is 1.4 × 1.6 metres."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "För litet. Man ska kunna vända en rullstol, och då behövs en fri cirkel på ungefär 1,5 meter.",
+          "en": "Too small. You need to be able to turn a wheelchair, which needs a free circle of about 1.5 metres."
+        }
+      },
+      {
+        "t": {
+          "sv": "Köket har bänkar i standardhöjd.",
+          "en": "The kitchen has standard-height counters."
+        }
+      },
+      {
+        "t": {
+          "sv": "Balkongen nås via en 15 cm hög tröskel.",
+          "en": "The balcony is reached over a 15 cm threshold."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "En hög tröskel stoppar en rullstol. Trösklar ska vara låga, högst ett par centimeter.",
+          "en": "A high threshold stops a wheelchair. Thresholds must be low, a couple of centimetres at most."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sovrummet har plats för en dubbelsäng.",
+          "en": "The bedroom fits a double bed."
+        }
+      },
+      {
+        "t": {
+          "sv": "Strömbrytarna sitter på normal höjd vid dörrarna.",
+          "en": "The light switches are at normal height by the doors."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Boverkets regler säger att nya bostäder ska kunna användas av alla. Arkitekten måste ha dem i huvudet från första skissen, för en för smal dörr är billig att rita rätt och dyr att bygga om.",
+      "en": "Sweden's building rules say new homes must be usable by everyone. The architect has to keep them in mind from the first sketch, because a too-narrow door is cheap to draw right and expensive to rebuild."
+    }
+  },
+  "ar3": {
+    "g": "weigh",
+    "n": {
+      "sv": "Fasaden",
+      "en": "The facade"
+    },
+    "conn": {
+      "sv": "…väljer jacka: snyggast, varmast, billigast eller den som håller i fem år?",
+      "en": "…pick a jacket: best-looking, warmest, cheapest, or the one that lasts five years?"
+    },
+    "how": {
+      "sv": "Huset ska få en fasad. Ställ in vad som är viktigast för det här projektet, se vilket material som vinner, och välj.",
+      "en": "The building needs a facade. Set what matters most for this project, see which material wins, and choose."
+    },
+    "crit": [
+      {
+        "k": "pris",
+        "n": {
+          "sv": "Lågt pris",
+          "en": "Low price"
+        }
+      },
+      {
+        "k": "klimat",
+        "n": {
+          "sv": "Lågt klimatavtryck",
+          "en": "Low climate impact"
+        }
+      },
+      {
+        "k": "under",
+        "n": {
+          "sv": "Lite underhåll",
+          "en": "Low maintenance"
+        }
+      },
+      {
+        "k": "stad",
+        "n": {
+          "sv": "Passar stadsdelen",
+          "en": "Fits the neighbourhood"
+        }
+      }
+    ],
+    "opts": [
+      {
+        "n": {
+          "sv": "Puts",
+          "en": "Render"
+        },
+        "v": {
+          "pris": 4,
+          "klimat": 3,
+          "under": 2,
+          "stad": 3
+        },
+        "tag": {
+          "sv": "Billig och vanlig, men behöver målas om",
+          "en": "Cheap and common, but needs repainting"
+        },
+        "after": {
+          "sv": "Ett tryggt val. Om femton år behövs ny färg, och då kostar ställningen mer än färgen.",
+          "en": "A safe choice. In fifteen years it needs new paint, and the scaffolding costs more than the paint."
+        }
+      },
+      {
+        "n": {
+          "sv": "Tegel",
+          "en": "Brick"
+        },
+        "v": {
+          "pris": 2,
+          "klimat": 2,
+          "under": 5,
+          "stad": 5
+        },
+        "tag": {
+          "sv": "Dyrt nu, håller i hundra år",
+          "en": "Expensive now, lasts a hundred years"
+        },
+        "after": {
+          "sv": "Dyrt att bygga, nästan gratis att ha. Grannhusen är tegel, så det smälter in.",
+          "en": "Expensive to build, almost free to own. The neighbouring buildings are brick, so it blends in."
+        }
+      },
+      {
+        "n": {
+          "sv": "Trä",
+          "en": "Wood"
+        },
+        "v": {
+          "pris": 3,
+          "klimat": 5,
+          "under": 2,
+          "stad": 3
+        },
+        "tag": {
+          "sv": "Bäst för klimatet, kräver underhåll",
+          "en": "Best for the climate, needs upkeep"
+        },
+        "after": {
+          "sv": "Trä lagrar kol och är populärt i nya stadsdelar. Men det grånar och behöver ses över.",
+          "en": "Wood stores carbon and is popular in new districts. But it greys and needs looking after."
+        }
+      },
+      {
+        "n": {
+          "sv": "Plåt",
+          "en": "Metal sheeting"
+        },
+        "v": {
+          "pris": 3,
+          "klimat": 1,
+          "under": 4,
+          "stad": 1
+        },
+        "tag": {
+          "sv": "Snabbt och modernt, sticker ut",
+          "en": "Quick and modern, stands out"
+        },
+        "fail": 1,
+        "after": {
+          "sv": "Snyggt i ett industriområde, men kommunen vill att huset passar in bland grannarna. Planen säger nej.",
+          "en": "Looks good in an industrial area, but the council wants the building to fit in with its neighbours. The plan says no."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Arkitekten väljer inte bara det snyggaste. Hon väger pris mot hur länge det håller, klimatet mot underhållet, och vad detaljplanen säger att stadsdelen ska se ut som. Rätt svar beror på vad just det här projektet behöver mest.",
+      "en": "An architect doesn't just pick the prettiest. She weighs price against how long it lasts, climate against upkeep, and what the local plan says the area should look like. The right answer depends on what this project needs most."
+    }
+  }
+}
