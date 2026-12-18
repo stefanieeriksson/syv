@@ -41,6 +41,8 @@ content/                The game's content, as files anyone can edit (see docs/a
     match.json          Which UHR programmes lead to which professions (job id -> name patterns).
     programs.json       Made by tools/build_admissions.py from UHR's statistics: autumn terms, urval 2, BI/BII/HP
                         cut-offs per programme, with city, region and matched jobs. Loaded by js/gap.js when needed.
+    map.json            Made by tools/build_map.js: Sweden's outline (Natural Earth) and x,y for every study town
+                        (GeoNames), for the map mode in Vägen dit.
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
@@ -74,6 +76,7 @@ tools/
   load.js               Loads the game's content, art and games in node, the way the page does (for check.js and
                         the smoke test).
   fetch_uhr.py          Fetches UHR's public admission statistics as CSV (runs on GitHub Actions, branch data/uhr only).
+  build_map.js          Makes content/admissions/map.json (run again when new study towns appear).
   build_admissions.py   Turns those CSV files into content/admissions/programs.json and reports unmatched programmes.
   serve.sh              Serve the folder locally (http://localhost:8000).
 tests/

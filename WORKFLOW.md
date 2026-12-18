@@ -45,6 +45,7 @@ The cut-offs in Vägen dit come from UHR's public statistics, fetched by GitHub 
    to `out/raw/` on that branch. It never touches `main` or Netlify.
 2. Run `python3 tools/build_admissions.py <folder with the CSV files>`: it writes `content/admissions/programs.json`
    and prints which large programmes match no profession. Matching rules: `content/admissions/match.json`.
+3. If new study towns appeared, run `tools/build_map.js` (see its header) to place them on the map.
 
 ## What every change must keep true
 

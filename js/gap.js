@@ -3,15 +3,16 @@
 // tools/build_admissions.py from UHR's statistics; loaded the first time the page opens.
 // app.js calls window.gapView(ctx) to draw the page and window.bindGap() after it is on the page.
 (function () {
-  let DATA = null, LOADING = false, FAIL = '';
-  const F = { reg: null, sec: '', job: '', q: '', sort: 'job' }; // filters; reg null = from the player's answers in Nu
+  let DATA = null, MAP = null, LOADING = false, FAIL = '';
+  const F = { reg: null, sec: '', job: '', q: '', sort: 'job', town: '' }; // filters; reg null = from the player's answers in Nu
   const STR = {
     t: ['Vägen dit', 'The way there'],
     l: ['Dina betyg mot förra hösten. Var kommer du in, och vad saknas?', 'Your grades against last autumn. Where do you get in, and what is missing?'],
     mv: ['Ditt meritvärde', 'Your merit rating'], mvN: ['Max 22,5: 20 från betygen plus upp till 2,5 meritpoäng.', 'Max 22.5: 20 from your grades plus up to 2.5 merit points.'],
     hp: ['Högskoleprovet', 'The SweSAT (högskoleprovet)'], hpN: ['0–2,0. Har du inte skrivit det? Lämna det på 0.', '0–2.0. Not taken it? Leave it at 0.'],
     reg: ['Var', 'Where'], all: ['Hela Sverige', 'All of Sweden'], dist: ['Distans', 'Distance'], sec: ['Område', 'Area'], job: ['Yrke', 'Job'], anyJob: ['Alla yrken', 'All jobs'], q: ['Sök program eller skola', 'Search programme or school'],
-    sortJ: ['Per yrke', 'By job'], sortM: ['Närmast att komma in', 'Closest to getting in'],
+    sortJ: ['Per yrke', 'By job'], sortM: ['Närmast att komma in', 'Closest to getting in'], sortK: ['Karta', 'Map'],
+    towns: ['Studieorter', 'Study towns'], pickT: ['Klicka på en ort på kartan eller i listan.', 'Click a town on the map or in the list.'], back: ['Alla orter', 'All towns'], prog: ['program', 'programmes'],
     safe: ['Säker', 'Safe'], edge: ['På gränsen', 'On the edge'], under: ['Under', 'Below'], allIn: ['Alla behöriga kom in', 'All eligible got in'], none: ['Inga siffror', 'No figures'],
     last: ['Förra hösten', 'Last autumn'], range3: ['3 år', '3 yrs'], trend: ['7 år', '7 yrs'],
     harder: ['svårare', 'harder'], easier: ['lättare', 'easier'], same: ['ungefär samma', 'about the same'],
@@ -34,8 +35,9 @@
   function load() {
     if (DATA || LOADING) return;
     LOADING = true;
-    fetch('content/admissions/programs.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(d => { DATA = d; }).catch(e => { FAIL = String(e); }).finally(() => { LOADING = false; if (window.location.hash === '#vagen') redraw(); });
+    const get = f => fetch('content/admissions/' + f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
+    Promise.all([get('programs.json'), get('map.json')])
+      .then(d => { DATA = d[0]; MAP = d[1]; }).catch(e => { FAIL = String(e); }).finally(() => { LOADING = false; if (window.location.hash === '#vagen') redraw(); });
   }
   // One group's verdict (BI with the meritvärde, HP with the högskoleprov result) for one programme.
   function verdict(p, g, mine) {
@@ -82,12 +84,42 @@
     const fig = (g, d) => { const x = g === 'BI' ? b.a : b.b; if (!x) return ''; if (x.st === 'allIn') return '<span><b>' + g + '</b> ' + s('allIn') + '</span>'; return '<span><b>' + g + '</b> ' + fmt(x.last, d) + ' <small>(' + s('range3') + ' ' + fmt(x.lo, d) + '–' + fmt(x.hi, d) + ')</small></span>'; };
     return '<li class="gp"><div class="gpn"><b>' + C.esc(p.n) + '</b><small>' + C.esc(p.s) + (p.o ? ' · ' + C.esc(p.o) : '') + '</small></div><div class="gpf">' + fig('BI', 2) + fig('HP', 2) + '</div><div class="gpt">' + spark(p) + (tr ? '<small>' + s('trend') + ': ' + s(tr) + '</small>' : '') + '</div>' + pill + '</li>';
   }
+  // Map mode: every study town as a ring split by the same verdicts as the list (safe, on the edge, below …),
+  // sized by how many programmes match the filters there. Click a town to list its programmes beside the map.
+  const ST = ['safe', 'allIn', 'edge', 'under', 'none'];
+  const E = x => C.esc(x);
+  function mapView(ps) {
+    const by = {}; ps.forEach(p => { (by[p.o] = by[p.o] || []).push(p); });
+    const st = p => { const v = best(p).top; return v ? v.st : 'none'; };
+    const count = list => list.reduce((c, p) => { const x = st(p); c[x] = (c[x] || 0) + 1; return c; }, {});
+    const towns = Object.keys(by).filter(o => MAP.town[o]).map(o => ({ o, n: by[o].length, c: count(by[o]) })).sort((a, b) => b.n - a.n);
+    const mx = Math.max(1, ...towns.map(t => t.n)), R = n => 4.5 + 10 * Math.sqrt(n / mx);
+    let svg = '<svg class="gmap" viewBox="-6 -6 ' + (MAP.w + 12) + ' ' + (MAP.h + 12) + '" role="img" aria-label="' + s('sortK') + '"><path class="land" d="' + MAP.d + '"/>';
+    towns.forEach((t, i) => {
+      const xy = MAP.town[t.o], r = R(t.n), L = 2 * Math.PI * r; let off = 0;
+      const segs = ST.filter(k => t.c[k]).map(k => { const len = t.c[k] / t.n * L, c = '<circle r="' + r.toFixed(1) + '" class="sg ' + k + '" stroke-dasharray="' + len.toFixed(2) + ' ' + (L - len).toFixed(2) + '" stroke-dashoffset="' + (-off).toFixed(2) + '"/>'; off += len; return c; }).join('');
+      const lab = i < 9 || F.town === t.o ? '<text x="' + (r + 3).toFixed(1) + '" y="3.5">' + E(t.o) + '</text>' : '';
+      svg += '<g class="gm' + (F.town === t.o ? ' on' : '') + '" data-gtown="' + E(t.o) + '" tabindex="0" role="button" transform="translate(' + xy[0] + ',' + xy[1] + ')"><circle class="hit" r="' + (r + 3).toFixed(1) + '"/><g transform="rotate(-90)">' + segs + '</g>' + lab + '<title>' + E(t.o) + ': ' + t.n + ' ' + s('prog') + '</title></g>';
+    });
+    svg += '</svg>';
+    const leg = '<div class="gleg">' + ST.map(k => '<span><i class="' + k + '"></i>' + s(k) + '</span>').join('') + '</div>';
+    let side;
+    if (F.town && by[F.town]) {
+      const rows = by[F.town].map(p => [p, best(p).top]).sort((a, b) => (a[1] ? RANK[a[1].st] : 9) - (b[1] ? RANK[b[1].st] : 9)).map(x => x[0]);
+      side = '<div class="gside"><button type="button" class="btn sm" data-gtown="' + E(F.town) + '">' + s('back') + '</button><h3 class="h3">' + E(F.town === 'Distans' ? s('dist') : F.town) + ' <small class="muted">' + rows.length + ' ' + s('prog') + '</small></h3><ul class="glist">' + rows.slice(0, 120).map(row).join('') + '</ul></div>';
+    } else {
+      const all = towns.concat(by.Distans ? [{ o: 'Distans', n: by.Distans.length, c: count(by.Distans) }] : []).sort((a, b) => b.n - a.n);
+      side = '<div class="gside"><h3 class="h4">' + s('towns') + '</h3><p class="note">' + s('pickT') + '</p><ul class="gtowns">' + all.map(t => '<li><button type="button" data-gtown="' + E(t.o) + '"><b>' + E(t.o === 'Distans' ? s('dist') : t.o) + '</b><span class="gbar">' + ST.filter(k => t.c[k]).map(k => '<i class="' + k + '" style="flex:' + t.c[k] + '"></i>').join('') + '</span><small>' + t.n + '</small></button></li>').join('') + '</ul></div>';
+    }
+    return '<div class="gmapw"><div class="gmapc">' + svg + leg + '</div>' + side + '</div>';
+  }
   function list() {
     const regs = F.reg || defaultRegions(), q = F.q.trim().toLowerCase();
     let ps = DATA.p.filter(p => (!regs.length || regs.includes(regionOf(p))) && (!F.job || (p.j || []).includes(F.job)) &&
       (!F.sec || (p.j || []).some(j => C.ALL[j] && C.ALL[j].sec === F.sec)) && (!q || (p.n + ' ' + p.s + ' ' + (p.o || '')).toLowerCase().includes(q)));
     let h = '<p class="gcount">' + s('count', ps.length) + '</p>';
     if (!ps.length) return h + '<p class="muted">' + s('empty') + '</p>';
+    if (F.sort === 'map') return h + mapView(ps);
     if (F.sort === 'close') {
       ps = ps.map(p => [p, best(p).top]).sort((a, b) => (a[1] ? RANK[a[1].st] : 9) - (b[1] ? RANK[b[1].st] : 9) || ((a[1] && a[1].gap) || 0) - ((b[1] && b[1].gap) || 0)).map(x => x[0]);
       return h + '<ul class="glist">' + ps.slice(0, 200).map(row).join('') + '</ul>';
@@ -110,7 +142,7 @@
     h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-gf="sec"><option value="">–</option>' + Object.keys(C.N.sectors).map(k => '<option value="' + k + '"' + (F.sec === k ? ' selected' : '') + '>' + C.esc(C.tx(C.N.sectors[k].n)) + '</option>').join('') + '</select></label>' +
       '<label><span class="lab">' + s('job') + '</span><select data-gf="job"><option value="">' + s('anyJob') + '</option>' + jobsWith.map(j => '<option value="' + j + '"' + (F.job === j ? ' selected' : '') + '>' + C.esc(C.ALL[j].t) + '</option>').join('') + '</select></label>' +
       '<label class="gq"><span class="lab">' + s('q') + '</span><input type="search" data-gf="q" value="' + C.esc(F.q) + '"></label>' +
-      '<div class="seg"><button type="button" data-gsort="job" aria-pressed="' + (F.sort === 'job') + '">' + s('sortJ') + '</button><button type="button" data-gsort="close" aria-pressed="' + (F.sort === 'close') + '">' + s('sortM') + '</button></div></div></div>';
+      '<div class="seg"><button type="button" data-gsort="job" aria-pressed="' + (F.sort === 'job') + '">' + s('sortJ') + '</button><button type="button" data-gsort="close" aria-pressed="' + (F.sort === 'close') + '">' + s('sortM') + '</button><button type="button" data-gsort="map" aria-pressed="' + (F.sort === 'map') + '">' + s('sortK') + '</button></div></div></div>';
     h += '<p class="ghelp">' + s('help') + '</p><div id="glist">' + list() + '</div>';
     h += '<p class="note">' + s('src', DATA.terms[0].slice(2) + '–' + DATA.latest.slice(2)) + '</p>';
     return h;
@@ -128,6 +160,10 @@
     if (e.target.id === 'ghp') { C.S.hp = +e.target.value; document.getElementById('ghpv').textContent = fmt(C.S.hp, 2); C.save(); redraw(true); }
     if (e.target.matches('[data-gf=q]')) { F.q = e.target.value; redraw(true); }
   });
+  document.addEventListener('keydown', e => {
+    if (!C || location.hash !== '#vagen' || (e.key !== 'Enter' && e.key !== ' ')) return;
+    const tw = e.target.closest && e.target.closest('g[data-gtown]'); if (tw) { e.preventDefault(); F.town = F.town === tw.dataset.gtown ? '' : tw.dataset.gtown; redraw(true); }
+  });
   document.addEventListener('change', e => {
     if (!C || location.hash !== '#vagen' || !e.target.matches('select[data-gf]')) return;
     F[e.target.dataset.gf] = e.target.value; redraw(true);
@@ -136,6 +172,7 @@
     if (!C || location.hash !== '#vagen') return;
     const r = e.target.closest('[data-greg]');
     if (r) { const id = r.dataset.greg; const cur = (F.reg || defaultRegions()).slice(); F.reg = !id ? [] : cur.includes(id) ? cur.filter(x => x !== id) : cur.concat(id); redraw(); return; }
-    const so = e.target.closest('[data-gsort]'); if (so) { F.sort = so.dataset.gsort; redraw(); }
+    const so = e.target.closest('[data-gsort]'); if (so) { F.sort = so.dataset.gsort; redraw(); return; }
+    const tw = e.target.closest('[data-gtown]'); if (tw) { F.town = F.town === tw.dataset.gtown ? '' : tw.dataset.gtown; redraw(true); }
   });
 })();

@@ -115,3 +115,28 @@
 @media(max-width:900px){.gin{grid-template-columns:1fr}.gp{grid-template-columns:minmax(0,1fr) auto}.gpf,.gpt{grid-column:1}.gst{grid-row:1;grid-column:2}}
 .numain .choices{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:640px){.numain .choices{grid-template-columns:1fr}}
+/* VÄGEN DIT: map mode (the same verdict colours as the labels) */
+.gmapw{display:grid;grid-template-columns:minmax(260px,380px) minmax(0,1fr);gap:24px;align-items:start;margin-top:8px}
+.gmapc{position:sticky;top:76px}
+.gmap{display:block;width:100%;max-height:calc(100vh - 140px)}
+.gmap .land{fill:var(--card);stroke:var(--line);stroke-width:1;stroke-linejoin:round}
+.gm{cursor:pointer;outline:none}
+.gm .hit{fill:var(--card);fill-opacity:.85}
+.gm .sg{fill:none;stroke-width:4.2}
+.gm text{font:700 8.5px Figtree,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:2.6px;stroke-linejoin:round}
+.gm:hover .hit,.gm:focus-visible .hit,.gm.on .hit{fill:var(--ink);fill-opacity:1}
+.gm.on text,.gm:hover text{font-size:10px}
+:root{--gv-safe:#14b37d;--gv-allIn:#7fd6b4;--gv-edge:#f0b429;--gv-under:#ef5f50;--gv-none:#b9bfcc}
+.sg.safe{stroke:var(--gv-safe)}.sg.allIn{stroke:var(--gv-allIn)}.sg.edge{stroke:var(--gv-edge)}.sg.under{stroke:var(--gv-under)}.sg.none{stroke:var(--gv-none)}
+.gleg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:13px;font-weight:700;color:var(--mute)}
+.gleg span{display:inline-flex;align-items:center;gap:5px}.gleg i,.gbar i{display:block;height:10px;border-radius:3px}
+.gleg i{width:12px}
+.gleg .safe,.gbar .safe{background:var(--gv-safe)}.gleg .allIn,.gbar .allIn{background:var(--gv-allIn)}.gleg .edge,.gbar .edge{background:var(--gv-edge)}.gleg .under,.gbar .under{background:var(--gv-under)}.gleg .none,.gbar .none{background:var(--gv-none)}
+.gside .h3{margin:10px 0 8px}
+.gtowns{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:2px}
+.gtowns button{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 40px;gap:12px;align-items:center;width:100%;padding:7px 8px;border:0;border-radius:8px;background:none;text-align:left;color:var(--ink)}
+.gtowns button:hover{background:var(--card)}
+.gtowns small{text-align:right;color:var(--mute);font-weight:700;font-variant-numeric:tabular-nums}
+.gbar{display:flex;gap:2px;height:10px;border-radius:3px;overflow:hidden}.gbar i{border-radius:0}
+.gside .gp{grid-template-columns:minmax(0,2fr) minmax(0,1.5fr) 150px}.gside .gpt{display:none}
+@media(max-width:900px){.gmapw{grid-template-columns:1fr}.gmapc{position:static}.gmap{max-height:70vh}}
