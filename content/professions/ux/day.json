@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "UX-researcher på en appbyrå som gör kollektivtrafikens reseapp",
+    "en": "UX researcher at an app agency that makes the public transport app"
+  },
+  "steps": [
+    {
+      "tm": "09:00",
+      "sc": "office",
+      "x": {
+        "sv": "Nya biljettköpet släpptes i måndags. 40 procent av dem som börjar köpa en biljett avbryter.",
+        "en": "The new ticket checkout went live on Monday. 40 percent of people who start buying a ticket give up."
+      },
+      "pet": {
+        "sv": "40 procent. Jag avbryter också allt. Utom maten.",
+        "en": "40 percent. I give up on everything too. Except food."
+      },
+      "c": [
+        [
+          {
+            "sv": "Titta i datan var de avbryter",
+            "en": "Look in the data where they give up"
+          },
+          "chart",
+          {
+            "s": 3,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Nästan alla försvinner på samma steg: betalningen. Nu vet du var, men inte varför.",
+            "en": "Almost everyone disappears at the same step: payment. Now you know where, but not why."
+          }
+        ],
+        [
+          {
+            "sv": "Gå till hållplatsen och be folk testa",
+            "en": "Go to the tram stop and ask people to try it"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "En pensionär hittar inte knappen ”Betala”. Den är grå och ser ut som att man inte kan trycka. Du ser varför, men inte hur många.",
+            "en": "A pensioner can't find the \"Pay\" button. It's grey and looks like you can't press it. You see why, but not how many."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ux1"
+    },
+    {
+      "tm": "11:00",
+      "sc": "meeting",
+      "x": {
+        "sv": "Designmöte. Produktägaren vill lägga till en förvald ”resegaranti” för 9 kr i köpet. ”Folk märker inte ens.”",
+        "en": "Design meeting. The product owner wants to add a pre-ticked \"travel guarantee\" for 9 kr at checkout. \"People won't even notice.\""
+      },
+      "pet": {
+        "sv": "9 kr. Det är en halv bulle. Det märker jag.",
+        "en": "9 kr. That's half a bun. I'd notice."
+      },
+      "c": [
+        [
+          {
+            "sv": "Säg att det är ett mörkt mönster som sänker förtroendet",
+            "en": "Say it's a dark pattern that lowers trust"
+          },
+          "flag",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Det blir tyst. Men du har en poäng: folk som känner sig lurade raderar appen. Det blir ett frivilligt val i stället.",
+            "en": "Silence. But you have a point: people who feel tricked delete the app. It becomes an optional choice instead."
+          }
+        ],
+        [
+          {
+            "sv": "Föreslå att ni testar båda varianterna",
+            "en": "Suggest testing both versions"
+          },
+          "chart",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Testet visar fler köp av garantin, men också fler klagomål och fler som avbryter. Data sa samma sak som magkänslan.",
+            "en": "The test shows more guarantees sold, but also more complaints and more people giving up. The data said what your gut did."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ux2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med en utvecklare. ”Användare är dumma. De läser aldrig.”",
+        "en": "Lunch with a developer. \"Users are stupid. They never read.\""
+      },
+      "pet": {
+        "sv": "Jag läser aldrig. Jag är inte dum. Jag är en mås.",
+        "en": "I never read. I'm not stupid. I'm a gull."
+      },
+      "c": [
+        [
+          {
+            "sv": "”De är inte dumma. De har bråttom och spårvagnen kommer.”",
+            "en": "\"They're not stupid. They're in a hurry and the tram's coming.\""
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Han skrattar lite. Du visar en film från testet: en mamma med barnvagn som försöker köpa i regnet. Han blir tyst.",
+            "en": "He laughs a bit. You show him a clip from the test: a mum with a pram trying to buy in the rain. He goes quiet."
+          }
+        ],
+        [
+          {
+            "sv": "Bjud med honom på nästa test",
+            "en": "Invite him to the next test"
+          },
+          "people",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Bästa sättet att ändra någons bild av användare: låt dem se själva.",
+            "en": "Best way to change someone's view of users: let them see for themselves."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ux3"
+    },
+    {
+      "tm": "17:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. Mannen bredvid försöker köpa en biljett i appen och svär.",
+        "en": "The tram home. The man next to you is trying to buy a ticket in the app and swearing."
+      },
+      "pet": {
+        "sv": "Han svär. Jag svär också. Mest på duvor.",
+        "en": "He's swearing. So do I. Mostly at pigeons."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga vad som är svårt",
+            "en": "Ask what's difficult"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "”Vart tog betalknappen vägen?” Gratis användartest. Du antecknar.",
+            "en": "\"Where did the pay button go?\" A free user test. You take notes."
+          }
+        ],
+        [
+          {
+            "sv": "Le, och tänk att det blir bättre i nästa version",
+            "en": "Smile, and think it'll be better in the next version"
+          },
+          "star",
+          {
+            "e": 2
+          },
+          "S",
+          {
+            "sv": "Den grå knappen blir blå på fredag. Han kommer aldrig att veta att det var du.",
+            "en": "The grey button turns blue on Friday. He'll never know it was you."
+          }
+        ]
+      ]
+    }
+  ]
+}

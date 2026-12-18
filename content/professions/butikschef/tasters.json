@@ -1,0 +1,486 @@
+{
+  "bc1": {
+    "g": "data",
+    "n": {
+      "sv": "Vad säger kassan?",
+      "en": "What does the till say?"
+    },
+    "title": {
+      "sv": "Förra årets Black Friday",
+      "en": "Last year's Black Friday"
+    },
+    "conn": {
+      "sv": "…kollar när det är minst folk på gymmet innan du bestämmer när du går.",
+      "en": "…check when the gym is least busy before deciding when to go."
+    },
+    "how": {
+      "sv": "Byt vy med knapparna och svara på frågorna. Du ska planera morgondagen.",
+      "en": "Switch view with the buttons and answer the questions. You're planning tomorrow."
+    },
+    "views": [
+      {
+        "n": {
+          "sv": "Kunder per timme",
+          "en": "Customers per hour"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "10",
+              "en": "10"
+            },
+            "v": 40
+          },
+          {
+            "l": {
+              "sv": "12",
+              "en": "12"
+            },
+            "v": 120
+          },
+          {
+            "l": {
+              "sv": "14",
+              "en": "14"
+            },
+            "v": 160
+          },
+          {
+            "l": {
+              "sv": "16",
+              "en": "16"
+            },
+            "v": 210,
+            "hi": 1
+          },
+          {
+            "l": {
+              "sv": "18",
+              "en": "18"
+            },
+            "v": 90
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Sålt",
+          "en": "Sold"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Löparskor",
+              "en": "Running shoes"
+            },
+            "v": 380,
+            "hi": 1
+          },
+          {
+            "l": {
+              "sv": "Mössor",
+              "en": "Beanies"
+            },
+            "v": 240
+          },
+          {
+            "l": {
+              "sv": "Väskor",
+              "en": "Bags"
+            },
+            "v": 160
+          },
+          {
+            "l": {
+              "sv": "Skidor",
+              "en": "Skis"
+            },
+            "v": 20
+          }
+        ],
+        "note": {
+          "sv": "Antal sålda varor.",
+          "en": "Number of items sold."
+        }
+      },
+      {
+        "n": {
+          "sv": "Returer",
+          "en": "Returns"
+        },
+        "unit": "%",
+        "bars": [
+          {
+            "l": {
+              "sv": "I butiken",
+              "en": "In the shop"
+            },
+            "v": 4
+          },
+          {
+            "l": {
+              "sv": "På nätet",
+              "en": "Online"
+            },
+            "v": 22,
+            "hi": 1
+          }
+        ],
+        "note": {
+          "sv": "Andel av det sålda som lämnades tillbaka.",
+          "en": "Share of sales that were returned."
+        }
+      }
+    ],
+    "qs": [
+      {
+        "view": 0,
+        "q": {
+          "sv": "När behöver du flest i personalen?",
+          "en": "When do you need the most staff?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "När ni öppnar",
+              "en": "At opening"
+            }
+          },
+          {
+            "t": {
+              "sv": "Runt 14–17",
+              "en": "Around 14–17"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Lika många hela dagen",
+              "en": "The same all day"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Toppen kommer på eftermiddagen. Lägg lunchraster före tolv och efter fem.",
+          "en": "The peak is in the afternoon. Put lunch breaks before twelve and after five."
+        }
+      },
+      {
+        "view": 1,
+        "q": {
+          "sv": "Vad ska ligga närmast ingången?",
+          "en": "What should be nearest the entrance?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Skidorna, de behöver säljas",
+              "en": "The skis, they need selling"
+            }
+          },
+          {
+            "t": {
+              "sv": "Löparskorna",
+              "en": "The running shoes"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Väskorna",
+              "en": "The bags"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Folk kommer för skorna. Lätt att hitta, snabbt att betala.",
+          "en": "People come for the shoes. Easy to find, quick to pay."
+        }
+      },
+      {
+        "view": 2,
+        "claim": {
+          "sv": "Huvudkontoret: ”Nätet säljer lika mycket som butiken, så det är lika lönsamt.”",
+          "en": "Head office: \"Online sells as much as the shop, so it's just as profitable.\""
+        },
+        "q": {
+          "sv": "Stämmer det?",
+          "en": "Is that right?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja",
+              "en": "Yes"
+            }
+          },
+          {
+            "t": {
+              "sv": "Inte nödvändigtvis, var femte nätköp skickas tillbaka",
+              "en": "Not necessarily, one in five online sales gets returned"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Nätet är alltid sämre",
+              "en": "Online is always worse"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Returer kostar frakt, hantering och ibland varor som inte går att sälja igen. Försäljning är inte samma sak som vinst.",
+          "en": "Returns cost shipping, handling and sometimes goods that can't be resold. Sales aren't the same as profit."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En butikschef läser siffrorna varje morgon: hur många kunder, vad som säljer, vad som kommer tillbaka. Det avgör allt från schemat till var varorna står.",
+      "en": "A shop manager reads the numbers every morning: how many customers, what sells, what comes back. That decides everything from the rota to where things go on the shelves."
+    }
+  },
+  "bc2": {
+    "g": "planner",
+    "n": {
+      "sv": "Dagen före Black Friday",
+      "en": "The day before Black Friday"
+    },
+    "conn": {
+      "sv": "…har tre läxor, träning och en födelsedag samma dag, och måste välja.",
+      "en": "…have three bits of homework, training and a birthday on the same day, and have to choose."
+    },
+    "how": {
+      "sv": "Du har åtta timmar. Allt får inte plats. Tryck på det du lägger in i dagen, i den ordning du gör det.",
+      "en": "You have eight hours. Not everything fits. Tap what goes into your day, in the order you'd do it."
+    },
+    "hours": 8,
+    "items": [
+      {
+        "id": "lev",
+        "h": 2,
+        "t": {
+          "sv": "Ta emot leveransen med 400 par skor",
+          "en": "Take delivery of 400 pairs of shoes"
+        },
+        "u": 3
+      },
+      {
+        "id": "schema",
+        "h": 1,
+        "t": {
+          "sv": "Göra om helgens schema efter sjukanmälningarna",
+          "en": "Redo the weekend rota after the sick calls"
+        },
+        "u": 3
+      },
+      {
+        "id": "pris",
+        "h": 2,
+        "t": {
+          "sv": "Prismärka kampanjvarorna",
+          "en": "Price-tag the campaign items"
+        },
+        "u": 2
+      },
+      {
+        "id": "lunch",
+        "h": 1,
+        "t": {
+          "sv": "Äta lunch",
+          "en": "Eat lunch"
+        },
+        "u": 2
+      },
+      {
+        "id": "linnea",
+        "h": 1,
+        "t": {
+          "sv": "Lära upp Linnea i kassan",
+          "en": "Train Linnea on the till"
+        },
+        "u": 2
+      },
+      {
+        "id": "mejl",
+        "h": 1,
+        "t": {
+          "sv": "Svara på mejl från huvudkontoret",
+          "en": "Answer emails from head office"
+        },
+        "u": 1
+      },
+      {
+        "id": "skidor",
+        "h": 2,
+        "t": {
+          "sv": "Inventera förra årets skidor",
+          "en": "Stocktake last year's skis"
+        },
+        "u": 0
+      }
+    ],
+    "pro": {
+      "sv": "En butikschef har alltid mer att göra än tid. Det som påverkar kunderna och personalen i morgon går först. Inventeringen av skidorna kan vänta till en lugn tisdag i januari.",
+      "en": "A shop manager always has more to do than time. What affects customers and staff tomorrow comes first. The ski stocktake can wait for a quiet Tuesday in January."
+    }
+  },
+  "bc3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Strumporna",
+      "en": "The socks"
+    },
+    "conn": {
+      "sv": "…säger till en kompis att något hen gjort inte var okej, utan att hen känner sig förnedrad.",
+      "en": "…tell a friend something they did wasn't okay, without humiliating them."
+    },
+    "how": {
+      "sv": "Tjejen står vid utgången med strumporna i jackan. Butiken polisanmäler alla stölder, men hur det går till bestämmer du. Välj vad du säger. Mätaren visar hur lugnt det blir.",
+      "en": "The girl is standing at the exit with the socks in her jacket. The shop reports every theft to the police, but how it's done is up to you. Choose what to say. The meter shows how calm things stay."
+    },
+    "meter": {
+      "n": {
+        "sv": "Lugnt",
+        "en": "Calm"
+      },
+      "start": 30,
+      "lo": {
+        "sv": "Kaos",
+        "en": "Chaos"
+      },
+      "hi": {
+        "sv": "Lugnt",
+        "en": "Calm"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Tjejen: ”Jag har inte gjort nåt!”",
+          "en": "The girl: \"I haven't done anything!\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Följ med in på kontoret, så pratar vi lugnt. Ingen behöver titta.”",
+              "en": "\"Come into the office and we'll talk calmly. Nobody needs to watch.\""
+            },
+            "r": {
+              "sv": "Hon tvekar, men följer med.",
+              "en": "She hesitates, but comes along."
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Töm fickorna. Nu.”",
+              "en": "\"Empty your pockets. Now.\""
+            },
+            "r": {
+              "sv": "Hon börjar skrika. Folk filmar.",
+              "en": "She starts shouting. People film it."
+            },
+            "d": -25
+          },
+          {
+            "t": {
+              "sv": "”Okej, gå då.”",
+              "en": "\"Okay, go then.\""
+            },
+            "r": {
+              "sv": "Säljaren ser på dig. Regeln gäller ju alla.",
+              "en": "The assistant looks at you. The rule applies to everyone."
+            },
+            "d": -10
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Tjejen: ”Snälla, ring inte polisen. Mamma kommer att bli så arg.”",
+          "en": "The girl: \"Please don't call the police. Mum will be so angry.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Vi anmäler alla stölder, så det måste jag. Men jag ringer din mamma också, så du inte är ensam.”",
+              "en": "\"We report every theft, so I have to. But I'll call your mum too, so you're not alone.\""
+            },
+            "r": {
+              "sv": "Hon nickar och torkar ögonen.",
+              "en": "She nods and wipes her eyes."
+            },
+            "d": 20
+          },
+          {
+            "t": {
+              "sv": "”Det borde du ha tänkt på innan.”",
+              "en": "\"You should have thought of that before.\""
+            },
+            "r": {
+              "sv": "Hon tittar ner i golvet.",
+              "en": "She stares at the floor."
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Vi glömmer det, men kom inte hit igen.”",
+              "en": "\"We'll forget it, but don't come back.\""
+            },
+            "r": {
+              "sv": "Snällt för stunden, men du bryter mot regeln du ska se till att alla följer.",
+              "en": "Kind in the moment, but you're breaking the rule you're meant to enforce."
+            },
+            "d": -5
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Tjejen börjar gråta.",
+          "en": "The girl starts crying."
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Sätt dig. Vill du ha vatten? Det här gör dig inte till en dålig människa.”",
+              "en": "\"Sit down. Do you want some water? This doesn't make you a bad person.\""
+            },
+            "r": {
+              "sv": "Hon tar vattnet. När mamman kommer är det lugnt.",
+              "en": "She takes the water. When her mum arrives, it's calm."
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Gråt hjälper inte.”",
+              "en": "\"Crying won't help.\""
+            },
+            "r": {
+              "sv": "Det blir värre.",
+              "en": "It gets worse."
+            },
+            "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Jag är inte arg, men det här var inte okej.”",
+              "en": "\"I'm not angry, but this wasn't okay.\""
+            },
+            "r": {
+              "sv": "Hon nickar.",
+              "en": "She nods."
+            },
+            "d": 15
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Snatteri är vardag i butiker, och många som snattar är unga. En bra butikschef följer reglerna, men gör det lugnt och respektfullt. Ingen ska förnedras inför andra, och ett barn ska inte lämnas ensamt.",
+      "en": "Shoplifting is everyday life in shops, and many who do it are young. A good shop manager follows the rules, but does it calmly and respectfully. Nobody should be humiliated in front of others, and a child shouldn't be left alone."
+    }
+  }
+}

@@ -833,5 +833,20 @@
    "sv": "Säljer sportkläder på nätet i hela Norden. Lager, kundtjänst, marknadsföring och en liten juristavdelning.",
    "en": "Sells sportswear online across the Nordics. Warehouse, customer service, marketing and a small legal team."
   }
+ },
+ {
+  "id": "butik",
+  "x": 455,
+  "y": 285,
+  "n": {
+   "sv": "Sportbutiken i Nordstan",
+   "en": "The sports shop in Nordstan"
+  },
+  "ty": "restaurant",
+  "sec": "pengar",
+  "d": {
+   "sv": "En kedjebutik med 15 anställda, löparskor från golv till tak, och en webbshop som skickar från lagret i Borås.",
+   "en": "A chain store with 15 staff, running shoes from floor to ceiling, and an online shop shipping from the warehouse in Borås."
+  }
  }
 ]

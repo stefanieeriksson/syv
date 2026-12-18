@@ -1,0 +1,424 @@
+{
+  "ux1": {
+    "g": "spot",
+    "n": {
+      "sv": "Mörka mönster",
+      "en": "Dark patterns"
+    },
+    "conn": {
+      "sv": "…märker när en app försöker lura dig att prenumerera på något.",
+      "en": "…notice when an app tries to trick you into a subscription."
+    },
+    "how": {
+      "sv": "Konkurrentens kassa är full av knep som lurar användarna. Hitta dem.",
+      "en": "A competitor's checkout is full of tricks that fool users. Find them."
+    },
+    "title": {
+      "sv": "Köp biljett",
+      "en": "Buy ticket"
+    },
+    "paper": "ad",
+    "doc": [
+      {
+        "t": {
+          "sv": "Enkelbiljett, Göteborg: 36 kr",
+          "en": "Single ticket, Gothenburg: 36 kr"
+        }
+      },
+      {
+        "t": {
+          "sv": "☑ Resegaranti, 9 kr (förvald)",
+          "en": "☑ Travel guarantee, 9 kr (pre-ticked)"
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Förvalda tillägg gör att folk betalar för något de inte valt.",
+          "en": "Pre-ticked extras make people pay for something they didn't choose."
+        }
+      },
+      {
+        "t": {
+          "sv": "Bara 3 biljetter kvar till det här priset!",
+          "en": "Only 3 tickets left at this price!"
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Falsk brådska. Spårvagnen tar inte slut på biljetter.",
+          "en": "Fake urgency. The tram doesn't run out of tickets."
+        }
+      },
+      {
+        "t": {
+          "sv": "Totalt att betala: 45 kr",
+          "en": "Total to pay: 45 kr"
+        }
+      },
+      {
+        "t": {
+          "sv": "Nej tack, jag gillar att betala mer",
+          "en": "No thanks, I like paying more"
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Att skämma ut användaren för att hen säger nej kallas confirmshaming.",
+          "en": "Shaming the user for saying no is called confirmshaming."
+        }
+      },
+      {
+        "t": {
+          "sv": "Spara kortet till nästa gång",
+          "en": "Save card for next time"
+        }
+      },
+      {
+        "t": {
+          "sv": "Vill du avsluta din prenumeration? Ring kundtjänst vardagar 10–11.",
+          "en": "Want to cancel your subscription? Call customer service weekdays 10–11."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Lätt att börja, svårt att sluta. Det ska vara lika lätt åt båda hållen.",
+          "en": "Easy to start, hard to stop. It should be just as easy both ways."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Mörka mönster ger mer pengar på kort sikt, men folk som känner sig lurade kommer inte tillbaka, och flera av knepen är olagliga i EU. En UX-researcher kan visa med data att ärlig design lönar sig.",
+      "en": "Dark patterns make more money in the short term, but people who feel tricked don't come back, and several of the tricks are illegal in the EU. A UX researcher can show with data that honest design pays."
+    }
+  },
+  "ux2": {
+    "g": "affinity",
+    "n": {
+      "sv": "Testanteckningarna",
+      "en": "The test notes"
+    },
+    "conn": {
+      "sv": "…ser att flera i klassen har frågat samma sak om läxan, och förstår att det var instruktionen som var otydlig.",
+      "en": "…notice several classmates have asked the same thing about the homework, and realise the instructions were unclear."
+    },
+    "how": {
+      "sv": "Det här sa och gjorde testpersonerna. Tryck på en lapp och sen på högen där den hör hemma.",
+      "en": "This is what the test users said and did. Tap a note, then the pile where it belongs."
+    },
+    "piles": [
+      {
+        "id": "find",
+        "n": {
+          "sv": "Hittar inte",
+          "en": "Can't find it"
+        },
+        "c": "#9fc2ff"
+      },
+      {
+        "id": "word",
+        "n": {
+          "sv": "Förstår inte orden",
+          "en": "Doesn't get the words"
+        },
+        "c": "#ffd34d"
+      },
+      {
+        "id": "slow",
+        "n": {
+          "sv": "Tar för lång tid",
+          "en": "Takes too long"
+        },
+        "c": "#ffa3cf"
+      },
+      {
+        "id": "like",
+        "n": {
+          "sv": "Gillar",
+          "en": "Likes"
+        },
+        "c": "#7fe0c2"
+      }
+    ],
+    "notes": [
+      {
+        "t": {
+          "sv": "Letade efter betalknappen i 40 sekunder",
+          "en": "Looked for the pay button for 40 seconds"
+        },
+        "a": "find"
+      },
+      {
+        "t": {
+          "sv": "”Var väljer man ungdomsbiljett?”",
+          "en": "\"Where do you choose a youth ticket?\""
+        },
+        "a": "find"
+      },
+      {
+        "t": {
+          "sv": "”Vad betyder ’zon A+B’?”",
+          "en": "\"What does 'zone A+B' mean?\""
+        },
+        "a": "word"
+      },
+      {
+        "t": {
+          "sv": "”Periodbiljett, är det samma som månadskort?”",
+          "en": "\"Period ticket, is that the same as a monthly pass?\""
+        },
+        "a": "word"
+      },
+      {
+        "t": {
+          "sv": "Fick logga in med BankID två gånger",
+          "en": "Had to log in with BankID twice"
+        },
+        "a": "slow"
+      },
+      {
+        "t": {
+          "sv": "”Spårvagnen hann gå innan jag var klar.”",
+          "en": "\"The tram left before I was done.\""
+        },
+        "a": "slow"
+      },
+      {
+        "t": {
+          "sv": "”Skönt att den kommer ihåg min vanliga resa.”",
+          "en": "\"Nice that it remembers my usual journey.\""
+        },
+        "a": "like"
+      },
+      {
+        "t": {
+          "sv": "”Mörkt läge är snyggt.”",
+          "en": "\"Dark mode looks nice.\""
+        },
+        "a": "like"
+      }
+    ],
+    "pro": {
+      "sv": "Fem testpersoner räcker ofta för att hitta de största problemen. Det som spelar roll är att se mönstret: när tre av fem fastnar på samma ställe är det inte användarna det är fel på.",
+      "en": "Five test users are often enough to find the biggest problems. What matters is spotting the pattern: when three out of five get stuck in the same place, it's not the users who are wrong."
+    }
+  },
+  "ux3": {
+    "g": "data",
+    "n": {
+      "sv": "A/B-testet",
+      "en": "The A/B test"
+    },
+    "title": {
+      "sv": "Gammal kassa (A) mot ny kassa (B)",
+      "en": "Old checkout (A) versus new checkout (B)"
+    },
+    "conn": {
+      "sv": "…testar två profilbilder och kollar vilken som får flest likes, men bara efter en hel dag.",
+      "en": "…test two profile pictures and check which gets more likes, but only after a whole day."
+    },
+    "how": {
+      "sv": "Hälften av användarna fick version A, hälften B. Byt vy med knapparna och svara på frågorna.",
+      "en": "Half the users got version A, half got B. Switch view with the buttons and answer the questions."
+    },
+    "views": [
+      {
+        "n": {
+          "sv": "Var avbryter de?",
+          "en": "Where do they give up?"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Väljer resa",
+              "en": "Pick journey"
+            },
+            "v": 100
+          },
+          {
+            "l": {
+              "sv": "Väljer biljett",
+              "en": "Pick ticket"
+            },
+            "v": 82
+          },
+          {
+            "l": {
+              "sv": "Betalning",
+              "en": "Payment"
+            },
+            "v": 48,
+            "hi": 1
+          },
+          {
+            "l": {
+              "sv": "Klart",
+              "en": "Done"
+            },
+            "v": 45
+          }
+        ],
+        "note": {
+          "sv": "Version A. Av 100 som börjar, hur många är kvar efter varje steg?",
+          "en": "Version A. Of 100 who start, how many are left after each step?"
+        }
+      },
+      {
+        "n": {
+          "sv": "Första timmen",
+          "en": "First hour"
+        },
+        "unit": "%",
+        "bars": [
+          {
+            "l": {
+              "sv": "A",
+              "en": "A"
+            },
+            "v": 45
+          },
+          {
+            "l": {
+              "sv": "B",
+              "en": "B"
+            },
+            "v": 70
+          }
+        ],
+        "note": {
+          "sv": "Bara 40 användare har testat än.",
+          "en": "Only 40 users have tried it so far."
+        }
+      },
+      {
+        "n": {
+          "sv": "Hela veckan",
+          "en": "Whole week"
+        },
+        "unit": "%",
+        "bars": [
+          {
+            "l": {
+              "sv": "A",
+              "en": "A"
+            },
+            "v": 52
+          },
+          {
+            "l": {
+              "sv": "B",
+              "en": "B"
+            },
+            "v": 61,
+            "hi": 1
+          }
+        ],
+        "note": {
+          "sv": "8 000 användare.",
+          "en": "8,000 users."
+        }
+      }
+    ],
+    "qs": [
+      {
+        "view": 0,
+        "q": {
+          "sv": "Var är det största problemet i version A?",
+          "en": "Where's the biggest problem in version A?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "När man väljer resa",
+              "en": "Picking the journey"
+            }
+          },
+          {
+            "t": {
+              "sv": "Vid betalningen",
+              "en": "At payment"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Allra sist",
+              "en": "At the very end"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Från 82 till 48: en tredjedel försvinner vid betalningen. Där ska ni börja.",
+          "en": "From 82 to 48: a third disappear at payment. That's where to start."
+        }
+      },
+      {
+        "view": 1,
+        "claim": {
+          "sv": "Produktägaren efter en timme: ”B är 25 procentenheter bättre! Släpp den!”",
+          "en": "Product owner after an hour: \"B is 25 points better! Ship it!\""
+        },
+        "q": {
+          "sv": "Kan ni lita på det?",
+          "en": "Can you trust that?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja",
+              "en": "Yes"
+            }
+          },
+          {
+            "t": {
+              "sv": "Nej, 40 användare är för få",
+              "en": "No, 40 users is too few"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Ja, om B ser snyggare ut",
+              "en": "Yes, if B looks nicer"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Med 40 användare kan slumpen ge nästan vilken skillnad som helst. Vänta tills fler har testat.",
+          "en": "With 40 users, chance can produce almost any difference. Wait until more have tried it."
+        }
+      },
+      {
+        "view": 2,
+        "q": {
+          "sv": "Vad visar hela veckan?",
+          "en": "What does the whole week show?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "B är bättre, men skillnaden är mindre än den såg ut först",
+              "en": "B is better, but the difference is smaller than it first looked"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "A är bättre",
+              "en": "A is better"
+            }
+          },
+          {
+            "t": {
+              "sv": "Ingen skillnad",
+              "en": "No difference"
+            }
+          }
+        ],
+        "why": {
+          "sv": "9 procentenheter, med 8 000 användare. Det håller. Men inte 25.",
+          "en": "9 percentage points, with 8,000 users. That holds up. But not 25."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En UX-researcher kombinerar data och människor: datan visar var problemet finns och hur stort det är, testerna visar varför. Och hen ser till att ingen drar slutsatser efter en timme.",
+      "en": "A UX researcher combines data and people: the data shows where the problem is and how big, the tests show why. And they make sure nobody draws conclusions after an hour."
+    }
+  }
+}

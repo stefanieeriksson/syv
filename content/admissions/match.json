@@ -88,7 +88,9 @@
     "kognitionsvetenskap",
     "\\bux\\b",
     "användarupplevelse",
-    "digital design"
+    "digital design",
+    "it, medier och design",
+    "informationsdesign"
   ],
   "jurist": [
     "juristprogram",
@@ -115,7 +117,8 @@
     "datavetenskap",
     "statistik",
     "maskininlärning",
-    "artificiell intelligens"
+    "artificiell intelligens",
+    "!spelutveckling"
   ],
   "itforens": [
     "it-forensik",
@@ -385,5 +388,18 @@
   ],
   "biblio": [
     "bibliotek"
+  ],
+  "speldes": [
+    "spelutveckling",
+    "speldesign",
+    "datorspel",
+    "game design",
+    "spelgrafik"
+  ],
+  "butikschef": [
+    "retail",
+    "handelsekonom",
+    "handel och logistik",
+    "textilt management"
   ]
 }

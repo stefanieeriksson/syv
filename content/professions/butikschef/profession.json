@@ -1,0 +1,175 @@
+{
+  "playable": true,
+  "t": "Butikschef",
+  "sub": {
+    "sv": "En butik, ett team, en budget",
+    "en": "One shop, one team, one budget"
+  },
+  "sec": "pengar",
+  "r": "ESC",
+  "s": [
+    "people",
+    "moving",
+    "data"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Leda en butik: personal, schema, beställningar, budget och kunder, ofta samtidigt. Läsa siffror på morgonen och stå i kassan på eftermiddagen. Många börjar som säljare och blir chef tidigt.",
+    "en": "Run a shop: staff, rotas, orders, budget and customers, often all at once. Read the numbers in the morning and work the till in the afternoon. Many start as sales assistants and become managers early."
+  },
+  "workplaces": [
+    "butik",
+    "ehandel"
+  ],
+  "hobbies": [
+    "job",
+    "fashion",
+    "football",
+    "friends"
+  ],
+  "gear": "lanyard",
+  "pay": {
+    "sv": "Runt 32 000 kr som ny chef, 38 000–50 000 kr i större butiker. Säljare tjänar mindre.",
+    "en": "Around 32,000 kr as a new manager, 38,000–50,000 kr in bigger shops. Sales assistants earn less."
+  },
+  "hours": {
+    "sv": "Butikens öppettider: kvällar och helger ingår, särskilt runt jul och rea.",
+    "en": "Shop opening hours: evenings and weekends are part of it, especially around Christmas and sales."
+  },
+  "req": {
+    "sv": "Inga krav för att börja som säljare. För högskolan: grundläggande behörighet plus Matematik 2 och Samhällskunskap 1b (eller motsvarande). Kolla antagning.se.",
+    "en": "No requirements to start as a sales assistant. For university: basic eligibility plus Mathematics 2 and Social Studies 1b (or equivalent). Check antagning.se."
+  },
+  "nocalc": 1,
+  "routes": [
+    {
+      "k": "voc",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Extrajobb som säljare redan i gymnasiet",
+            "en": "A part-time job as a sales assistant while still at school"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Säljare på heltid",
+            "en": "Full-time sales assistant"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Butikschef, med internutbildning",
+            "en": "Shop manager, with in-house training"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Retail management eller handelsekonomi (3 år, t.ex. Helsingborg, Kalmar, Skövde eller Stockholm)",
+            "en": "Retail management or retail business (3 years, e.g. Helsingborg, Kalmar, Skövde or Stockholm)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Butikschef eller trainee på en kedja",
+            "en": "Shop manager or trainee at a chain"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Regionchef eller inköpare",
+            "en": "Regional manager or buyer"
+          }
+        }
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: butikschef eller e-handel (1,5–2 år)",
+            "en": "Vocational: shop management or e-commerce (1.5–2 years)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Butikschef",
+            "en": "Shop manager"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "inkop",
+    "ekonom",
+    "hr",
+    "kommunikator",
+    "affsys"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "retail management",
+      "en": "retail management"
+    },
+    "p": [
+      {
+        "to": "inkop",
+        "e": 0,
+        "x": {
+          "sv": "Inköpare: välj vad butikerna ska sälja nästa säsong.",
+          "en": "Buyer: choose what the shops will sell next season."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "E-handelsansvarig",
+          "en": "E-commerce manager"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Webbshoppen, leveranserna och returerna.",
+          "en": "The online shop, deliveries and returns."
+        }
+      },
+      {
+        "to": "hr",
+        "e": 1,
+        "x": {
+          "sv": "HR: du har redan anställt, schemalagt och haft svåra samtal.",
+          "en": "HR: you've already hired, done rotas and had difficult conversations."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Egen butik",
+          "en": "Your own shop"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Starta eget, med allt du lärt dig om att driva en butik.",
+          "en": "Start your own, with everything you've learned about running a shop."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

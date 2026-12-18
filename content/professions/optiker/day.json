@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "Optiker i en butik i Nordstan",
+    "en": "Optician at a shop in Nordstan"
+  },
+  "steps": [
+    {
+      "tm": "09:00",
+      "sc": "pharmacy",
+      "x": {
+        "sv": "Första kunden: Tilde, 16, vill ha kontaktlinser till fotbollen. Hennes mamma har följt med.",
+        "en": "First customer: Tilde, 16, wants contact lenses for football. Her mum has come along."
+      },
+      "pet": {
+        "sv": "Linser. Jag har ögon som en örn. En fet örn.",
+        "en": "Lenses. I have eyes like an eagle. A fat eagle."
+      },
+      "c": [
+        [
+          {
+            "sv": "Prata med Tilde, inte bara med mamman",
+            "en": "Talk to Tilde, not just her mum"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Det är hon som ska sköta linserna. Hon lyssnar mycket bättre när det är hon som får frågorna.",
+            "en": "She's the one who'll look after the lenses. She listens much better when the questions are aimed at her."
+          }
+        ],
+        [
+          {
+            "sv": "Gå direkt till synundersökningen",
+            "en": "Go straight to the eye test"
+          },
+          "eye",
+          {
+            "h": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Effektivt. Men du missar att hon tänkte sova med linserna. Det kommer upp först vid utprovningen.",
+            "en": "Efficient. But you miss that she was planning to sleep in them. That only comes up at the fitting."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "op1"
+    },
+    {
+      "tm": "11:00",
+      "sc": "pharmacy",
+      "x": {
+        "sv": "En man i 60-årsåldern: ”Raka linjer ser vågiga ut med vänster öga sedan någon vecka. Jag behöver väl starkare glas?”",
+        "en": "A man in his sixties: \"Straight lines have looked wavy in my left eye for a week or so. I just need stronger glasses, right?\""
+      },
+      "pet": {
+        "sv": "Vågigt? Jag ser vågigt efter tre korvar.",
+        "en": "Wavy? I see wavy after three hot dogs."
+      },
+      "c": [
+        [
+          {
+            "sv": "Undersök ögonbotten och skicka remiss till ögonläkare",
+            "en": "Examine the back of the eye and refer him to an eye doctor"
+          },
+          "flag",
+          {
+            "h": 1,
+            "p": 1,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "Vågiga linjer kan vara ett tecken på sjukdom i gula fläcken. Han får tid på ögonkliniken. Glasögon hade inte hjälpt.",
+            "en": "Wavy lines can be a sign of disease in the macula. He gets an appointment at the eye clinic. Glasses wouldn't have helped."
+          }
+        ],
+        [
+          {
+            "sv": "Gör en vanlig synundersökning och föreslå nya glas",
+            "en": "Do a normal eye test and suggest new glasses"
+          },
+          "eye",
+          {
+            "h": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Han går nöjd därifrån. Men synen blir inte bättre, och det kan ha tappat viktig tid.",
+            "en": "He leaves happy. But his sight doesn't improve, and important time may have been lost."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "op2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. Butikschefen vill att alla säljer fler designbågar. ”De ger bäst marginal.”",
+        "en": "Lunch. The shop manager wants everyone to sell more designer frames. \"They have the best margin.\""
+      },
+      "pet": {
+        "sv": "Designbågar. Jag har en designnäbb. Gratis.",
+        "en": "Designer frames. I have a designer beak. Free."
+      },
+      "c": [
+        [
+          {
+            "sv": "Visa alltid en billigare båge också",
+            "en": "Always show a cheaper frame too"
+          },
+          "heart",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Kunderna litar på dig och kommer tillbaka. Det är också bra affärer, fast det syns senare.",
+            "en": "Customers trust you and come back. That's good business too, it just shows later."
+          }
+        ],
+        [
+          {
+            "sv": "Börja med designbågarna",
+            "en": "Start with the designer frames"
+          },
+          "star",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Försäljningen går upp. Men en pensionär köper bågar för 4 000 kr som hon inte hade råd med.",
+            "en": "Sales go up. But a pensioner buys frames for 4,000 kr she couldn't afford."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "op3"
+    },
+    {
+      "tm": "18:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem från Nordstan. Det var din kvällsöppen-dag.",
+        "en": "The tram home from Nordstan. It was your late-opening day."
+      },
+      "pet": {
+        "sv": "Sen kväll. Jag är aldrig ute sent. Då är det mörkt och läskigt.",
+        "en": "Late night. I'm never out late. It's dark and scary."
+      },
+      "c": [
+        [
+          {
+            "sv": "Tänk på mannen med de vågiga linjerna",
+            "en": "Think about the man with the wavy lines"
+          },
+          "heart",
+          {
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "Om du skickat hem honom med nya glas hade han kanske inte gått till läkare på månader.",
+            "en": "If you'd sent him home with new glasses, he might not have seen a doctor for months."
+          }
+        ],
+        [
+          {
+            "sv": "Titta ut och vila ögonen",
+            "en": "Look out and rest your eyes"
+          },
+          "sun",
+          {
+            "e": 3
+          },
+          "R",
+          {
+            "sv": "Att titta långt bort efter en dag med närarbete är precis vad du säger åt kunderna.",
+            "en": "Looking far away after a day of close-up work is exactly what you tell customers."
+          }
+        ]
+      ]
+    }
+  ]
+}

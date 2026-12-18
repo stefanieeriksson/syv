@@ -1,0 +1,520 @@
+{
+  "op1": {
+    "g": "lens",
+    "n": {
+      "sv": "Ettan eller tvåan?",
+      "en": "One or two?"
+    },
+    "conn": {
+      "sv": "…zoomar in en bild tills den blir skarp, men inte så långt att den blir pixlig.",
+      "en": "…zoom a photo until it's sharp, but not so far that it gets pixelated."
+    },
+    "how": {
+      "sv": "Hitta rätt styrka för närsynta patienter. Ändra glaset och fråga ”ettan eller tvåan?”. Rätt glas är det svagaste som ger full syn: för starkt ser också skarpt ut, men tröttar ögonen.",
+      "en": "Find the right strength for short-sighted patients. Change the lens and ask \"one or two?\". The right lens is the weakest one that gives full sight: too strong also looks sharp, but tires the eyes."
+    },
+    "cases": [
+      {
+        "who": {
+          "sv": "Emma, 16.",
+          "en": "Emma, 16."
+        },
+        "story": {
+          "sv": "Ser inte vad läraren skriver på tavlan. Har aldrig haft glasögon.",
+          "en": "Can't see what the teacher writes on the board. Has never had glasses."
+        },
+        "rx": -1.75,
+        "start": 0,
+        "why": {
+          "sv": "Närsynthet blir vanligare bland unga, och ofta märks den först i skolan.",
+          "en": "Short-sightedness is becoming more common in young people, and is often first noticed at school."
+        }
+      },
+      {
+        "who": {
+          "sv": "Lars, 30.",
+          "en": "Lars, 30."
+        },
+        "story": {
+          "sv": "Har glasögon på −3,25, men får huvudvärk efter jobbet.",
+          "en": "Wears −3.25 glasses, but gets headaches after work."
+        },
+        "rx": -2.5,
+        "start": -3.25,
+        "why": {
+          "sv": "Hans gamla glas var för starka. Ögonen fick jobba hela dagen för att kompensera.",
+          "en": "His old glasses were too strong. His eyes had to work all day to compensate."
+        }
+      },
+      {
+        "who": {
+          "sv": "Nora, 12.",
+          "en": "Nora, 12."
+        },
+        "story": {
+          "sv": "Kisar när hon tittar på tv. Skolsköterskan skickade hit henne.",
+          "en": "Squints at the TV. The school nurse sent her here."
+        },
+        "rx": -0.75,
+        "start": 0,
+        "why": {
+          "sv": "Lite närsynt. Små glas gör stor skillnad i skolan.",
+          "en": "Slightly short-sighted. Weak glasses make a big difference at school."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Optikern letar efter det svagaste glaset som ger full syn. Unga ögon kan anstränga sig och se skarpt även genom för starka glas, men det ger trötta ögon och huvudvärk. Därför frågar optikern om bokstäverna ser ”mindre och mörkare” ut. Då har man gått för långt.",
+      "en": "The optician looks for the weakest lens that gives full sight. Young eyes can strain and see sharply even through lenses that are too strong, but it causes tired eyes and headaches. That's why the optician asks whether the letters look \"smaller and darker\". Then you've gone too far."
+    }
+  },
+  "op2": {
+    "g": "bins",
+    "n": {
+      "sv": "Glasögon eller ögonläkare?",
+      "en": "Glasses or eye doctor?"
+    },
+    "conn": {
+      "sv": "…vet skillnad på när något bara är irriterande och när man faktiskt borde ringa någon.",
+      "en": "…know the difference between something just being annoying and when you should actually call someone."
+    },
+    "how": {
+      "sv": "Kunderna beskriver vad de märker. Dra varje beskrivning dit den hör. (Förenklat.)",
+      "en": "Customers describe what they notice. Drag each description where it belongs. (Simplified.)"
+    },
+    "bins": [
+      {
+        "id": "glas",
+        "n": {
+          "sv": "Synundersökning hos oss",
+          "en": "An eye test with us"
+        },
+        "c": "#14b37d"
+      },
+      {
+        "id": "lak",
+        "n": {
+          "sv": "Ögonläkare snart",
+          "en": "Eye doctor soon"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "akut",
+        "n": {
+          "sv": "Akut, i dag",
+          "en": "Urgent, today"
+        },
+        "c": "#ef5f50"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "45 år, håller mobilen allt längre bort för att läsa",
+          "en": "45, holding the phone further and further away to read"
+        },
+        "a": "glas",
+        "k": {
+          "sv": "Ålderssynthet. Alla får det. Läsglas löser det.",
+          "en": "Age-related long-sightedness. Everyone gets it. Reading glasses fix it."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ser suddigt på tavlan i skolan",
+          "en": "Sees the board at school as blurry"
+        },
+        "a": "glas",
+        "k": {
+          "sv": "Troligen närsynt. En synundersökning.",
+          "en": "Probably short-sighted. An eye test."
+        }
+      },
+      {
+        "t": {
+          "sv": "Trötta ögon och huvudvärk efter skärmen",
+          "en": "Tired eyes and headaches after screens"
+        },
+        "a": "glas",
+        "k": {
+          "sv": "Kolla synen, och ta pauser och titta långt bort.",
+          "en": "Check the eyes, and take breaks looking far away."
+        }
+      },
+      {
+        "t": {
+          "sv": "Raka linjer ser vågiga ut med ett öga",
+          "en": "Straight lines look wavy in one eye"
+        },
+        "a": "lak",
+        "k": {
+          "sv": "Kan vara gula fläcken. Remiss till ögonläkare.",
+          "en": "Could be the macula. Referral to an eye doctor."
+        }
+      },
+      {
+        "t": {
+          "sv": "Plötsliga ljusblixtar och en mörk ”gardin” i synfältet",
+          "en": "Sudden flashes of light and a dark \"curtain\" in the vision"
+        },
+        "a": "akut",
+        "k": {
+          "sv": "Kan vara näthinneavlossning. Akut, samma dag.",
+          "en": "Could be a detached retina. Urgent, the same day."
+        }
+      },
+      {
+        "t": {
+          "sv": "Rött öga som gör ont, efter att ha sovit med linserna",
+          "en": "A red, painful eye after sleeping in lenses"
+        },
+        "a": "akut",
+        "k": {
+          "sv": "Risk för infektion i hornhinnan. Ta ut linserna och sök vård i dag.",
+          "en": "Risk of a corneal infection. Remove the lenses and get care today."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En optiker ser fler ögon än någon annan i vården, och är ofta den som först märker en sjukdom. Det viktigaste är att veta när det inte är glasögon som behövs.",
+      "en": "An optician sees more eyes than anyone else in healthcare, and is often the first to notice a disease. The most important thing is knowing when it isn't glasses that are needed."
+    }
+  },
+  "op3": {
+    "g": "check",
+    "n": {
+      "sv": "Rätt glas till rätt öga",
+      "en": "The right lens for the right eye"
+    },
+    "conn": {
+      "sv": "…kollar att det är rätt storlek och färg på skorna innan du lämnar butiken.",
+      "en": "…check you've got the right size and colour of shoes before leaving the shop."
+    },
+    "how": {
+      "sv": "Till vänster: synundersökningens resultat. Till höger: beställningen till slipningen. Stämmer allt? Beställ. Fel? Stoppa, och tryck på raden.",
+      "en": "Left: the eye test result. Right: the order to the lens lab. All correct? Order it. Wrong? Stop it, and tap the line."
+    },
+    "refN": {
+      "sv": "Synundersökningen",
+      "en": "The eye test"
+    },
+    "cardN": {
+      "sv": "Beställningen",
+      "en": "The order"
+    },
+    "okN": {
+      "sv": "Beställ",
+      "en": "Order"
+    },
+    "stopN": {
+      "sv": "Stopp!",
+      "en": "Stop!"
+    },
+    "cards": [
+      {
+        "title": {
+          "sv": "Emma",
+          "en": "Emma"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Höger öga",
+              "en": "Right eye"
+            },
+            "v": {
+              "sv": "−1,75",
+              "en": "−1.75"
+            }
+          },
+          {
+            "k": {
+              "sv": "Vänster öga",
+              "en": "Left eye"
+            },
+            "v": {
+              "sv": "−1,50",
+              "en": "−1.50"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avstånd mellan pupillerna",
+              "en": "Pupil distance"
+            },
+            "v": {
+              "sv": "60 mm",
+              "en": "60 mm"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Höger öga",
+              "en": "Right eye"
+            },
+            "v": {
+              "sv": "−1,75",
+              "en": "−1.75"
+            }
+          },
+          {
+            "k": {
+              "sv": "Vänster öga",
+              "en": "Left eye"
+            },
+            "v": {
+              "sv": "−1,50",
+              "en": "−1.50"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avstånd mellan pupillerna",
+              "en": "Pupil distance"
+            },
+            "v": {
+              "sv": "60 mm",
+              "en": "60 mm"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt stämmer.",
+          "en": "Everything matches."
+        }
+      },
+      {
+        "title": {
+          "sv": "Lars",
+          "en": "Lars"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Höger öga",
+              "en": "Right eye"
+            },
+            "v": {
+              "sv": "−2,50",
+              "en": "−2.50"
+            }
+          },
+          {
+            "k": {
+              "sv": "Vänster öga",
+              "en": "Left eye"
+            },
+            "v": {
+              "sv": "−3,00",
+              "en": "−3.00"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avstånd mellan pupillerna",
+              "en": "Pupil distance"
+            },
+            "v": {
+              "sv": "64 mm",
+              "en": "64 mm"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Höger öga",
+              "en": "Right eye"
+            },
+            "v": {
+              "sv": "−3,00",
+              "en": "−3.00"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Vänster öga",
+              "en": "Left eye"
+            },
+            "v": {
+              "sv": "−2,50",
+              "en": "−2.50"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avstånd mellan pupillerna",
+              "en": "Pupil distance"
+            },
+            "v": {
+              "sv": "64 mm",
+              "en": "64 mm"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Höger och vänster har bytt plats. Ett vanligt och dyrt misstag.",
+          "en": "Right and left have been swapped. A common and expensive mistake."
+        }
+      },
+      {
+        "title": {
+          "sv": "Gunnel",
+          "en": "Gunnel"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Höger öga",
+              "en": "Right eye"
+            },
+            "v": {
+              "sv": "+2,00",
+              "en": "+2.00"
+            }
+          },
+          {
+            "k": {
+              "sv": "Vänster öga",
+              "en": "Left eye"
+            },
+            "v": {
+              "sv": "+2,25",
+              "en": "+2.25"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avstånd mellan pupillerna",
+              "en": "Pupil distance"
+            },
+            "v": {
+              "sv": "62 mm",
+              "en": "62 mm"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Höger öga",
+              "en": "Right eye"
+            },
+            "v": {
+              "sv": "−2,00",
+              "en": "−2.00"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Vänster öga",
+              "en": "Left eye"
+            },
+            "v": {
+              "sv": "+2,25",
+              "en": "+2.25"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avstånd mellan pupillerna",
+              "en": "Pupil distance"
+            },
+            "v": {
+              "sv": "62 mm",
+              "en": "62 mm"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Minus i stället för plus. Glaset skulle göra synen sämre, inte bättre.",
+          "en": "Minus instead of plus. The lens would make her sight worse, not better."
+        }
+      },
+      {
+        "title": {
+          "sv": "Nora",
+          "en": "Nora"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Höger öga",
+              "en": "Right eye"
+            },
+            "v": {
+              "sv": "−0,75",
+              "en": "−0.75"
+            }
+          },
+          {
+            "k": {
+              "sv": "Vänster öga",
+              "en": "Left eye"
+            },
+            "v": {
+              "sv": "−0,75",
+              "en": "−0.75"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avstånd mellan pupillerna",
+              "en": "Pupil distance"
+            },
+            "v": {
+              "sv": "54 mm",
+              "en": "54 mm"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Höger öga",
+              "en": "Right eye"
+            },
+            "v": {
+              "sv": "−0,75",
+              "en": "−0.75"
+            }
+          },
+          {
+            "k": {
+              "sv": "Vänster öga",
+              "en": "Left eye"
+            },
+            "v": {
+              "sv": "−0,75",
+              "en": "−0.75"
+            }
+          },
+          {
+            "k": {
+              "sv": "Avstånd mellan pupillerna",
+              "en": "Pupil distance"
+            },
+            "v": {
+              "sv": "64 mm",
+              "en": "64 mm"
+            },
+            "bad": 1
+          }
+        ],
+        "why": {
+          "sv": "Fel pupillavstånd: glasets mitt hamnar inte framför ögat. Det ger trötta ögon.",
+          "en": "Wrong pupil distance: the centre of the lens won't sit in front of the eye. That causes tired eyes."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Ett par glasögon har många siffror, och en enda fel siffra ger huvudvärk eller sämre syn. Optiker dubbelkollar varje beställning, särskilt höger och vänster.",
+      "en": "A pair of glasses has lots of numbers, and one wrong number causes headaches or worse sight. Opticians double-check every order, especially right and left."
+    }
+  }
+}

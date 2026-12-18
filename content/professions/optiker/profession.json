@@ -1,34 +1,180 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Optiker",
   "sub": {
     "sv": "Ser till att du ser",
     "en": "Optician"
   },
   "sec": "vard",
-  "r": "IRC",
+  "r": "IRS",
   "s": [
     "people",
     "things",
-    "desk"
+    "data"
   ],
   "fc": "sun",
+  "gem": 1,
+  "sticker": "sticker.svg",
   "does": {
-    "sv": "Undersöka syn och ögon, prova ut glasögon och linser, och upptäcka när något i ögat måste skickas vidare till en läkare.",
-    "en": "Test eyesight and eye health, fit glasses and lenses, and spot when something in the eye needs a doctor."
-  },
-  "route": {
-    "sv": "Optikerprogrammet, 3 år (Göteborg, Kalmar eller Solna)",
-    "en": "The optometry programme, 3 years (Gothenburg, Kalmar or Solna)"
+    "sv": "Undersöka syn och ögon, prova ut glasögon och linser, och upptäcka när något är fel och patienten måste till ögonläkare. Hälften vård, hälften butik, och mycket ”ettan eller tvåan?”.",
+    "en": "Test sight and eyes, fit glasses and lenses, and spot when something's wrong and the patient needs an eye doctor. Half healthcare, half shop, and lots of \"one or two?\"."
   },
   "workplaces": [
-    "optik"
+    "optik",
+    "sahlgrenska"
   ],
   "hobbies": [
     "fashion",
-    "gaming"
+    "gaming",
+    "friends"
   ],
-  "p": "lakare",
-  "gem": 1,
-  "sticker": "sticker.svg"
+  "gear": "glasses",
+  "pay": {
+    "sv": "Runt 36 000 kr som ny, 40 000–48 000 kr med erfarenhet.",
+    "en": "Around 36,000 kr as a new optician, 40,000–48,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Butikens öppettider, alltså ofta en kväll i veckan och vissa lördagar.",
+    "en": "Shop opening hours, so often one evening a week and some Saturdays."
+  },
+  "req": {
+    "sv": "Särskild behörighet: Fysik 1, Kemi 1, Matematik 3 och Biologi 1 (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Specific requirements: Physics 1, Chemistry 1, Mathematics 3 and Biology 1 (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Optikerprogrammet (3 år, Göteborg, Kalmar eller Solna)",
+            "en": "The optometry programme (3 years, Gothenburg, Kalmar or Solna)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Legitimerad optiker",
+            "en": "Licensed optician"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Optikerprogrammet (3 år)",
+            "en": "The optometry programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Jobba några år",
+            "en": "Work a few years"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Vidareutbildning: kontaktlinser för svåra ögon eller syn hos barn",
+            "en": "Further training: specialist contact lenses or children's vision"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: läs in Fysik 1 och Matematik 3",
+            "en": "Adult education: take Physics 1 and Mathematics 3"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Optikerprogrammet (3 år)",
+            "en": "The optometry programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Optiker",
+            "en": "Optician"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "lakare",
+    "tandlak",
+    "audionom",
+    "apotekare",
+    "sjukskot"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "optikerprogrammet",
+      "en": "the optometry programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Optiker på sjukhus",
+          "en": "Hospital optician"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Jobba med ögonläkare på en ögonklinik.",
+          "en": "Work with eye doctors at an eye clinic."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Egen butik",
+          "en": "Your own shop"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Många optiker driver egen butik.",
+          "en": "Many opticians run their own shop."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Produktspecialist",
+          "en": "Product specialist"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Jobba för ett företag som gör linser eller instrument.",
+          "en": "Work for a company making lenses or instruments."
+        }
+      },
+      {
+        "to": "lakare",
+        "e": 2,
+        "x": {
+          "sv": "Läkarprogrammet och sen specialisera dig på ögon.",
+          "en": "Medical school, then specialise in eyes."
+        }
+      }
+    ]
+  }
 }
