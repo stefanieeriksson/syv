@@ -1,15 +1,177 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "IT-forensiker",
+  "sub": {
+    "sv": "Bevis i mobilen",
+    "en": "Digital forensics analyst"
+  },
   "sec": "trygg",
-  "p": "polis",
-  "r": "IC",
-  "s": ["data", "desk"],
+  "r": "ICR",
+  "s": [
+    "data",
+    "desk",
+    "things"
+  ],
   "fc": "sun",
-  "sub": {"sv": "Bevis i mobilen", "en": "Digital forensics analyst"},
-  "does": {"sv": "Gräv fram bevis ur mobiler och datorer.", "en": "Dig evidence out of phones and computers."},
-  "route": {"sv": "Högskola eller YH inom IT", "en": "University or YH in IT"},
-  "workplaces": ["tullverket", "polisen", "ericsson"],
-  "hobbies": ["code"],
-  "sticker": "sticker.svg"
+  "sticker": "sticker.svg",
+  "does": {
+    "sv": "Säkra och undersöka digitala spår: mobiler, datorer, konton och loggar. Ta reda på exakt vad som hände och när, och skriva det så att en domstol kan lita på det.",
+    "en": "Secure and examine digital evidence: phones, computers, accounts and logs. Find out exactly what happened and when, and write it up so a court can trust it."
+  },
+  "workplaces": [
+    "polisen",
+    "tullverket",
+    "bank",
+    "teknikkonsult",
+    "ericsson"
+  ],
+  "hobbies": [
+    "code",
+    "gaming",
+    "discord"
+  ],
+  "gear": "glasses",
+  "pay": {
+    "sv": "Runt 36 000 kr som ny, 45 000–60 000 kr med erfarenhet. Företag betalar ofta mer än myndigheter.",
+    "en": "Around 36,000 kr as a new starter, 45,000–60,000 kr with experience. Companies often pay more than agencies."
+  },
+  "hours": {
+    "sv": "Mest kontorstider. Vid stora utredningar eller attacker kan det bli kvällar och helger.",
+    "en": "Mostly office hours. Big investigations or attacks can mean evenings and weekends."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Matematik 2 eller 3 (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Mathematics 2 or 3 (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "IT-forensik och informationssäkerhet (3 år, t.ex. Halmstad)",
+            "en": "Digital forensics and information security (3 years, e.g. Halmstad)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "IT-forensiker hos polisen, Tullverket eller ett säkerhetsföretag",
+            "en": "Digital forensics at the police, customs or a security firm"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Datavetenskap eller informationssäkerhet (3 år)",
+            "en": "Computer science or information security (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Jobba med IT-säkerhet på ett företag",
+            "en": "Work in IT security at a company"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Specialisera dig på incidenter och forensik",
+            "en": "Specialise in incidents and forensics"
+          }
+        }
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: IT-säkerhet (2 år)",
+            "en": "Vocational: IT security (2 years)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "IT-säkerhetstekniker",
+            "en": "IT security technician"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Väx in i forensik",
+            "en": "Grow into forensics"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "polis",
+    "kriminolog",
+    "systemvet",
+    "datasci",
+    "jurist"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "IT-forensik",
+      "en": "digital forensics"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Penetrationstestare",
+          "en": "Penetration tester"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Få betalt för att hacka företag, med lov, och visa var de är sårbara.",
+          "en": "Get paid to hack companies, with permission, and show where they're vulnerable."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Incidenthanterare",
+          "en": "Incident responder"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Rycka ut när ett företag blivit hackat.",
+          "en": "Respond when a company has been hacked."
+        }
+      },
+      {
+        "to": "systemvet",
+        "e": 1,
+        "x": {
+          "sv": "Bygga säkra system från början.",
+          "en": "Build secure systems from the start."
+        }
+      },
+      {
+        "to": "polis",
+        "e": 2,
+        "x": {
+          "sv": "Polisutbildningen ovanpå, och jobba med IT-brott som polis.",
+          "en": "Police training on top, and work on cybercrime as an officer."
+        }
+      }
+    ]
+  }
 }

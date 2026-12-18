@@ -1,0 +1,246 @@
+{
+  "who": {
+    "sv": "IT-forensiker på Polisen, Region Väst",
+    "en": "Digital forensics specialist at the police, Region West"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "En beslagtagen mobil från ett bedrägeriärende ligger på bordet. En 17-åring har blivit lurad på 18 000 kr.",
+        "en": "A seized phone from a fraud case is on your desk. A 17-year-old was conned out of 18,000 kr."
+      },
+      "pet": {
+        "sv": "En mobil. Kolla om det finns kattvideor. För utredningen.",
+        "en": "A phone. Check for cat videos. For the investigation."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gör en exakt kopia först och jobba bara i kopian",
+            "en": "Make an exact copy first and only work on the copy"
+          },
+          "check",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Det tar en timme. Men nu kan ingen påstå att du ändrat något i originalet. Annars hade bevisen kunnat bli värdelösa i rätten.",
+            "en": "It takes an hour. But now nobody can claim you changed anything on the original. Otherwise the evidence could have become worthless in court."
+          }
+        ],
+        [
+          {
+            "sv": "Öppna mobilen direkt, det är bråttom",
+            "en": "Open the phone right away, it's urgent"
+          },
+          "phone",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "R",
+          {
+            "sv": "Du hittar saker snabbt. Men försvaret frågar sen om du ändrade något när du klickade runt. Det kan du inte bevisa att du inte gjorde.",
+            "en": "You find things fast. But the defence later asks whether you changed anything by clicking around. You can't prove you didn't."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "if1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "office",
+      "x": {
+        "sv": "Mobilen har 4 000 chattmeddelanden. Någonstans i dem finns kontakten med bedragaren.",
+        "en": "The phone has 4,000 chat messages. Somewhere in them is the contact with the scammer."
+      },
+      "pet": {
+        "sv": "4 000 meddelanden. Jag har fått tre. Alla var från en duva.",
+        "en": "4,000 messages. I've had three. All from a pigeon."
+      },
+      "c": [
+        [
+          {
+            "sv": "Sök på ord som Swish, BankID och kod",
+            "en": "Search for words like Swish, BankID and code"
+          },
+          "eye",
+          {
+            "s": 3,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Tjugo minuter senare har du hittat konversationen. Bra sökord är halva jobbet.",
+            "en": "Twenty minutes later you've found the conversation. Good search terms are half the job."
+          }
+        ],
+        [
+          {
+            "sv": "Läs från början, så du inte missar något",
+            "en": "Read from the start so you don't miss anything"
+          },
+          "doc",
+          {
+            "s": 4,
+            "e": -4
+          },
+          "C",
+          {
+            "sv": "Grundligt, men du hinner inte klart i dag. Och du läser massor av privata saker som inte har med fallet att göra.",
+            "en": "Thorough, but you won't finish today. And you read loads of private things that have nothing to do with the case."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "if2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. En kollega berättar att hon fått ett jobberbjudande från en bank, för dubbla lönen.",
+        "en": "Lunch. A colleague says she's had a job offer from a bank, for double the pay."
+      },
+      "pet": {
+        "sv": "Dubbla lönen. Dubbla bullar. Jag hade tackat ja.",
+        "en": "Double the pay. Double the buns. I'd have said yes."
+      },
+      "c": [
+        [
+          {
+            "sv": "”Grattis! Men jag gillar att jobba med riktiga brott.”",
+            "en": "\"Congrats! But I like working on real crimes.\""
+          },
+          "star",
+          {
+            "p": 1,
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "Många IT-forensiker byter mellan myndigheter och företag. Kunskapen är eftertraktad överallt.",
+            "en": "Many digital forensics people move between agencies and companies. The skills are in demand everywhere."
+          }
+        ],
+        [
+          {
+            "sv": "Fråga vad banken söker",
+            "en": "Ask what the bank is looking for"
+          },
+          "talk",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Folk som kan utreda när kunder blivit lurade. Samma jobb, fast med mer pengar och mindre brådska.",
+            "en": "People who can investigate when customers have been scammed. The same job, with more money and less rush."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "if3"
+    },
+    {
+      "tm": "16:30",
+      "sc": "office",
+      "x": {
+        "sv": "Rapporten ska skrivas så att en domare, som inte kan teknik, förstår exakt vad som hände.",
+        "en": "The report has to be written so a judge, who doesn't know tech, understands exactly what happened."
+      },
+      "pet": {
+        "sv": "En domare. Hon har en hammare. Jag har en näbb. Vi är lika.",
+        "en": "A judge. She has a hammer. I have a beak. We're even."
+      },
+      "c": [
+        [
+          {
+            "sv": "Skriv enkelt och rita en tidslinje",
+            "en": "Write simply and draw a timeline"
+          },
+          "pen",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "A",
+          {
+            "sv": "Domstolen förstår direkt. Den som kan förklara teknik enkelt är guld värd i rättssalen.",
+            "en": "The court gets it right away. Someone who can explain tech simply is worth their weight in gold in court."
+          }
+        ],
+        [
+          {
+            "sv": "Skriv tekniskt exakt, med alla detaljer",
+            "en": "Write it technically precise, with every detail"
+          },
+          "laptop",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Allt stämmer, men ingen i rätten förstår. Du blir kallad att förklara i två timmar.",
+            "en": "It's all correct, but nobody in court understands. You're called in to explain for two hours."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "17:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. En sms plingar: ”Ditt paket väntar, betala 12 kr i tull.”",
+        "en": "The tram home. A text pings: \"Your parcel is waiting, pay 12 kr in customs.\""
+      },
+      "pet": {
+        "sv": "Ett paket? Till mig? Är det fisk?",
+        "en": "A parcel? For me? Is it fish?"
+      },
+      "c": [
+        [
+          {
+            "sv": "Radera och blockera",
+            "en": "Delete and block"
+          },
+          "x",
+          {
+            "e": 1
+          },
+          "C",
+          {
+            "sv": "Klassiskt nätfiske. Du ser dem överallt nu.",
+            "en": "Classic phishing. You see them everywhere now."
+          }
+        ],
+        [
+          {
+            "sv": "Skicka det till familjen och varna dem",
+            "en": "Send it to the family and warn them"
+          },
+          "people",
+          {
+            "p": 2,
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "Din mamma svarar: ”Oj, jag fick samma i går och nästan klickade.” Bra att du skrev.",
+            "en": "Your mum replies: \"Oh, I got the same yesterday and nearly clicked.\" Good thing you wrote."
+          }
+        ]
+      ]
+    }
+  ]
+}

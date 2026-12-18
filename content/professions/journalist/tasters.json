@@ -1,0 +1,624 @@
+{
+  "jn1": {
+    "g": "lanes",
+    "n": {
+      "sv": "Nyhetsdesken",
+      "en": "The news desk"
+    },
+    "theme": "er",
+    "qn": {
+      "sv": "Dagens tips",
+      "en": "Today's tips"
+    },
+    "every": 3200,
+    "conn": {
+      "sv": "…bestämmer vad som är värt att berätta i klasschatten, och vad som bara är skvaller.",
+      "en": "…decide what's worth sharing in the class chat, and what's just gossip."
+    },
+    "how": {
+      "sv": "Tipsen kommer in, ett i taget. Tryck på ett och sen på vad redaktionen ska göra med det.",
+      "en": "Tips come in one at a time. Tap one, then what the newsroom should do with it."
+    },
+    "lanes": [
+      {
+        "id": "r",
+        "c": "#ff3b30",
+        "n": {
+          "sv": "Toppnyhet",
+          "en": "Top story"
+        }
+      },
+      {
+        "id": "o",
+        "c": "#ff8a1f",
+        "n": {
+          "sv": "Kort notis",
+          "en": "Short item"
+        }
+      },
+      {
+        "id": "y",
+        "c": "#8b4dff",
+        "n": {
+          "sv": "Kolla först",
+          "en": "Check first"
+        }
+      },
+      {
+        "id": "g",
+        "c": "#14b37d",
+        "n": {
+          "sv": "Strunta i",
+          "en": "Skip it"
+        }
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Kommunen ska stänga tre fritidsgårdar",
+          "en": "The council will close three youth centres"
+        },
+        "a": "r",
+        "k": {
+          "sv": "Berör tusentals unga, och politikerna måste svara på varför.",
+          "en": "It affects thousands of young people, and politicians must explain why."
+        }
+      },
+      {
+        "t": {
+          "sv": "Brand i ett trapphus i Biskopsgården, ingen skadad",
+          "en": "Fire in a stairwell in Biskopsgården, nobody hurt"
+        },
+        "a": "o",
+        "k": {
+          "sv": "Viktigt för grannarna, men en notis räcker.",
+          "en": "Important for the neighbours, but a short item is enough."
+        }
+      },
+      {
+        "t": {
+          "sv": "Rykte på TikTok: skottlossning i Angered, ingen källa",
+          "en": "Rumour on TikTok: shooting in Angered, no source"
+        },
+        "a": "y",
+        "k": {
+          "sv": "Ring polisen innan något publiceras. Ett falskt rykte kan skrämma en hel stadsdel.",
+          "en": "Call the police before anything's published. A false rumour can frighten a whole district."
+        }
+      },
+      {
+        "t": {
+          "sv": "Läckt dokument: skolmaten kostar dubbelt mot andra kommuner",
+          "en": "Leaked document: school meals cost twice as much as in other councils"
+        },
+        "a": "y",
+        "k": {
+          "sv": "Kan bli en stor granskning, men först måste dokumentet vara äkta.",
+          "en": "Could become a big investigation, but first the document has to be genuine."
+        }
+      },
+      {
+        "t": {
+          "sv": "En influencer har bytt hårfärg",
+          "en": "An influencer has changed hair colour"
+        },
+        "a": "g",
+        "k": {
+          "sv": "Ingen nyhet för en nyhetsredaktion.",
+          "en": "Not news for a newsroom."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ny rondell invigd i Mölndal",
+          "en": "New roundabout opened in Mölndal"
+        },
+        "a": "o",
+        "k": {
+          "sv": "En notis för dem som kör där.",
+          "en": "A short item for people who drive there."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Nyhetsvärdering handlar om hur många det berör, hur mycket det spelar roll, och om det stämmer. Ett obekräftat rykte går aldrig ut, hur många visningar det än har.",
+      "en": "News judgement is about how many people it affects, how much it matters, and whether it's true. An unconfirmed rumour never goes out, however many views it has."
+    }
+  },
+  "jn2": {
+    "g": "check",
+    "n": {
+      "sv": "Stämmer det?",
+      "en": "Is it true?"
+    },
+    "conn": {
+      "sv": "…kollar om ett citat som delas på nätet verkligen sades av den personen.",
+      "en": "…check whether a quote shared online was really said by that person."
+    },
+    "how": {
+      "sv": "Till vänster: vad källan faktiskt säger. Till höger: vad som sprids. Stämmer allt? Dela. Något fel? Stoppa, och tryck på raden.",
+      "en": "Left: what the source actually says. Right: what's being shared. All correct? Share. Something wrong? Stop it, and tap the line."
+    },
+    "refN": {
+      "sv": "Källan",
+      "en": "The source"
+    },
+    "cardN": {
+      "sv": "Det som sprids",
+      "en": "What's being shared"
+    },
+    "okN": {
+      "sv": "Stämmer",
+      "en": "It's true"
+    },
+    "stopN": {
+      "sv": "Stopp!",
+      "en": "Stop!"
+    },
+    "cards": [
+      {
+        "title": {
+          "sv": "TikTok om fritidsgårdarna",
+          "en": "TikTok about the youth centres"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Antal som stängs",
+              "en": "Number closing"
+            },
+            "v": {
+              "sv": "3 av 12",
+              "en": "3 of 12"
+            }
+          },
+          {
+            "k": {
+              "sv": "När",
+              "en": "When"
+            },
+            "v": {
+              "sv": "Till sommaren",
+              "en": "By summer"
+            }
+          },
+          {
+            "k": {
+              "sv": "Beslut av",
+              "en": "Decided by"
+            },
+            "v": {
+              "sv": "Kommunstyrelsen",
+              "en": "The council executive"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Antal som stängs",
+              "en": "Number closing"
+            },
+            "v": {
+              "sv": "Alla",
+              "en": "All of them"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "När",
+              "en": "When"
+            },
+            "v": {
+              "sv": "Till sommaren",
+              "en": "By summer"
+            }
+          },
+          {
+            "k": {
+              "sv": "Beslut av",
+              "en": "Decided by"
+            },
+            "v": {
+              "sv": "Kommunstyrelsen",
+              "en": "The council executive"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Tre av tolv, inte alla. En liten överdrift som skrämmer tusentals.",
+          "en": "Three out of twelve, not all. A small exaggeration that frightens thousands."
+        }
+      },
+      {
+        "title": {
+          "sv": "Citat från kommunalrådet",
+          "en": "Quote from the council leader"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Vem",
+              "en": "Who"
+            },
+            "v": {
+              "sv": "Kommunalrådet",
+              "en": "The council leader"
+            }
+          },
+          {
+            "k": {
+              "sv": "Citat",
+              "en": "Quote"
+            },
+            "v": {
+              "sv": "”Vi måste prioritera”",
+              "en": "\"We have to prioritise\""
+            }
+          },
+          {
+            "k": {
+              "sv": "Datum",
+              "en": "Date"
+            },
+            "v": {
+              "sv": "Tisdag",
+              "en": "Tuesday"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Vem",
+              "en": "Who"
+            },
+            "v": {
+              "sv": "Kommunalrådet",
+              "en": "The council leader"
+            }
+          },
+          {
+            "k": {
+              "sv": "Citat",
+              "en": "Quote"
+            },
+            "v": {
+              "sv": "”Unga får klara sig själva”",
+              "en": "\"Young people can fend for themselves\""
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Datum",
+              "en": "Date"
+            },
+            "v": {
+              "sv": "Tisdag",
+              "en": "Tuesday"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Hon sa aldrig så. Ett påhittat citat kan förstöra en människas rykte.",
+          "en": "She never said that. A made-up quote can ruin someone's reputation."
+        }
+      },
+      {
+        "title": {
+          "sv": "Bild från en protest",
+          "en": "Photo from a protest"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Plats",
+              "en": "Place"
+            },
+            "v": {
+              "sv": "Göteborg",
+              "en": "Gothenburg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tagen",
+              "en": "Taken"
+            },
+            "v": {
+              "sv": "I går",
+              "en": "Yesterday"
+            }
+          },
+          {
+            "k": {
+              "sv": "Fotograf",
+              "en": "Photographer"
+            },
+            "v": {
+              "sv": "Okänd",
+              "en": "Unknown"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Plats",
+              "en": "Place"
+            },
+            "v": {
+              "sv": "Göteborg",
+              "en": "Gothenburg"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tagen",
+              "en": "Taken"
+            },
+            "v": {
+              "sv": "2019 i Malmö",
+              "en": "2019 in Malmö"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Fotograf",
+              "en": "Photographer"
+            },
+            "v": {
+              "sv": "Okänd",
+              "en": "Unknown"
+            }
+          }
+        ],
+        "why": {
+          "sv": "En omvänd bildsökning visar att bilden är gammal och från en annan stad. Vanligt knep.",
+          "en": "A reverse image search shows the photo is old and from another city. A common trick."
+        }
+      },
+      {
+        "title": {
+          "sv": "Kommunens pressmeddelande",
+          "en": "The council's press release"
+        },
+        "ref": [
+          {
+            "k": {
+              "sv": "Antal som stängs",
+              "en": "Number closing"
+            },
+            "v": {
+              "sv": "3 av 12",
+              "en": "3 of 12"
+            }
+          },
+          {
+            "k": {
+              "sv": "Sparar",
+              "en": "Saves"
+            },
+            "v": {
+              "sv": "8 miljoner",
+              "en": "8 million"
+            }
+          },
+          {
+            "k": {
+              "sv": "När",
+              "en": "When"
+            },
+            "v": {
+              "sv": "Till sommaren",
+              "en": "By summer"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "k": {
+              "sv": "Antal som stängs",
+              "en": "Number closing"
+            },
+            "v": {
+              "sv": "3 av 12",
+              "en": "3 of 12"
+            }
+          },
+          {
+            "k": {
+              "sv": "Sparar",
+              "en": "Saves"
+            },
+            "v": {
+              "sv": "8 miljoner",
+              "en": "8 million"
+            }
+          },
+          {
+            "k": {
+              "sv": "När",
+              "en": "When"
+            },
+            "v": {
+              "sv": "Till sommaren",
+              "en": "By summer"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt stämmer.",
+          "en": "Everything checks out."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Journalister kollar uppgifter mot ursprungskällan: beslutet, personen själv, originalbilden. Det tar tid, men det är det som skiljer journalistik från rykten.",
+      "en": "Journalists check claims against the original source: the decision, the person themselves, the original photo. It takes time, but it's what separates journalism from rumour."
+    }
+  },
+  "jn3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Källan",
+      "en": "The source"
+    },
+    "conn": {
+      "sv": "…lovar att inte berätta vem som sa något, och håller det.",
+      "en": "…promise not to tell who said something, and keep that promise."
+    },
+    "how": {
+      "sv": "En fritidsledare vill berätta att kommunen visste om stängningen i ett halvår, men är rädd för att förlora jobbet. Välj vad du säger. Mätaren visar förtroendet.",
+      "en": "A youth worker wants to tell you the council knew about the closures for six months, but is afraid of losing their job. Choose what to say. The meter shows trust."
+    },
+    "meter": {
+      "n": {
+        "sv": "Förtroende",
+        "en": "Trust"
+      },
+      "start": 30,
+      "lo": {
+        "sv": "Går",
+        "en": "Leaves"
+      },
+      "hi": {
+        "sv": "Berättar",
+        "en": "Talks"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Fritidsledaren: ”Om chefen får veta att jag pratat med dig får jag sparken.”",
+          "en": "Youth worker: \"If my boss finds out I talked to you, I'll be fired.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Du är skyddad i lagen. Din chef får inte ens försöka ta reda på vem du är, och jag avslöjar dig aldrig.”",
+              "en": "\"You're protected by law. Your boss isn't even allowed to try to find out who you are, and I'll never reveal you.\""
+            },
+            "r": {
+              "sv": "”Seriöst? Det visste jag inte.”",
+              "en": "\"Seriously? I didn't know that.\""
+            },
+            "d": 30
+          },
+          {
+            "t": {
+              "sv": "”Det löser sig nog.”",
+              "en": "\"It'll probably be fine.\""
+            },
+            "r": {
+              "sv": "”Nog?”",
+              "en": "\"Probably?\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Då får du väl välja.”",
+              "en": "\"Then you'll have to choose.\""
+            },
+            "r": {
+              "sv": "Hen tittar mot dörren.",
+              "en": "They glance at the door."
+            },
+            "d": -20
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Fritidsledaren: ”Men tänk om någon känner igen hur jag pratar?”",
+          "en": "Youth worker: \"But what if someone recognises how I talk?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Jag skriver inte ditt namn, din ålder eller vilken gård du jobbar på. Du får läsa dina citat innan.”",
+              "en": "\"I won't write your name, your age or which centre you work at. You can read your quotes first.\""
+            },
+            "r": {
+              "sv": "”Okej. Då berättar jag.”",
+              "en": "\"Okay. Then I'll tell you.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Det är ingen som läser så noga.”",
+              "en": "\"Nobody reads that carefully.\""
+            },
+            "r": {
+              "sv": "”Min chef gör det.”",
+              "en": "\"My boss does.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Vi kan ta det i telefon i stället.”",
+              "en": "\"We could do it over the phone instead.\""
+            },
+            "r": {
+              "sv": "”Det hjälper inte mot det jag sa.”",
+              "en": "\"That doesn't help with what I said.\""
+            },
+            "d": 0
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Fritidsledaren: ”Varför ska jag lita på dig?”",
+          "en": "Youth worker: \"Why should I trust you?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”För att journalister som avslöjar sina källor kan straffas. Och för att utan källor finns ingen granskning.”",
+              "en": "\"Because journalists who reveal their sources can be punished. And without sources there's no scrutiny.\""
+            },
+            "r": {
+              "sv": "Hen nickar och tar fram mobilen. ”Här är mejlen.”",
+              "en": "They nod and take out their phone. \"Here are the emails.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Jag har aldrig avslöjat någon.”",
+              "en": "\"I've never revealed anyone.\""
+            },
+            "r": {
+              "sv": "”Det säger alla.”",
+              "en": "\"Everyone says that.\""
+            },
+            "d": 5
+          },
+          {
+            "t": {
+              "sv": "”Du måste inte.”",
+              "en": "\"You don't have to.\""
+            },
+            "r": {
+              "sv": "”Nej. Jag vet.”",
+              "en": "\"No. I know.\""
+            },
+            "d": -5
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "I Sverige har den som tipsar media ett starkt skydd i grundlagen, och journalister har tystnadsplikt om sina källor. Myndigheter får inte ens leta efter vem som läckt. Utan det skyddet skulle många oförrätter aldrig komma fram.",
+      "en": "In Sweden, anyone who tips off the media has strong protection in the constitution, and journalists must keep their sources secret. Public authorities aren't even allowed to hunt for who leaked. Without that protection, many wrongs would never come to light."
+    }
+  }
+}

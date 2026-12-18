@@ -1,0 +1,319 @@
+{
+  "sd1": {
+    "g": "curve",
+    "n": {
+      "sv": "Svårighetskurvan",
+      "en": "The difficulty curve"
+    },
+    "conn": {
+      "sv": "…märker att ett spel blir tråkigt när det är för lätt, och att du slutar när det är för svårt.",
+      "en": "…notice a game gets boring when it's too easy, and that you quit when it's too hard."
+    },
+    "how": {
+      "sv": "Den streckade linjen visar hur skickliga spelarna blir. Staplarna är hur svår varje bana är. Ställ in med + och −, och speltesta. Lagom är lite svårare än vad spelarna klarar. För lätt eller för svårt, och de slutar.",
+      "en": "The dashed line shows how skilled players get. The bars are how hard each level is. Adjust with + and −, and playtest. Just right is a bit harder than players can handle. Too easy or too hard, and they quit."
+    },
+    "rounds": [
+      {
+        "n": {
+          "sv": "Mobilspel för alla.",
+          "en": "A mobile game for everyone."
+        },
+        "d": {
+          "sv": "Spelarna lär sig långsamt och spelar korta stunder.",
+          "en": "Players learn slowly and play in short bursts."
+        },
+        "skill": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6
+        ],
+        "band": [
+          0,
+          2
+        ],
+        "start": 3,
+        "qFlow": 2,
+        "qEasy": 10,
+        "qHard": 25,
+        "goal": 75,
+        "yes": {
+          "sv": "Kurvan följer spelarna, hela tiden lite före.",
+          "en": "The curve follows the players, always slightly ahead."
+        }
+      },
+      {
+        "n": {
+          "sv": "Spel för erfarna gamers.",
+          "en": "A game for experienced gamers."
+        },
+        "d": {
+          "sv": "De lär sig snabbt och blir uttråkade om det inte är en utmaning.",
+          "en": "They learn fast and get bored if it isn't a challenge."
+        },
+        "skill": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          7,
+          8,
+          9
+        ],
+        "band": [
+          1,
+          3
+        ],
+        "start": 3,
+        "qFlow": 2,
+        "qEasy": 15,
+        "qHard": 25,
+        "goal": 80,
+        "yes": {
+          "sv": "Svårare hela tiden, men aldrig orättvist. Det är så man gör ett spel folk inte kan släppa.",
+          "en": "Harder all the time, but never unfair. That's how you make a game people can't put down."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Det här kallas flow: när utmaningen är precis lite större än det man klarar glömmer man tiden. Speldesigners ritar en svårighetskurva för hela spelet och ändrar den efter varje speltest.",
+      "en": "This is called flow: when the challenge is just slightly bigger than what you can handle, you lose track of time. Game designers draw a difficulty curve for the whole game and change it after every playtest."
+    }
+  },
+  "sd2": {
+    "g": "affinity",
+    "n": {
+      "sv": "Vad sa testarna?",
+      "en": "What did the testers say?"
+    },
+    "conn": {
+      "sv": "…sorterar kommentarerna under din video för att se vad folk faktiskt tyckte.",
+      "en": "…sort the comments under your video to see what people actually thought."
+    },
+    "how": {
+      "sv": "Det här skrev testarna efter speltestet. Tryck på en lapp och sen på högen där den hör hemma.",
+      "en": "This is what the testers wrote after the playtest. Tap a note, then the pile where it belongs."
+    },
+    "piles": [
+      {
+        "id": "ctrl",
+        "n": {
+          "sv": "Kontrollerna",
+          "en": "The controls"
+        },
+        "c": "#9fc2ff"
+      },
+      {
+        "id": "hard",
+        "n": {
+          "sv": "För svårt",
+          "en": "Too hard"
+        },
+        "c": "#ffa3cf"
+      },
+      {
+        "id": "bore",
+        "n": {
+          "sv": "Tråkigt",
+          "en": "Boring"
+        },
+        "c": "#ffd34d"
+      },
+      {
+        "id": "bug",
+        "n": {
+          "sv": "Buggar",
+          "en": "Bugs"
+        },
+        "c": "#7fe0c2"
+      }
+    ],
+    "notes": [
+      {
+        "t": {
+          "sv": "”Jag hittade inte hoppknappen.”",
+          "en": "\"I couldn't find the jump button.\""
+        },
+        "a": "ctrl"
+      },
+      {
+        "t": {
+          "sv": "”Varför är skjuta och hoppa samma knapp?”",
+          "en": "\"Why are shoot and jump the same button?\""
+        },
+        "a": "ctrl"
+      },
+      {
+        "t": {
+          "sv": "”Bossen på bana 3 är omöjlig.”",
+          "en": "\"The boss on level 3 is impossible.\""
+        },
+        "a": "hard"
+      },
+      {
+        "t": {
+          "sv": "”Jag dog tolv gånger på samma hopp.”",
+          "en": "\"I died twelve times on the same jump.\""
+        },
+        "a": "hard"
+      },
+      {
+        "t": {
+          "sv": "”Första banan är för lång, inget händer.”",
+          "en": "\"The first level is too long, nothing happens.\""
+        },
+        "a": "bore"
+      },
+      {
+        "t": {
+          "sv": "”Alla fiender ser likadana ut.”",
+          "en": "\"All the enemies look the same.\""
+        },
+        "a": "bore"
+      },
+      {
+        "t": {
+          "sv": "”Jag föll igenom golvet på bana 2.”",
+          "en": "\"I fell through the floor on level 2.\""
+        },
+        "a": "bug"
+      },
+      {
+        "t": {
+          "sv": "”Musiken slutade efter en stund.”",
+          "en": "\"The music stopped after a while.\""
+        },
+        "a": "bug"
+      },
+      {
+        "t": {
+          "sv": "”Kameran fastnade i en vägg.”",
+          "en": "\"The camera got stuck in a wall.\""
+        },
+        "a": "bug"
+      }
+    ],
+    "pro": {
+      "sv": "Testare säger sällan vad som behöver ändras, men de visar var det skaver. Speldesignern samlar alla kommentarer, ser vilka problem som kommer upp flest gånger och fixar dem först.",
+      "en": "Testers rarely say what needs changing, but they show where it rubs. The game designer gathers all the comments, sees which problems come up most often and fixes those first."
+    }
+  },
+  "sd3": {
+    "g": "weigh",
+    "n": {
+      "sv": "Hur ska spelet tjäna pengar?",
+      "en": "How should the game make money?"
+    },
+    "conn": {
+      "sv": "…väljer mellan ett spel som kostar 200 kr en gång och ett gratisspel som hela tiden vill ha mer.",
+      "en": "…choose between a game that costs 200 kr once and a free game that keeps asking for more."
+    },
+    "how": {
+      "sv": "Studion måste tjäna pengar för att överleva. Ställ in vad som är viktigast, se vilken modell som vinner, och välj.",
+      "en": "The studio has to make money to survive. Set what matters most, see which model wins, and choose."
+    },
+    "crit": [
+      {
+        "k": "pengar",
+        "n": {
+          "sv": "Tjänar pengar",
+          "en": "Makes money"
+        }
+      },
+      {
+        "k": "schyst",
+        "n": {
+          "sv": "Schyst mot spelarna",
+          "en": "Fair to players"
+        }
+      },
+      {
+        "k": "fler",
+        "n": {
+          "sv": "Många testar spelet",
+          "en": "Lots of people try it"
+        }
+      },
+      {
+        "k": "lang",
+        "n": {
+          "sv": "Håller i längden",
+          "en": "Lasts in the long run"
+        }
+      }
+    ],
+    "opts": [
+      {
+        "n": {
+          "sv": "Köp en gång, 99 kr",
+          "en": "Buy once, 99 kr"
+        },
+        "v": {
+          "pengar": 3,
+          "schyst": 5,
+          "fler": 2,
+          "lang": 3
+        },
+        "tag": {
+          "sv": "Inga köp i spelet",
+          "en": "No in-game purchases"
+        },
+        "after": {
+          "sv": "Spelarna älskar att allt ingår. Men färre vågar betala för ett spel de inte testat.",
+          "en": "Players love that everything's included. But fewer dare pay for a game they haven't tried."
+        }
+      },
+      {
+        "n": {
+          "sv": "Gratis, med kosmetiska köp",
+          "en": "Free, with cosmetic purchases"
+        },
+        "v": {
+          "pengar": 4,
+          "schyst": 4,
+          "fler": 5,
+          "lang": 4
+        },
+        "tag": {
+          "sv": "Skins och färger, inget som gör en bättre",
+          "en": "Skins and colours, nothing that makes you better"
+        },
+        "after": {
+          "sv": "Många testar, och de som vill ha snygga grejer betalar. Ingen kan köpa sig till en vinst.",
+          "en": "Lots of people try it, and those who want cool stuff pay. Nobody can buy a win."
+        }
+      },
+      {
+        "n": {
+          "sv": "Gratis, med lootboxar",
+          "en": "Free, with loot boxes"
+        },
+        "v": {
+          "pengar": 5,
+          "schyst": 1,
+          "fler": 5,
+          "lang": 2
+        },
+        "tag": {
+          "sv": "Betala för en slumpad belöning",
+          "en": "Pay for a random reward"
+        },
+        "fail": 1,
+        "after": {
+          "sv": "Mest pengar första månaden. Sen kommer arga föräldrar, dåliga recensioner och frågor om det är spel om pengar.",
+          "en": "The most money in the first month. Then come angry parents, bad reviews and questions about whether it's gambling."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Hur ett spel tjänar pengar påverkar hur det designas. Ett spel som säljer lootboxar har ett skäl att göra det frustrerande att vänta. Därför är affärsmodellen en designfråga, inte bara en ekonomifråga.",
+      "en": "How a game makes money shapes how it's designed. A game that sells loot boxes has a reason to make waiting frustrating. That's why the business model is a design question, not just a money question."
+    }
+  }
+}

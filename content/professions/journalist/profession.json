@@ -1,5 +1,5 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Journalist",
   "sub": {
     "sv": "Granskar makten och berättar vad som händer",
@@ -13,22 +13,182 @@
     "moving"
   ],
   "fc": "crowded",
+  "sticker": "sticker.svg",
   "does": {
-    "sv": "Ta reda på vad som faktiskt hänt, kolla det med flera källor, och berätta det så att folk förstår: i text, video, poddar eller direktsändning.",
-    "en": "Find out what actually happened, check it with several sources, and tell it so people understand: in text, video, podcasts or live."
-  },
-  "route": {
-    "sv": "Journalistprogrammet, 3 år (t.ex. Göteborg, Stockholm eller Sundsvall), eller en journalistlinje på folkhögskola",
-    "en": "The journalism programme, 3 years (e.g. Gothenburg, Stockholm or Sundsvall), or a journalism course at a folk high school"
+    "sv": "Ta reda på vad som faktiskt hänt, kolla att det stämmer, och berätta det så att folk förstår och bryr sig: i text, video, ljud eller sociala medier. Granska makthavare och skydda dem som berättar.",
+    "en": "Find out what actually happened, check it's true, and tell it so people understand and care: in text, video, audio or on social media. Scrutinise those in power and protect those who speak out."
   },
   "workplaces": [
-    "redaktion"
+    "redaktion",
+    "byra"
   ],
   "hobbies": [
     "video",
     "debate",
-    "youtube"
+    "youtube",
+    "tiktok"
   ],
-  "p": "kommunikator",
-  "sticker": "sticker.svg"
+  "gear": "notebook",
+  "pay": {
+    "sv": "Runt 32 000 kr som ny, 38 000–48 000 kr med erfarenhet. Många börjar som vikarier eller frilansare.",
+    "en": "Around 32,000 kr as a new starter, 38,000–48,000 kr with experience. Many start as temps or freelancers."
+  },
+  "hours": {
+    "sv": "Skift: tidiga morgnar, kvällar och helger. Nyheter händer när de händer.",
+    "en": "Shifts: early mornings, evenings and weekends. News happens when it happens."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Journalistprogrammet (3 år, t.ex. Göteborg, Stockholm eller Södertörn)",
+            "en": "Journalism programme (3 years, e.g. Gothenburg, Stockholm or Södertörn)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Vikariat på en lokaltidning eller radio",
+            "en": "Temp job at a local paper or radio station"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Reporter",
+            "en": "Reporter"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Plugga något annat: statsvetenskap, ekonomi eller biologi (3 år)",
+            "en": "Study something else: politics, economics or biology (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Journalistik, påbyggnad (1 år)",
+            "en": "Journalism, top-up course (1 year)"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Reporter som kan ett ämne på djupet",
+            "en": "A reporter with deep knowledge of one subject"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Folkhögskolans journalistkurs (1–2 år)",
+            "en": "A folk high school journalism course (1–2 years)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Praktik och frilansjobb",
+            "en": "Internships and freelance work"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Reporter",
+            "en": "Reporter"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "kommunikator",
+    "utredare",
+    "kriminolog",
+    "biblio",
+    "diplomat"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "journalistprogrammet",
+      "en": "the journalism programme"
+    },
+    "p": [
+      {
+        "to": "kommunikator",
+        "e": 0,
+        "x": {
+          "sv": "Kommunikatör: samma hantverk, fast för en organisation.",
+          "en": "Communications officer: the same craft, but for an organisation."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Grävande reporter",
+          "en": "Investigative reporter"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Månader på en enda granskning.",
+          "en": "Months on a single investigation."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Faktagranskare",
+          "en": "Fact-checker"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Kolla vad som stämmer i det som sprids på nätet.",
+          "en": "Check what's true in what spreads online."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Poddproducent",
+          "en": "Podcast producer"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Berätta med ljud.",
+          "en": "Tell stories with sound."
+        }
+      },
+      {
+        "to": "utredare",
+        "e": 1,
+        "x": {
+          "sv": "Utredare: gräva, men åt en myndighet.",
+          "en": "Analyst: digging, but for an agency."
+        }
+      }
+    ]
+  }
 }

@@ -1,0 +1,303 @@
+{
+  "if1": {
+    "g": "spot",
+    "n": {
+      "sv": "Nätfisket",
+      "en": "The phishing"
+    },
+    "conn": {
+      "sv": "…ser direkt att ett sms om ett vunnet presentkort är för bra för att vara sant.",
+      "en": "…see straight away that a text about a free gift card is too good to be true."
+    },
+    "how": {
+      "sv": "Det här mejlet fick 17-åringen innan pengarna försvann. Hitta tecknen på att det är falskt.",
+      "en": "This is the email the 17-year-old got before the money disappeared. Find the signs that it's fake."
+    },
+    "title": {
+      "sv": "Från: support@bank-sakerhet-se.com",
+      "en": "From: support@bank-sakerhet-se.com"
+    },
+    "doc": [
+      {
+        "t": {
+          "sv": "Avsändaren: bank-sakerhet-se.com",
+          "en": "Sender: bank-sakerhet-se.com"
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Banker skickar inte från konstiga adresser med bindestreck. Kolla alltid domänen.",
+          "en": "Banks don't send from strange hyphenated addresses. Always check the domain."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hej kund,",
+          "en": "Hi customer,"
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Banken vet ditt namn. ”Hej kund” är ett massutskick.",
+          "en": "Your bank knows your name. \"Hi customer\" is a mass mailing."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vi har upptäckt ovanlig aktivitet på ditt konto.",
+          "en": "We've detected unusual activity on your account."
+        }
+      },
+      {
+        "t": {
+          "sv": "Om du inte verifierar dig inom 30 minuter spärras kontot.",
+          "en": "If you don't verify within 30 minutes, your account will be blocked."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Stress är bedragarens viktigaste verktyg. Riktiga banker ger dig tid.",
+          "en": "Pressure is the scammer's most important tool. Real banks give you time."
+        }
+      },
+      {
+        "t": {
+          "sv": "Logga in med BankID via länken nedan.",
+          "en": "Log in with BankID via the link below."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Banker ber dig aldrig logga in med BankID via en länk i ett mejl.",
+          "en": "Banks never ask you to log in with BankID via a link in an email."
+        }
+      },
+      {
+        "t": {
+          "sv": "Med vänliga hälsningar, din bank",
+          "en": "Kind regards, your bank"
+        }
+      },
+      {
+        "t": {
+          "sv": "Svara inte på det här mejlet.",
+          "en": "Don't reply to this email."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "De flesta it-brott börjar inte med avancerad hackning, utan med att någon luras att klicka. IT-forensiker ser samma knep om och om igen: stress, en falsk avsändare och en länk.",
+      "en": "Most cybercrime doesn't start with advanced hacking, but with someone being tricked into clicking. Digital forensics specialists see the same tricks again and again: pressure, a fake sender and a link."
+    }
+  },
+  "if2": {
+    "g": "query",
+    "n": {
+      "sv": "Hitta inloggningen",
+      "en": "Find the login"
+    },
+    "goal": {
+      "sv": "Hitta alla lyckade inloggningar från en ny enhet utomlands.",
+      "en": "Find every successful login from a new device abroad."
+    },
+    "conn": {
+      "sv": "…kollar i appen vilka enheter som är inloggade på ditt konto och hittar en du inte känner igen.",
+      "en": "…check in the app which devices are logged into your account and find one you don't recognise."
+    },
+    "how": {
+      "sv": "Det här är bankens inloggningslogg för offrets konto. Välj filter så att bara de misstänkta inloggningarna blir kvar.",
+      "en": "This is the bank's login log for the victim's account. Pick filters so only the suspicious logins are left."
+    },
+    "nameCol": {
+      "sv": "Tid",
+      "en": "Time"
+    },
+    "fields": [
+      {
+        "k": "land",
+        "n": {
+          "sv": "Land",
+          "en": "Country"
+        },
+        "opts": [
+          {
+            "v": "se",
+            "n": {
+              "sv": "Sverige",
+              "en": "Sweden"
+            }
+          },
+          {
+            "v": "ut",
+            "n": {
+              "sv": "Utomlands",
+              "en": "Abroad"
+            }
+          }
+        ]
+      },
+      {
+        "k": "enh",
+        "n": {
+          "sv": "Enhet",
+          "en": "Device"
+        },
+        "opts": [
+          {
+            "v": "kand",
+            "n": {
+              "sv": "Känd",
+              "en": "Known"
+            }
+          },
+          {
+            "v": "ny",
+            "n": {
+              "sv": "Ny",
+              "en": "New"
+            }
+          }
+        ]
+      },
+      {
+        "k": "res",
+        "n": {
+          "sv": "Resultat",
+          "en": "Result"
+        },
+        "opts": [
+          {
+            "v": "ok",
+            "n": {
+              "sv": "Lyckad",
+              "en": "Successful"
+            }
+          },
+          {
+            "v": "fel",
+            "n": {
+              "sv": "Misslyckad",
+              "en": "Failed"
+            }
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "n": "07:12",
+        "f": {
+          "land": "se",
+          "enh": "kand",
+          "res": "ok"
+        }
+      },
+      {
+        "n": "12:40",
+        "f": {
+          "land": "se",
+          "enh": "kand",
+          "res": "ok"
+        }
+      },
+      {
+        "n": "21:07",
+        "f": {
+          "land": "ut",
+          "enh": "ny",
+          "res": "ok"
+        }
+      },
+      {
+        "n": "21:08",
+        "f": {
+          "land": "ut",
+          "enh": "ny",
+          "res": "ok"
+        }
+      },
+      {
+        "n": "21:20",
+        "f": {
+          "land": "ut",
+          "enh": "ny",
+          "res": "fel"
+        }
+      },
+      {
+        "n": "22:15",
+        "f": {
+          "land": "se",
+          "enh": "kand",
+          "res": "ok"
+        }
+      },
+      {
+        "n": "23:02",
+        "f": {
+          "land": "ut",
+          "enh": "ny",
+          "res": "ok"
+        }
+      },
+      {
+        "n": "23:30",
+        "f": {
+          "land": "se",
+          "enh": "ny",
+          "res": "ok"
+        }
+      }
+    ],
+    "ans": [
+      "21:07",
+      "21:08",
+      "23:02"
+    ],
+    "pro": {
+      "sv": "Loggar är en IT-forensikers bästa vän. Varje inloggning lämnar spår: tid, plats och enhet. Med rätt filter syns de misstänkta på sekunder bland tusentals vanliga.",
+      "en": "Logs are a digital forensics specialist's best friend. Every login leaves traces: time, place and device. With the right filters, the suspicious ones show up in seconds among thousands of normal ones."
+    }
+  },
+  "if3": {
+    "g": "timeline",
+    "n": {
+      "sv": "Bygg tidslinjen",
+      "en": "Build the timeline"
+    },
+    "conn": {
+      "sv": "…lägger ihop skärmdumpar från en gruppchatt för att visa vem som skrev vad först.",
+      "en": "…put together screenshots from a group chat to show who wrote what first."
+    },
+    "how": {
+      "sv": "Spåren kommer från mobilen, banken och operatören, huller om buller. Tryck på dem i den ordning de hände.",
+      "en": "The traces come from the phone, the bank and the phone company, all jumbled. Tap them in the order they happened."
+    },
+    "ev": [
+      {
+        "sv": "21:02 Mejlet från ”banken” kommer in",
+        "en": "21:02 The email from \"the bank\" arrives"
+      },
+      {
+        "sv": "21:05 17-åringen klickar på länken",
+        "en": "21:05 The 17-year-old clicks the link"
+      },
+      {
+        "sv": "21:07 Inloggning med BankID från en ny enhet utomlands",
+        "en": "21:07 BankID login from a new device abroad"
+      },
+      {
+        "sv": "21:09 Kontots lösenord ändras",
+        "en": "21:09 The account password is changed"
+      },
+      {
+        "sv": "21:15 18 000 kr förs över till ett okänt konto",
+        "en": "21:15 18,000 kr is transferred to an unknown account"
+      },
+      {
+        "sv": "21:40 17-åringen ringer banken",
+        "en": "21:40 The 17-year-old calls the bank"
+      }
+    ],
+    "pro": {
+      "sv": "En tidslinje visar på minuten hur ett brott gick till, och den är det som övertygar en domstol. IT-forensikern kontrollerar varje tidpunkt mot minst två källor, eftersom klockor i olika system kan visa olika tid.",
+      "en": "A timeline shows minute by minute how a crime happened, and it's what convinces a court. The specialist checks every time against at least two sources, because clocks in different systems can disagree."
+    }
+  }
+}

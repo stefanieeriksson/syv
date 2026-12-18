@@ -1,0 +1,201 @@
+{
+  "playable": true,
+  "t": "Speldesigner",
+  "sub": {
+    "sv": "Reglerna som gör ett spel roligt",
+    "en": "The rules that make a game fun"
+  },
+  "sec": "kultur",
+  "r": "AIE",
+  "s": [
+    "ideas",
+    "desk",
+    "people"
+  ],
+  "fc": "crowded",
+  "does": {
+    "sv": "Hitta på hur ett spel fungerar: reglerna, banorna, hur svårt det ska vara och varför man vill spela en gång till. Bygga prototyper, se folk testa, och kasta bort idéer man älskade när de inte funkar.",
+    "en": "Work out how a game works: the rules, the levels, how hard it should be and why you want to play one more time. Build prototypes, watch people test them, and throw out ideas you loved when they don't work."
+  },
+  "workplaces": [
+    "spelstudio",
+    "appstudio"
+  ],
+  "hobbies": [
+    "gaming",
+    "draw",
+    "code",
+    "discord",
+    "stream"
+  ],
+  "gear": "headset",
+  "pay": {
+    "sv": "Runt 32 000 kr som ny, 40 000–55 000 kr med erfarenhet. Stor skillnad mellan små och stora studior.",
+    "en": "Around 32,000 kr as a new starter, 40,000–55,000 kr with experience. Big difference between small and large studios."
+  },
+  "hours": {
+    "sv": "Kontorstider, men veckorna före ett släpp kan bli långa.",
+    "en": "Office hours, but the weeks before a release can get long."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet, ofta plus Matematik 2 eller 3 (eller motsvarande). Kolla programmet på antagning.se. Många studior vill också se egna spel du gjort.",
+    "en": "Basic eligibility, often plus Mathematics 2 or 3 (or equivalent). Check the programme on antagning.se. Many studios also want to see games you've made yourself."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Speldesign eller datorspelsutveckling (3 år, t.ex. Skövde, Uppsala/Gotland eller Malmö)",
+            "en": "Game design or game development (3 years, e.g. Skövde, Uppsala/Gotland or Malmö)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Juniordesigner på en spelstudio",
+            "en": "Junior designer at a game studio"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Speldesigner",
+            "en": "Game designer"
+          }
+        }
+      ]
+    },
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: speldesign eller spelgrafik (2 år, med praktik)",
+            "en": "Vocational: game design or game art (2 years, with placements)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Junior på en studio, ofta via praktiken",
+            "en": "Junior at a studio, often via the placement"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Speldesigner",
+            "en": "Game designer"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Bygg egna små spel hemma, gratis verktyg finns",
+            "en": "Build your own small games at home, free tools exist"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Gå med i game jams och visa upp det du gjort",
+            "en": "Join game jams and show what you've made"
+          }
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Testare eller QA på en studio",
+            "en": "Tester or QA at a studio"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Speldesigner",
+            "en": "Game designer"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "spelljud",
+    "ux",
+    "datasci",
+    "systemvet",
+    "kommunikator"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "speldesign",
+      "en": "game design"
+    },
+    "p": [
+      {
+        "to": "ux",
+        "e": 0,
+        "x": {
+          "sv": "UX: samma koll på hur människor tänker, i appar och tjänster.",
+          "en": "UX: the same grasp of how people think, in apps and services."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Nivådesigner",
+          "en": "Level designer"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Bygg själva banorna, rum för rum.",
+          "en": "Build the levels themselves, room by room."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Spelprogrammerare",
+          "en": "Game programmer"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Mer kod, och du får spelet att faktiskt fungera.",
+          "en": "More code, and you make the game actually work."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Serious games",
+          "en": "Serious games"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Spel för att lära sig saker, till exempel i vården eller skolan.",
+          "en": "Games for learning, for example in healthcare or schools."
+        }
+      },
+      {
+        "to": "datasci",
+        "e": 1,
+        "x": {
+          "sv": "Analysera hur miljontals spelare faktiskt spelar.",
+          "en": "Analyse how millions of players actually play."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

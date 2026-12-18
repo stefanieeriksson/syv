@@ -1,0 +1,399 @@
+{
+  "vt1": {
+    "g": "lanes",
+    "n": {
+      "sv": "Akuten på djursjukhuset",
+      "en": "The animal hospital's A&E"
+    },
+    "theme": "er",
+    "qn": {
+      "sv": "Väntrummet",
+      "en": "The waiting room"
+    },
+    "every": 3000,
+    "conn": {
+      "sv": "…vet att kompisen som säger ”det är ingen fara” ibland är den som mår sämst.",
+      "en": "…know the friend who says \"it's fine\" is sometimes the one doing worst."
+    },
+    "how": {
+      "sv": "Djuren kommer in, ett i taget. Tryck på ett och sen på hur bråttom det är. Vissa saker som låter små är livsfarliga för djur.",
+      "en": "Animals come in one at a time. Tap one, then how urgent it is. Some things that sound minor are deadly for animals."
+    },
+    "lanes": [
+      {
+        "id": "r",
+        "c": "#ff3b30",
+        "n": {
+          "sv": "Direkt",
+          "en": "Right now"
+        }
+      },
+      {
+        "id": "o",
+        "c": "#ff8a1f",
+        "n": {
+          "sv": "Inom en timme",
+          "en": "Within an hour"
+        }
+      },
+      {
+        "id": "g",
+        "c": "#14b37d",
+        "n": {
+          "sv": "Kan vänta",
+          "en": "Can wait"
+        }
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Hankatt som sitter och krystar, men inget kiss kommer",
+          "en": "A tomcat straining, but no pee comes out"
+        },
+        "a": "r",
+        "k": {
+          "sv": "Stopp i urinröret kan döda en katt på ett dygn. Direkt.",
+          "en": "A blocked urethra can kill a cat within a day. Right now."
+        }
+      },
+      {
+        "t": {
+          "sv": "Stor hund med uppsvälld mage som försöker kräkas, men inget kommer",
+          "en": "Large dog with a swollen belly trying to vomit, but nothing comes up"
+        },
+        "a": "r",
+        "k": {
+          "sv": "Kan vara magomvridning. Utan operation dör hunden inom timmar.",
+          "en": "Could be a twisted stomach. Without surgery the dog dies within hours."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hund som åt en hel kaka mörk choklad för en halvtimme sedan",
+          "en": "Dog that ate a whole bar of dark chocolate half an hour ago"
+        },
+        "a": "o",
+        "k": {
+          "sv": "Choklad är giftigt för hundar. Snabbt, så att du kan få den att kräkas upp den.",
+          "en": "Chocolate is poisonous to dogs. Quickly, so you can make it throw it up."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kanin som inte har ätit sedan i går",
+          "en": "Rabbit that hasn't eaten since yesterday"
+        },
+        "a": "o",
+        "k": {
+          "sv": "En kanin som slutar äta kan få magstopp. Det är bråttom, fast det inte syns.",
+          "en": "A rabbit that stops eating can get gut stasis. It's urgent, even though it doesn't look it."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hund som haltar sedan i morse, men stödjer på benet",
+          "en": "Dog limping since this morning, but putting weight on the leg"
+        },
+        "a": "g",
+        "k": {
+          "sv": "Ont, men inte farligt att vänta.",
+          "en": "Painful, but not dangerous to wait."
+        }
+      },
+      {
+        "t": {
+          "sv": "Marsvin som kliar sig mycket",
+          "en": "Guinea pig scratching a lot"
+        },
+        "a": "g",
+        "k": {
+          "sv": "Troligen kvalster. Obehagligt, men kan vänta.",
+          "en": "Probably mites. Unpleasant, but it can wait."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "På ett djursjukhus är det inte den som skriker högst som går först. Veterinären vet vilka symptom som är farliga för just den djurarten, för det som är harmlöst för en hund kan vara livsfarligt för en kanin.",
+      "en": "At an animal hospital, the one making the most noise doesn't go first. The vet knows which symptoms are dangerous for each species, because what's harmless for a dog can be deadly for a rabbit."
+    }
+  },
+  "vt2": {
+    "g": "clues",
+    "n": {
+      "sv": "Varför kliar Bamse?",
+      "en": "Why is Bamse itching?"
+    },
+    "picks": 3,
+    "conn": {
+      "sv": "…listar ut varför du får utslag: nytt tvättmedel, ny tröja eller något du åt?",
+      "en": "…work out why you've got a rash: new detergent, new jumper, or something you ate?"
+    },
+    "how": {
+      "sv": "Bamse, 4 år, kliar sig och har tappat päls på tassarna. Undersök tre saker. Sen bestämmer du vad som troligen ligger bakom.",
+      "en": "Bamse, 4, is itching and has lost fur on his paws. Check three things. Then decide what's most likely behind it."
+    },
+    "clues": [
+      {
+        "t": {
+          "sv": "Kolla efter loppor",
+          "en": "Check for fleas"
+        },
+        "ic": "eye",
+        "k": {
+          "sv": "Inga loppor, ingen loppavföring.",
+          "en": "No fleas, no flea droppings."
+        }
+      },
+      {
+        "t": {
+          "sv": "Fråga om fodret",
+          "en": "Ask about the food"
+        },
+        "ic": "food",
+        "k": {
+          "sv": "Nytt foder med kyckling för tre månader sedan.",
+          "en": "New chicken-based food three months ago."
+        }
+      },
+      {
+        "t": {
+          "sv": "Var kliar han mest?",
+          "en": "Where does he itch most?"
+        },
+        "ic": "eye",
+        "k": {
+          "sv": "Tassarna, öronen och runt munnen.",
+          "en": "Paws, ears and around the mouth."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kliar de andra hundarna hemma?",
+          "en": "Are the other dogs at home itching?"
+        },
+        "ic": "people",
+        "k": {
+          "sv": "Nej, bara Bamse.",
+          "en": "No, only Bamse."
+        }
+      },
+      {
+        "t": {
+          "sv": "Är det värre på sommaren?",
+          "en": "Is it worse in summer?"
+        },
+        "ic": "sun",
+        "k": {
+          "sv": "Nej, likadant året runt.",
+          "en": "No, the same all year."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ta ett hudskrap",
+          "en": "Take a skin scraping"
+        },
+        "ic": "drop",
+        "k": {
+          "sv": "Inga kvalster i mikroskopet.",
+          "en": "No mites under the microscope."
+        }
+      }
+    ],
+    "dx": [
+      {
+        "t": {
+          "sv": "Loppor",
+          "en": "Fleas"
+        }
+      },
+      {
+        "t": {
+          "sv": "Skabb (kvalster)",
+          "en": "Mange (mites)"
+        }
+      },
+      {
+        "t": {
+          "sv": "Foderallergi",
+          "en": "Food allergy"
+        },
+        "ok": 1
+      },
+      {
+        "t": {
+          "sv": "Pollenallergi",
+          "en": "Pollen allergy"
+        }
+      }
+    ],
+    "dxPro": {
+      "sv": "De flesta veterinärer skulle landa i:",
+      "en": "Most vets would land on:"
+    },
+    "pro": {
+      "sv": "Klåda är ett av de vanligaste problemen hos hundar, och veterinären utesluter en sak i taget. Foderallergi bekräftas genom att hunden äter ett speciellt foder i 6–8 veckor. Då krävs tålamod, både av hunden och av ägaren.",
+      "en": "Itching is one of the most common problems in dogs, and the vet rules things out one at a time. A food allergy is confirmed by feeding a special diet for 6–8 weeks. That takes patience, from both the dog and the owner."
+    }
+  },
+  "vt3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Vi har inte råd",
+      "en": "We can't afford it"
+    },
+    "conn": {
+      "sv": "…hjälper en kompis när något dyrt gått sönder och föräldrarna inte har råd med ett nytt.",
+      "en": "…help a friend when something expensive breaks and their parents can't afford a new one."
+    },
+    "how": {
+      "sv": "Katten Sixten har ett brutet ben. En operation kostar 25 000 kr, och familjen har ingen försäkring. Välj vad du säger. Mätaren visar om ni hittar en väg.",
+      "en": "Sixten the cat has a broken leg. Surgery costs 25,000 kr, and the family has no insurance. Choose what to say. The meter shows whether you find a way."
+    },
+    "meter": {
+      "n": {
+        "sv": "Hittar en väg",
+        "en": "Finds a way"
+      },
+      "start": 25,
+      "lo": {
+        "sv": "Ger upp",
+        "en": "Gives up"
+      },
+      "hi": {
+        "sv": "Har en plan",
+        "en": "Has a plan"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Pappan: ”25 000? Det har vi inte. Då får vi väl … avliva honom?”",
+          "en": "The dad: \"25,000? We don't have that. So we'll have to … put him down?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Vänta. Det finns fler sätt att behandla det här. Får jag berätta?”",
+              "en": "\"Wait. There's more than one way to treat this. Can I explain?\""
+            },
+            "r": {
+              "sv": "”…Ja. Gärna.”",
+              "en": "\"…Yes. Please.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Det är ert beslut.”",
+              "en": "\"It's your decision.\""
+            },
+            "r": {
+              "sv": "Han ser på sin dotter, som gråter.",
+              "en": "He looks at his daughter, who's crying."
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Ni borde ha haft försäkring.”",
+              "en": "\"You should have had insurance.\""
+            },
+            "r": {
+              "sv": "”Tack. Det vet vi nu.”",
+              "en": "\"Thanks. We know that now.\""
+            },
+            "d": -25
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Pappan: ”Vilka andra sätt?”",
+          "en": "The dad: \"What other ways?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Ett stödförband och sex veckors vila i en bur. Billigare, men det tar längre tid och kan bli lite snett.”",
+              "en": "\"A support bandage and six weeks of rest in a cage. Cheaper, but it takes longer and may heal slightly crooked.\""
+            },
+            "r": {
+              "sv": "”Klarar han sig med det?”",
+              "en": "\"Will he be okay with that?\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Det finns inga bra alternativ.”",
+              "en": "\"There are no good alternatives.\""
+            },
+            "r": {
+              "sv": "”Okej…”",
+              "en": "\"Okay…\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Ni kan ta ett lån.”",
+              "en": "\"You could take out a loan.\""
+            },
+            "r": {
+              "sv": "”Ett lån. För katten.”",
+              "en": "\"A loan. For the cat.\""
+            },
+            "d": -5
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Dottern: ”Kommer Sixten att kunna hoppa upp i soffan igen?”",
+          "en": "The daughter: \"Will Sixten be able to jump on the sofa again?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Troligen, men det dröjer. Ni får hjälpa honom upp ett tag.”",
+              "en": "\"Probably, but it'll take time. You'll have to help him up for a while.\""
+            },
+            "r": {
+              "sv": "Hon nickar. ”Det kan jag.”",
+              "en": "She nods. \"I can do that.\""
+            },
+            "d": 20
+          },
+          {
+            "t": {
+              "sv": "”Ja, absolut!”",
+              "en": "\"Yes, definitely!\""
+            },
+            "r": {
+              "sv": "Hon ler. Men du lovade något du inte vet.",
+              "en": "She smiles. But you promised something you don't know."
+            },
+            "d": 5
+          },
+          {
+            "t": {
+              "sv": "”Det beror på.”",
+              "en": "\"It depends.\""
+            },
+            "r": {
+              "sv": "Hon ser osäker ut.",
+              "en": "She looks unsure."
+            },
+            "d": -5
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Pengar är en del av veterinärens vardag. Den bästa behandlingen är inte alltid den enda, och en bra veterinär berättar om alternativen ärligt, med för- och nackdelar, så att familjen kan välja.",
+      "en": "Money is part of a vet's everyday life. The best treatment isn't always the only one, and a good vet explains the options honestly, pros and cons, so the family can choose."
+    }
+  }
+}

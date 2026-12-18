@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "Veterinär på ett djursjukhus utanför Göteborg",
+    "en": "Vet at an animal hospital outside Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "07:45",
+      "sc": "ward",
+      "x": {
+        "sv": "Rapport från natten: en katt inlagd för dropp, en hund nyopererad. I väntrummet sitter redan en papegoja som säger fula ord.",
+        "en": "Handover from the night: a cat on a drip, a dog just operated on. A parrot in the waiting room is already swearing."
+      },
+      "pet": {
+        "sv": "En papegoja. Fågelkollega. Jag tar honom.",
+        "en": "A parrot. Fellow bird. I'll take him."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå till den nyopererade hunden först",
+            "en": "Go to the dog that just had surgery first"
+          },
+          "heart",
+          {
+            "h": 2,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Den är vaken och viftar svagt på svansen. Smärtlindringen räcker. Nu kan du börja dagen.",
+            "en": "He's awake and wags his tail weakly. The pain relief is enough. Now you can start the day."
+          }
+        ],
+        [
+          {
+            "sv": "Läs nattens journal noga först",
+            "en": "Read the night's notes carefully first"
+          },
+          "doc",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Katten har inte kissat sedan i går kväll. Det stod längst ner. Bra att du såg det.",
+            "en": "The cat hasn't peed since last night. It was at the bottom. Good that you saw it."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "vt1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "ward",
+      "x": {
+        "sv": "Molly, 14 år, labrador. Tumören har vuxit. Ägaren frågar tyst: ”Vad skulle du göra om det var din hund?”",
+        "en": "Molly, 14, a labrador. The tumour has grown. The owner asks quietly: \"What would you do if she were your dog?\""
+      },
+      "pet": {
+        "sv": "…jag är tyst den här gången.",
+        "en": "…I'll stay quiet this time."
+      },
+      "c": [
+        [
+          {
+            "sv": "Svara ärligt om hur Molly har det",
+            "en": "Answer honestly about how Molly is doing"
+          },
+          "heart",
+          {
+            "p": 3,
+            "e": -4
+          },
+          "S",
+          {
+            "sv": "Du pratar om livskvalitet: äter hon, kan hon gå, har hon ont. Ni bestämmer tillsammans. Det är en av de tyngsta delarna av jobbet, och en av de viktigaste.",
+            "en": "You talk about quality of life: is she eating, can she walk, is she in pain. You decide together. It's one of the heaviest parts of the job, and one of the most important."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att beslutet måste vara ägarens",
+            "en": "Say the decision has to be the owner's"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Det är sant. Men hon behöver din hjälp att tänka, inte bara en regel. Hon går hem för att fundera, och ser vilsen ut.",
+            "en": "That's true. But she needs your help to think, not just a rule. She goes home to think it over, looking lost."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "vt2"
+    },
+    {
+      "tm": "13:30",
+      "sc": "canteen",
+      "x": {
+        "sv": "Sen lunch. En kollega har haft tre avlivningar i dag och sitter tyst med kaffet.",
+        "en": "A late lunch. A colleague has had three euthanasias today and sits quietly with her coffee."
+      },
+      "pet": {
+        "sv": "Jag delar min kanelbulle. Den är stulen, men ändå.",
+        "en": "I'll share my cinnamon bun. It's stolen, but still."
+      },
+      "c": [
+        [
+          {
+            "sv": "Sätt dig bredvid och fråga hur hon mår",
+            "en": "Sit down next to her and ask how she's doing"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Hon pratar en stund. Veterinärer har ett stressigt jobb, och kollegor som ser varandra gör stor skillnad.",
+            "en": "She talks for a while. Vets have a stressful job, and colleagues who look out for each other make a big difference."
+          }
+        ],
+        [
+          {
+            "sv": "Ge henne lite lugn och ro",
+            "en": "Give her some peace and quiet"
+          },
+          "sleep",
+          {
+            "e": 2
+          },
+          "C",
+          {
+            "sv": "Ibland är det rätt. Men du ser att hon inte äter något.",
+            "en": "Sometimes that's right. But you notice she isn't eating anything."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "vt3"
+    },
+    {
+      "tm": "17:00",
+      "sc": "car",
+      "x": {
+        "sv": "Telefonen ringer: en kalvning på en gård i Lerum går inte som den ska. Jouren är på väg till en annan gård.",
+        "en": "The phone rings: a calving on a farm in Lerum isn't going right. The on-call vet is heading to another farm."
+      },
+      "pet": {
+        "sv": "En kalv. Större än jag. Mycket större.",
+        "en": "A calf. Bigger than me. Much bigger."
+      },
+      "c": [
+        [
+          {
+            "sv": "Åk dit",
+            "en": "Drive out there"
+          },
+          "car",
+          {
+            "h": 4,
+            "e": -5
+          },
+          "R",
+          {
+            "sv": "Två timmar senare står en blöt kalv på darriga ben i halmen. Du är dyngsur och lycklig.",
+            "en": "Two hours later a wet calf stands on wobbly legs in the straw. You're soaked and happy."
+          }
+        ],
+        [
+          {
+            "sv": "Ring en kollega som har jour i morgon och fråga om hon kan",
+            "en": "Call a colleague who's on call tomorrow and ask if she can"
+          },
+          "phone",
+          {
+            "p": 1,
+            "e": 1
+          },
+          "C",
+          {
+            "sv": "Hon åker. Du orkar inte allt, och det behöver du inte heller.",
+            "en": "She goes. You can't do everything, and you don't need to."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -12,7 +12,9 @@
    teeth     Teeth on an X-ray (or with pocket depths): pick a tooth, choose what to do with it (dentistry, dental hygiene)
    threshold Set the line for a model's score: catch the right ones without hitting the innocent (data science)
    gel       Read a DNA gel: which lane matches the reference? (molecular biology)
-   signal    Share the green time at a junction between trams, buses, bikes and cars (traffic planning) */
+   signal    Share the green time at a junction between trams, buses, bikes and cars (traffic planning)
+   curve     The difficulty curve: set how hard each level is so players stay in flow, playtest, adjust (game design)
+   lens      One or two? Find the right lens by asking which is sharper, without giving too much (optician) */
 (function(){
 var G = window.GAMES;
 var T = {
@@ -29,6 +31,8 @@ var T = {
  gelQ:['Tryck på brunnen som matchar.','Tap the lane that matches.'], gelRef:['Referens','Reference'], gelLad:['Stege','Ladder'], gelN:['Prov {0} av {1}','Sample {0} of {1}'],
  tePick:['Tryck på en tand.','Tap a tooth.'], teDo:['Vad gör du med tand {0}?','What do you do with tooth {0}?'], teDone:['{0} av {1} tänder rätt','{0} of {1} teeth right'], teUpper:['Överkäken','Upper jaw'], teLower:['Underkäken','Lower jaw'],
  sgCycle:['Ett varv i korsningen: {0} sekunder','One cycle at the junction: {0} seconds'], sgRun:['Kör en timme','Run an hour'], sgLeft:['{0} s kvar att fördela','{0} s left to share'], sgOver:['{0} s för mycket','{0} s too many'], sgOk:['Hinner över','Gets through'], sgQueue:['Kön växer','Queue grows'], sgWait:['Snittväntan per person: {0} s','Average wait per person: {0} s'], sgGoal:['Mål: ingen kö som växer, och snittväntan under {0} s','Goal: no growing queue, and average wait under {0} s'],
+ cvLvl:['Bana {0}','Level {0}'], cvTest:['Speltesta','Playtest'], cvAgain:['Justera och testa igen','Adjust and test again'], cvLeft:['{0} % av spelarna klarar sista banan','{0}% of players finish the last level'], cvGoal:['Mål: minst {0} % ska nå sista banan','Goal: at least {0}% should reach the last level'], cvFlow:['Lagom','Just right'], cvEasy:['Tråkigt','Boring'], cvHard:['För svårt','Too hard'], cvSkill:['Spelarnas skicklighet','Players\' skill'], cvDiff:['Svårighet','Difficulty'],
+ lnNow:['Glaset nu: {0}','Lens now: {0}'], lnAsk:['Ettan eller tvåan?','One or two?'], lnGive:['Det här blir glasögonen','These are the glasses'], lnOne:['Ettan: {0}','One: {0}'], lnTwo:['Tvåan: {0}','Two: {0}'], lnCase:['Patient {0} av {1}','Patient {0} of {1}'], lnRows:['Ser {0} av 10 rader','Reads {0} of 10 rows'], lnPerfect:['Precis rätt.','Exactly right.'], lnOver:['För starkt: skarpt, men ögonen jobbar hela tiden. Huvudvärk.','Too strong: sharp, but the eyes strain all the time. Headaches.'], lnUnder:['För svagt: fortfarande suddigt.','Too weak: still blurry.'], lnWas:['Rätt styrka var {0}.','The right strength was {0}.'],
  q:['Fråga {0} av {1}','Question {0} of {1}'], answered:['{0} av {1} rätt','{0} of {1} right'],
  publish:['Publicera','Publish'], again:['Justera och publicera igen','Adjust and publish again'], reach:['Räckvidd','Reach'], eng:['Engagemang','Engagement'], click:['Klick','Clicks'], comments:['Kommentarer','Comments'], goalP:['Mål: {0}','Goal: {0}'], hitGoal:['Målet nått!','Goal reached!'], tries:['Försök {0} av {1}','Try {0} of {1}'], best:['Bästa försöket: {0}','Best try: {0}'], pickAll:['Välj en sak i varje rad.','Pick one thing in each row.']
 };
@@ -441,5 +445,68 @@ G.signal = function(el, c, X, done){
       draw(); }
   };
   init(); draw();
+};
+/* ---------- curve: the difficulty curve ---------- */
+G.curve = function(el, c, X, done){
+  var r = 0, d = [], tries = 0, last = null, fin = false, won = 0;
+  function R(){ return c.rounds[r]; }
+  function init(){ d = R().skill.map(function(){ return R().start || 3; }); last = null; tries = 0; }
+  function test(){ var Rd = R(), left = 100, rows = [];
+    d.forEach(function(v, i){ var gap = v - Rd.skill[i], st = gap > Rd.band[1] ? 'hard' : gap < Rd.band[0] ? 'easy' : 'flow', q = st === 'hard' ? Rd.qHard : st === 'easy' ? Rd.qEasy : Rd.qFlow;
+      left = left * (1 - q / 100); rows.push({st: st, left: Math.round(left)}); });
+    return {rows: rows, left: Math.round(left), ok: left >= Rd.goal}; }
+  function draw(){
+    var Rd = R(), n = d.length, w = 40 + n * 52, H = 170, top = 10;
+    var h = '<div class="cvg"><p class="muted small">' + S(X, 'thRound', [r + 1, c.rounds.length]) + '</p><div class="psb"><b>' + e(X, Rd.n) + '</b> ' + e(X, Rd.d) + '<br><span class="muted small">' + S(X, 'cvGoal', Rd.goal) + '</span></div>';
+    h += '<svg viewBox="0 0 ' + w + ' ' + (H + 40) + '" class="cvsvg">';
+    for(var k = 0; k <= 10; k += 2) h += '<path d="M30 ' + (top + H - k * H / 10) + ' H' + (w - 6) + '" class="cvgrid"/><text x="24" y="' + (top + H - k * H / 10 + 4) + '" text-anchor="end" class="tzl">' + k + '</text>';
+    d.forEach(function(v, i){ var x = 40 + i * 52, st = last ? last.rows[i].st : ''; h += '<rect x="' + x + '" y="' + (top + H - v * H / 10) + '" width="34" height="' + (v * H / 10) + '" rx="4" class="cvb ' + st + '"/><text x="' + (x + 17) + '" y="' + (top + H + 16) + '" text-anchor="middle" class="tzl">' + (i + 1) + '</text>' + (last ? '<text x="' + (x + 17) + '" y="' + (top + H + 32) + '" text-anchor="middle" class="tzl">' + last.rows[i].left + '%</text>' : ''); });
+    h += '<path d="' + Rd.skill.map(function(v, i){ return (i ? 'L' : 'M') + (40 + i * 52 + 17) + ' ' + (top + H - v * H / 10); }).join(' ') + '" class="cvline"/>' + Rd.skill.map(function(v, i){ return '<circle cx="' + (40 + i * 52 + 17) + '" cy="' + (top + H - v * H / 10) + '" r="4" class="cvdot"/>'; }).join('') + '</svg>';
+    h += '<div class="tekey"><span><i class="cvk"></i>' + S(X, 'cvDiff') + '</span><span><i class="cvk2"></i>' + S(X, 'cvSkill') + '</span>' + (last ? '<span><i class="cvk flow"></i>' + S(X, 'cvFlow') + '</span><span><i class="cvk easy"></i>' + S(X, 'cvEasy') + '</span><span><i class="cvk hard"></i>' + S(X, 'cvHard') + '</span>' : '') + '</div>';
+    if(!fin) h += '<div class="cvbtns">' + d.map(function(v, i){ return '<div><button type="button" class="btn sm" data-cu="' + i + '" aria-label="+">+</button><b>' + v + '</b><button type="button" class="btn sm" data-cd="' + i + '" aria-label="−">−</button></div>'; }).join('') + '</div>';
+    if(last) h += '<p class="fbk ' + (last.ok ? 'good' : '') + '">' + S(X, 'cvLeft', last.left) + (last.ok ? ' <b>' + S(X, 'thHit') + '</b> ' + e(X, Rd.yes) : '') + '</p>';
+    if(!fin){ if(last && (last.ok || tries >= 3)) h += '<div class="gact"><button type="button" class="btn pri" data-nxt>' + (r < c.rounds.length - 1 ? S(X, 'next') : S(X, 'fin')) + '</button></div>';
+      else h += '<div class="gact"><button type="button" class="btn pri" data-go>' + (tries ? S(X, 'cvAgain') : S(X, 'cvTest')) + '</button></div>'; }
+    el.innerHTML = h + '</div>';
+  }
+  el.onclick = function(ev){ if(fin) return; var b;
+    if((b = ev.target.closest('[data-cu]'))){ var i = +b.dataset.cu; d[i] = Math.min(10, d[i] + 1); last = null; draw(); return; }
+    if((b = ev.target.closest('[data-cd]'))){ var j = +b.dataset.cd; d[j] = Math.max(1, d[j] - 1); last = null; draw(); return; }
+    if(ev.target.closest('[data-go]')){ last = test(); tries++; if(last.ok) won++; else if(tries >= 3) X.say(X.lang === 'en' ? 'Game over. I lose at every game. Except finding chips.' : 'Game over. Jag förlorar i alla spel. Utom att hitta pommes.', 'smug'); draw(); return; }
+    if(ev.target.closest('[data-nxt]')){ if(r < c.rounds.length - 1){ r++; init(); draw(); } else { fin = true; draw(); if(won === c.rounds.length) X.confetti(el); done('<p class="big2">' + S(X, 'caught', [won, c.rounds.length]) + '</p>'); } }
+  };
+  init(); draw();
+};
+
+/* ---------- lens: one or two? ---------- */
+G.lens = function(el, c, X, done){
+  var i = 0, L = 0, said = '', res = [], fin = false, step = 0.25;
+  function P(){ return c.cases[i]; }
+  function fmt(v){ var s = (v > 0 ? '+' : v < 0 ? '−' : '±') + Math.abs(v).toFixed(2); return X.lang === 'en' ? s : s.replace('.', ','); }
+  function rows(v){ var err = v - P().rx; return err > 0 ? Math.max(1, Math.round(10 - err * 8)) : 10; }
+  function blur(v){ var err = v - P().rx; return err > 0 ? Math.min(6, err * 4) : 0; }
+  function start(){ L = P().start; said = ''; }
+  function draw(){
+    var p = P(), letters = ['E', 'F P', 'T O Z', 'L P E D', 'P E C F D', 'E D F C Z P', 'F E L O P Z D', 'D E F P O T E C', 'L E F O D P C T', 'F D P L T C E O'], seen = rows(L);
+    var h = '<div class="lng"><p class="muted small">' + S(X, 'lnCase', [i + 1, c.cases.length]) + '</p><div class="psb"><b>' + e(X, p.who) + '</b> ' + e(X, p.story) + '</div><div class="lncols"><div class="lnchart" style="filter:blur(' + blur(L).toFixed(1) + 'px)">';
+    letters.forEach(function(t, k){ h += '<div style="font-size:' + (34 - k * 3) + 'px"' + (L < p.rx && k > 5 ? ' class="lnsmall"' : '') + '>' + t + '</div>'; });
+    h += '</div><div class="lnside"><p class="lnval">' + S(X, 'lnNow', fmt(L)) + '</p><p class="muted small">' + S(X, 'lnRows', seen) + '</p>';
+    if(!fin && res[i] == null) h += '<div class="lnbtns">' + [-1, -0.25, 0.25, 1].map(function(v){ return '<button type="button" class="btn sm" data-ld="' + v + '">' + fmt(v) + '</button>'; }).join('') + '</div><button type="button" class="btn" data-ask>' + X.icon('eye') + S(X, 'lnAsk') + '</button><p class="muted small">' + S(X, 'lnOne', fmt(L)) + ' · ' + S(X, 'lnTwo', fmt(L - step)) + '</p>';
+    h += (said ? '<p class="lnsay">' + said + '</p>' : '') + '</div></div>';
+    if(res[i] != null){ var err = L - p.rx; h += '<p class="fbk ' + (err === 0 ? 'good' : 'bad') + '"><b>' + (err === 0 ? S(X, 'lnPerfect') : err < 0 ? S(X, 'lnOver') : S(X, 'lnUnder')) + '</b> ' + S(X, 'lnWas', fmt(p.rx)) + ' ' + e(X, p.why) + '</p><div class="gact"><button type="button" class="btn pri" data-n>' + (i < c.cases.length - 1 ? S(X, 'next') : S(X, 'fin')) + '</button></div>'; }
+    else if(!fin) h += '<div class="gact"><button type="button" class="btn pri" data-give>' + S(X, 'lnGive') + '</button></div>';
+    el.innerHTML = h + '</div>';
+  }
+  function answer(){ var p = P(), a = L, b = L - step, ra = rows(a), rb = rows(b), en = X.lang === 'en';
+    if(rb > ra) return en ? '“Two is sharper.”' : '”Tvåan är skarpare.”';
+    if(b < p.rx) return en ? '“The same… but two looks smaller and darker.”' : '”Samma… men tvåan ser mindre och mörkare ut.”';
+    return en ? '“About the same.”' : '”Ungefär samma.”'; }
+  el.onclick = function(ev){ if(fin) return; var b;
+    if((b = ev.target.closest('[data-ld]'))){ L = Math.round((L + +b.dataset.ld) * 100) / 100; L = Math.max(-10, Math.min(6, L)); said = ''; draw(); return; }
+    if(ev.target.closest('[data-ask]')){ said = answer(); draw(); return; }
+    if(ev.target.closest('[data-give]')){ res[i] = L === P().rx ? 1 : 0; draw(); return; }
+    if(ev.target.closest('[data-n]')){ if(i < c.cases.length - 1){ i++; start(); draw(); } else { fin = true; var n = res.filter(function(x){ return x; }).length; if(n === c.cases.length) X.confetti(el); done('<p class="big2">' + S(X, 'answered', [n, c.cases.length]) + '</p>'); } }
+  };
+  start(); draw();
 };
 })();

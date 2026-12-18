@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "Speldesigner på en indiestudio på Lindholmen",
+    "en": "Game designer at an indie studio at Lindholmen"
+  },
+  "steps": [
+    {
+      "tm": "09:30",
+      "sc": "office",
+      "x": {
+        "sv": "Speltest i dag. Fem 14-åringar ska testa ert nya plattformsspel. Du får sitta bakom dem och titta.",
+        "en": "Playtest day. Five 14-year-olds are testing your new platform game. You get to sit behind them and watch."
+      },
+      "pet": {
+        "sv": "14-åringar. De kommer att vinna mot mig. Jag har inga tummar.",
+        "en": "14-year-olds. They'll beat me. I don't have thumbs."
+      },
+      "c": [
+        [
+          {
+            "sv": "Säg ingenting, titta bara",
+            "en": "Say nothing, just watch"
+          },
+          "eye",
+          {
+            "p": 1,
+            "s": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Tre av fem fastnar på samma ställe och ingen hittar hoppknappen. Det hade du aldrig fått veta om du förklarat först.",
+            "en": "Three out of five get stuck in the same place and nobody finds the jump button. You'd never have found that out if you'd explained first."
+          }
+        ],
+        [
+          {
+            "sv": "Förklara kontrollerna först, så de kommer igång",
+            "en": "Explain the controls first so they get going"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Det går smidigt. Men i butiken finns ingen som förklarar. Testet visade inte det viktigaste.",
+            "en": "It goes smoothly. But in the shop there's nobody explaining. The test didn't show the most important thing."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sd1"
+    },
+    {
+      "tm": "11:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Vd:n: ”Vi behöver tjäna mer. Kan vi inte lägga in lootboxar? Alla andra gör det.”",
+        "en": "The CEO: \"We need to earn more. Can't we add loot boxes? Everyone else does.\""
+      },
+      "pet": {
+        "sv": "Lootboxar. Som en soptunna. Man vet aldrig vad man får. Jag älskar det.",
+        "en": "Loot boxes. Like a bin. You never know what you'll get. I love it."
+      },
+      "c": [
+        [
+          {
+            "sv": "Föreslå kosmetiska köp i stället, där man vet vad man får",
+            "en": "Suggest cosmetic purchases instead, where you know what you get"
+          },
+          "star",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Det blir en lång diskussion. Men hälften av era spelare är barn, och lootboxar liknar spel om pengar. Flera länder har redan börjat reglera dem.",
+            "en": "It becomes a long discussion. But half your players are children, and loot boxes resemble gambling. Several countries have already started regulating them."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att du ska titta på det",
+            "en": "Say you'll look into it"
+          },
+          "list",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Du köper tid. Men frågan kommer tillbaka, och då behöver du ett bättre förslag.",
+            "en": "You buy time. But the question will come back, and then you'll need a better proposal."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sd2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. Släppet är om tre veckor. En programmerare: ”Förra gången jobbade vi varje kväll i en månad.”",
+        "en": "Lunch. The release is in three weeks. A programmer: \"Last time we worked every evening for a month.\""
+      },
+      "pet": {
+        "sv": "Varje kväll? Jag sover varje kväll. På en lyktstolpe.",
+        "en": "Every evening? I sleep every evening. On a lamppost."
+      },
+      "c": [
+        [
+          {
+            "sv": "Föreslå att ni stryker en bana i stället",
+            "en": "Suggest cutting a level instead"
+          },
+          "x",
+          {
+            "p": 2,
+            "e": 2
+          },
+          "E",
+          {
+            "sv": "Det svider att ta bort något ni byggt. Men alla slipper jobba ihjäl sig, och spelet blir ändå klart.",
+            "en": "It hurts to cut something you built. But nobody has to work themselves into the ground, and the game still gets finished."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att du kan jobba några kvällar",
+            "en": "Say you can work a few evenings"
+          },
+          "clock",
+          {
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Det kallas crunch, och det är vanligt i spelbranschen. Några kvällar går. En månad gör folk sjuka.",
+            "en": "It's called crunch, and it's common in the games industry. A few evenings is fine. A month makes people ill."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sd3"
+    },
+    {
+      "tm": "17:30",
+      "sc": "tram",
+      "x": {
+        "sv": "På spårvagnen sitter en kille och spelar ert förra spel. Han svär åt bana fyra.",
+        "en": "On the tram, a guy is playing your last game. He's swearing at level four."
+      },
+      "pet": {
+        "sv": "Bana fyra. Den med fåglarna. Jag håller med honom.",
+        "en": "Level four. The one with the birds. I agree with him."
+      },
+      "c": [
+        [
+          {
+            "sv": "Titta på hur han spelar",
+            "en": "Watch how he plays"
+          },
+          "eye",
+          {
+            "e": 1
+          },
+          "I",
+          {
+            "sv": "Han dör på samma hopp tre gånger. Du skriver ner det. Nästa uppdatering gör hoppet lite snällare.",
+            "en": "He dies on the same jump three times. You write it down. The next update makes the jump a bit kinder."
+          }
+        ],
+        [
+          {
+            "sv": "Fråga om han gillar spelet",
+            "en": "Ask if he likes the game"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "”Det är skitbra, förutom bana fyra.” Bästa recensionen du fått.",
+            "en": "\"It's really good, except level four.\" Best review you've ever had."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Veterinär",
   "sub": {
     "sv": "Läkare för djur",
@@ -10,22 +10,188 @@
   "s": [
     "things",
     "people",
-    "ideas"
+    "moving"
   ],
   "fc": "sun",
+  "sticker": "sticker.svg",
   "does": {
-    "sv": "Undersöka, operera och behandla djur, från katter och hundar till kor och hästar. Och prata med ägarna, som ofta är mer oroliga än djuret.",
-    "en": "Examine, operate on and treat animals, from cats and dogs to cows and horses. And talk to the owners, who are often more worried than the animal."
-  },
-  "route": {
-    "sv": "Veterinärprogrammet, 5,5 år, bara i Uppsala (SLU). Hård konkurrens, men högskoleprovet är en väg in.",
-    "en": "The veterinary programme, 5.5 years, only in Uppsala (SLU). Tough competition, but the SweSAT is a way in."
+    "sv": "Undersöka, operera och behandla djur, från marsvin till kor. Och prata med ägarna, som är oroliga, ibland arga och ibland inte har råd. Djuren kan inte berätta var det gör ont, så du får lista ut det.",
+    "en": "Examine, operate on and treat animals, from guinea pigs to cows. And talk to the owners, who are worried, sometimes angry and sometimes can't afford it. The animals can't say where it hurts, so you have to work it out."
   },
   "workplaces": [
     "djursjukhus"
   ],
   "hobbies": [
-    "animals"
+    "animals",
+    "fix",
+    "friends"
   ],
-  "sticker": "sticker.svg"
+  "gear": "stetho",
+  "pay": {
+    "sv": "Runt 42 000 kr som ny, 50 000–60 000 kr med erfarenhet. Jour ger tillägg.",
+    "en": "Around 42,000 kr as a new vet, 50,000–60,000 kr with experience. On-call work pays extra."
+  },
+  "hours": {
+    "sv": "Dagtid på klinik, men djursjukhus har öppet dygnet runt. Lantbruksveterinärer har ofta jour.",
+    "en": "Daytime at clinics, but animal hospitals are open around the clock. Farm vets are often on call."
+  },
+  "req": {
+    "sv": "Särskild behörighet: Biologi 2, Fysik 2, Kemi 2 och Matematik 4 (eller motsvarande). Mycket hård konkurrens. Kolla programmet på antagning.se.",
+    "en": "Specific requirements: Biology 2, Physics 2, Chemistry 2 and Mathematics 4 (or equivalent). Very tough competition. Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Veterinärprogrammet (5,5 år, bara i Uppsala)",
+            "en": "The veterinary programme (5.5 years, only in Uppsala)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Legitimerad veterinär",
+            "en": "Licensed vet"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Djursjukskötarprogrammet (3 år)",
+            "en": "Veterinary nursing (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Jobba som djursjukskötare",
+            "en": "Work as a veterinary nurse"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Sök till veterinärprogrammet med högskoleprovet",
+            "en": "Apply to vet school with the SweSAT"
+          }
+        },
+        {
+          "y": 11,
+          "l": {
+            "sv": "Veterinär",
+            "en": "Vet"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: höj betygen och läs in Fysik 2 och Kemi 2",
+            "en": "Adult education: raise your grades and take Physics 2 and Chemistry 2"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Veterinärprogrammet (5,5 år)",
+            "en": "The veterinary programme (5.5 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 8,
+          "l": {
+            "sv": "Veterinär",
+            "en": "Vet"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "djur",
+    "tandlak",
+    "lakare",
+    "molbio",
+    "apotekare"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "veterinärprogrammet",
+      "en": "the veterinary programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Lantbruksveterinär",
+          "en": "Farm vet"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Kor, grisar och hästar ute på gårdarna, ofta med jour.",
+          "en": "Cows, pigs and horses out on farms, often on call."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Livsmedelsveterinär",
+          "en": "Food safety vet"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Kontrollera kött och slakterier åt Livsmedelsverket.",
+          "en": "Inspect meat and slaughterhouses for the Food Agency."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Djurparksveterinär",
+          "en": "Zoo vet"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Få jobb, men de finns. Från surikater till elefanter.",
+          "en": "Few jobs, but they exist. From meerkats to elephants."
+        }
+      },
+      {
+        "to": "molbio",
+        "e": 1,
+        "x": {
+          "sv": "Forska om sjukdomar som smittar mellan djur och människor.",
+          "en": "Research diseases that spread between animals and humans."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Läkemedelsföretag",
+          "en": "Pharma company"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Utveckla och testa läkemedel för djur.",
+          "en": "Develop and test medicines for animals."
+        }
+      }
+    ]
+  }
 }
