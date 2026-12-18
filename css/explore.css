@@ -1,13 +1,52 @@
 /* css/explore.css: the revamp's pages: Nu (about me), the Utforska tabs, the job-family graph and its group list */
-/* NU */
-.nusum{flex-basis:100%;font-weight:700;color:var(--mute);font-size:14px}
-.nujump{position:sticky;top:62px;z-index:5;display:flex;flex-wrap:wrap;gap:6px;padding:8px 0;background:var(--bg)}
-.nujump a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--card);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:14.5px}
-.nujump a:hover{border-color:var(--acc,#2c62e3)}.nujump .ic{width:16px;height:16px}
-.nus{scroll-margin-top:120px}
-.futq{margin:4px 0 14px}.futq:last-child{margin-bottom:0}.futq .lab{margin:0 0 6px}
+/* NU: three steps, one open at a time, with a side column that sums up the answers so far */
+.nusteps{list-style:none;margin:4px 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid var(--line)}
+.nusteps button{display:flex;align-items:center;gap:12px;width:100%;padding:12px 4px 14px;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;text-align:left;color:var(--mute)}
+.nusteps button:hover{color:var(--ink)}
+.nusteps button[aria-current=step]{color:var(--ink);border-bottom-color:var(--acc,#2c62e3)}
+.nusteps .nn{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid currentColor;font-weight:800;font-size:14px}
+.nusteps .nn .ic{width:16px;height:16px}
+.nusteps button.done .nn{background:var(--mint);border-color:var(--mint);color:#fff}
+.nusteps button[aria-current=step] .nn{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.nusteps .nt{display:grid;gap:1px}.nusteps b{font-size:16px}.nusteps small{font-weight:600;font-size:13px}
+.nugrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.numain{padding:22px 24px}
+.nul{color:var(--mute);margin:0 0 14px;font-weight:600}
+.nunav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.nuside{position:sticky;top:76px}
+.nuside .h4{margin:0 0 10px}
+.numix{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.numix li{display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:10px;align-items:center;font-weight:700;font-size:14px}
+.numix .tr{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.numix .tr i{display:block;height:100%;border-radius:4px}
+.nuh{font-size:13px;color:var(--mute);margin:0 0 6px;font-weight:700}
+.nujobs{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:4px}
+.nujobs a{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;padding:5px 6px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14.5px}
+.nujobs a:hover{background:var(--card2)}.nujobs small{color:var(--mute);font-weight:700}.nujobs .th.xs{width:28px;height:28px}
+/* the scenario question inside the step: quiet, no tilt */
+.numain .prog{display:none}
+.numain .scq{margin:0 0 14px;padding:0;border:0;box-shadow:none;background:none}
+.numain .scq .scic{display:none}
+.numain .scq .sx{font-size:clamp(20px,2.2vw,26px);line-height:1.25;font-weight:700;max-width:40ch}
+.numain .choices{--tilt:0deg!important;gap:10px}
+.numain .choices .ch{transform:none!important}
+/* free time: groups as columns of quiet toggles */
+.nuhob{columns:3 220px;column-gap:28px}
+.nuhob .hg{break-inside:avoid;margin:0 0 18px}
+.nuhob .hg .h4{margin:0 0 6px;font-size:15px;color:var(--mute)}
+.nuhob .hchips{display:grid;gap:2px}
+.nuhob .hchip{display:flex;align-items:center;gap:9px;width:100%;padding:6px 8px;border:0;border-radius:8px;background:none;box-shadow:none;text-align:left;font-weight:600;font-size:15px;color:var(--ink)}
+.nuhob .hchip:hover{background:var(--card2)}
+.nuhob .hchip .ic{width:18px;height:18px;padding:2px;border-radius:5px;border:1.5px solid var(--line);color:transparent}
+.nuhob .hchip[aria-pressed=true] .ic{background:var(--acc,#2c62e3);border-color:var(--acc,#2c62e3);color:#fff}
+.nuhob .hchip small{color:var(--mute);font-weight:500}
+/* later on: a form, question left and answers right */
+.nufut .futq{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:8px 20px;align-items:start;padding:14px 0;margin:0;border-top:1px solid var(--line)}
+.nufut .futq:first-child{border-top:0;padding-top:0}
+.nufut .futq .lab{margin:6px 0 0;font-size:15px}
 .chip.pk{cursor:pointer}
 .chip.pk.on{background:var(--acc,#2c62e3);border-color:var(--acc,#2c62e3);color:#fff}
+@media(max-width:1000px){.nugrid{grid-template-columns:1fr}.nuside{position:static}.nufut .futq{grid-template-columns:1fr}}
+@media(max-width:640px){.nusteps .nt small{display:none}.nusteps .nt b{font-size:14px}}
 /* UTFORSKA tabs */
 .xtabs{display:flex;gap:4px;margin:0 0 16px;border-bottom:2px solid var(--line)}
 .xtabs a{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;margin-bottom:-2px;border-bottom:3px solid transparent;color:var(--mute);text-decoration:none;font:700 16px/1 'Bricolage Grotesque',sans-serif}
@@ -74,3 +113,5 @@
 .gst.under{background:color-mix(in srgb,var(--coral) 15%,var(--card));color:#a3231a}
 .gst.none{background:var(--card2);color:var(--mute)}
 @media(max-width:900px){.gin{grid-template-columns:1fr}.gp{grid-template-columns:minmax(0,1fr) auto}.gpf,.gpt{grid-column:1}.gst{grid-row:1;grid-column:2}}
+.numain .choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.numain .choices{grid-template-columns:1fr}}

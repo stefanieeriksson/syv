@@ -67,8 +67,9 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
 4. Content is Swedish first, English second: every player-visible text is `{"sv": …, "en": …}`.
    Both languages, always (`check.js` fails otherwise). UI strings in `app.js` are `'key':[sv, en]` in `UI`;
    game strings are `key:[sv, en]` in `STR` in games.js (one table for all engines: pick a key that isn't taken).
-5. Pay figures (`pay`), job outlooks (`fc`) and admission cut-offs (`cut`) are **placeholders** for now. Don't present them as
-   facts and don't spend effort making them precise: admissions and grade calculations are a later phase.
+5. Pay figures (`pay`) and job outlooks (`fc`) are **placeholders** for now: don't present them as facts. The old example
+   cut-off (`cut`) on job pages is no longer shown (revamp): Vägen dit uses **real** cut-offs from UHR
+   (`content/admissions/programs.json`, built by `tools/build_admissions.py`; how to refresh: WORKFLOW.md).
 6. Write for 16–19-year-olds: short, concrete, a bit funny, never preachy. Swedish that sounds like a person.
 
 7. Keep content in `content/`, code in `js/`. Don't put texts or job data back into JS. A new field in
@@ -79,7 +80,7 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
 ## Settings and Test mode (Dec 2026)
 
 The header has a Settings gear (it replaced "Profil"): the gull's name, language, Test mode and starting over.
-Test mode (`nh.test`) shows what we are trying out: the **look** (`nh.skin`: original plus five skins in
+Test mode (`nh.test`) shows what we are trying out: the **look** (`nh.skin`: original plus the looks Tidtabell, Nord and Kväll in
 `css/themes.css`, set as `data-skin` on `<html>` by `js/look.js`; only applied while Test mode is on) and the
 **welcome page** variant (`nh.wel`, four variants, shown on a first visit and from Settings). The game is light only
 (`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.

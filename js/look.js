@@ -3,15 +3,13 @@
 // Saved in localStorage: nh.test ('1' = Test mode on), nh.skin (skin id), nh.wel (welcome variant id).
 // A skin is only applied while Test mode is on; with it off everyone sees the original look.
 (function () {
-  const SKINS = ['original', 'studio', 'natt', 'skylt', 'mjuk', 'riso'];
+  const SKINS = ['original', 'tidtabell', 'nord', 'kvall'];
   const WELCOMES = ['steg', 'gosta', 'fraga', 'bro'];
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.
   const FONTS = {
-    studio: 'family=Fraunces:opsz,wght@9..144,500..700&family=Inter:wght@400..700',
-    natt: 'family=Space+Grotesk:wght@500..700&family=Manrope:wght@500..800',
-    skylt: 'family=Archivo:wdth,wght@62..125,400..900',
-    mjuk: 'family=Plus+Jakarta+Sans:wght@400..800',
-    riso: 'family=Syne:wght@600..800&family=Work+Sans:wght@400..700'
+    tidtabell: 'family=Schibsted+Grotesk:wght@400..800',
+    nord: 'family=Familjen+Grotesk:wght@500..700&family=Hanken+Grotesk:wght@400..700',
+    kvall: 'family=Albert+Sans:wght@400..800'
   };
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   const put = (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} };

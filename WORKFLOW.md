@@ -37,6 +37,15 @@ individual branches → `preview`). Branch deploys cost no credits.
   `git push origin $(git commit-tree HEAD^{tree} -p HEAD -m "Preview build"):refs/heads/preview --force`
 - Progress on the preview is kept in that browser only, separate from the live site.
 
+## Refreshing the admission figures (once a year, after urval 2 in August)
+
+The cut-offs in Vägen dit come from UHR's public statistics, fetched by GitHub (this workspace can't reach uhr.se):
+1. On the `data/uhr` branch, add the new autumn term to `TERMS`/the year range in `tools/fetch_uhr.py` and push: the
+   `uhr-data` workflow fetches the CSV exports (the same files as "Ladda ner" on UHR's statistics page) and commits them
+   to `out/raw/` on that branch. It never touches `main` or Netlify.
+2. Run `python3 tools/build_admissions.py <folder with the CSV files>`: it writes `content/admissions/programs.json`
+   and prints which large programmes match no profession. Matching rules: `content/admissions/match.json`.
+
 ## What every change must keep true
 
 - No id is renamed or removed (see CLAUDE.md, rule 3).

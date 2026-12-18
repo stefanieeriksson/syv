@@ -26,7 +26,7 @@ css/                    Loaded in this order; later files win when two rules are
                         without changing how something looks (see its header). Phase 4 places them by hand.
   explore.css           The revamp's pages: Nu (about me), the Utforska tabs, the job-family graph and its group list.
   welcome.css           The Settings menu's Test mode switch and pickers, and the welcome popup (four variants).
-  themes.css            The five skins tried in Test mode (data-skin on <html>), and light-only. Loaded last.
+  themes.css            The looks tried in Test mode (Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
     index.json          Every profession id, in order: the 16 playable ones, then the 43 neighbour jobs. This order is
@@ -73,7 +73,8 @@ tools/
                         exists, every text has sv and en. Reports problems by file.
   load.js               Loads the game's content, art and games in node, the way the page does (for check.js and
                         the smoke test).
-  fetch_uhr.py          Fetches UHR's public admission statistics (runs on GitHub Actions, branch data/uhr only).
+  fetch_uhr.py          Fetches UHR's public admission statistics as CSV (runs on GitHub Actions, branch data/uhr only).
+  build_admissions.py   Turns those CSV files into content/admissions/programs.json and reports unmatched programmes.
   serve.sh              Serve the folder locally (http://localhost:8000).
 tests/
   smoke.py              Opens every page and plays every day in headless Chromium; runs check.js first.

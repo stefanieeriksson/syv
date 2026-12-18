@@ -21,7 +21,7 @@ const tx = v => v == null ? '' : (typeof v === 'object' && !Array.isArray(v) && 
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
  'set':['Inställningar','Settings'],'set.test':['Testläge','Test mode'],'set.testN':['Visar det vi provar just nu: utseenden och välkomstsidor.','Shows what we are trying out: looks and welcome pages.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],'set.welShow':['Visa välkomstsidan','Show the welcome page'],
- 'sk.original':['Original','Original'],'sk.studio':['Magasin','Magazine'],'sk.natt':['Nattskift','Night shift'],'sk.skylt':['Skylt','Signage'],'sk.mjuk':['Mjuk','Soft'],'sk.riso':['Riso','Riso'],
+ 'sk.original':['Original','Original'],'sk.tidtabell':['Tidtabell','Timetable'],'sk.nord':['Nord','Nord'],'sk.kvall':['Kväll','Evening'],
  'wv.steg':['Tre steg','Three steps'],'wv.gosta':['Truten pratar','The gull talks'],'wv.fraga':['En fråga','One question'],'wv.bro':['Bron','The bridge'],
  'w.t':['Vad passar mig?','What suits me?'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
  'w.now':['Nu','Now'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
@@ -35,10 +35,10 @@ const UI = {
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep','Swipe'],'x.match':['Min matchning','My match'],
  'nu.t':['Nu: om dig','Now: about you'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
  'nu.sum':['{0} av {1} lägen · {2} hobbys · {3} av {4} framtidsfrågor','{0} of {1} situations · {2} hobbies · {3} of {4} future questions'],
- 'nu.sc':['Hur tänker du?','How do you think?'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
- 'nu.hob':['Vad gör du på fritiden?','What do you do in your free time?'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
- 'nu.fut':['Och sen då?','And then what?'],'nu.futL':['Inga måsten. Men det hjälper oss att visa rätt saker i Vägen dit.','No musts. But it helps us show the right things in The way there.'],
- 'nu.next':['Nästa: utforska yrken','Next: explore jobs'],
+ 'nu.sc':['Hur tänker du?','How you think'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
+ 'nu.hob':['Fritiden','Free time'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
+ 'nu.fut':['Sen då?','Later on'],'nu.futL':['Inga måsten. Men det hjälper oss att visa rätt saker i Vägen dit.','No musts. But it helps us show the right things in The way there.'],
+ 'nu.next':['Klart: utforska yrken','Done: explore jobs'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: sen då','Next: later on'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
  'f.home':['Var bor du nu?','Where do you live now?'],
  'f.move':['Kan du tänka dig att flytta för att plugga?','Could you move to study?'],'f.move0':['Nej, helst inte','No, rather not'],'f.move1':['Kanske, inte för långt','Maybe, not too far'],'f.move2':['Ja, gärna!','Yes, happily!'],
  'f.study':['Hur länge orkar du plugga efter gymnasiet?','How long could you study after school?'],'f.study0':['Helst inte alls','Rather not at all'],'f.study1':['Upp till 2 år','Up to 2 years'],'f.study2':['3–4 år','3–4 years'],'f.study3':['5 år eller mer','5 years or more'],
@@ -598,6 +598,7 @@ function vHobbies(bare){
   let h = bare ? '' : ptitle(t('h.t'), t('h.l'));
   h += N.hobbyGroups.map(g => '<div class="hg"><h3 class="h4">' + esc(tx(g.n)) + '</h3><div class="hchips">' + N.hobbies.filter(x => x.g === g.id).map(x => '<button type="button" class="hchip" data-h="' + x.id + '" aria-pressed="' + S.hob.includes(x.id) + '">' + ic(S.hob.includes(x.id) ? 'check' : 'star') + esc(tx(x.n)) + (x.joke ? ' <small>(' + t('h.joke') + ')</small>' : '') + '</button>').join('') + '</div></div>').join('');
   const sel = N.hobbies.filter(x => S.hob.includes(x.id));
+  if(bare) return h;
   h += '<div class="hres">' + (sel.length ? sel.map(x => '<div class="hcard"><h4>' + esc(tx(x.n)) + '</h4><div class="hrow"><span class="lab">' + t('h.shows') + '</span><div>' + tx(x.sk).map(s => '<span class="skill">' + esc(s) + '</span>').join('') + '</div></div><div class="lvup">' + ic('bolt') + '<p><b>' + t('h.up') + ':</b> ' + esc(tx(x.up).replace(/^(Nästa nivå|Level up): /, '')) + '</p></div><div class="hrow"><span class="lab">' + t('h.jobs') + '</span><div class="jl">' + x.jobs.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + '</div></div></div>').join('') : '<p class="muted empty">' + t('h.none') + '</p>') + '</div>';
   return h;
 }
@@ -619,6 +620,7 @@ function vScen(bare){
     h += '<div class="scq"><span class="scn">' + t('s.of', [n + 1, all]) + '</span><span class="scic">' + ic(s.ic) + '</span><p class="sx">' + esc(tx(s.q)) + '</p></div><div class="choices n4">' + s.o.map((o, k) => '<button type="button" class="ch" data-sc="' + k + '" style="--tilt:' + ((k % 2) ? .7 : -.7) + 'deg"><span class="in"><span class="fr"><span class="cic">' + ic(o[2]) + '</span><b>' + esc(tx(o[0])) + '</b></span></span></button>').join('') + '</div>';
   }
   const tot = evidence();
+  if(bare && n < all) return h;
   if(n === all || tot > 0){
     const sorted = Object.keys(S.r).sort((a, b) => S.r[b] - S.r[a]), mx = Math.max(1, ...Object.values(S.r));
     h += '<section class="sec"><h2 class="h2">' + (n === all ? t('s.mix') : t('s.mixSo')) + '</h2><p class="muted">' + t('s.mixL') + '</p><div class="panel bars mix">' + sorted.map(L => '<div class="row"><span><b>' + esc(tx(N.riasec[L].n)) + '</b></span><span class="tr"><i style="width:' + Math.max(0, S.r[L]) / mx * 100 + '%;background:' + N.riasec[L].c + '"></i></span><span class="v">' + Math.round(Math.max(0, S.r[L])) + '</span></div>').join('') + '</div>';
@@ -647,20 +649,35 @@ function futHTML(){
   return h;
 }
 const futN = () => { const f = S.fut || {}; return ['home', 'move', 'study', 'pay'].filter(k => f[k] != null).length + ((f.life || []).length ? 1 : 0); };
+let NUS = null; // which step of the Nu page is open (0 scenarios, 1 free time, 2 later); null = the first unfinished one
 function vNu(){
-  const n = Object.keys(S.sc).length, all = N.scenarios.length;
-  let h = ptitle(t('nu.t'), t('nu.l'), '<div class="nusum">' + t('nu.sum', [n, all, S.hob.length, futN(), 5]) + '</div>');
-  h += '<nav class="nujump"><a href="#nu" data-jump="nusc">' + ic('talk') + t('nu.sc') + '</a><a href="#nu" data-jump="nuhob">' + ic('star') + t('nu.hob') + '</a><a href="#nu" data-jump="nufut">' + ic('next') + t('nu.fut') + '</a></nav>';
-  h += '<section class="sec nus" id="nusc"><h2 class="h2">' + t('nu.sc') + '</h2><p class="muted">' + t('nu.scL') + '</p>' + vScen(true) + '</section>';
-  h += '<section class="sec nus" id="nuhob"><h2 class="h2">' + t('nu.hob') + '</h2><p class="muted">' + t('nu.hobL') + '</p>' + vHobbies(true) + '</section>';
-  h += '<section class="sec nus" id="nufut"><h2 class="h2">' + t('nu.fut') + '</h2><p class="muted">' + t('nu.futL') + '</p><div class="panel">' + futHTML() + '</div></section>';
-  h += '<div class="cta center"><a class="btn pri big" href="#familjer">' + ic('grid') + t('nu.next') + '</a></div>';
+  const n = Object.keys(S.sc).length, all = N.scenarios.length, fn = futN();
+  if(NUS == null) NUS = n < all ? 0 : !S.hob.length ? 1 : 2;
+  const steps = [['nu.sc', t('s.of', [n, all]), n === all], ['nu.hob', t('nu.hobN', S.hob.length), S.hob.length > 0], ['nu.fut', t('s.of', [fn, 5]), fn === 5]];
+  let h = ptitle(t('nu.t'), t('nu.l'));
+  h += '<ol class="nusteps">' + steps.map((x, i) => '<li><button type="button" data-nus="' + i + '"' + (NUS === i ? ' aria-current="step"' : '') + (x[2] ? ' class="done"' : '') + '><span class="nn">' + (x[2] ? ic('check') : i + 1) + '</span><span class="nt"><b>' + t(x[0]) + '</b><small>' + x[1] + '</small></span></button></li>').join('') + '</ol>';
+  let main = '';
+  if(NUS === 0) main = '<p class="nul">' + t('nu.scL') + '</p>' + vScen(true);
+  else if(NUS === 1) main = '<p class="nul">' + t('nu.hobL') + '</p><div class="nuhob">' + vHobbies(true) + '</div>';
+  else main = '<p class="nul">' + t('nu.futL') + '</p><div class="nufut">' + futHTML() + '</div>';
+  main += '<div class="nunav">' + (NUS > 0 ? '<button type="button" class="btn" data-nus="' + (NUS - 1) + '">' + ic('back') + t(steps[NUS - 1][0]) + '</button>' : '<span></span>') + (NUS < 2 ? '<button type="button" class="btn pri" data-nus="' + (NUS + 1) + '">' + t('nu.next' + (NUS + 1)) + '</button>' : '<a class="btn pri" href="#familjer">' + t('nu.next') + '</a>') + '</div>';
+  h += '<div class="nugrid"><section class="numain panel">' + main + '</section><aside class="nuside">' + nuSide() + '</aside></div>';
   return h;
+}
+// The side column: what the answers so far say (interest mix and the jobs it points to).
+function nuSide(){
+  const ev = evidence();
+  let h = '<div class="panel"><h3 class="h4">' + t('nu.so') + '</h3>';
+  if(ev < 3){ h += '<p class="muted small">' + t('nu.soN') + '</p></div>'; return h; }
+  const sorted = Object.keys(S.r).sort((a, b) => S.r[b] - S.r[a]), mx = Math.max(1, ...Object.values(S.r));
+  h += '<ul class="numix">' + sorted.slice(0, 3).map(L => '<li><span>' + esc(tx(N.riasec[L].n)) + '</span><span class="tr"><i style="width:' + Math.max(4, S.r[L] / mx * 100) + '%;background:' + N.riasec[L].c + '"></i></span></li>').join('') + '</ul>';
+  h += '<h4 class="nuh">' + t('nu.jobs') + '</h4><ul class="nujobs">' + topJobs(4).map(id => '<li><a href="#job-' + id + '">' + thumb(id, 'xs') + '<b>' + esc(ALL[id].t) + '</b><small>' + Math.round(fit(id) * 100) + '%</small></a></li>').join('') + '</ul>';
+  return h + '<a class="btn sm" href="#overview">' + t('nu.all') + '</a></div>';
 }
 function reNu(){ if(V !== 'nu') return; const y = window.scrollY; $('#view').innerHTML = vNu(); window.scrollTo(0, y); }
 document.addEventListener('click', e => {
   if(V !== 'nu') return;
-  const j = e.target.closest('[data-jump]'); if(j){ e.preventDefault(); const el = document.getElementById(j.dataset.jump); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); return; }
+  const st = e.target.closest('[data-nus]'); if(st){ NUS = +st.dataset.nus; reNu(); const m = $('.nusteps'); if(m && m.getBoundingClientRect().top < 0) m.scrollIntoView({block:'start'}); return; }
   const b = e.target.closest('[data-fut]'); if(!b) return;
   const k = b.dataset.fut, v = k === 'home' ? b.dataset.fv : +b.dataset.fv;
   S.fut = S.fut || {};
@@ -780,7 +797,7 @@ document.addEventListener('click', e => {
 document.addEventListener('change', e => { if(V === 'familjer' && e.target.matches('[data-fp]')){ FP = e.target.checked; reFam(); } });
 
 /* ---------- VÄGEN DIT: grades against real admission cut-offs (js/gap.js fills this in, step 3) ---------- */
-function vGap(){ return window.gapView ? window.gapView({S, save, t, tx, esc, ic, thumb, ALL, N, LANG}) : ptitle(t('gap.t'), t('gap.l')); }
+function vGap(){ return window.gapView ? window.gapView({S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : ptitle(t('gap.t'), t('gap.l')); }
 
 /* ---------- overview ---------- */
 let OF = 'all', OS = 'fit';

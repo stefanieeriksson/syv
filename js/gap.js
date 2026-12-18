@@ -93,7 +93,7 @@
       return h + '<ul class="glist">' + ps.slice(0, 200).map(row).join('') + '</ul>';
     }
     const by = {}; ps.forEach(p => { const js = (p.j && p.j.length ? p.j : ['']); js.forEach(j => { if (F.job && j !== F.job) return; (by[j] = by[j] || []).push(p); }); });
-    const order = Object.keys(C.ALL).filter(j => by[j]).concat(by[''] ? [''] : []);
+    const order = Object.keys(C.ALL).filter(j => by[j]).sort((a, b) => C.fit(b) - C.fit(a)).concat(by[''] ? [''] : []); // best fit first
     return h + order.map(j => '<section class="gjob"><h3 class="h4">' + (j ? C.thumb(j, 'xs') + '<a href="#job-' + j + '">' + C.esc(C.ALL[j].t) + '</a>' : s('other')) + ' <small class="muted">' + by[j].length + '</small></h3><ul class="glist">' + by[j].slice(0, 60).map(row).join('') + '</ul></section>').join('');
   }
   function view() {
