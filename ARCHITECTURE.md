@@ -37,6 +37,10 @@ content/                The game's content, as files anyone can edit (see docs/a
     <id>/sticker.svg    Its drawing, if profession.json names it in "sticker".
     ingenjor/           Also holds the engineer branches ("branches", "branchDays" in profession.json),
                         day-ingbygg.json, day-ingkemi.json and the branch stickers (sticker-<branch>.svg).
+  admissions/
+    match.json          Which UHR programmes lead to which professions (job id -> name patterns).
+    programs.json       Made by tools/build_admissions.py from UHR's statistics: autumn terms, urval 2, BI/BII/HP
+                        cut-offs per programme, with city, region and matched jobs. Loaded by js/gap.js when needed.
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
@@ -54,6 +58,9 @@ js/
   games/
     games.js            window.GAMES: the 32 taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
+  gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
+                        admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
+                        verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.
   app.js                The app, one block: language and UI strings, saved state, interest profile (RIASEC fit),
                         XP/gear/badges/gull talk, the views (map, workplace, job, ways in, pivots, day player, swipe,
                         hobbies, scenarios, overview, gull page), header and profile menu, routing and boot.
@@ -66,6 +73,7 @@ tools/
                         exists, every text has sv and en. Reports problems by file.
   load.js               Loads the game's content, art and games in node, the way the page does (for check.js and
                         the smoke test).
+  fetch_uhr.py          Fetches UHR's public admission statistics (runs on GitHub Actions, branch data/uhr only).
   serve.sh              Serve the folder locally (http://localhost:8000).
 tests/
   smoke.py              Opens every page and plays every day in headless Chromium; runs check.js first.
