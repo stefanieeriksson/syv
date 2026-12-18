@@ -1,31 +1,176 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Tandhygienist",
-  "sec": "vard",
-  "r": "SR",
-  "s": [
-    "people",
-    "things"
-  ],
-  "fc": "sun",
-  "gem": 1,
   "sub": {
     "sv": "Rena tänder",
     "en": "Dental hygienist"
   },
+  "sec": "vard",
+  "r": "SRI",
+  "s": [
+    "people",
+    "things",
+    "moving"
+  ],
+  "fc": "sun",
+  "gem": 1,
+  "sticker": "sticker.svg",
   "does": {
-    "sv": "Rengör tänder, upptäck problem tidigt och håll tandtrådsföreläsningen.",
-    "en": "Clean teeth, spot problems early and give the floss lecture."
-  },
-  "route": {
-    "sv": "Tandhygienistprogrammet, 3 år (t.ex. Göteborg, Jönköping, Karlstad eller Kristianstad)",
-    "en": "The dental hygiene programme, 3 years (e.g. Gothenburg, Jönköping, Karlstad or Kristianstad)"
+    "sv": "Undersöka tandkött och tänder, ta bort tandsten, mäta tandköttsfickor och få patienter att faktiskt ändra sina vanor. Halva jobbet görs med instrument, andra halvan med samtal.",
+    "en": "Check gums and teeth, remove tartar, measure gum pockets and get patients to actually change their habits. Half the job is done with instruments, the other half by talking."
   },
   "workplaces": [
-    "tandvard"
+    "tandvard",
+    "ungdomsmott"
   ],
   "hobbies": [
-    "makeup"
+    "makeup",
+    "friends",
+    "coach"
   ],
-  "sticker": "sticker.svg"
+  "gear": "goggles",
+  "pay": {
+    "sv": "Runt 33 000 kr som ny, 38 000–45 000 kr med erfarenhet.",
+    "en": "Around 33,000 kr as a new starter, 38,000–45,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Dagtid, vardagar. Lugnt och planerat jämfört med mycket annan vård.",
+    "en": "Daytime, weekdays. Calm and planned compared with a lot of healthcare."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Naturkunskap 2 och Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Natural Science 2 and Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Tandhygienistprogrammet (3 år, t.ex. Göteborg, Jönköping, Karlstad eller Huddinge)",
+            "en": "The dental hygiene programme (3 years, e.g. Gothenburg, Jönköping, Karlstad or Huddinge)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Legitimerad tandhygienist",
+            "en": "Licensed dental hygienist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: tandsköterska (1,5 år) och jobba några år",
+            "en": "Vocational: dental nurse (1.5 years) and work a few years"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Tandhygienistprogrammet (3 år)",
+            "en": "The dental hygiene programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 7,
+          "l": {
+            "sv": "Tandhygienist som kan kliniken utan och innan",
+            "en": "A dental hygienist who knows the clinic inside out"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: läs Naturkunskap 2",
+            "en": "Adult education: take Natural Science 2"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Tandhygienistprogrammet (3 år)",
+            "en": "The dental hygiene programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Tandhygienist",
+            "en": "Dental hygienist"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "tandlak",
+    "sjukskot",
+    "dietist",
+    "folkh",
+    "fysio"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "tandhygienistprogrammet",
+      "en": "the dental hygiene programme"
+    },
+    "p": [
+      {
+        "to": "tandlak",
+        "e": 2,
+        "x": {
+          "sv": "Plugga vidare till tandläkare. Du har redan ett försprång.",
+          "en": "Go on to study dentistry. You already have a head start."
+        }
+      },
+      {
+        "to": "folkh",
+        "e": 1,
+        "x": {
+          "sv": "Folkhälsa: jobba med munhälsa för hela grupper, till exempel i skolor.",
+          "en": "Public health: work on oral health for whole groups, for example in schools."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Egen mottagning",
+          "en": "Your own practice"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Tandhygienister får driva egen verksamhet.",
+          "en": "Dental hygienists can run their own practice."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Tandvårdsföretag och produkter",
+          "en": "Dental companies and products"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Utbilda tandvårdspersonal i nya produkter och metoder.",
+          "en": "Train dental staff in new products and methods."
+        }
+      }
+    ]
+  }
 }

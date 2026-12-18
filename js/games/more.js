@@ -8,7 +8,11 @@
    data      Find the pattern: switch between views of a dataset and answer questions about it (criminology, comms)
    post      Publish: build a post from parts, publish, see reach, engagement and clicks, adjust (communications)
    treaty    The joint statement: pick the wording sentence by sentence so every party signs and it still says something (diplomacy)
-   booking   The booking schedule: fit patients into an afternoon, respect who can't wait, move the rest to tomorrow (healthcare admin) */
+   booking   The booking schedule: fit patients into an afternoon, respect who can't wait, move the rest to tomorrow (healthcare admin)
+   teeth     Teeth on an X-ray (or with pocket depths): pick a tooth, choose what to do with it (dentistry, dental hygiene)
+   threshold Set the line for a model's score: catch the right ones without hitting the innocent (data science)
+   gel       Read a DNA gel: which lane matches the reference? (molecular biology)
+   signal    Share the green time at a junction between trams, buses, bikes and cars (traffic planning) */
 (function(){
 var G = window.GAMES;
 var T = {
@@ -21,6 +25,10 @@ var T = {
  rooms:['Rummen','The rooms'], rotate:['Vrid','Rotate'], remove:['Ta bort','Remove'], street:['Gatan (bullrigt, norr)','The street (noisy, north)'], yard:['Gården (tyst, söder, sol)','The courtyard (quiet, south, sun)'], door:['Entré','Entrance'], wishes:['Kundens önskemål','The client\'s wishes'], placeFirst:['Välj ett rum, tryck sen i planen.','Pick a room, then tap the plan.'], noFit:['Får inte plats där.','Doesn\'t fit there.'], met:['{0} av {1} önskemål uppfyllda','{0} of {1} wishes met'],
  tStatement:['Uttalandet','The statement'], tSend:['Lägg fram förslaget','Put the draft on the table'], tAgain:['Ändra och lägg fram igen','Revise and table it again'], tSubst:['Säger något','Says something'], tNeed:['Alla måste ligga över {0}, och uttalandet måste säga något.','Everyone has to be above {0}, and the statement has to say something.'], tDeal:['Alla skriver under!','Everyone signs!'], tHollow:['Alla skriver under, men det säger ingenting.','Everyone signs, but it says nothing.'], tNoDeal:['Ingen överenskommelse den här gången.','No agreement this time.'], tPick:['Välj en formulering i varje mening.','Pick a wording for every sentence.'],
  bkPts:['Patienterna','The patients'], bkPick:['Välj en patient och tryck sen på en tid.','Pick a patient, then tap a time.'], bkTom:['Flytta till imorgon','Move to tomorrow'], bkTomBox:['Imorgon','Tomorrow'], bkRules:['Det här måste stämma','What has to work'], bkNoFit:['Krockar eller går över tiden.','Clashes or runs past closing.'], bkMet:['{0} av {1} uppfyllt','{0} of {1} met'], bkMin:['{0} min','{0} min'], bkUnplaced:['Inte bokad än','Not booked yet'],
+ thTry:['Lås gränsen','Lock the threshold'], thLine:['Gräns: {0}','Threshold: {0}'], thTP:['Rätt fångade','Correctly caught'], thFP:['Oskyldiga som fastnar','Innocent people flagged'], thFN:['Missade','Missed'], thBad:['Fuskare','Cheaters'], thGood:['Ärliga','Honest'], thRound:['Läge {0} av {1}','Situation {0} of {1}'], thHit:['Det funkar!','That works!'], thMiss:['Inte riktigt. Kolla målet.','Not quite. Check the goal.'], thLow:['lägre poäng','lower score'], thHigh:['högre poäng','higher score'],
+ gelQ:['Tryck på brunnen som matchar.','Tap the lane that matches.'], gelRef:['Referens','Reference'], gelLad:['Stege','Ladder'], gelN:['Prov {0} av {1}','Sample {0} of {1}'],
+ tePick:['Tryck på en tand.','Tap a tooth.'], teDo:['Vad gör du med tand {0}?','What do you do with tooth {0}?'], teDone:['{0} av {1} tänder rätt','{0} of {1} teeth right'], teUpper:['Överkäken','Upper jaw'], teLower:['Underkäken','Lower jaw'],
+ sgCycle:['Ett varv i korsningen: {0} sekunder','One cycle at the junction: {0} seconds'], sgRun:['Kör en timme','Run an hour'], sgLeft:['{0} s kvar att fördela','{0} s left to share'], sgOver:['{0} s för mycket','{0} s too many'], sgOk:['Hinner över','Gets through'], sgQueue:['Kön växer','Queue grows'], sgWait:['Snittväntan per person: {0} s','Average wait per person: {0} s'], sgGoal:['Mål: ingen kö som växer, och snittväntan under {0} s','Goal: no growing queue, and average wait under {0} s'],
  q:['Fråga {0} av {1}','Question {0} of {1}'], answered:['{0} av {1} rätt','{0} of {1} right'],
  publish:['Publicera','Publish'], again:['Justera och publicera igen','Adjust and publish again'], reach:['Räckvidd','Reach'], eng:['Engagemang','Engagement'], click:['Klick','Clicks'], comments:['Kommentarer','Comments'], goalP:['Mål: {0}','Goal: {0}'], hitGoal:['Målet nått!','Goal reached!'], tries:['Försök {0} av {1}','Try {0} of {1}'], best:['Bästa försöket: {0}','Best try: {0}'], pickAll:['Välj en sak i varje rad.','Pick one thing in each row.']
 };
@@ -314,5 +322,124 @@ G.booking = function(el, c, X, done){
       done('<p class="big2">' + S(X, 'bkMet', [met, c.pts.length]) + '</p>'); }
   };
   draw();
+};
+/* ---------- teeth: choose a treatment per tooth ---------- */
+G.teeth = function(el, c, X, done){
+  var sel = null, pick = {}, fin = false, acts = c.actions, def = c.def || acts[0].id;
+  function tooth(t, k, row){ var x = 14 + (k % 8) * 46, y = row ? 122 : 22, up = !row, lv = t.lv || 0, mine = pick[t.id] || def, a = acts.filter(function(q){ return q.id === mine; })[0];
+    var body = up ? 'M' + x + ' ' + (y + 70) + ' q0 -50 8 -66 q12 -10 24 0 q8 16 8 66 z' : 'M' + x + ' ' + y + ' q0 50 8 66 q12 10 24 0 q8 -16 8 -66 z';
+    var cy = up ? y + 52 : y + 18, spot = lv ? '<circle cx="' + (x + 20 + (k % 2 ? 5 : -5)) + '" cy="' + cy + '" r="' + (2 + lv * 3) + '" fill="#26324a" opacity="' + (0.35 + lv * 0.15) + '"/>' : '';
+    var ok = fin ? (mine === t.a) : null;
+    return '<g class="tooth' + (sel === t.id ? ' on' : '') + (ok === true ? ' ok' : ok === false ? ' no' : '') + '" data-tooth="' + t.id + '" tabindex="0" role="button"><path d="' + body + '" class="tb"/>' + spot +
+      (c.mode === 'probe' ? '<text x="' + (x + 20) + '" y="' + (up ? y + 86 : y - 6) + '" text-anchor="middle" class="tzn">' + (t.d != null ? t.d + ' mm' : '') + '</text>' : '') +
+      '<text x="' + (x + 20) + '" y="' + (up ? y - 8 : y + 88) + '" text-anchor="middle" class="tzl">' + X.esc(t.id) + '</text>' + (mine !== def || fin ? '<circle cx="' + (x + 34) + '" cy="' + (up ? y + 60 : y + 10) + '" r="7" fill="' + (a.c || '#ffd23f') + '" stroke="#fff" stroke-width="2"/>' : '') + '</g>'; }
+  function draw(){
+    var h = '<div class="teg"><svg viewBox="0 0 390 218" class="tesvg' + (c.mode === 'probe' ? ' probe' : '') + '">' + c.teeth.slice(0, 8).map(function(t, k){ return tooth(t, k, 0); }).join('') + c.teeth.slice(8, 16).map(function(t, k){ return tooth(t, k, 1); }).join('') + '</svg>';
+    h += '<div class="tekey">' + acts.map(function(a){ return '<span><i style="background:' + (a.c || '#ffd23f') + '"></i>' + e(X, a.n) + '</span>'; }).join('') + '</div>';
+    if(!fin){ if(sel){ h += '<p class="fbk">' + S(X, 'teDo', X.esc(sel)) + '</p><div class="opts2 row">' + acts.map(function(a){ return '<button type="button" class="opt' + ((pick[sel] || def) === a.id ? ' sel' : '') + '" data-act="' + a.id + '">' + e(X, a.n) + '</button>'; }).join('') + '</div>'; } else h += '<p class="fbk">' + S(X, 'tePick') + '</p>';
+      h += '<div class="gact"><button type="button" class="btn pri" data-f>' + S(X, 'fin') + '</button></div>'; }
+    else h += '<ul class="fpw">' + c.teeth.filter(function(t){ return t.k; }).map(function(t){ var ok = (pick[t.id] || def) === t.a; return '<li class="' + (ok ? 'ok' : '') + '">' + X.icon(ok ? 'check' : 'x') + '<span><b>' + X.esc(t.id) + ':</b> ' + e(X, t.k) + '</span></li>'; }).join('') + '</ul>';
+    el.innerHTML = h + '</div>';
+  }
+  el.onclick = function(ev){ if(fin) return; var b;
+    if((b = ev.target.closest('[data-tooth]'))){ sel = b.dataset.tooth; draw(); return; }
+    if((b = ev.target.closest('[data-act]')) && sel){ pick[sel] = b.dataset.act; draw(); return; }
+    if(ev.target.closest('[data-f]')){ fin = true; sel = null; var n = c.teeth.filter(function(t){ return (pick[t.id] || def) === t.a; }).length; draw();
+      if(n === c.teeth.length) X.confetti(el); done('<p class="big2">' + S(X, 'teDone', [n, c.teeth.length]) + '</p>'); }
+  };
+  draw();
+};
+
+/* ---------- threshold: where do you draw the line? ---------- */
+G.threshold = function(el, c, X, done){
+  var r = 0, line = c.start || 50, fin = false, res = [], said = '';
+  function count(rd){ var tp = 0, fp = 0, fn = 0, pos = 0; rd.items.forEach(function(it){ if(it[1]) pos++; if(it[0] >= line){ if(it[1]) tp++; else fp++; } else if(it[1]) fn++; }); return {tp: tp, fp: fp, fn: fn, pos: pos}; }
+  function meets(rd, k){ return (rd.maxFP == null || k.fp <= rd.maxFP) && (rd.minTP == null || k.tp >= rd.minTP) && (rd.maxFN == null || k.fn <= rd.maxFN); }
+  function view(){
+    var rd = c.rounds[r], k = count(rd), w = 380, col = {};
+    var dots = rd.items.map(function(it){ var x = 10 + it[0] / 100 * (w - 20), key = Math.round(it[0] / 3); col[key] = (col[key] || 0) + 1; var y = 120 - col[key] * 11;
+      return '<circle cx="' + x.toFixed(1) + '" cy="' + y + '" r="5" class="' + (it[1] ? 'thb' : 'thg') + (it[0] >= line ? ' fl' : '') + '"/>'; }).join('');
+    var lx = 10 + line / 100 * (w - 20);
+    return '<svg viewBox="0 0 ' + w + ' 150" class="thsvg"><rect x="' + lx + '" y="0" width="' + (w - lx) + '" height="128" class="thzone"/>' + dots + '<path d="M10 126 H' + (w - 10) + '" stroke="var(--ink)" stroke-width="2"/><path d="M' + lx + ' 0 V128" stroke="var(--coral)" stroke-width="3" stroke-dasharray="5 4"/><text x="10" y="145" class="tzl">0 · ' + S(X, 'thLow') + '</text><text x="' + (w - 10) + '" y="145" text-anchor="end" class="tzl">' + S(X, 'thHigh') + ' · 100</text></svg>' +
+      '<div class="tekey"><span><i class="thb"></i>' + (c.badN ? e(X, c.badN) : S(X, 'thBad')) + '</span><span><i class="thg"></i>' + (c.goodN ? e(X, c.goodN) : S(X, 'thGood')) + '</span></div>' +
+      '<p class="thlab">' + S(X, 'thLine', line) + '</p>' +
+      '<div class="thnum"><div><b>' + k.tp + '</b> / ' + k.pos + '<span>' + S(X, 'thTP') + '</span></div><div class="bad"><b>' + k.fp + '</b><span>' + S(X, 'thFP') + '</span></div><div><b>' + k.fn + '</b><span>' + S(X, 'thFN') + '</span></div></div>';
+  }
+  function draw(){
+    var rd = c.rounds[r];
+    var h = '<div class="thg2"><p class="muted small">' + S(X, 'thRound', [r + 1, c.rounds.length]) + '</p><div class="psb"><b>' + e(X, rd.n) + '</b> ' + e(X, rd.goal) + '</div>';
+    h += '<div class="thview">' + view() + '</div><input class="thsl" type="range" min="0" max="100" step="1" value="' + line + '" data-th aria-label="' + S(X, 'thLine', '') + '"' + (fin ? ' disabled' : '') + '>';
+    h += '<p class="fbk thsaid">' + said + '</p>';
+    if(!fin) h += '<div class="gact"><button type="button" class="btn pri" data-lock>' + S(X, 'thTry') + '</button></div>';
+    el.innerHTML = h + '</div>';
+  }
+  el.oninput = function(ev){ if(ev.target.matches('[data-th]') && !fin){ line = +ev.target.value; said = ''; el.querySelector('.thview').innerHTML = view(); el.querySelector('.thsaid').innerHTML = ''; } };
+  el.onclick = function(ev){ if(fin || !ev.target.closest('[data-lock]')) return; var rd = c.rounds[r], k = count(rd), ok = meets(rd, k);
+    said = (ok ? '<b class="good">' + S(X, 'thHit') + '</b> ' : '<b class="bad">' + S(X, 'thMiss') + '</b> ') + e(X, ok ? rd.yes : rd.no);
+    if(ok || (res[r] = (res[r] || 0) + 1) >= 2){ res[r] = ok ? 'ok' : 'miss';
+      if(r < c.rounds.length - 1){ draw(); el.querySelector('.gact').innerHTML = '<button type="button" class="btn" data-nxt>' + S(X, 'next') + X.icon('next') + '</button>'; el.querySelector('[data-nxt]').onclick = function(e2){ e2.stopPropagation(); r++; line = c.rounds[r].start || 50; said = ''; draw(); }; return; }
+      fin = true; draw(); var n = c.rounds.filter(function(q, i){ return res[i] === 'ok'; }).length; if(n === c.rounds.length) X.confetti(el);
+      done('<p class="big2">' + S(X, 'caught', [n, c.rounds.length]) + '</p>'); return; }
+    draw(); };
+  draw();
+};
+
+/* ---------- gel: which lane matches? ---------- */
+G.gel = function(el, c, X, done){
+  var i = 0, got = 0, ans = null;
+  function lane(x, bands, cls, lab, k){ return '<g class="gl ' + cls + '"' + (k != null && ans == null ? ' data-lane="' + k + '" role="button" tabindex="0"' : '') + '><rect x="' + (x - 18) + '" y="14" width="36" height="196" rx="4" class="glw"/>' + bands.map(function(b){ var y = 30 + (100 - b) * 1.7; return '<rect x="' + (x - 14) + '" y="' + y.toFixed(1) + '" width="28" height="5" rx="2" class="gb"/>'; }).join('') + '<text x="' + x + '" y="226" text-anchor="middle" class="tzl">' + lab + '</text></g>'; }
+  function draw(){
+    var p = c.puzzles[i], n = p.lanes.length + 2, w = 60 + n * 50, x = 40;
+    var h = '<div class="gelg"><p class="muted small">' + S(X, 'gelN', [i + 1, c.puzzles.length]) + '</p><div class="psb">' + e(X, p.q) + '</div><svg viewBox="0 0 ' + w + ' 236" class="gelsvg"><rect width="' + w + '" height="236" rx="10" class="gelbg"/>';
+    h += lane(x, c.ladder || [10, 25, 40, 55, 70, 85], 'lad', S(X, 'gelLad')); x += 50;
+    h += lane(x, p.ref.bands, 'ref', e(X, p.ref.n)); x += 60;
+    p.lanes.forEach(function(l, k){ var cls = ans != null ? (k === p.a ? 'ok' : k === ans ? 'no' : '') : ''; h += lane(x, l.bands, cls, e(X, l.n), k); x += 50; });
+    h += '</svg>';
+    if(ans == null) h += '<p class="fbk">' + S(X, 'gelQ') + '</p>';
+    else h += '<p class="fbk ' + (ans === p.a ? 'good' : 'bad') + '"><b>' + S(X, ans === p.a ? 'good' : 'miss') + '</b> ' + e(X, p.why) + '</p><div class="gact"><button type="button" class="btn pri" data-n>' + (i < c.puzzles.length - 1 ? S(X, 'next') : S(X, 'fin')) + '</button></div>';
+    el.innerHTML = h + '</div>';
+  }
+  el.onclick = function(ev){ var b;
+    if(ans == null && (b = ev.target.closest('[data-lane]'))){ ans = +b.dataset.lane; if(ans === c.puzzles[i].a) got++; draw(); return; }
+    if(ans != null && ev.target.closest('[data-n]')){ if(i < c.puzzles.length - 1){ i++; ans = null; draw(); } else { el.onclick = null; if(got === c.puzzles.length) X.confetti(el); done('<p class="big2">' + S(X, 'answered', [got, c.puzzles.length]) + '</p>'); } }
+  };
+  draw();
+};
+
+/* ---------- signal: share the green time ---------- */
+G.signal = function(el, c, X, done){
+  var r = 0, g = {}, tries = 0, last = null, fin = false, won = 0, step = c.step || 5;
+  function rd(){ return c.rounds[r]; }
+  function init(){ g = {}; c.flows.forEach(function(f){ g[f.id] = f.g0 || 10; }); last = null; tries = 0; }
+  function used(){ var s = c.lost || 0; c.flows.forEach(function(f){ s += g[f.id]; }); return s; }
+  function calc(){ var R = rd(), C = c.cycle, tot = 0, ppl = 0, rows = [];
+    c.flows.forEach(function(f){ var dem = R.dem[f.id] || 0, cap = g[f.id] / C * f.sat, ok = cap >= dem, red = C - g[f.id];
+      var wait = ok ? red * red / (2 * C) : red / 2 + 60 * (1 - cap / Math.max(dem, 1)) * 3;
+      var people = dem * (f.ppl || 1); tot += wait * people; ppl += people; rows.push({f: f, ok: ok, wait: Math.round(wait), dem: dem, cap: Math.round(cap)}); });
+    var avg = Math.round(tot / Math.max(ppl, 1)); return {rows: rows, avg: avg, ok: rows.every(function(x){ return x.ok; }) && avg <= R.maxWait}; }
+  function draw(){
+    var R = rd(), left = c.cycle - used();
+    var h = '<div class="sgg"><p class="muted small">' + S(X, 'thRound', [r + 1, c.rounds.length]) + ' · ' + S(X, 'sgCycle', c.cycle) + '</p><div class="psb"><b>' + e(X, R.n) + '</b> ' + e(X, R.d) + '<br><span class="muted small">' + S(X, 'sgGoal', R.maxWait) + '</span></div>';
+    h += '<div class="sgbar">' + c.flows.map(function(f){ return '<i style="flex:' + g[f.id] + ';background:' + f.c + '" title="' + e(X, f.n) + '"></i>'; }).join('') + (c.lost ? '<i style="flex:' + c.lost + '" class="lost"></i>' : '') + (left > 0 ? '<i style="flex:' + left + '" class="sgfree"></i>' : '') + '</div>';
+    h += '<p class="small ' + (left < 0 ? 'bad' : 'muted') + '">' + (left >= 0 ? S(X, 'sgLeft', left) : S(X, 'sgOver', -left)) + '</p><div class="sgrows">';
+    c.flows.forEach(function(f){ var row = last && last.rows.filter(function(x){ return x.f.id === f.id; })[0];
+      h += '<div class="sgrow"><span class="sgn"><i style="background:' + f.c + '"></i>' + e(X, f.n) + '<small>' + (R.dem[f.id] || 0) + ' ' + e(X, f.u) + '</small></span><span class="sgst"><button type="button" class="btn sm" data-dn="' + f.id + '"' + (fin ? ' disabled' : '') + '>−</button><b>' + g[f.id] + ' s</b><button type="button" class="btn sm" data-up="' + f.id + '"' + (fin ? ' disabled' : '') + '>+</button></span>' +
+        (row ? '<span class="sgres ' + (row.ok ? 'ok' : 'no') + '">' + S(X, row.ok ? 'sgOk' : 'sgQueue') + '</span>' : '<span></span>') + '</div>'; });
+    h += '</div>';
+    if(last) h += '<p class="fbk ' + (last.ok ? 'good' : '') + '">' + S(X, 'sgWait', last.avg) + (last.ok ? ' · <b>' + S(X, 'thHit') + '</b> ' + e(X, R.yes) : '') + '</p>';
+    if(!fin){ if(last && last.ok) h += '<div class="gact"><button type="button" class="btn pri" data-nxt>' + (r < c.rounds.length - 1 ? S(X, 'next') : S(X, 'fin')) + '</button></div>';
+      else h += '<div class="gact"><button type="button" class="btn pri" data-go' + (left < 0 ? ' disabled' : '') + '>' + S(X, 'sgRun') + '</button></div>'; }
+    el.innerHTML = h + '</div>';
+  }
+  function next(){ if(r < c.rounds.length - 1){ r++; last = null; tries = 0; draw(); } else { fin = true; draw(); if(won === c.rounds.length) X.confetti(el); done('<p class="big2">' + S(X, 'caught', [won, c.rounds.length]) + '</p>'); } }
+  el.onclick = function(ev){ if(fin) return; var b;
+    if((b = ev.target.closest('[data-up]'))){ g[b.dataset.up] += step; last = null; draw(); return; }
+    if((b = ev.target.closest('[data-dn]'))){ var f = c.flows.filter(function(q){ return q.id === b.dataset.dn; })[0]; g[f.id] = Math.max(f.min || 5, g[f.id] - step); last = null; draw(); return; }
+    if(ev.target.closest('[data-nxt]')){ next(); return; }
+    if(ev.target.closest('[data-go]')){ last = calc(); tries++; if(last.ok) won++;
+      else if(tries >= 3){ draw(); X.say(X.lang === 'en' ? 'Traffic. I just fly over it.' : 'Trafik. Jag flyger bara över den.', 'smug'); el.querySelector('.gact').innerHTML = '<button type="button" class="btn" data-nxt>' + (r < c.rounds.length - 1 ? S(X, 'next') : S(X, 'fin')) + '</button>'; return; }
+      draw(); }
+  };
+  init(); draw();
 };
 })();

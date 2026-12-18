@@ -1,0 +1,442 @@
+{
+  "tl1": {
+    "g": "teeth",
+    "n": {
+      "sv": "Röntgenbilden",
+      "en": "The X-ray"
+    },
+    "mode": "xray",
+    "conn": {
+      "sv": "…hittar det enda fotot där en kompis blundar, i en hel serie, på en sekund.",
+      "en": "…spot the one photo in a whole series where a friend has their eyes closed, in a second."
+    },
+    "how": {
+      "sv": "Bilden visar tänderna på vänster sida, uppe och nere. Mörka fläckar är hål: ju större, desto djupare. Tryck på en tand och välj vad du gör. Laga inte i onödan, men missa inget.",
+      "en": "The X-ray shows the teeth on the left side, upper and lower. Dark spots are cavities: the bigger, the deeper. Tap a tooth and choose what to do. Don't drill unnecessarily, but don't miss anything."
+    },
+    "def": "ok",
+    "actions": [
+      {
+        "id": "ok",
+        "n": {
+          "sv": "Frisk",
+          "en": "Healthy"
+        },
+        "c": "#dfe8f0"
+      },
+      {
+        "id": "watch",
+        "n": {
+          "sv": "Fluor och följ upp",
+          "en": "Fluoride and monitor"
+        },
+        "c": "#ffd23f"
+      },
+      {
+        "id": "fill",
+        "n": {
+          "sv": "Laga",
+          "en": "Fill"
+        },
+        "c": "#5cb6ff"
+      },
+      {
+        "id": "root",
+        "n": {
+          "sv": "Rotbehandla",
+          "en": "Root canal"
+        },
+        "c": "#ff5a4e"
+      }
+    ],
+    "teeth": [
+      {
+        "id": "21",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "22",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "23",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "24",
+        "lv": 1,
+        "a": "watch",
+        "k": {
+          "sv": "Ett litet hål bara i emaljen. Det kan stoppas med fluor och bättre borstning. Följ upp om ett år.",
+          "en": "A small cavity only in the enamel. Fluoride and better brushing can stop it. Check again in a year."
+        }
+      },
+      {
+        "id": "25",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "26",
+        "lv": 2,
+        "a": "fill",
+        "k": {
+          "sv": "Hålet har gått in i tandbenet. Det läker inte av sig självt: laga.",
+          "en": "The cavity has reached the dentine. It won't heal on its own: fill it."
+        }
+      },
+      {
+        "id": "27",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "28",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "31",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "32",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "33",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "34",
+        "lv": 0,
+        "a": "ok"
+      },
+      {
+        "id": "35",
+        "lv": 1,
+        "a": "watch",
+        "k": {
+          "sv": "Också bara i emaljen. Vänta och se, med fluor.",
+          "en": "Also only in the enamel. Wait and see, with fluoride."
+        }
+      },
+      {
+        "id": "36",
+        "lv": 3,
+        "a": "root",
+        "k": {
+          "sv": "Stort hål, ända in till nerven. Patienten har haft värk. Här räcker inte en lagning.",
+          "en": "A big cavity, right down to the nerve. The patient has had pain. A filling won't be enough here."
+        }
+      },
+      {
+        "id": "37",
+        "lv": 2,
+        "a": "fill",
+        "k": {
+          "sv": "Hål i tandbenet, mellan tänderna där borsten inte når. Laga.",
+          "en": "A cavity in the dentine, between the teeth where the brush can't reach. Fill it."
+        }
+      },
+      {
+        "id": "38",
+        "lv": 0,
+        "a": "ok"
+      }
+    ],
+    "pro": {
+      "sv": "En tandläkare lagar inte allt som syns. Små hål i emaljen kan stoppas, och varje lagning gör tanden lite svagare för resten av livet. Konsten är att veta när man ska borra, och när man ska vänta.",
+      "en": "A dentist doesn't fill everything they see. Small enamel cavities can be stopped, and every filling weakens the tooth a little for life. The art is knowing when to drill and when to wait."
+    }
+  },
+  "tl2": {
+    "g": "dialog",
+    "n": {
+      "sv": "Tandvårdsrädd",
+      "en": "Afraid of the dentist"
+    },
+    "conn": {
+      "sv": "…lugnar en kompis innan hen ska ta en spruta, och vet att ”det gör inte ont” inte hjälper.",
+      "en": "…calm a friend down before a jab, knowing \"it won't hurt\" doesn't help."
+    },
+    "how": {
+      "sv": "Erik, 52, svimmade hos tandläkaren för tjugo år sedan och har inte varit där sedan dess. Nu har han så ont att han måste. Välj vad du säger. Mätaren visar hur trygg han känner sig.",
+      "en": "Erik, 52, fainted at the dentist twenty years ago and hasn't been since. Now the pain is so bad he has to. Choose what to say. The meter shows how safe he feels."
+    },
+    "meter": {
+      "n": {
+        "sv": "Trygghet",
+        "en": "Feeling safe"
+      },
+      "start": 25,
+      "lo": {
+        "sv": "Går härifrån",
+        "en": "Leaves"
+      },
+      "hi": {
+        "sv": "Sitter kvar",
+        "en": "Stays"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Erik: ”Jag kommer att svimma igen. Jag vet det.”",
+          "en": "Erik: \"I'm going to faint again. I know it.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Då lägger vi stolen ner redan nu. Säg till om du blir yr.”",
+              "en": "\"Then we'll lower the chair right away. Tell me if you feel dizzy.\""
+            },
+            "r": {
+              "sv": "”…Okej. Det hjälper faktiskt.”",
+              "en": "\"…Okay. That actually helps.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Det gör du inte. Det här är ingen stor grej.”",
+              "en": "\"You won't. This is no big deal.\""
+            },
+            "r": {
+              "sv": "”Lätt för dig att säga.”",
+              "en": "\"Easy for you to say.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Vi kör bara, så är det över fort.”",
+              "en": "\"Let's just get going and it'll be over quickly.\""
+            },
+            "r": {
+              "sv": "Han greppar armstöden hårt.",
+              "en": "He grips the armrests hard."
+            },
+            "d": -20
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Erik: ”Vad ska du göra?”",
+          "en": "Erik: \"What are you going to do?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Först tittar jag bara. Jag berättar innan jag gör något, och du bestämmer takten.”",
+              "en": "\"First I'll just look. I'll tell you before I do anything, and you set the pace.\""
+            },
+            "r": {
+              "sv": "”Jag bestämmer takten? Okej.”",
+              "en": "\"I set the pace? Okay.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”En rotbehandling av 36:an, troligen en pulpit.”",
+              "en": "\"A root canal on 36, probably pulpitis.\""
+            },
+            "r": {
+              "sv": "”…Vad betyder det?”",
+              "en": "\"…What does that mean?\""
+            },
+            "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Det är bäst att du inte vet.”",
+              "en": "\"Best you don't know.\""
+            },
+            "r": {
+              "sv": "”Det är ju det som är problemet.”",
+              "en": "\"That's exactly the problem.\""
+            },
+            "d": -20
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Erik: ”Och om det gör ont?”",
+          "en": "Erik: \"And if it hurts?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Räck upp handen, så stannar jag direkt. Vi provar nu, så vet du att det funkar.”",
+              "en": "\"Raise your hand and I'll stop at once. Let's try it now so you know it works.\""
+            },
+            "r": {
+              "sv": "Han räcker upp handen. Du stannar. Han ler lite.",
+              "en": "He raises his hand. You stop. He smiles a little."
+            },
+            "d": 30
+          },
+          {
+            "t": {
+              "sv": "”Det gör det inte, du får bedövning.”",
+              "en": "\"It won't, you'll be numbed.\""
+            },
+            "r": {
+              "sv": "”Det sa de förra gången också.”",
+              "en": "\"That's what they said last time.\""
+            },
+            "d": 0
+          },
+          {
+            "t": {
+              "sv": "”Lite ont får man tåla.”",
+              "en": "\"You have to put up with a little pain.\""
+            },
+            "r": {
+              "sv": "Han reser sig halvvägs ur stolen.",
+              "en": "He gets halfway out of the chair."
+            },
+            "d": -25
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Ungefär var tionde vuxen i Sverige är så tandvårdsrädd att de undviker tandläkaren. Det som hjälper är kontroll: att veta vad som händer, och att kunna säga stopp. En tandläkare som ger patienten kontrollen får oftast göra jobbet.",
+      "en": "Roughly one adult in ten in Sweden is so afraid of the dentist they avoid going. What helps is control: knowing what's happening and being able to say stop. A dentist who gives the patient control usually gets to do the job."
+    }
+  },
+  "tl3": {
+    "g": "bins",
+    "n": {
+      "sv": "Hur bråttom är det?",
+      "en": "How urgent is it?"
+    },
+    "conn": {
+      "sv": "…bestämmer vad som måste fixas före provet och vad som kan vänta till helgen.",
+      "en": "…decide what has to be sorted before the test and what can wait until the weekend."
+    },
+    "how": {
+      "sv": "Receptionen har tagit emot samtal. Dra varje samtal till när patienten behöver komma. (Förenklat.)",
+      "en": "Reception has taken calls. Drag each call to when the patient needs to come in. (Simplified.)"
+    },
+    "bins": [
+      {
+        "id": "now",
+        "n": {
+          "sv": "I dag",
+          "en": "Today"
+        },
+        "c": "#ef5f50"
+      },
+      {
+        "id": "week",
+        "n": {
+          "sv": "Inom en vecka",
+          "en": "Within a week"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "later",
+        "n": {
+          "sv": "Vanlig tid",
+          "en": "Regular appointment"
+        },
+        "c": "#14b37d"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Svullen kind och feber",
+          "en": "Swollen cheek and a fever"
+        },
+        "a": "now",
+        "k": {
+          "sv": "En infektion som sprider sig kan bli farlig. I dag.",
+          "en": "A spreading infection can get dangerous. Today."
+        }
+      },
+      {
+        "t": {
+          "sv": "En 14-åring har fått en tand utslagen i en fotbollsmatch",
+          "en": "A 14-year-old had a tooth knocked out in a football match"
+        },
+        "a": "now",
+        "k": {
+          "sv": "Kom direkt, med tanden i mjölk eller i munnen. Inom en timme kan den ofta sättas tillbaka.",
+          "en": "Come straight away, with the tooth in milk or in the mouth. Within an hour it can often be put back."
+        }
+      },
+      {
+        "t": {
+          "sv": "Värk som väcker på natten",
+          "en": "Pain that wakes them at night"
+        },
+        "a": "now",
+        "k": {
+          "sv": "Kraftig värk betyder ofta att nerven är inflammerad. Ta in samma dag om det går.",
+          "en": "Severe pain often means the nerve is inflamed. See them the same day if possible."
+        }
+      },
+      {
+        "t": {
+          "sv": "En lagning har lossnat, men det gör inte ont",
+          "en": "A filling came out, but it doesn't hurt"
+        },
+        "a": "week",
+        "k": {
+          "sv": "Inte akut, men ska lagas innan hålet växer.",
+          "en": "Not urgent, but it should be fixed before the hole grows."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ilar när hon dricker något kallt",
+          "en": "Twinges when she drinks something cold"
+        },
+        "a": "week",
+        "k": {
+          "sv": "Ofta ett ytligt problem. Kolla snart, men ingen fara.",
+          "en": "Often a surface issue. Check soon, but no danger."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vill bleka tänderna inför ett bröllop",
+          "en": "Wants teeth whitening before a wedding"
+        },
+        "a": "later",
+        "k": {
+          "sv": "Inte sjukvård. Vanlig tid.",
+          "en": "Not healthcare. Regular appointment."
+        }
+      },
+      {
+        "t": {
+          "sv": "Lite blod när han borstar",
+          "en": "A little blood when he brushes"
+        },
+        "a": "later",
+        "k": {
+          "sv": "Oftast tandköttsinflammation. Boka hos tandhygienisten.",
+          "en": "Usually gum inflammation. Book with the dental hygienist."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En tandklinik har alltid fler som vill komma än tider. Tandläkaren lär receptionen att fråga om svullnad, feber och nattvärk, för det är där det kan bli farligt.",
+      "en": "A dental clinic always has more people wanting to come in than slots. The dentist teaches reception to ask about swelling, fever and night pain, because that's where it can get dangerous."
+    }
+  }
+}

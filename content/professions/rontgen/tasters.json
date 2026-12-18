@@ -1,0 +1,526 @@
+{
+  "rs1": {
+    "g": "lanes",
+    "n": {
+      "sv": "Akutkön",
+      "en": "The A&E queue"
+    },
+    "theme": "er",
+    "qn": {
+      "sv": "Remisser",
+      "en": "Requests"
+    },
+    "every": 3000,
+    "conn": {
+      "sv": "…bestämmer i vilken ordning klasschatten ska få svar när alla skriver samtidigt.",
+      "en": "…decide which messages in the class chat to answer first when everyone writes at once."
+    },
+    "how": {
+      "sv": "Remisserna kommer in, en i taget. Tryck på en och sen på hur bråttom den är.",
+      "en": "Requests come in one at a time. Tap one, then how urgent it is."
+    },
+    "lanes": [
+      {
+        "id": "r",
+        "c": "#ff3b30",
+        "n": {
+          "sv": "Direkt",
+          "en": "Right now"
+        }
+      },
+      {
+        "id": "o",
+        "c": "#ff8a1f",
+        "n": {
+          "sv": "Inom en timme",
+          "en": "Within an hour"
+        }
+      },
+      {
+        "id": "g",
+        "c": "#14b37d",
+        "n": {
+          "sv": "Under dagen",
+          "en": "During the day"
+        }
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "CT hjärna: talar sluddrigt sedan 40 minuter, misstänkt stroke",
+          "en": "CT head: slurred speech for 40 minutes, suspected stroke"
+        },
+        "a": "r",
+        "k": {
+          "sv": "Vid stroke dör hjärnceller varje minut. Allt annat får vänta.",
+          "en": "In a stroke, brain cells die every minute. Everything else waits."
+        }
+      },
+      {
+        "t": {
+          "sv": "CT buk: trafikolycka, påverkat blodtryck",
+          "en": "CT abdomen: road accident, unstable blood pressure"
+        },
+        "a": "r",
+        "k": {
+          "sv": "Kan vara en inre blödning. Direkt.",
+          "en": "Could be internal bleeding. Right now."
+        }
+      },
+      {
+        "t": {
+          "sv": "Röntgen fotled: stukad i trappan, kan stödja lite",
+          "en": "X-ray ankle: twisted on the stairs, can bear some weight"
+        },
+        "a": "g",
+        "k": {
+          "sv": "Gör ont, men inte farligt att vänta.",
+          "en": "Painful, but not dangerous to wait."
+        }
+      },
+      {
+        "t": {
+          "sv": "Lungröntgen: feber och hosta i tre dagar",
+          "en": "Chest X-ray: fever and cough for three days"
+        },
+        "a": "o",
+        "k": {
+          "sv": "Kanske lunginflammation. Inom en timme är bra.",
+          "en": "Maybe pneumonia. Within the hour is good."
+        }
+      },
+      {
+        "t": {
+          "sv": "Röntgen handled: 6-åring, ramlade från klätterställning",
+          "en": "X-ray wrist: 6-year-old, fell off a climbing frame"
+        },
+        "a": "o",
+        "k": {
+          "sv": "Inte livshotande, men ett barn med ont ska inte vänta länge.",
+          "en": "Not life-threatening, but a child in pain shouldn't wait long."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kontrollröntgen: gips från förra veckan",
+          "en": "Follow-up X-ray: cast from last week"
+        },
+        "a": "g",
+        "k": {
+          "sv": "Planerad kontroll. Under dagen.",
+          "en": "A planned check. During the day."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "På akutröntgen bestämmer inte remissernas ordning vem som går först, utan hur sjuk patienten är. Röntgensjuksköterskan läser varje remiss och flyttar de som inte kan vänta.",
+      "en": "In emergency radiology, the order the requests arrive in doesn't decide who goes first. How sick the patient is does. The radiographer reads every request and moves up the ones that can't wait."
+    }
+  },
+  "rs2": {
+    "g": "check",
+    "n": {
+      "sv": "MR-kollen",
+      "en": "The MRI check"
+    },
+    "conn": {
+      "sv": "…kollar fickorna efter nycklar och mobil innan säkerhetskontrollen på flygplatsen.",
+      "en": "…check your pockets for keys and phone before airport security."
+    },
+    "how": {
+      "sv": "MR-kameran är en extremt stark magnet, alltid påslagen. Metall kan dras in eller värmas upp. Gå igenom patienternas svar. Allt säkert? Släpp in. Något farligt? Stoppa, och tryck på raden.",
+      "en": "The MRI scanner is an extremely strong magnet that's always on. Metal can be pulled in or heat up. Go through the patients' answers. All safe? Let them in. Something dangerous? Stop, and tap the line."
+    },
+    "cardN": {
+      "sv": "Patientens svar",
+      "en": "The patient's answers"
+    },
+    "okN": {
+      "sv": "Släpp in",
+      "en": "Let them in"
+    },
+    "stopN": {
+      "sv": "Stopp!",
+      "en": "Stop!"
+    },
+    "cards": [
+      {
+        "title": {
+          "sv": "Karin, 61, MR av knät",
+          "en": "Karin, 61, MRI of the knee"
+        },
+        "rows": [
+          {
+            "k": {
+              "sv": "Pacemaker",
+              "en": "Pacemaker"
+            },
+            "v": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          },
+          {
+            "k": {
+              "sv": "Metall i kroppen",
+              "en": "Metal in the body"
+            },
+            "v": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          },
+          {
+            "k": {
+              "sv": "Smycken",
+              "en": "Jewellery"
+            },
+            "v": {
+              "sv": "Tagit av allt",
+              "en": "Removed it all"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Allt ser säkert ut.",
+          "en": "All looks safe."
+        }
+      },
+      {
+        "title": {
+          "sv": "Leif, 58, MR av hjärnan",
+          "en": "Leif, 58, MRI of the brain"
+        },
+        "rows": [
+          {
+            "k": {
+              "sv": "Pacemaker",
+              "en": "Pacemaker"
+            },
+            "v": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          },
+          {
+            "k": {
+              "sv": "Yrke",
+              "en": "Job"
+            },
+            "v": {
+              "sv": "Svetsare i 30 år",
+              "en": "Welder for 30 years"
+            }
+          },
+          {
+            "k": {
+              "sv": "Metallflisor i ögat",
+              "en": "Metal splinters in the eye"
+            },
+            "v": {
+              "sv": "Ja, en gång -98",
+              "en": "Yes, once in 1998"
+            },
+            "bad": 1
+          }
+        ],
+        "why": {
+          "sv": "En gammal metallflisa i ögat kan röra sig i magneten och skada ögat. Röntga ögonen först.",
+          "en": "An old metal splinter in the eye can move in the magnet and damage the eye. X-ray the eyes first."
+        }
+      },
+      {
+        "title": {
+          "sv": "Sofia, 16, MR av ryggen",
+          "en": "Sofia, 16, MRI of the spine"
+        },
+        "rows": [
+          {
+            "k": {
+              "sv": "Pacemaker",
+              "en": "Pacemaker"
+            },
+            "v": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          },
+          {
+            "k": {
+              "sv": "Insulinpump",
+              "en": "Insulin pump"
+            },
+            "v": {
+              "sv": "Sitter kvar på magen",
+              "en": "Still on her stomach"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Smycken",
+              "en": "Jewellery"
+            },
+            "v": {
+              "sv": "Inga",
+              "en": "None"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Insulinpumpen måste av. Magneten kan förstöra den, och då får hon fel dos.",
+          "en": "The insulin pump has to come off. The magnet can break it, and then she gets the wrong dose."
+        }
+      },
+      {
+        "title": {
+          "sv": "Bengt, 74, MR av buken",
+          "en": "Bengt, 74, MRI of the abdomen"
+        },
+        "rows": [
+          {
+            "k": {
+              "sv": "Pacemaker",
+              "en": "Pacemaker"
+            },
+            "v": {
+              "sv": "Ja, sedan 2010",
+              "en": "Yes, since 2010"
+            },
+            "bad": 1
+          },
+          {
+            "k": {
+              "sv": "Metall i kroppen",
+              "en": "Metal in the body"
+            },
+            "v": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          },
+          {
+            "k": {
+              "sv": "Smycken",
+              "en": "Jewellery"
+            },
+            "v": {
+              "sv": "Inga",
+              "en": "None"
+            }
+          }
+        ],
+        "why": {
+          "sv": "En pacemaker kräver alltid att läkare och tekniker kollar modellen först. Ingen MR förrän det är klart.",
+          "en": "A pacemaker always needs doctors and technicians to check the model first. No MRI until that's cleared."
+        }
+      },
+      {
+        "title": {
+          "sv": "Amir, 30, MR av axeln",
+          "en": "Amir, 30, MRI of the shoulder"
+        },
+        "rows": [
+          {
+            "k": {
+              "sv": "Pacemaker",
+              "en": "Pacemaker"
+            },
+            "v": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          },
+          {
+            "k": {
+              "sv": "Tatueringar",
+              "en": "Tattoos"
+            },
+            "v": {
+              "sv": "Två, på armen",
+              "en": "Two, on the arm"
+            }
+          },
+          {
+            "k": {
+              "sv": "Smycken",
+              "en": "Jewellery"
+            },
+            "v": {
+              "sv": "Tagit av allt",
+              "en": "Removed it all"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Tatueringar är nästan alltid okej. Be honom säga till om det blir varmt.",
+          "en": "Tattoos are almost always fine. Ask him to say if it gets warm."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "I MR-rummet är det röntgensjuksköterskan som är den sista spärren. Magneten stängs aldrig av, så en glömd sak kan bli livsfarlig. Därför frågar man samma frågor varje gång, hur tjatigt det än känns.",
+      "en": "In the MRI room, the radiographer is the last line of defence. The magnet is never switched off, so one forgotten thing can be deadly. That's why you ask the same questions every time, however repetitive it feels."
+    }
+  },
+  "rs3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Trångt i tunneln",
+      "en": "Tight in the tunnel"
+    },
+    "conn": {
+      "sv": "…hjälper en kompis som får panik i en trång hiss.",
+      "en": "…help a friend who panics in a cramped lift."
+    },
+    "how": {
+      "sv": "Mona, 45, ska göra en MR av hjärnan i 25 minuter. Hon tittar på tunneln och börjar andas fort. Välj vad du säger. Mätaren visar hur lugn hon är.",
+      "en": "Mona, 45, needs a 25-minute brain MRI. She looks at the tunnel and starts breathing fast. Choose what to say. The meter shows how calm she is."
+    },
+    "meter": {
+      "n": {
+        "sv": "Lugn",
+        "en": "Calm"
+      },
+      "start": 25,
+      "lo": {
+        "sv": "Panik",
+        "en": "Panic"
+      },
+      "hi": {
+        "sv": "Klarar det",
+        "en": "Can do it"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Mona: ”Jag klarar inte trånga utrymmen. Jag vet inte om jag kan.”",
+          "en": "Mona: \"I can't do tight spaces. I don't know if I can.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det är vanligt. Vi gör det på ditt sätt. Vill du titta in först?”",
+              "en": "\"That's common. We'll do it your way. Want to look inside first?\""
+            },
+            "r": {
+              "sv": "”…Ja. Okej.”",
+              "en": "\"…Yes. Okay.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Det går fort, det är inget att vara rädd för.”",
+              "en": "\"It's quick, nothing to be scared of.\""
+            },
+            "r": {
+              "sv": "”25 minuter är inte fort.”",
+              "en": "\"25 minutes isn't quick.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Annars får vi boka om, och då blir det månader.”",
+              "en": "\"Otherwise we'll have to rebook, and that'll be months.\""
+            },
+            "r": {
+              "sv": "Hon andas ännu fortare.",
+              "en": "She breathes even faster."
+            },
+            "d": -20
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Mona: ”Vad händer om jag får panik där inne?”",
+          "en": "Mona: \"What if I panic in there?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Du håller i en larmboll. Klämmer du på den hör jag det och tar ut dig direkt.”",
+              "en": "\"You'll hold an alarm ball. Squeeze it and I'll hear and take you out right away.\""
+            },
+            "r": {
+              "sv": "”Direkt? Okej.” Hon tar bollen.",
+              "en": "\"Right away? Okay.\" She takes the ball."
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Det får du inte, då blir bilderna suddiga.”",
+              "en": "\"You can't, the images will blur.\""
+            },
+            "r": {
+              "sv": "”Tack. Nu är jag ännu mer nervös.”",
+              "en": "\"Thanks. Now I'm even more nervous.\""
+            },
+            "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Försök tänka på något annat.”",
+              "en": "\"Try to think about something else.\""
+            },
+            "r": {
+              "sv": "”Som vad?”",
+              "en": "\"Like what?\""
+            },
+            "d": 0
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Mona: ”Kan du prata med mig medan jag ligger där?”",
+          "en": "Mona: \"Can you talk to me while I'm in there?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Ja, i högtalaren. Jag säger hur många minuter det är kvar mellan varje bild.”",
+              "en": "\"Yes, through the speaker. I'll tell you how many minutes are left between each scan.\""
+            },
+            "r": {
+              "sv": "”Då klarar jag det nog.”",
+              "en": "\"Then I think I can do it.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Nej, det låter för mycket där inne.”",
+              "en": "\"No, it's too loud in there.\""
+            },
+            "r": {
+              "sv": "Hon ser rädd ut igen.",
+              "en": "She looks scared again."
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Du kan lyssna på musik i hörlurarna.”",
+              "en": "\"You can listen to music in the headphones.\""
+            },
+            "r": {
+              "sv": "”Det hjälper lite.”",
+              "en": "\"That helps a bit.\""
+            },
+            "d": 10
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Många är rädda för MR-tunneln. Det som hjälper är kontroll och information: veta hur länge det är kvar, ha en larmknapp, höra en röst. Med en lugn röntgensjuksköterska klarar de flesta undersökningen.",
+      "en": "Lots of people are afraid of the MRI tunnel. What helps is control and information: knowing how long is left, having an alarm, hearing a voice. With a calm radiographer, most people get through it."
+    }
+  }
+}

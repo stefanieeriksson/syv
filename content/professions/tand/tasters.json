@@ -1,0 +1,441 @@
+{
+  "th1": {
+    "g": "teeth",
+    "n": {
+      "sv": "Fickorna",
+      "en": "The pockets"
+    },
+    "mode": "probe",
+    "conn": {
+      "sv": "…ser vilka växter hemma som behöver vatten genom att känna på jorden, inte på bladen.",
+      "en": "…tell which plants at home need water by feeling the soil, not the leaves."
+    },
+    "how": {
+      "sv": "Du har mätt hur djupa fickorna är mellan tand och tandkött. 1–3 mm är friskt, 4–5 mm är inflammerat, 6 mm eller mer är allvarligt. Tryck på en tand och välj vad du gör.",
+      "en": "You've measured how deep the pockets between tooth and gum are. 1–3 mm is healthy, 4–5 mm is inflamed, 6 mm or more is serious. Tap a tooth and choose what to do."
+    },
+    "def": "ok",
+    "actions": [
+      {
+        "id": "ok",
+        "n": {
+          "sv": "Friskt",
+          "en": "Healthy"
+        },
+        "c": "#dfe8f0"
+      },
+      {
+        "id": "clean",
+        "n": {
+          "sv": "Djuprengör",
+          "en": "Deep clean"
+        },
+        "c": "#ffd23f"
+      },
+      {
+        "id": "ref",
+        "n": {
+          "sv": "Skicka till specialist",
+          "en": "Refer to specialist"
+        },
+        "c": "#ff5a4e"
+      }
+    ],
+    "teeth": [
+      {
+        "id": "21",
+        "d": 2,
+        "a": "ok"
+      },
+      {
+        "id": "22",
+        "d": 3,
+        "a": "ok"
+      },
+      {
+        "id": "23",
+        "d": 2,
+        "a": "ok"
+      },
+      {
+        "id": "24",
+        "d": 4,
+        "a": "clean",
+        "k": {
+          "sv": "4 mm: inflammation. Djuprengör och följ upp.",
+          "en": "4 mm: inflamed. Deep clean and follow up."
+        }
+      },
+      {
+        "id": "25",
+        "d": 3,
+        "a": "ok"
+      },
+      {
+        "id": "26",
+        "d": 5,
+        "a": "clean",
+        "k": {
+          "sv": "5 mm: tydlig inflammation, men det går att vända med rengöring och bättre borstning.",
+          "en": "5 mm: clear inflammation, but it can be reversed with cleaning and better brushing."
+        }
+      },
+      {
+        "id": "27",
+        "d": 3,
+        "a": "ok"
+      },
+      {
+        "id": "28",
+        "d": 2,
+        "a": "ok"
+      },
+      {
+        "id": "31",
+        "d": 1,
+        "a": "ok"
+      },
+      {
+        "id": "32",
+        "d": 2,
+        "a": "ok"
+      },
+      {
+        "id": "33",
+        "d": 2,
+        "a": "ok"
+      },
+      {
+        "id": "34",
+        "d": 3,
+        "a": "ok"
+      },
+      {
+        "id": "35",
+        "d": 3,
+        "a": "ok"
+      },
+      {
+        "id": "36",
+        "d": 7,
+        "a": "ref",
+        "k": {
+          "sv": "7 mm: benet runt tanden har börjat försvinna. Här behövs en specialist i tandköttssjukdomar.",
+          "en": "7 mm: the bone around the tooth has started to disappear. This needs a gum disease specialist."
+        }
+      },
+      {
+        "id": "37",
+        "d": 4,
+        "a": "clean",
+        "k": {
+          "sv": "4 mm, mellan tänderna där borsten inte når. Djuprengör, och visa mellanrumsborste.",
+          "en": "4 mm, between the teeth where the brush can't reach. Deep clean, and show an interdental brush."
+        }
+      },
+      {
+        "id": "38",
+        "d": 3,
+        "a": "ok"
+      }
+    ],
+    "pro": {
+      "sv": "Tandköttsinflammation gör sällan ont, så folk märker den inte förrän tänderna sitter löst. Tandhygienisten hittar den med sonden, millimeter för millimeter, långt innan patienten anar något.",
+      "en": "Gum disease rarely hurts, so people don't notice until their teeth are loose. The hygienist finds it with the probe, millimetre by millimetre, long before the patient suspects anything."
+    }
+  },
+  "th2": {
+    "g": "dialog",
+    "n": {
+      "sv": "Snuset",
+      "en": "The snus"
+    },
+    "conn": {
+      "sv": "…pratar med en kompis som vill sluta med något, utan att låta som en förälder.",
+      "en": "…talk to a friend who wants to quit something, without sounding like a parent."
+    },
+    "how": {
+      "sv": "Alex, 17, snusar en dosa om dagen. Tandköttet har dragit sig tillbaka där snuset ligger. Välj vad du säger. Mätaren visar om Alex själv vill ändra något.",
+      "en": "Alex, 17, uses a tin of snus a day. The gum has pulled back where the snus sits. Choose what to say. The meter shows whether Alex wants to change anything."
+    },
+    "meter": {
+      "n": {
+        "sv": "Vill ändra",
+        "en": "Wants to change"
+      },
+      "start": 25,
+      "lo": {
+        "sv": "Stänger av",
+        "en": "Shuts down"
+      },
+      "hi": {
+        "sv": "Vill testa",
+        "en": "Wants to try"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Alex: ”Ska du tjata om snuset nu?”",
+          "en": "Alex: \"Are you going to nag about the snus now?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Nej. Men vill du se vad jag ser?”",
+              "en": "\"No. But do you want to see what I see?\""
+            },
+            "r": {
+              "sv": "”…Okej.” Hen tittar i spegeln. ”Är det där från snuset?”",
+              "en": "\"…Okay.\" They look in the mirror. \"Is that from the snus?\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Snus är jättefarligt, du måste sluta.”",
+              "en": "\"Snus is really dangerous, you have to stop.\""
+            },
+            "r": {
+              "sv": "”Jaja. Hört det.”",
+              "en": "\"Yeah yeah. Heard it.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Vet dina föräldrar om det?”",
+              "en": "\"Do your parents know?\""
+            },
+            "r": {
+              "sv": "Alex tittar bort och svarar inte.",
+              "en": "Alex looks away and doesn't answer."
+            },
+            "d": -20
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Alex: ”Men alla i laget snusar.”",
+          "en": "Alex: \"But everyone on the team uses snus.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Vad gillar du med det?”",
+              "en": "\"What do you like about it?\""
+            },
+            "r": {
+              "sv": "”Det lugnar. Innan matcher, typ.”",
+              "en": "\"It calms me down. Before matches, like.\""
+            },
+            "d": 20
+          },
+          {
+            "t": {
+              "sv": "”Då gör de fel allihop.”",
+              "en": "\"Then they're all wrong.\""
+            },
+            "r": {
+              "sv": "”Okej, mamma.”",
+              "en": "\"Okay, mum.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Det spelar ingen roll vad andra gör.”",
+              "en": "\"It doesn't matter what others do.\""
+            },
+            "r": {
+              "sv": "”Lätt för dig att säga.”",
+              "en": "\"Easy for you to say.\""
+            },
+            "d": -5
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Alex: ”Jag vet inte om jag vill sluta helt.”",
+          "en": "Alex: \"I don't know if I want to quit completely.\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Du bestämmer. Vill du testa att flytta prillan till andra sidan, och ses om två månader?”",
+              "en": "\"You decide. Want to try moving the pouch to the other side, and we'll meet in two months?\""
+            },
+            "r": {
+              "sv": "”Det kan jag göra.”",
+              "en": "\"I can do that.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Då kommer du att tappa tänder.”",
+              "en": "\"Then you'll lose teeth.\""
+            },
+            "r": {
+              "sv": "”Säkert.”",
+              "en": "\"Sure.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Om du vill sluta finns det hjälp. Här är en lapp med nummer och appar.”",
+              "en": "\"If you want to quit there's help. Here's a note with numbers and apps.\""
+            },
+            "r": {
+              "sv": "Hen stoppar lappen i fickan. Kanske.",
+              "en": "They put the note in their pocket. Maybe."
+            },
+            "d": 10
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "Tandhygienister använder motiverande samtal: man frågar, lyssnar och låter patienten själv komma fram till varför en ändring är värd det. Den som blir tillsagd gör ofta tvärtom. Den som själv säger ”jag vill” brukar göra det.",
+      "en": "Dental hygienists use motivational interviewing: ask, listen, and let the patient work out for themselves why a change is worth it. People who are told what to do often do the opposite. People who say \"I want to\" themselves usually do."
+    }
+  },
+  "th3": {
+    "g": "bins",
+    "n": {
+      "sv": "Vad gör mest skada?",
+      "en": "What does the most damage?"
+    },
+    "conn": {
+      "sv": "…märker att det inte är en tårta på födelsedagen som förstör, utan godiset du småäter varje dag.",
+      "en": "…realise it's not the birthday cake that does the damage, but the sweets you snack on every day."
+    },
+    "how": {
+      "sv": "Det är inte bara hur mycket socker man äter, utan hur ofta tänderna utsätts. Dra varje vana dit den hör.",
+      "en": "It's not just how much sugar you eat, but how often your teeth get hit. Drag each habit where it belongs."
+    },
+    "bins": [
+      {
+        "id": "hi",
+        "n": {
+          "sv": "Skadar mycket",
+          "en": "Lots of damage"
+        },
+        "c": "#ef5f50"
+      },
+      {
+        "id": "lo",
+        "n": {
+          "sv": "Skadar lite",
+          "en": "A little damage"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "ok",
+        "n": {
+          "sv": "Skadar inte, eller skyddar",
+          "en": "No damage, or protects"
+        },
+        "c": "#14b37d"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "En läsk som smuttas på under hela lektionen",
+          "en": "A fizzy drink sipped through a whole lesson"
+        },
+        "a": "hi",
+        "k": {
+          "sv": "Socker och syra i en timme. Tänderna hinner aldrig återhämta sig.",
+          "en": "Sugar and acid for an hour. Teeth never get to recover."
+        }
+      },
+      {
+        "t": {
+          "sv": "En energidryck under två timmars gaming",
+          "en": "An energy drink over two hours of gaming"
+        },
+        "a": "hi",
+        "k": {
+          "sv": "Samma sak: små klunkar länge.",
+          "en": "Same thing: small sips for a long time."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sura godisar under en hel film",
+          "en": "Sour sweets through a whole film"
+        },
+        "a": "hi",
+        "k": {
+          "sv": "Sura godisar har både socker och syra.",
+          "en": "Sour sweets have both sugar and acid."
+        }
+      },
+      {
+        "t": {
+          "sv": "En glass direkt efter middagen",
+          "en": "An ice cream straight after dinner"
+        },
+        "a": "lo",
+        "k": {
+          "sv": "Ett tillfälle, tillsammans med en måltid. Mycket bättre än småätande.",
+          "en": "One time, together with a meal. Much better than snacking."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ett glas juice till frukosten",
+          "en": "A glass of juice with breakfast"
+        },
+        "a": "lo",
+        "k": {
+          "sv": "Sur och söt, men vid en måltid.",
+          "en": "Acidic and sweet, but with a meal."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vatten när man är törstig",
+          "en": "Water when you're thirsty"
+        },
+        "a": "ok",
+        "k": {
+          "sv": "Perfekt.",
+          "en": "Perfect."
+        }
+      },
+      {
+        "t": {
+          "sv": "En bit ost efter maten",
+          "en": "A piece of cheese after a meal"
+        },
+        "a": "ok",
+        "k": {
+          "sv": "Ost höjer pH i munnen och skyddar faktiskt.",
+          "en": "Cheese raises the pH in your mouth and actually protects."
+        }
+      },
+      {
+        "t": {
+          "sv": "Tuggummi utan socker efter lunchen",
+          "en": "Sugar-free gum after lunch"
+        },
+        "a": "ok",
+        "k": {
+          "sv": "Mer saliv, som sköljer och skyddar.",
+          "en": "More saliva, which rinses and protects."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Efter varje gång man äter eller dricker något sött eller surt är tänderna under attack i ungefär 20–30 minuter. Därför säger tandhygienister: hellre allt på en gång än lite hela tiden.",
+      "en": "After each time you eat or drink something sweet or acidic, your teeth are under attack for about 20–30 minutes. That's why hygienists say: better all at once than a little all the time."
+    }
+  }
+}

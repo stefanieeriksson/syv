@@ -1,5 +1,5 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Tandläkare",
   "sub": {
     "sv": "Tänder, käkar och nervösa patienter",
@@ -13,21 +13,210 @@
     "ideas"
   ],
   "fc": "sun",
+  "sticker": "sticker.svg",
   "does": {
-    "sv": "Undersöka, laga och dra ut tänder, hitta sjukdomar i munnen och få nervösa patienter att våga sitta kvar i stolen.",
-    "en": "Examine, fix and pull teeth, spot disease in the mouth and help nervous patients stay in the chair."
-  },
-  "route": {
-    "sv": "Tandläkarprogrammet, 5 år (Göteborg, Malmö eller Huddinge)",
-    "en": "The dentistry programme, 5 years (Gothenburg, Malmö or Huddinge)"
+    "sv": "Undersöka tänder och munhåla, läsa röntgenbilder, laga, rotfylla och dra ut tänder. Och få den som är livrädd att våga sitta kvar i stolen. Fingerfärdigt, nära, och mycket mer prat än man tror.",
+    "en": "Examine teeth and mouths, read X-rays, fill, do root canals and pull teeth. And help people who are terrified stay in the chair. Fiddly, close-up work, and much more talking than you'd think."
   },
   "workplaces": [
-    "tandvard"
+    "tandvard",
+    "sahlgrenska",
+    "gu"
   ],
   "hobbies": [
     "fix",
     "draw"
   ],
-  "p": "lakare",
-  "sticker": "sticker.svg"
+  "gear": "goggles",
+  "pay": {
+    "sv": "Runt 42 000 kr som ny, 55 000–70 000 kr med erfarenhet. Specialister och de med egen klinik kan tjäna mer.",
+    "en": "Around 42,000 kr as a new dentist, 55,000–70,000 kr with experience. Specialists and clinic owners can earn more."
+  },
+  "hours": {
+    "sv": "Mest dagtid, vardagar. Ibland jour för akuta patienter på kvällar och helger.",
+    "en": "Mostly daytime on weekdays. Sometimes on call for emergencies in the evenings and at weekends."
+  },
+  "req": {
+    "sv": "Särskild behörighet: Biologi 2, Fysik 2, Kemi 2 och Matematik 4 (eller motsvarande). Hård konkurrens. Kolla programmet på antagning.se.",
+    "en": "Specific requirements: Biology 2, Physics 2, Chemistry 2 and Mathematics 4 (or equivalent). Tough competition. Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Tandläkarprogrammet (5 år, Göteborg, Malmö, Huddinge eller Umeå)",
+            "en": "The dentistry programme (5 years, Gothenburg, Malmö, Huddinge or Umeå)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Legitimerad tandläkare",
+            "en": "Licensed dentist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Tandläkarprogrammet (5 år)",
+            "en": "The dentistry programme (5 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Jobba några år som allmäntandläkare",
+            "en": "Work a few years as a general dentist"
+          }
+        },
+        {
+          "y": 8,
+          "l": {
+            "sv": "Specialist: tandreglering, käkkirurgi eller barntandvård (3 år)",
+            "en": "Specialist: orthodontics, oral surgery or paediatric dentistry (3 years)"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: läs in Fysik 2, Kemi 2 och Matte 4",
+            "en": "Adult education: catch up on Physics 2, Chemistry 2 and Maths 4"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Tandläkarprogrammet (5 år)",
+            "en": "The dentistry programme (5 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 7,
+          "l": {
+            "sv": "Tandläkare",
+            "en": "Dentist"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Tandhygienistprogrammet (3 år) och jobba några år",
+            "en": "Dental hygiene programme (3 years) and work a few years"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Plugga vidare till tandläkare",
+            "en": "Go on to study dentistry"
+          }
+        },
+        {
+          "y": 10,
+          "l": {
+            "sv": "Tandläkare som kan prevention på riktigt",
+            "en": "A dentist who really knows prevention"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "tand",
+    "lakare",
+    "apotekare",
+    "rontgen",
+    "fysio"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "tandläkarprogrammet",
+      "en": "the dentistry programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Tandreglerare",
+          "en": "Orthodontist"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Specialisten bakom tandställningar. Tre år till efter några år som tandläkare.",
+          "en": "The specialist behind braces. Three more years after a few years as a dentist."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Käkkirurg",
+          "en": "Oral surgeon"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Opererar käkar och visdomständer, ofta på sjukhus.",
+          "en": "Operates on jaws and wisdom teeth, often in hospital."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Egen klinik",
+          "en": "Your own clinic"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Många tandläkare driver eget, med anställda och ekonomi att sköta.",
+          "en": "Many dentists run their own clinic, with staff and finances to manage."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Forskare",
+          "en": "Researcher"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Forska om munhälsa, material eller smärta vid universitetet.",
+          "en": "Research oral health, materials or pain at the university."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Tandläkare i Folktandvårdens barntandvård",
+          "en": "Children's dentist in the public dental service"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Alla barn och unga i Sverige får gratis tandvård. Någon måste ge den.",
+          "en": "All children and young people in Sweden get free dental care. Someone has to provide it."
+        }
+      }
+    ]
+  }
 }

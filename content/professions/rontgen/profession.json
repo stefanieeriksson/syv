@@ -1,32 +1,180 @@
 {
-  "playable": false,
+  "playable": true,
   "t": "Röntgensjuksköterska",
-  "sec": "vard",
-  "p": "sjukskot",
-  "r": "SRI",
-  "s": [
-    "people",
-    "things",
-    "moving"
-  ],
-  "fc": "sun",
   "sub": {
     "sv": "Bilder inuti kroppen",
     "en": "Radiography nurse"
   },
+  "sec": "vard",
+  "r": "RSI",
+  "s": [
+    "things",
+    "people",
+    "data"
+  ],
+  "fc": "sun",
+  "sticker": "sticker.svg",
   "does": {
-    "sv": "Ta röntgen-, CT- och MR-bilder – och hålla nervösa patienter lugna medan du gör det.",
-    "en": "Take X-ray, CT and MRI images, and keep nervous patients calm while you do it."
-  },
-  "route": {
-    "sv": "Röntgensjuksköterskeprogrammet, 3 år (t.ex. Göteborg, Jönköping, Linköping eller Växjö)",
-    "en": "The radiography nursing programme, 3 years (e.g. Gothenburg, Jönköping, Linköping or Växjö)"
+    "sv": "Ta röntgen-, CT- och MR-bilder av allt från brutna handleder till hjärnor, med rätt teknik, rätt stråldos och en lugn patient. Avancerade maskiner, och människor som är rädda, i smärta eller väldigt små.",
+    "en": "Take X-ray, CT and MRI images of everything from broken wrists to brains, with the right technique, the right radiation dose and a calm patient. Advanced machines, and people who are scared, in pain or very small."
   },
   "workplaces": [
-    "molndalsjh",
     "sahlgrenska",
+    "molndalsjh",
     "ostra"
   ],
-  "hobbies": [],
-  "sticker": "sticker.svg"
+  "hobbies": [
+    "gaming",
+    "fix",
+    "friends"
+  ],
+  "gear": "stetho",
+  "pay": {
+    "sv": "Runt 35 000 kr som ny, 40 000–46 000 kr med erfarenhet. Natt och helg ger tillägg.",
+    "en": "Around 35,000 kr as a new starter, 40,000–46,000 kr with experience. Nights and weekends pay extra."
+  },
+  "hours": {
+    "sv": "Dagtid på många ställen. Akutröntgen är öppen dygnet runt, med kvällar, nätter och helger.",
+    "en": "Daytime in many places. Emergency radiology runs around the clock, with evenings, nights and weekends."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Fysik 1, Kemi 1, Matematik 2 och Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Physics 1, Chemistry 1, Mathematics 2 and Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Röntgensjuksköterskeprogrammet (3 år, t.ex. Göteborg, Jönköping, Linköping eller Lund)",
+            "en": "The radiography programme (3 years, e.g. Gothenburg, Jönköping, Linköping or Lund)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Legitimerad röntgensjuksköterska",
+            "en": "Licensed radiographer"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Röntgensjuksköterskeprogrammet (3 år)",
+            "en": "The radiography programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Jobba några år",
+            "en": "Work a few years"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Specialisera dig: MR, nuklearmedicin eller strålbehandling av cancer",
+            "en": "Specialise: MRI, nuclear medicine or radiotherapy for cancer"
+          }
+        }
+      ]
+    },
+    {
+      "k": "komvux",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Komvux: läs Fysik 1 och Kemi 1",
+            "en": "Adult education: take Physics 1 and Chemistry 1"
+          }
+        },
+        {
+          "y": 1,
+          "l": {
+            "sv": "Röntgensjuksköterskeprogrammet (3 år)",
+            "en": "The radiography programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Röntgensjuksköterska",
+            "en": "Radiographer"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "sjukskot",
+    "bma",
+    "lakare",
+    "medtek",
+    "ambulans"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "röntgensjuksköterskeprogrammet",
+      "en": "the radiography programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Strålbehandling av cancer",
+          "en": "Radiotherapy for cancer"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Ge strålning som behandling, varje dag i flera veckor, till samma patienter.",
+          "en": "Give radiation as treatment, every day for weeks, to the same patients."
+        }
+      },
+      {
+        "to": "medtek",
+        "e": 1,
+        "x": {
+          "sv": "Jobba med maskinerna: installera, testa och utbilda.",
+          "en": "Work with the machines: install, test and train others."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Applikationsspecialist",
+          "en": "Application specialist"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Åk runt för tillverkaren och lär sjukhus att använda nya kameror.",
+          "en": "Travel for the manufacturer and teach hospitals to use new scanners."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Forskning och AI i bilddiagnostik",
+          "en": "Research and AI in imaging"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Hjälp till att träna och testa AI som läser röntgenbilder.",
+          "en": "Help train and test AI that reads X-ray images."
+        }
+      }
+    ]
+  }
 }

@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "Tandhygienist på en tandvårdsklinik i Linnéstaden",
+    "en": "Dental hygienist at a dental clinic in Linnéstaden"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "dental",
+      "x": {
+        "sv": "Första patienten är Gunnel, 78, med tre implantat. Hon kommer var tredje månad, och hon har bakat.",
+        "en": "First patient is Gunnel, 78, with three implants. She comes every three months, and she's baked."
+      },
+      "pet": {
+        "sv": "Hon har bakat. Jag är redo för den här patienten.",
+        "en": "She's baked. I'm ready for this patient."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta en bit och fråga hur hon har det",
+            "en": "Take a piece and ask how she's doing"
+          },
+          "heart",
+          {
+            "p": 3,
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "Hon har svårt att borsta sedan hon fick artros i händerna. Det förklarar varför det blivit sämre. Ni testar en eltandborste med tjockt handtag.",
+            "en": "She's found it hard to brush since she got arthritis in her hands. That explains why it's got worse. You try an electric toothbrush with a thick handle."
+          }
+        ],
+        [
+          {
+            "sv": "Tacka, ställ undan kakan och sätt igång",
+            "en": "Say thanks, put the cake aside and get started"
+          },
+          "tool",
+          {
+            "h": 2,
+            "e": -1
+          },
+          "R",
+          {
+            "sv": "Du hinner med allt. Men du missar varför det blivit sämre runt implantaten, och då kommer det att fortsätta.",
+            "en": "You get everything done. But you miss why things have got worse around the implants, so it'll keep happening."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "th1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "dental",
+      "x": {
+        "sv": "Felix, 15, har tandställning. Det är beläggningar runt varenda bracket, och tandköttet blöder.",
+        "en": "Felix, 15, has braces. There's plaque around every single bracket, and his gums are bleeding."
+      },
+      "pet": {
+        "sv": "Tandställning. Som ett staket i munnen. Jag sitter på staket.",
+        "en": "Braces. Like a fence in your mouth. I sit on fences."
+      },
+      "c": [
+        [
+          {
+            "sv": "Visa honom i en spegel med färgtabletter",
+            "en": "Show him in a mirror with disclosing tablets"
+          },
+          "eye",
+          {
+            "p": 2,
+            "h": 1,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Plack färgas lila. Han blir tyst. ”Shit.” Att se det själv gör mer än tio förmaningar.",
+            "en": "Plaque turns purple. He goes quiet. \"Wow.\" Seeing it himself does more than ten lectures."
+          }
+        ],
+        [
+          {
+            "sv": "Förklara noga hur han ska borsta",
+            "en": "Explain carefully how he should brush"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Han nickar och tittar i mobilen. Han har hört det förut.",
+            "en": "He nods and looks at his phone. He's heard it before."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "th2"
+    },
+    {
+      "tm": "12:30",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. En tandläkare frågar om du kan ta en extra patient med tandköttsinflammation i eftermiddag.",
+        "en": "Lunch. A dentist asks if you can take an extra patient with gum disease this afternoon."
+      },
+      "pet": {
+        "sv": "Inflammation? Låter som en kryddig rätt.",
+        "en": "Inflammation? Sounds like a spicy dish."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ja, om någon annan tar tvåans städning",
+            "en": "Yes, if someone else covers room two's clean-up"
+          },
+          "people",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Ni byter tjänster. Kliniken funkar för att alla hjälps åt.",
+            "en": "You swap tasks. The clinic works because everyone helps each other."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att schemat är fullt i dag",
+            "en": "Say your schedule is full today"
+          },
+          "clock",
+          {
+            "e": 2
+          },
+          "C",
+          {
+            "sv": "Ärligt. Patienten får tid i morgon, och du hinner andas mellan patienterna.",
+            "en": "Honest. The patient gets an appointment tomorrow, and you get to breathe between patients."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "th3"
+    },
+    {
+      "tm": "16:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen från Linnéplatsen. Du har haft händerna i nio munnar i dag.",
+        "en": "The tram from Linnéplatsen. You've had your hands in nine mouths today."
+      },
+      "pet": {
+        "sv": "Nio munnar. Jag har haft näbben i nio soptunnor. Vi är lika.",
+        "en": "Nine mouths. I've had my beak in nine bins. We're the same."
+      },
+      "c": [
+        [
+          {
+            "sv": "Skicka ett sms till Felix: ”Lila i dag?”",
+            "en": "Text Felix: \"Purple today?\""
+          },
+          "phone",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Du får inte sms:a patienter privat. Men du bokar honom på ett kort återbesök om fyra veckor. Det är så man följer upp.",
+            "en": "You can't text patients privately. But you book him a short follow-up in four weeks. That's how you follow up."
+          }
+        ],
+        [
+          {
+            "sv": "Lyssna på en podd och släpp jobbet",
+            "en": "Listen to a podcast and switch off"
+          },
+          "game",
+          {
+            "e": 4
+          },
+          "A",
+          {
+            "sv": "Jobbet följer sällan med hem. Det är en av de stora fördelarna.",
+            "en": "The job rarely follows you home. That's one of the big advantages."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -74,3 +74,32 @@
 .bob.bad{outline:3px solid var(--coral);outline-offset:-1px}
 .bkchip span{display:grid;text-align:left}.bkchip small{font-size:11.5px;color:var(--mute);font-weight:600}
 @media(max-width:760px){.bog{grid-template-columns:1fr}}
+/* teeth */
+.tesvg{width:100%;max-width:560px;display:block;margin:0 auto;background:#1c2436;border-radius:12px}
+.tooth{cursor:pointer;outline:none}.tooth .tb{fill:#dfe8f0;stroke:#9fb0c4;stroke-width:2}
+.tooth:hover .tb,.tooth:focus-visible .tb{fill:#fff}.tooth.on .tb{stroke:var(--yel);stroke-width:4}
+.tooth.ok .tb{stroke:var(--mint);stroke-width:4}.tooth.no .tb{stroke:var(--coral);stroke-width:4}
+.tesvg .tzl{fill:#9fb0c4;font:700 11px Figtree,sans-serif}.tesvg .tzn{fill:var(--yel);font:700 12px Figtree,sans-serif}
+.tekey{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;font-weight:600;color:var(--mute);margin:8px 0}.tekey i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+/* threshold */
+.thsvg{width:100%;display:block}.thzone{fill:color-mix(in srgb,var(--coral) 12%,transparent)}
+.thsvg .tzl,.gelsvg .tzl{fill:var(--mute);font:700 11px Figtree,sans-serif}
+.thsvg .thb,.tekey .thb{fill:var(--coral);background:var(--coral)}.thsvg .thg,.tekey .thg{fill:#5cb6ff;background:#5cb6ff}
+.thsvg circle.fl{stroke:var(--ink);stroke-width:2}
+.thsl{width:100%;accent-color:var(--coral);margin:4px 0 8px}.thlab{margin:0;font-weight:700}
+.thnum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.thnum div{padding:8px 10px;border-radius:10px;background:var(--card2);font-size:13px}.thnum b{font-size:22px}.thnum span{display:block;color:var(--mute);font-weight:600}
+.thnum .bad b{color:#a3231a}
+/* gel */
+.gelsvg{width:100%;max-width:520px;display:block;margin:0 auto}.gelbg{fill:#14183a}
+.gl .glw{fill:#1f2557;stroke:#2e3678}.gl .gb{fill:#7ff0ff;filter:drop-shadow(0 0 3px #7ff0ff)}
+.gl.lad .gb{fill:#b8c4ff;filter:none;opacity:.7}.gl.ref .glw{stroke:var(--yel);stroke-width:2}
+.gl[data-lane]{cursor:pointer}.gl[data-lane]:hover .glw{fill:#2a3170}.gl.ok .glw{stroke:var(--mint);stroke-width:3}.gl.no .glw{stroke:var(--coral);stroke-width:3}
+.gelsvg .tzl{fill:#c9d2ff}
+/* signal */
+.sgbar{display:flex;height:22px;border-radius:8px;overflow:hidden;border:2px solid var(--ink);margin:10px 0 4px}.sgbar i{display:block;min-width:2px}
+.sgbar i.lost{background:repeating-linear-gradient(45deg,#e0e4ea,#e0e4ea 4px,#fff 4px,#fff 8px)}.sgbar i.sgfree{background:var(--card2)}
+.sgrows{display:grid;gap:6px;margin:8px 0}.sgrow{display:grid;grid-template-columns:minmax(0,1.4fr) auto minmax(0,1fr);gap:10px;align-items:center;padding:6px 10px;border-radius:10px;background:var(--card2)}
+.sgn{display:block;font-weight:700}.sgn i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}.sgn small{display:block;color:var(--mute);font-weight:600}
+.sgst{display:flex;align-items:center;gap:8px}.sgst b{min-width:44px;text-align:center}
+.sgres{font-size:13px;font-weight:700}.sgres.ok{color:#06613f}.sgres.no{color:#a3231a}
+p.bad{color:#a3231a;font-weight:700}

@@ -1,0 +1,199 @@
+{
+  "who": {
+    "sv": "Röntgensjuksköterska på akutröntgen, Sahlgrenska",
+    "en": "Radiographer in emergency radiology, Sahlgrenska"
+  },
+  "steps": [
+    {
+      "tm": "07:30",
+      "sc": "xray",
+      "x": {
+        "sv": "Rapport från nattpersonalen. Akuten har redan skickat sex remisser, och klockan nio kommer en planerad MR-patient.",
+        "en": "Handover from the night shift. A&E has already sent six requests, and a planned MRI patient arrives at nine."
+      },
+      "pet": {
+        "sv": "Sex remisser före åtta. Jag har ätit sex frukostar. Vi är lika.",
+        "en": "Six requests before eight. I've had six breakfasts. We're even."
+      },
+      "c": [
+        [
+          {
+            "sv": "Läs igenom alla remisser direkt",
+            "en": "Read through all the requests at once"
+          },
+          "doc",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Du ser att en av dem är en misstänkt stroke. Den ska först, oavsett ordning.",
+            "en": "You spot that one is a suspected stroke. That goes first, whatever the order."
+          }
+        ],
+        [
+          {
+            "sv": "Starta upp CT:n och kör testbilder",
+            "en": "Start up the CT scanner and run test scans"
+          },
+          "tool",
+          {
+            "h": 2,
+            "e": -1
+          },
+          "R",
+          {
+            "sv": "Maskinen är redo. Men under tiden har en remiss om misstänkt stroke väntat i tio minuter. Tid är hjärna.",
+            "en": "The scanner is ready. But meanwhile a suspected-stroke request has waited ten minutes. Time is brain."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "rs1"
+    },
+    {
+      "tm": "10:00",
+      "sc": "xray",
+      "x": {
+        "sv": "En pojke, 6, med armen i en provisorisk skena. Han ska röntgas, och pappan vill vara med i rummet.",
+        "en": "A boy, 6, with his arm in a temporary splint. He needs an X-ray, and his dad wants to stay in the room."
+      },
+      "pet": {
+        "sv": "Bruten arm. Jag har brutit en vinge. Jag flög sned i en vecka.",
+        "en": "Broken arm. I broke a wing once. Flew sideways for a week."
+      },
+      "c": [
+        [
+          {
+            "sv": "Låt pappan stanna, med blyförkläde",
+            "en": "Let the dad stay, with a lead apron"
+          },
+          "heart",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Pappan håller handen och pojken ligger stilla. En stilla patient betyder en skarp bild på första försöket, alltså mindre strålning.",
+            "en": "Dad holds his hand and the boy lies still. A still patient means a sharp image first time, so less radiation."
+          }
+        ],
+        [
+          {
+            "sv": "Be pappan vänta utanför, det går fortare",
+            "en": "Ask the dad to wait outside, it's quicker"
+          },
+          "clock",
+          {
+            "h": 1,
+            "e": 1
+          },
+          "C",
+          {
+            "sv": "Pojken gråter och rör sig. Två bilder blir suddiga och måste tas om. Det gick inte fortare.",
+            "en": "The boy cries and moves. Two images come out blurred and have to be retaken. It wasn't quicker."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "rs2"
+    },
+    {
+      "tm": "12:30",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. En kollega berättar att sjukhuset testar en AI som letar frakturer på röntgenbilder.",
+        "en": "Lunch. A colleague says the hospital is testing an AI that looks for fractures on X-rays."
+      },
+      "pet": {
+        "sv": "AI. Kan den hitta min smörgås? Den är borta.",
+        "en": "AI. Can it find my sandwich? It's gone."
+      },
+      "c": [
+        [
+          {
+            "sv": "”Bra, då hinner vi mer med patienterna.”",
+            "en": "\"Good, then we'll have more time for patients.\""
+          },
+          "people",
+          {
+            "p": 1,
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "Det är ungefär så det ser ut: AI:n läser, men någon måste fortfarande ta bilden, lugna patienten och se när något är fel.",
+            "en": "That's roughly how it looks: the AI reads, but someone still has to take the image, calm the patient and notice when something's off."
+          }
+        ],
+        [
+          {
+            "sv": "”Jag vill lära mig hur den funkar.”",
+            "en": "\"I want to learn how it works.\""
+          },
+          "laptop",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Kollegan ler: det behövs röntgensjuksköterskor som kan både maskinerna och tekniken bakom.",
+            "en": "Your colleague smiles: there's a need for radiographers who know both the scanners and the tech behind them."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "rs3"
+    },
+    {
+      "tm": "16:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen från Sahlgrenska. Fjorton undersökningar, en stroke som kom i tid.",
+        "en": "The tram from Sahlgrenska. Fourteen examinations, one stroke caught in time."
+      },
+      "pet": {
+        "sv": "En stroke i tid. Det är stort. Jag är tyst en stund.",
+        "en": "A stroke in time. That's big. I'll be quiet for a bit."
+      },
+      "c": [
+        [
+          {
+            "sv": "Tänk på patienten med stroken",
+            "en": "Think about the stroke patient"
+          },
+          "heart",
+          {
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Han fick behandling inom en halvtimme. Dina bilder visade var proppen satt.",
+            "en": "He was treated within half an hour. Your images showed where the clot was."
+          }
+        ],
+        [
+          {
+            "sv": "Skriv till kollegan om AI-kursen",
+            "en": "Message your colleague about the AI course"
+          },
+          "phone",
+          {
+            "e": 1
+          },
+          "I",
+          {
+            "sv": "Det finns en plats kvar. Du anmäler dig.",
+            "en": "There's one place left. You sign up."
+          }
+        ]
+      ]
+    }
+  ]
+}
