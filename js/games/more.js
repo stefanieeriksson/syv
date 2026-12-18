@@ -6,7 +6,9 @@
    rehab     The rehab plan: choose the load week by week; too much hurts, too little does nothing (physiotherapy)
    floorplan Lay out a flat on a grid so the rooms meet the client's wishes (architecture)
    data      Find the pattern: switch between views of a dataset and answer questions about it (criminology, comms)
-   post      Publish: build a post from parts, publish, see reach, engagement and clicks, adjust (communications) */
+   post      Publish: build a post from parts, publish, see reach, engagement and clicks, adjust (communications)
+   treaty    The joint statement: pick the wording sentence by sentence so every party signs and it still says something (diplomacy)
+   booking   The booking schedule: fit patients into an afternoon, respect who can't wait, move the rest to tomorrow (healthcare admin) */
 (function(){
 var G = window.GAMES;
 var T = {
@@ -17,6 +19,8 @@ var T = {
  tests:['Undersök','Examine'], left:['{0} kvar','{0} left'], where:['Var sitter felet? Tryck på kroppen.','Where does it come from? Tap the body.'], caseN:['Patient {0} av {1}','Patient {0} of {1}'], found:['Rätt ställe!','Right place!'], wasAt:['Det satt i: {0}','It came from: {0}'],
  week:['Vecka {0}','Week {0}'], run:['Kör veckan','Run the week'], pain:['Smärta','Pain'], strength:['Styrka','Strength'], goalR:['Mål: styrka {0} innan vecka {1}, smärtan under {2}','Goal: strength {0} by week {1}, pain under {2}'], reachedR:['Hon är tillbaka!','She is back!'], notYet:['Inte riktigt framme än.','Not quite there yet.'],
  rooms:['Rummen','The rooms'], rotate:['Vrid','Rotate'], remove:['Ta bort','Remove'], street:['Gatan (bullrigt, norr)','The street (noisy, north)'], yard:['Gården (tyst, söder, sol)','The courtyard (quiet, south, sun)'], door:['Entré','Entrance'], wishes:['Kundens önskemål','The client\'s wishes'], placeFirst:['Välj ett rum, tryck sen i planen.','Pick a room, then tap the plan.'], noFit:['Får inte plats där.','Doesn\'t fit there.'], met:['{0} av {1} önskemål uppfyllda','{0} of {1} wishes met'],
+ tStatement:['Uttalandet','The statement'], tSend:['Lägg fram förslaget','Put the draft on the table'], tAgain:['Ändra och lägg fram igen','Revise and table it again'], tSubst:['Säger något','Says something'], tNeed:['Alla måste ligga över {0}, och uttalandet måste säga något.','Everyone has to be above {0}, and the statement has to say something.'], tDeal:['Alla skriver under!','Everyone signs!'], tHollow:['Alla skriver under, men det säger ingenting.','Everyone signs, but it says nothing.'], tNoDeal:['Ingen överenskommelse den här gången.','No agreement this time.'], tPick:['Välj en formulering i varje mening.','Pick a wording for every sentence.'],
+ bkPts:['Patienterna','The patients'], bkPick:['Välj en patient och tryck sen på en tid.','Pick a patient, then tap a time.'], bkTom:['Flytta till imorgon','Move to tomorrow'], bkTomBox:['Imorgon','Tomorrow'], bkRules:['Det här måste stämma','What has to work'], bkNoFit:['Krockar eller går över tiden.','Clashes or runs past closing.'], bkMet:['{0} av {1} uppfyllt','{0} of {1} met'], bkMin:['{0} min','{0} min'], bkUnplaced:['Inte bokad än','Not booked yet'],
  q:['Fråga {0} av {1}','Question {0} of {1}'], answered:['{0} av {1} rätt','{0} of {1} right'],
  publish:['Publicera','Publish'], again:['Justera och publicera igen','Adjust and publish again'], reach:['Räckvidd','Reach'], eng:['Engagemang','Engagement'], click:['Klick','Clicks'], comments:['Kommentarer','Comments'], goalP:['Mål: {0}','Goal: {0}'], hitGoal:['Målet nått!','Goal reached!'], tries:['Försök {0} av {1}','Try {0} of {1}'], best:['Bästa försöket: {0}','Best try: {0}'], pickAll:['Välj en sak i varje rad.','Pick one thing in each row.']
 };
@@ -233,6 +237,81 @@ G.post = function(el, c, X, done){
       if(hit || tries >= maxT){ fin = true; draw(); if(hit) X.confetti(el); else X.say(X.lang === 'en' ? 'The algorithm is a fickle bird. Like me.' : 'Algoritmen är en nyckfull fågel. Som jag.', 'smug');
         done('<p class="big2">' + (val(best) >= c.goal.v ? S(X, 'hitGoal') : S(X, 'best', fmtN(X, val(best)))) + '</p><p>' + S(X, 'reach') + ' ' + fmtN(X, best.reach) + ' · ' + S(X, 'eng') + ' ' + fmtN(X, best.eng) + ' · ' + S(X, 'click') + ' ' + fmtN(X, best.click) + '</p>'); return; }
       draw(); }
+  };
+  draw();
+};
+/* ---------- treaty: the joint statement ---------- */
+G.treaty = function(el, c, X, done){
+  var pick = {}, tries = 0, last = null, fin = false, maxT = c.tries || 3, need = c.need || 60, needS = c.needS || 50;
+  var maxS = c.slots.reduce(function(a, s){ return a + Math.max.apply(null, s.o.map(function(o){ return o.s || 0; })); }, 0) || 1;
+  function calc(){ var v = c.parties.map(function(p){ return p.start != null ? p.start : 50; }), sub = 0, say = [];
+    c.slots.forEach(function(sl){ var o = sl.o[pick[sl.id]]; (o.v || []).forEach(function(d, k){ v[k] += d; }); sub += o.s || 0; if(o.say) say.push(X.tx(o.say)); });
+    return {v: v.map(function(x){ return Math.max(0, Math.min(100, x)); }), s: Math.round(sub / maxS * 100), say: say}; }
+  function signs(r){ return r.v.every(function(x){ return x >= need; }); }
+  function meter(n, v, goal, col){ return '<div class="pmet"><span>' + n + '</span><b>' + v + '</b><div class="mbar"><i style="width:' + v + '%' + (col ? ';background:' + col : '') + '"></i><u style="left:' + goal + '%"></u></div></div>'; }
+  function draw(){
+    var all = c.slots.every(function(s){ return pick[s.id] != null; });
+    var h = '<div class="trg"><div class="psb">' + e(X, c.brief) + '</div><p class="muted small">' + S(X, 'tNeed', need) + ' · ' + S(X, 'tries', [Math.min(tries + 1, maxT), maxT]) + '</p><div class="trcols"><div>';
+    h += c.slots.map(function(s){ return '<div class="psl"><h5>' + e(X, s.n) + '</h5><div class="opts2">' + s.o.map(function(o, k){ return '<button type="button" class="opt' + (pick[s.id] === k ? ' sel' : '') + '" data-s="' + s.id + '" data-o="' + k + '"' + (fin ? ' disabled' : '') + '>' + e(X, o.t) + '</button>'; }).join('') + '</div></div>'; }).join('');
+    h += '</div><div class="trside"><div class="trdoc"><h5>' + S(X, 'tStatement') + '</h5><p>' + c.slots.map(function(s){ return pick[s.id] != null ? e(X, s.o[pick[s.id]].t) : '<span class="trgap">…</span>'; }).join(' ') + '</p></div>';
+    if(last){ h += '<div class="pres">' + c.parties.map(function(p, k){ return meter(e(X, p.n), last.v[k], need, p.c); }).join('') + meter(S(X, 'tSubst'), last.s, needS) + (last.say.length ? '<ul class="pcom">' + last.say.map(function(t){ return '<li>' + X.esc(t) + '</li>'; }).join('') + '</ul>' : '') + '</div>'; }
+    h += '</div></div>';
+    if(!fin) h += '<div class="gact"><button type="button" class="btn pri" data-send' + (all ? '' : ' disabled') + '>' + (tries ? S(X, 'tAgain') : S(X, 'tSend')) + '</button></div>' + (all ? '' : '<p class="muted small center">' + S(X, 'tPick') + '</p>');
+    el.innerHTML = h + '</div>';
+  }
+  el.onclick = function(ev){
+    if(fin) return;
+    var b = ev.target.closest('[data-o]'); if(b){ pick[b.dataset.s] = +b.dataset.o; draw(); return; }
+    if(ev.target.closest('[data-send]')){ last = calc(); tries++;
+      var deal = signs(last) && last.s >= needS;
+      if(deal || tries >= maxT){ fin = true; draw();
+        if(deal){ X.confetti(el); done('<p class="big2">' + S(X, 'tDeal') + '</p>'); }
+        else { X.say(X.lang === 'en' ? 'Diplomacy. Like sharing a chip with another gull.' : 'Diplomati. Som att dela en pommes med en annan trut.', 'smug');
+          done('<p class="big2">' + (signs(last) ? S(X, 'tHollow') : S(X, 'tNoDeal')) + '</p>'); }
+        return; }
+      draw(); }
+  };
+  draw();
+};
+
+/* ---------- booking: fit patients into the afternoon ---------- */
+G.booking = function(el, c, X, done){
+  var N = c.slots, at = {}, tom = {}, sel = null, fin = false, msg = '';
+  var st = c.start.split(':'), m0 = (+st[0]) * 60 + (+st[1]), step = c.step || 15;
+  function tl(k){ var m = m0 + k * step; return (m / 60 | 0) + ':' + ('0' + m % 60).slice(-2); }
+  function P(id){ return c.pts.filter(function(p){ return p.id === id; })[0]; }
+  function busy(skip){ var o = {}; (c.blocked || []).forEach(function(b){ for(var k = 0; k < b.len; k++) o[b.at + k] = 'x'; });
+    Object.keys(at).forEach(function(id){ if(id === skip) return; for(var k = 0; k < P(id).len; k++) o[at[id] + k] = id; }); return o; }
+  function fits(p, t){ if(t + p.len > N) return false; var o = busy(p.id); for(var k = 0; k < p.len; k++) if(o[t + k]) return false; return true; }
+  function okP(p){ if(tom[p.id]) return !p.stay; if(at[p.id] == null) return false; var t = at[p.id];
+    return (p.at == null || t === p.at) && (p.before == null || t < p.before) && (p.after == null || t >= p.after); }
+  function draw(){
+    var met = c.pts.filter(okP).length, rh = 30;
+    var h = '<div class="bog"><div class="bkcal" style="grid-template-rows:repeat(' + N + ',' + rh + 'px)">';
+    for(var k = 0; k < N; k++) h += '<span class="bkt" style="grid-row:' + (k + 1) + '">' + (k % 2 ? '' : tl(k)) + '</span><button type="button" class="bkc" style="grid-row:' + (k + 1) + '" data-t="' + k + '" aria-label="' + tl(k) + '"' + (fin ? ' disabled' : '') + '></button>';
+    (c.blocked || []).forEach(function(b){ h += '<div class="bob boblk" style="grid-row:' + (b.at + 1) + '/span ' + b.len + '">' + e(X, b.n) + '</div>'; });
+    Object.keys(at).forEach(function(id){ var p = P(id); h += '<button type="button" class="bob' + (okP(p) ? '' : ' bad') + '" style="grid-row:' + (at[id] + 1) + '/span ' + p.len + ';--rc:' + (p.c || '#9fc2ff') + '" data-un="' + id + '"' + (fin ? ' disabled' : '') + '><b>' + tl(at[id]) + '</b> ' + e(X, p.n) + '</button>'; });
+    h += '</div><div class="bor"><h5>' + S(X, 'bkPts') + '</h5><div class="fptray">';
+    c.pts.forEach(function(p){ var where = at[p.id] != null ? tl(at[p.id]) : tom[p.id] ? S(X, 'bkTomBox') : '';
+      h += '<button type="button" class="fpchip bkchip' + (sel === p.id ? ' on' : '') + (where ? ' placed' : '') + '" style="--rc:' + (p.c || '#9fc2ff') + '" data-p="' + p.id + '"' + (fin ? ' disabled' : '') + '><i style="width:10px;height:' + (8 + p.len * 5) + 'px"></i><span>' + e(X, p.n) + '<small>' + S(X, 'bkMin', p.len * step) + (where ? ' · ' + where : '') + '</small></span></button>'; });
+    h += '</div>';
+    if(!fin) h += '<div class="gact"><button type="button" class="btn" data-tom' + (sel ? '' : ' disabled') + '>' + X.icon('next') + S(X, 'bkTom') + '</button></div><p class="fbk">' + (msg || S(X, 'bkPick')) + '</p>';
+    h += '<h5>' + S(X, 'bkRules') + ' <span class="muted small">' + S(X, 'bkMet', [met, c.pts.length]) + '</span></h5><ul class="fpw">' + c.pts.map(function(p){ var ok = okP(p);
+      return '<li class="' + (ok ? 'ok' : '') + '">' + X.icon(ok ? 'check' : 'x') + '<span><b>' + e(X, p.n) + ':</b> ' + e(X, p.rule) + (fin && !ok && p.why ? '<br><i class="muted">' + e(X, p.why) + '</i>' : '') + '</span></li>'; }).join('') + '</ul>';
+    if(!fin) h += '<div class="gact"><button type="button" class="btn pri" data-f>' + S(X, 'fin') + '</button></div>';
+    el.innerHTML = h + '</div></div>';
+  }
+  el.onclick = function(ev){
+    if(fin) return; msg = '';
+    var b;
+    if((b = ev.target.closest('[data-p]'))){ sel = sel === b.dataset.p ? null : b.dataset.p; draw(); return; }
+    if((b = ev.target.closest('[data-un]'))){ delete at[b.dataset.un]; sel = b.dataset.un; draw(); return; }
+    if(ev.target.closest('[data-tom]') && sel){ delete at[sel]; tom[sel] = 1; sel = null; draw(); return; }
+    if((b = ev.target.closest('[data-t]'))){ if(!sel){ msg = S(X, 'bkPick'); draw(); return; } var p = P(sel), t = +b.dataset.t;
+      if(!fits(p, t)){ msg = S(X, 'bkNoFit'); draw(); return; } delete tom[sel]; at[sel] = t; sel = null; draw(); return; }
+    if(ev.target.closest('[data-f]')){ fin = true; var met = c.pts.filter(okP).length; draw();
+      if(met === c.pts.length) X.confetti(el); else X.say(X.lang === 'en' ? 'A full diary. Mine is: eat, sleep, steal a bun.' : 'Full kalender. Min är: äta, sova, sno en bulle.', 'smug');
+      done('<p class="big2">' + S(X, 'bkMet', [met, c.pts.length]) + '</p>'); }
   };
   draw();
 };

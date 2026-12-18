@@ -83,7 +83,7 @@
       }
     ],
     "pro": {
-      "sv": "Systemvetare prioriterar hela tiden, ofta med en metod som heter MoSCoW: must, should, could, won't. Första versionen ska vara liten men funka. Resten kommer i nästa släpp.",
+      "sv": "IT-analytiker prioriterar hela tiden, ofta med en metod som heter MoSCoW: must, should, could, won't. Första versionen ska vara liten men funka. Resten kommer i nästa släpp.",
       "en": "Information systems people prioritise constantly, often with a method called MoSCoW: must, should, could, won't. The first version should be small but work. The rest comes in the next release."
     }
   },
@@ -142,7 +142,7 @@
     ],
     "ans": ["Alva", "Bilal", "Gustav"],
     "pro": {
-      "sv": "Det här är en databasfråga – precis vad systemvetare gör för att få rätt information till rätt person. Ett filter för lite och Juni i trean får ett sms hon inte behöver. Ett för mycket, och någon står ensam vid hållplatsen.",
+      "sv": "Det här är en databasfråga – precis vad IT-analytiker gör för att få rätt information till rätt person. Ett filter för lite och Juni i trean får ett sms hon inte behöver. Ett för mycket, och någon står ensam vid hållplatsen.",
       "en": "This is a database query: exactly what information systems people do to get the right information to the right person. One filter too few and Juni in year 3 gets a text she doesn't need. One too many, and someone is left alone at the bus stop."
     }
   },
@@ -189,7 +189,7 @@
       }
     },
     "pro": {
-      "sv": "En karta över vilka system som pratar med vilka är ett av systemvetarens viktigaste verktyg. Ekonomisystemet behövdes inte – och varje koppling man låter bli minskar risken för läckor.",
+      "sv": "En karta över vilka system som pratar med vilka är ett av IT-analytikerns viktigaste verktyg. Ekonomisystemet behövdes inte – och varje koppling man låter bli minskar risken för läckor.",
       "en": "A map of which systems talk to which is one of the most important tools in this job. The finance system wasn't needed, and every connection you skip lowers the risk of leaks."
     }
   }

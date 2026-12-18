@@ -1,0 +1,466 @@
+{
+  "di1": {
+    "g": "bins",
+    "n": {
+      "sv": "Kan ambassaden hjälpa?",
+      "en": "Can the embassy help?"
+    },
+    "conn": {
+      "sv": "…är den i gänget som vet vem man ska ringa när någon tappat bort mobilen på en resa.",
+      "en": "…are the one in your group who knows who to call when someone loses their phone on a trip."
+    },
+    "how": {
+      "sv": "Svenskar i Spanien hör av sig till ambassaden. Dra varje ärende till vad ambassaden kan göra.",
+      "en": "Swedes in Spain contact the embassy. Drag each case to what the embassy can do."
+    },
+    "bins": [
+      {
+        "id": "yes",
+        "n": {
+          "sv": "Ja, det gör vi",
+          "en": "Yes, we do that"
+        },
+        "c": "#14b37d"
+      },
+      {
+        "id": "part",
+        "n": {
+          "sv": "Delvis",
+          "en": "Partly"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "no",
+        "n": {
+          "sv": "Nej, inte vårt jobb",
+          "en": "No, not our job"
+        },
+        "c": "#ef5f50"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Mitt pass blev stulet, och jag flyger hem i morgon.",
+          "en": "My passport was stolen, and I fly home tomorrow."
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Ambassaden kan utfärda ett provisoriskt pass. Ett av de vanligaste ärendena.",
+          "en": "The embassy can issue a temporary passport. One of the most common cases."
+        }
+      },
+      {
+        "t": {
+          "sv": "Min son är gripen. Få ut honom!",
+          "en": "My son has been arrested. Get him out!"
+        },
+        "a": "part",
+        "k": {
+          "sv": "Ambassaden kan besöka honom, se att han behandlas rätt och hjälpa till att hitta en advokat. Men den kan inte få ut honom eller betala borgen.",
+          "en": "The embassy can visit him, check he's treated properly and help find a lawyer. But it can't get him out or pay bail."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kan ni låna mig pengar till hotellet?",
+          "en": "Can you lend me money for the hotel?"
+        },
+        "a": "part",
+        "k": {
+          "sv": "Ambassaden lånar i regel inte ut pengar, men hjälper dig att få pengar skickade hemifrån.",
+          "en": "The embassy generally doesn't lend money, but helps you get money sent from home."
+        }
+      },
+      {
+        "t": {
+          "sv": "Kan ni översätta mitt hyresavtal?",
+          "en": "Can you translate my rental contract?"
+        },
+        "a": "no",
+        "k": {
+          "sv": "Det får du anlita en översättare för.",
+          "en": "You need to hire a translator for that."
+        }
+      },
+      {
+        "t": {
+          "sv": "Min 17-åring på språkresa har inte svarat sedan i går.",
+          "en": "My 17-year-old on a language trip hasn't answered since yesterday."
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Ambassaden kontaktar polis och sjukhus och håller familjen informerad.",
+          "en": "The embassy contacts police and hospitals and keeps the family informed."
+        }
+      },
+      {
+        "t": {
+          "sv": "Restaurangen tog för mycket betalt. Klaga åt mig!",
+          "en": "The restaurant overcharged me. Complain for me!"
+        },
+        "a": "no",
+        "k": {
+          "sv": "Tvister med företag får du ta själv, eller via en konsumentorganisation.",
+          "en": "Disputes with businesses are yours to handle, or via a consumer organisation."
+        }
+      },
+      {
+        "t": {
+          "sv": "Jag vill rösta i riksdagsvalet.",
+          "en": "I want to vote in the Swedish election."
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Ambassaden har ambassadröstning inför valet.",
+          "en": "The embassy holds voting before Swedish elections."
+        }
+      },
+      {
+        "t": {
+          "sv": "Min pappa har dött här i en olycka. Vad gör vi nu?",
+          "en": "My dad has died here in an accident. What do we do now?"
+        },
+        "a": "yes",
+        "k": {
+          "sv": "Ambassaden hjälper anhöriga med kontakter, papper och hemtransport. Det tyngsta och viktigaste ärendet.",
+          "en": "The embassy helps relatives with contacts, paperwork and getting the body home. The heaviest and most important case."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Konsulärt arbete är halva vardagen på en ambassad. Det svåra är att säga vad ambassaden inte kan göra, utan att låta kall, till någon som har det riktigt jobbigt.",
+      "en": "Consular work is half the daily life of an embassy. The hard part is saying what the embassy can't do, without sounding cold, to someone who's having a really hard time."
+    }
+  },
+  "di2": {
+    "g": "treaty",
+    "n": {
+      "sv": "Det gemensamma uttalandet",
+      "en": "The joint statement"
+    },
+    "conn": {
+      "sv": "…ska formulera ett gruppmeddelande som både du och din kompis kan stå bakom efter ett bråk.",
+      "en": "…write a group message after a fight that both you and your friend can stand behind."
+    },
+    "how": {
+      "sv": "Sveriges och Spaniens ministrar träffas i morgon och ska säga något gemensamt om skogsbränderna. Välj en formulering i varje mening och lägg fram förslaget. Spanien måste godkänna, Stockholm måste godkänna, och uttalandet får inte bli tomt.",
+      "en": "The Swedish and Spanish ministers meet tomorrow and need to say something together about the forest fires. Pick a wording for each sentence and put the draft on the table. Spain has to accept it, Stockholm has to accept it, and it can't end up empty."
+    },
+    "brief": {
+      "sv": "Spanien vill ha hjälp med brandflyg. Din instruktion från Stockholm: lova inga svenska pengar, men visa att Sverige tar bränderna på allvar.",
+      "en": "Spain wants help with firefighting planes. Your instruction from Stockholm: promise no Swedish money, but show Sweden takes the fires seriously."
+    },
+    "need": 60,
+    "needS": 50,
+    "tries": 3,
+    "parties": [
+      {
+        "n": {
+          "sv": "Spanien",
+          "en": "Spain"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "n": {
+          "sv": "Stockholm",
+          "en": "Stockholm"
+        },
+        "c": "#2c62e3"
+      }
+    ],
+    "slots": [
+      {
+        "id": "in",
+        "n": {
+          "sv": "Inledningen",
+          "en": "The opening"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Sverige och Spanien har haft ett givande samtal.",
+              "en": "Sweden and Spain have had a fruitful conversation."
+            },
+            "v": [
+              0,
+              0
+            ],
+            "s": 0
+          },
+          {
+            "t": {
+              "sv": "Sverige och Spanien är överens om att skogsbränderna i Europa blir värre och kräver gemensamma åtgärder.",
+              "en": "Sweden and Spain agree that forest fires in Europe are getting worse and require joint action."
+            },
+            "v": [
+              10,
+              10
+            ],
+            "s": 2
+          },
+          {
+            "t": {
+              "sv": "Spanien har drabbats hårdast och behöver Sveriges hjälp.",
+              "en": "Spain has been hit hardest and needs Sweden's help."
+            },
+            "v": [
+              15,
+              -10
+            ],
+            "s": 1,
+            "say": {
+              "sv": "Stockholm: ”Det låter som att vi lovar något.”",
+              "en": "Stockholm: \"That sounds like we're promising something.\""
+            }
+          }
+        ]
+      },
+      {
+        "id": "pay",
+        "n": {
+          "sv": "Pengarna",
+          "en": "The money"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Länderna ska verka för att EU bygger ut sin gemensamma flotta av brandflyg.",
+              "en": "The two countries will push for the EU to expand its shared fleet of firefighting planes."
+            },
+            "v": [
+              15,
+              5
+            ],
+            "s": 3
+          },
+          {
+            "t": {
+              "sv": "Sverige ska betala för fyra nya brandflyg till Spanien.",
+              "en": "Sweden will pay for four new firefighting planes for Spain."
+            },
+            "v": [
+              25,
+              -35
+            ],
+            "s": 2,
+            "say": {
+              "sv": "Stockholm: ”Det har du inte mandat att lova.”",
+              "en": "Stockholm: \"You have no mandate to promise that.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "Frågan om finansiering ska diskuteras vidare.",
+              "en": "The question of funding will be discussed further."
+            },
+            "v": [
+              -15,
+              10
+            ],
+            "s": 0,
+            "say": {
+              "sv": "Spanien: ”Vi åkte inte hit för att diskutera vidare.”",
+              "en": "Spain: \"We didn't come here to discuss further.\""
+            }
+          }
+        ]
+      },
+      {
+        "id": "give",
+        "n": {
+          "sv": "Vad Sverige bidrar med",
+          "en": "What Sweden contributes"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Sverige skickar två brandflyg till Spanien redan i sommar.",
+              "en": "Sweden will send two firefighting planes to Spain this summer."
+            },
+            "v": [
+              15,
+              -15
+            ],
+            "s": 2,
+            "say": {
+              "sv": "Stockholm: ”De behövs hemma i juli. Minns 2018.”",
+              "en": "Stockholm: \"They're needed at home in July. Remember 2018.\""
+            }
+          },
+          {
+            "t": {
+              "sv": "Sverige delar med sig av erfarenheterna från bränderna 2018 och skickar experter.",
+              "en": "Sweden will share its experience from the 2018 fires and send experts."
+            },
+            "v": [
+              5,
+              10
+            ],
+            "s": 2
+          },
+          {
+            "t": {
+              "sv": "Sverige uttrycker sin solidaritet med Spanien.",
+              "en": "Sweden expresses its solidarity with Spain."
+            },
+            "v": [
+              -5,
+              5
+            ],
+            "s": 0,
+            "say": {
+              "sv": "Spanien: ”Solidaritet släcker inga bränder.”",
+              "en": "Spain: \"Solidarity doesn't put out fires.\""
+            }
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "n": {
+          "sv": "Avslutningen",
+          "en": "The ending"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ministrarna träffas igen i Stockholm i höst för att följa upp.",
+              "en": "The ministers will meet again in Stockholm this autumn to follow up."
+            },
+            "v": [
+              5,
+              5
+            ],
+            "s": 2
+          },
+          {
+            "t": {
+              "sv": "Samarbetet ska fortsätta.",
+              "en": "Cooperation will continue."
+            },
+            "v": [
+              0,
+              0
+            ],
+            "s": 0
+          },
+          {
+            "t": {
+              "sv": "Länderna lägger fram ett gemensamt förslag till EU före den 1 mars.",
+              "en": "The countries will present a joint proposal to the EU before 1 March."
+            },
+            "v": [
+              10,
+              -5
+            ],
+            "s": 3,
+            "say": {
+              "sv": "Stockholm: ”Snäv deadline, men okej.”",
+              "en": "Stockholm: \"Tight deadline, but fine.\""
+            }
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "En diplomat letar efter formuleringen som båda sidor kan försvara hemma. ”Verka för” och ”följa upp” är inte tomma ord: de låter länderna lova en riktning utan att lova pengar de inte har. Men blir allt sådana ord säger uttalandet ingenting, och då har förhandlingen varit meningslös.",
+      "en": "A diplomat looks for the wording both sides can defend at home. \"Push for\" and \"follow up\" aren't empty words: they let countries commit to a direction without promising money they don't have. But if every line is like that, the statement says nothing, and the negotiation was pointless."
+    }
+  },
+  "di3": {
+    "g": "spot",
+    "n": {
+      "sv": "Rapporten hem",
+      "en": "The report home"
+    },
+    "conn": {
+      "sv": "…läser över ett mejl till en lärare och stryker det du skrev när du var arg.",
+      "en": "…reread an email to a teacher and delete what you wrote while angry."
+    },
+    "how": {
+      "sv": "En ny kollega har skrivit en rapport till UD i Stockholm. Hitta meningarna som inte hör hemma i den.",
+      "en": "A new colleague has written a report to the ministry in Stockholm. Find the sentences that don't belong in it."
+    },
+    "title": {
+      "sv": "Rapport: Spanien och skogsbränderna",
+      "en": "Report: Spain and the forest fires"
+    },
+    "doc": [
+      {
+        "t": {
+          "sv": "Sedan juni har över 80 000 hektar skog brunnit i Spanien.",
+          "en": "Since June, over 80,000 hectares of forest have burned in Spain."
+        }
+      },
+      {
+        "t": {
+          "sv": "Spanska jordbruksministeriet bekräftar att landet kommer att be EU om fler brandflyg.",
+          "en": "The Spanish agriculture ministry confirms the country will ask the EU for more firefighting planes."
+        }
+      },
+      {
+        "t": {
+          "sv": "Enligt rykten på stan ska premiärministern avgå i höst.",
+          "en": "According to rumours around town, the prime minister will resign this autumn."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Rykten som fakta. Antingen en källa, eller bort.",
+          "en": "Rumour presented as fact. Either a source, or cut it."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ministern verkar inte särskilt smart.",
+          "en": "The minister doesn't seem very smart."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Personliga omdömen hör inte hemma i en rapport. Den kan läsas av fler än du tror.",
+          "en": "Personal opinions don't belong in a report. More people may read it than you think."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ambassadens bedömning: Spanien kommer sannolikt att be Sverige om ekonomiskt stöd.",
+          "en": "The embassy's assessment: Spain will probably ask Sweden for financial support."
+        }
+      },
+      {
+        "t": {
+          "sv": "Min kontakt, som heter Ana García och bor på Calle Mayor 12, berättade det här i förtroende.",
+          "en": "My contact, Ana García, who lives at Calle Mayor 12, told me this in confidence."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Namn och adress på en källa som pratat i förtroende ska aldrig stå i en vanlig rapport.",
+          "en": "The name and address of a source who spoke in confidence never go in a regular report."
+        }
+      },
+      {
+        "t": {
+          "sv": "Sverige bör förbereda ett svar inför ministermötet i morgon.",
+          "en": "Sweden should prepare a response ahead of tomorrow's ministerial meeting."
+        }
+      },
+      {
+        "t": {
+          "sv": "Personligen tycker jag att Sverige borde skicka alla sina flygplan direkt!!!",
+          "en": "Personally I think Sweden should send all its planes right away!!!"
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Dina åsikter om svensk politik är inte rapportens jobb. Och utropstecken hör inte hemma i en rapport.",
+          "en": "Your views on Swedish politics aren't the report's job. And exclamation marks don't belong in a report."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En bra rapport från en ambassad skiljer på fakta, källor och egen bedömning, och skyddar alltid den som berättat något i förtroende. Den är kort, för ministern läser den på väg till ett möte.",
+      "en": "A good embassy report keeps facts, sources and the embassy's own assessment apart, and always protects anyone who spoke in confidence. It's short, because the minister reads it on the way to a meeting."
+    }
+  }
+}

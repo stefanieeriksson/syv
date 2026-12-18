@@ -54,3 +54,23 @@
 .pmet{display:grid;grid-template-columns:110px 80px minmax(0,1fr);gap:10px;align-items:center;margin:6px 0;font-size:14px}.pmet b{text-align:right;font-variant-numeric:tabular-nums}
 .pmet .mbar{position:relative;margin:0}.pmet .mbar i{background:var(--acc,#2c62e3)}.pmet .mbar u{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink);margin-left:-1px}
 .pcom{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}.pcom li{padding:8px 12px;border-radius:12px 12px 12px 3px;background:var(--card2);font-size:14px;font-weight:600}
+/* treaty */
+.trcols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:start}
+.trcols .opts2{display:grid;gap:6px}
+.trside{position:sticky;top:12px;display:grid;gap:12px}
+.trdoc{padding:14px 16px;border-radius:12px;background:#fffdf4;border:1.5px solid var(--line);box-shadow:0 1px 0 var(--line)}
+.trdoc h5{margin:0 0 6px;font:700 13px Figtree,sans-serif;color:var(--mute)}
+.trdoc p{margin:0;font:500 15.5px/1.55 Georgia,'Times New Roman',serif}
+.trgap{color:var(--mute)}
+@media(max-width:760px){.trcols{grid-template-columns:1fr}.trside{position:static}}
+/* booking */
+.bog{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:20px;align-items:start}
+.bkcal{display:grid;grid-template-columns:44px minmax(0,1fr);border:2px solid var(--ink);border-radius:8px;background:var(--card);padding:10px 6px 4px 0}
+.bkt{grid-column:1;font-size:12px;font-weight:700;color:var(--mute);text-align:right;padding-right:6px;transform:translateY(-7px)}
+.bkc{grid-column:2;border:0;border-top:1px dashed var(--line);background:none;padding:0;min-height:0;border-radius:0;cursor:pointer}
+.bkc:hover{background:color-mix(in srgb,var(--yel) 25%,transparent)}
+.bob{grid-column:2;z-index:1;margin:1px 0;padding:2px 8px;border-radius:6px;border:2px solid color-mix(in srgb,var(--rc,#9fc2ff) 70%,#000);background:color-mix(in srgb,var(--rc,#9fc2ff) 45%,var(--card));font-size:13px;text-align:left;overflow:hidden;cursor:pointer;line-height:1.25}
+.bob.boblk{background:repeating-linear-gradient(45deg,var(--card2),var(--card2) 6px,var(--card) 6px,var(--card) 12px);border-color:var(--line);color:var(--mute);font-weight:700;cursor:default}
+.bob.bad{outline:3px solid var(--coral);outline-offset:-1px}
+.bkchip span{display:grid;text-align:left}.bkchip small{font-size:11.5px;color:var(--mute);font-weight:600}
+@media(max-width:760px){.bog{grid-template-columns:1fr}}

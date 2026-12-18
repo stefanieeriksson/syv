@@ -1,0 +1,494 @@
+{
+  "eu1": {
+    "g": "bins",
+    "n": {
+      "sv": "Vem bestämmer?",
+      "en": "Who decides?"
+    },
+    "conn": {
+      "sv": "…vet om du ska fråga mentorn, rektorn eller kommunen när något strular i skolan.",
+      "en": "…know whether to ask your form tutor, the head or the council when something goes wrong at school."
+    },
+    "how": {
+      "sv": "En EU-handläggare måste veta vem som bestämmer vad. Dra varje sak till den som bestämmer över den.",
+      "en": "An EU officer has to know who decides what. Drag each thing to whoever decides it."
+    },
+    "bins": [
+      {
+        "id": "eu",
+        "n": {
+          "sv": "EU",
+          "en": "The EU"
+        },
+        "c": "#2c62e3"
+      },
+      {
+        "id": "rd",
+        "n": {
+          "sv": "Riksdagen",
+          "en": "Parliament"
+        },
+        "c": "#ffd34d"
+      },
+      {
+        "id": "reg",
+        "n": {
+          "sv": "Regionen",
+          "en": "The region"
+        },
+        "c": "#7fe0c2"
+      },
+      {
+        "id": "kom",
+        "n": {
+          "sv": "Kommunen",
+          "en": "The council"
+        },
+        "c": "#ffa3cf"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Att nya mobiler måste ha USB-C-laddare",
+          "en": "That new phones must have USB-C chargers"
+        },
+        "a": "eu",
+        "k": {
+          "sv": "Ett EU-beslut som gäller i hela EU.",
+          "en": "An EU decision that applies across the whole EU."
+        }
+      },
+      {
+        "t": {
+          "sv": "Att du kan surfa i Spanien utan extra avgift",
+          "en": "That you can use mobile data in Spain without extra charges"
+        },
+        "a": "eu",
+        "k": {
+          "sv": "Roaming utan extra avgift beslutades i EU.",
+          "en": "Roaming without extra charges was decided in the EU."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hur länge föräldrar får vara föräldralediga",
+          "en": "How long parents can take parental leave"
+        },
+        "a": "rd",
+        "k": {
+          "sv": "Föräldraförsäkringen beslutas av riksdagen.",
+          "en": "Parental insurance is decided by parliament."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vad som står i skollagen",
+          "en": "What the Education Act says"
+        },
+        "a": "rd",
+        "k": {
+          "sv": "Lagar stiftas av riksdagen.",
+          "en": "Laws are made by parliament."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hur ofta spårvagnen går",
+          "en": "How often the tram runs"
+        },
+        "a": "reg",
+        "k": {
+          "sv": "Västtrafik ägs av regionen, som bestämmer över kollektivtrafiken.",
+          "en": "Västtrafik is owned by the region, which runs public transport."
+        }
+      },
+      {
+        "t": {
+          "sv": "Hur många vårdcentraler som finns",
+          "en": "How many health centres there are"
+        },
+        "a": "reg",
+        "k": {
+          "sv": "Vården är regionens största ansvar.",
+          "en": "Healthcare is the region's biggest responsibility."
+        }
+      },
+      {
+        "t": {
+          "sv": "Var en ny förskola ska byggas",
+          "en": "Where a new preschool will be built"
+        },
+        "a": "kom",
+        "k": {
+          "sv": "Förskolor och grundskolor är kommunens ansvar.",
+          "en": "Preschools and compulsory schools are the council's responsibility."
+        }
+      },
+      {
+        "t": {
+          "sv": "Om din gata snöröjs före sju",
+          "en": "Whether your street is cleared of snow before seven"
+        },
+        "a": "kom",
+        "k": {
+          "sv": "Kommunen sköter de flesta gator i staden.",
+          "en": "The council looks after most streets in town."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "EU-pengar kan bara gå till sådant EU har med att göra, och regionen kan bara söka till det regionen ansvarar för. Den som vet vem som bestämmer vad slipper skriva ansökningar som aldrig kunde bli godkända.",
+      "en": "EU money can only go to things the EU deals with, and the region can only apply for what the region is responsible for. Knowing who decides what saves you from writing applications that could never be approved."
+    }
+  },
+  "eu2": {
+    "g": "stamp",
+    "n": {
+      "sv": "Får de pengar?",
+      "en": "Do they get the money?"
+    },
+    "conn": {
+      "sv": "…kollar att alla i laget har betalat medlemsavgiften innan cupen.",
+      "en": "…check everyone in the team has paid their membership fee before the tournament."
+    },
+    "how": {
+      "sv": "Du hjälper till att granska ansökningar till en EU-fond. Läs reglerna och bestäm, en ansökan i taget. (Reglerna är förenklade.)",
+      "en": "You're helping review applications to an EU fund. Read the rules and decide, one application at a time. (The rules are simplified.)"
+    },
+    "rules": [
+      {
+        "sv": "Minst tre länder måste vara med i projektet.",
+        "en": "At least three countries must be in the project."
+      },
+      {
+        "sv": "EU betalar högst 60 %. Resten betalar partnerna själva.",
+        "en": "The EU pays at most 60%. The partners pay the rest themselves."
+      },
+      {
+        "sv": "Projektet måste vara klart inom tre år.",
+        "en": "The project must finish within three years."
+      },
+      {
+        "sv": "EU betalar inte för sådant som redan är gjort.",
+        "en": "The EU doesn't pay for things that are already done."
+      }
+    ],
+    "btns": [
+      {
+        "id": "yes",
+        "n": {
+          "sv": "Godkänn",
+          "en": "Approve"
+        },
+        "c": "#14b37d"
+      },
+      {
+        "id": "more",
+        "n": {
+          "sv": "Komplettera",
+          "en": "Ask for more"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "no",
+        "n": {
+          "sv": "Avslå",
+          "en": "Reject"
+        },
+        "c": "#ef5f50"
+      }
+    ],
+    "cases": [
+      {
+        "t": {
+          "sv": "Elfärjor i tre hamnar",
+          "en": "Electric ferries in three ports"
+        },
+        "lines": [
+          {
+            "sv": "Göteborg, Rotterdam och Gdańsk.",
+            "en": "Gothenburg, Rotterdam and Gdańsk."
+          },
+          {
+            "sv": "EU betalar 50 %.",
+            "en": "The EU pays 50%."
+          },
+          {
+            "sv": "Klart om 2,5 år.",
+            "en": "Done in 2.5 years."
+          }
+        ],
+        "a": "yes",
+        "k": {
+          "sv": "Allt stämmer. Godkänd.",
+          "en": "Everything checks out. Approved."
+        }
+      },
+      {
+        "t": {
+          "sv": "Laddstolpar i Borås",
+          "en": "Charging points in Borås"
+        },
+        "lines": [
+          {
+            "sv": "Bara svenska partner.",
+            "en": "Only Swedish partners."
+          },
+          {
+            "sv": "EU betalar 40 %.",
+            "en": "The EU pays 40%."
+          },
+          {
+            "sv": "Klart om ett år.",
+            "en": "Done in a year."
+          }
+        ],
+        "a": "no",
+        "k": {
+          "sv": "Bara ett land. Bra projekt, fel fond.",
+          "en": "Only one country. Good project, wrong fund."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ny kaj i Uddevalla",
+          "en": "New quay in Uddevalla"
+        },
+        "lines": [
+          {
+            "sv": "Tre länder.",
+            "en": "Three countries."
+          },
+          {
+            "sv": "EU betalar 60 %.",
+            "en": "The EU pays 60%."
+          },
+          {
+            "sv": "Kajen byggdes färdigt förra året.",
+            "en": "The quay was finished last year."
+          }
+        ],
+        "a": "no",
+        "k": {
+          "sv": "EU betalar inte i efterhand för något som redan är byggt.",
+          "en": "The EU doesn't pay after the fact for something already built."
+        }
+      },
+      {
+        "t": {
+          "sv": "Utbildning för sjömän",
+          "en": "Training for seafarers"
+        },
+        "lines": [
+          {
+            "sv": "Fyra länder.",
+            "en": "Four countries."
+          },
+          {
+            "sv": "EU betalar 60 %.",
+            "en": "The EU pays 60%."
+          },
+          {
+            "sv": "Ingen tidsplan bifogad.",
+            "en": "No timeline attached."
+          }
+        ],
+        "a": "more",
+        "k": {
+          "sv": "Kan vara helt okej, men utan tidsplan går det inte att veta. Be om den.",
+          "en": "Might be fine, but without a timeline you can't tell. Ask for it."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vätgasbåt för skärgården",
+          "en": "Hydrogen boat for the archipelago"
+        },
+        "lines": [
+          {
+            "sv": "Tre länder.",
+            "en": "Three countries."
+          },
+          {
+            "sv": "EU betalar 85 %.",
+            "en": "The EU pays 85%."
+          },
+          {
+            "sv": "Klart om två år.",
+            "en": "Done in two years."
+          }
+        ],
+        "a": "more",
+        "k": {
+          "sv": "För hög andel EU-pengar. Partnerna måste betala mer själva, eller krympa budgeten.",
+          "en": "Too high a share of EU money. The partners have to pay more themselves, or shrink the budget."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Om ett projekt fått EU-pengar på fel grunder kan EU kräva tillbaka allt, flera år senare. Därför kollar EU-handläggare reglerna noga från början. Det låter torrt, men det är det som gör att pengarna faktiskt blir kvar i regionen.",
+      "en": "If a project got EU money on the wrong grounds, the EU can demand all of it back, years later. That's why EU officers check the rules carefully from the start. Sounds dry, but it's what keeps the money in the region."
+    }
+  },
+  "eu3": {
+    "g": "dialog",
+    "n": {
+      "sv": "Pappersarbetet",
+      "en": "The paperwork"
+    },
+    "conn": {
+      "sv": "…förklarar för en kompis varför ni måste fylla i en blankett till klassresan, fast det känns onödigt.",
+      "en": "…explain to a friend why you have to fill in a form for the class trip, even though it feels pointless."
+    },
+    "how": {
+      "sv": "Maria driver ett litet båtvarv som är med i ett EU-projekt. Hon ringer och är trött på tidrapporterna. Välj vad du säger. Mätaren visar om hon vill fortsätta i projektet.",
+      "en": "Maria runs a small boatyard that's part of an EU project. She calls, fed up with the timesheets. Choose what to say. The meter shows whether she wants to stay in the project."
+    },
+    "meter": {
+      "n": {
+        "sv": "Vill vara med",
+        "en": "Wants to stay in"
+      },
+      "start": 40,
+      "lo": {
+        "sv": "Hoppar av",
+        "en": "Drops out"
+      },
+      "hi": {
+        "sv": "Kör vidare",
+        "en": "Keeps going"
+      }
+    },
+    "rounds": [
+      {
+        "say": {
+          "sv": "Maria: ”Varför måste jag rapportera varenda timme? Jag har ett varv att driva!”",
+          "en": "Maria: \"Why do I have to report every single hour? I've got a boatyard to run!\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Jag förstår. Det är mycket. Vad tar mest tid för dig?”",
+              "en": "\"I get it. It's a lot. What takes you the most time?\""
+            },
+            "r": {
+              "sv": "”…Att fylla i allt två gånger, i två olika system.”",
+              "en": "\"…Filling everything in twice, in two different systems.\""
+            },
+            "d": 20
+          },
+          {
+            "t": {
+              "sv": "”Det är EU:s regler. Inget jag kan göra åt.”",
+              "en": "\"Those are the EU's rules. Nothing I can do about it.\""
+            },
+            "r": {
+              "sv": "”Då kanske vi inte ska vara med.”",
+              "en": "\"Then maybe we shouldn't be in it.\""
+            },
+            "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Alla andra klarar det.”",
+              "en": "\"Everyone else manages.\""
+            },
+            "r": {
+              "sv": "”Jaså. Alla andra har en ekonomiavdelning.”",
+              "en": "\"Really. Everyone else has a finance department.\""
+            },
+            "d": -20
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Maria: ”Så varför måste det vara så krångligt?”",
+          "en": "Maria: \"So why does it have to be so complicated?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Det är skattebetalarnas pengar. Rapporterna visar att de gick till det de skulle.”",
+              "en": "\"It's taxpayers' money. The reports show it went where it was meant to.\""
+            },
+            "r": {
+              "sv": "”Okej. Det kan jag köpa.”",
+              "en": "\"Okay. I can buy that.\""
+            },
+            "d": 15
+          },
+          {
+            "t": {
+              "sv": "”Annars kan EU kräva tillbaka pengarna, alla, om flera år.”",
+              "en": "\"Otherwise the EU can demand the money back, all of it, years from now.\""
+            },
+            "r": {
+              "sv": "”Alla? Det visste jag inte.”",
+              "en": "\"All of it? I didn't know that.\""
+            },
+            "d": 10
+          },
+          {
+            "t": {
+              "sv": "”Ingen vet, ärligt talat.”",
+              "en": "\"Honestly, nobody knows.\""
+            },
+            "r": {
+              "sv": "”Bra. Superbra.”",
+              "en": "\"Great. Just great.\""
+            },
+            "d": -15
+          }
+        ]
+      },
+      {
+        "say": {
+          "sv": "Maria: ”Kan du hjälpa mig, då?”",
+          "en": "Maria: \"Can you help me, then?\""
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "”Jag gör en mall som fyller i båda systemen samtidigt. Du får den i morgon.”",
+              "en": "\"I'll make a template that fills in both systems at once. You'll have it tomorrow.\""
+            },
+            "r": {
+              "sv": "”Seriöst? Tack. Då kör vi.”",
+              "en": "\"Seriously? Thanks. Let's keep going, then.\""
+            },
+            "d": 25
+          },
+          {
+            "t": {
+              "sv": "”Läs guiden på hemsidan, den är bra.”",
+              "en": "\"Read the guide on the website, it's good.\""
+            },
+            "r": {
+              "sv": "”Den på 40 sidor?”",
+              "en": "\"The 40-page one?\""
+            },
+            "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Vi kan ses en timme varje månad och fylla i det tillsammans.”",
+              "en": "\"We can meet for an hour each month and fill it in together.\""
+            },
+            "r": {
+              "sv": "”Det hade hjälpt. Men det tar din tid också.”",
+              "en": "\"That would help. But it takes your time too.\""
+            },
+            "d": 15
+          }
+        ]
+      }
+    ],
+    "pro": {
+      "sv": "EU-reglerna går inte att ändra från Göteborg. Det som går att ändra är hur krångliga de känns. En bra EU-handläggare förklarar varför reglerna finns och tar bort onödigt dubbelarbete, så att småföretag orkar vara med.",
+      "en": "The EU's rules can't be changed from Gothenburg. What can be changed is how complicated they feel. A good EU officer explains why the rules exist and cuts out pointless double work, so small companies can keep up."
+    }
+  }
+}

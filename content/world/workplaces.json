@@ -772,5 +772,51 @@
    "sv": "Myndigheten som vet var varje tomtgräns i Sverige går, och mäter upp nya.",
    "en": "The agency that knows where every property line in Sweden goes, and measures new ones."
   }
+ },
+ {
+  "id": "ud",
+  "x": 735,
+  "y": 250,
+  "g": 1,
+  "n": {
+   "sv": "UD och ambassaderna",
+   "en": "The Foreign Ministry and the embassies"
+  },
+  "ty": "agency",
+  "sec": "trygg",
+  "d": {
+   "sv": "Utrikesdepartementet i Stockholm och runt hundra ambassader och konsulat i världen. Inte i Göteborg, men många härifrån hamnar där.",
+   "en": "The Ministry for Foreign Affairs in Stockholm and around a hundred embassies and consulates around the world. Not in Gothenburg, but plenty of people from here end up there."
+  }
+ },
+ {
+  "id": "hjalporg",
+  "x": 520,
+  "y": 430,
+  "n": {
+   "sv": "Biståndsorganisationen på Järntorget",
+   "en": "The aid organisation at Järntorget"
+  },
+  "ty": "office",
+  "sec": "social",
+  "d": {
+   "sv": "En hjälporganisation med projekt i Östafrika och Mellanöstern, delvis betalda med pengar från Sida.",
+   "en": "An aid organisation with projects in East Africa and the Middle East, partly paid for with money from Sida, the Swedish aid agency."
+  }
+ },
+ {
+  "id": "regionen",
+  "x": 470,
+  "y": 360,
+  "n": {
+   "sv": "Regionens EU-kontor",
+   "en": "The region's EU office"
+  },
+  "ty": "agency",
+  "sec": "social",
+  "d": {
+   "sv": "Västra Götalandsregionen söker EU-pengar till forskning, företag och kollektivtrafik, och har ett eget kontor i Bryssel.",
+   "en": "The Västra Götaland region applies for EU money for research, companies and public transport, and has its own office in Brussels."
+  }
  }
 ]

@@ -1,0 +1,244 @@
+{
+  "who": {
+    "sv": "Diplomat (andresekreterare) på Sveriges ambassad i Madrid",
+    "en": "Diplomat (second secretary) at the Swedish embassy in Madrid"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "Morgonmöte på ambassaden. Nya skogsbränder i södra Spanien, och Stockholm vill ha en rapport före lunch: vad betyder det för Sverige?",
+        "en": "Morning meeting at the embassy. New forest fires in southern Spain, and Stockholm wants a report before lunch: what does it mean for Sweden?"
+      },
+      "pet": {
+        "sv": "Madrid. Jag har hört att här finns churros. För forskning.",
+        "en": "Madrid. I hear there are churros here. For research."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ring din kontakt på spanska jordbruksministeriet",
+            "en": "Call your contact at the Spanish agriculture ministry"
+          },
+          "phone",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Hon säger något som inte står i tidningarna: Spanien tänker be EU om fler brandflyg. Sånt får man bara veta om man har kontakter.",
+            "en": "She tells you something that isn't in the papers: Spain plans to ask the EU for more firefighting planes. You only hear that if you have contacts."
+          }
+        ],
+        [
+          {
+            "sv": "Läs igenom spansk press och sammanfatta",
+            "en": "Read through the Spanish press and sum it up"
+          },
+          "doc",
+          {
+            "s": 3,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Ordentligt och snabbt. Men Stockholm har redan läst samma sak på nätet. Det de vill ha är det som inte står där.",
+            "en": "Thorough and quick. But Stockholm has already read the same thing online. What they want is what isn't there."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "di1"
+    },
+    {
+      "tm": "11:00",
+      "sc": "office",
+      "x": {
+        "sv": "Rapporten ska iväg. Du tror att Spanien kommer att kräva att Sverige betalar, men ingen har sagt det rakt ut.",
+        "en": "The report has to go. You think Spain will ask Sweden to pay, but nobody has said so outright."
+      },
+      "pet": {
+        "sv": "Säg som det är: alla vill ha pengar. Jag med.",
+        "en": "Tell it like it is: everyone wants money. Me too."
+      },
+      "c": [
+        [
+          {
+            "sv": "Skriv det, men märk det tydligt som din bedömning",
+            "en": "Write it, but label it clearly as your assessment"
+          },
+          "pen",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Exakt så ska det göras. Fakta för sig, bedömning för sig. Stockholm uppskattar en diplomat som vågar tänka.",
+            "en": "That's exactly how it's done. Facts in one place, your assessment in another. Stockholm values a diplomat who dares to think."
+          }
+        ],
+        [
+          {
+            "sv": "Skriv bara det som faktiskt sagts",
+            "en": "Only write what has actually been said"
+          },
+          "check",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Säkert. Men då får Stockholm ingen förvarning, och ministern blir överraskad på mötet.",
+            "en": "Safe. But then Stockholm gets no warning, and the minister is caught off guard at the meeting."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "13:30",
+      "sc": "street",
+      "x": {
+        "sv": "Lunch på en tapasbar med en tjänsteman från spanska UD. Halva diplomatin händer här, inte på mötena.",
+        "en": "Lunch at a tapas bar with an official from the Spanish foreign ministry. Half of diplomacy happens here, not in meetings."
+      },
+      "pet": {
+        "sv": "Tapas. Små portioner. Jag tar tolv.",
+        "en": "Tapas. Small portions. I'll have twelve."
+      },
+      "c": [
+        [
+          {
+            "sv": "Prata spanska hela lunchen",
+            "en": "Speak Spanish the whole lunch"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Det är jobbigt och du letar efter ord. Men han slappnar av och berättar vad Spanien egentligen kan tänka sig.",
+            "en": "It's hard work and you search for words. But he relaxes and tells you what Spain could really accept."
+          }
+        ],
+        [
+          {
+            "sv": "Ta det på engelska, säkrast så",
+            "en": "Stick to English, it's safer"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Ni förstår varandra, men det blir lite formellt. Språket är halva förtroendet.",
+            "en": "You understand each other, but it stays a bit formal. Language is half the trust."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "di2"
+    },
+    {
+      "tm": "17:30",
+      "sc": "office",
+      "x": {
+        "sv": "Ett mejl från UD i Stockholm: om två år roterar du. Alternativen är Nairobi, Bryssel eller hem till Stockholm.",
+        "en": "An email from the ministry in Stockholm: in two years you rotate. The options are Nairobi, Brussels, or home to Stockholm."
+      },
+      "pet": {
+        "sv": "Nairobi har marabustorkar. Mina kusiner. Typ.",
+        "en": "Nairobi has marabou storks. My cousins. Sort of."
+      },
+      "c": [
+        [
+          {
+            "sv": "Nairobi: nytt land, nytt språk, nya frågor",
+            "en": "Nairobi: new country, new language, new issues"
+          },
+          "sun",
+          {
+            "e": -2
+          },
+          "A",
+          {
+            "sv": "Spännande. Men din sambo måste säga upp sig igen, och vännerna i Madrid blir kvar här. Det här jobbet kostar.",
+            "en": "Exciting. But your partner has to quit their job again, and your Madrid friends stay here. This job has a cost."
+          }
+        ],
+        [
+          {
+            "sv": "Hem till Stockholm ett tag",
+            "en": "Home to Stockholm for a while"
+          },
+          "home",
+          {
+            "e": 2
+          },
+          "C",
+          {
+            "sv": "Lugnare, och man behöver UD-åren också för att bli bra. Diplomater växlar mellan ute och hemma hela karriären.",
+            "en": "Calmer, and you need ministry years too to get good. Diplomats switch between abroad and home their whole career."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "di3"
+    },
+    {
+      "tm": "20:00",
+      "sc": "street",
+      "x": {
+        "sv": "Mottagning hos ambassadören för spanska företag som gör affärer med Sverige. Ja, det räknas som jobb.",
+        "en": "A reception at the ambassador's residence for Spanish companies doing business with Sweden. Yes, it counts as work."
+      },
+      "pet": {
+        "sv": "Kanapéer. Det här är mitt jobb nu.",
+        "en": "Canapés. This is my job now."
+      },
+      "c": [
+        [
+          {
+            "sv": "Mingla och samla visitkort",
+            "en": "Mingle and collect business cards"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "E",
+          {
+            "sv": "Tre nya kontakter. En av dem kommer du att ringa om ett år när något brinner. Bokstavligt talat, kanske.",
+            "en": "Three new contacts. You'll call one of them in a year when something's on fire. Maybe literally."
+          }
+        ],
+        [
+          {
+            "sv": "Gå hem efter en timme",
+            "en": "Go home after an hour"
+          },
+          "sleep",
+          {
+            "e": 4
+          },
+          "S",
+          {
+            "sv": "Helt OK. Ingen märker det. Men det är på de här kvällarna som kontakterna byggs.",
+            "en": "Completely fine. Nobody notices. But these are the evenings when contacts get built."
+          }
+        ]
+      ]
+    }
+  ]
+}

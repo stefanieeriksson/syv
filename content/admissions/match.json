@@ -50,7 +50,8 @@
     "internationell ekonomi",
     "international business",
     "!arkivarie",
-    "!human resources"
+    "!human resources",
+    "ekonomutbildning"
   ],
   "revisor": [
     "ekonomprogram",
@@ -73,7 +74,8 @@
   ],
   "beteende": [
     "beteendevetar",
-    "beteendevetensk"
+    "beteendevetensk",
+    "kandidatprogram i psykologi"
   ],
   "psykolog": [
     "psykologprogram"
@@ -98,7 +100,15 @@
     "software engineering",
     "webbutveckling",
     "mjukvaru",
-    "!bioinformatik"
+    "!bioinformatik",
+    "webbprogramm",
+    "systemutveckl",
+    "programvaruteknik",
+    "ekonomi och it",
+    "it och ekonomi",
+    "management med it",
+    "digital tjänsteutveckling",
+    "digital informationsdesign"
   ],
   "datasci": [
     "data science",
@@ -122,7 +132,9 @@
     "\\bhr\\b",
     "human resource",
     "personal- och arbetsliv",
-    "personal och arbetsliv"
+    "personal och arbetsliv",
+    "personal, arbete och organisation",
+    "personalutveckl"
   ],
   "handlagg": [
     "samhällsvetar",
@@ -130,7 +142,9 @@
     "förvaltar",
     "politices kandidat",
     "statsvetar",
-    "!ingång för samhällsvetare"
+    "!ingång för samhällsvetare",
+    "förvaltningsprogram",
+    "sociolog"
   ],
   "utredare": [
     "samhällsvetar",
@@ -140,7 +154,13 @@
     "statsvetar",
     "!arkivarie",
     "!journalistik",
-    "!ingång för samhällsvetare"
+    "!ingång för samhällsvetare",
+    "sociolog",
+    "freds",
+    "konfliktvetenskap",
+    "globala studier",
+    "internationella relationer",
+    "praktisk filosofi, politik och ekonomi"
   ],
   "sjoing": [
     "sjöingenjör"
@@ -303,5 +323,33 @@
     "industridesign",
     "teknisk design",
     "design och produktutveckling"
+  ],
+  "vardadm": [
+    "vårdadministrat",
+    "medicinsk sekreterare"
+  ],
+  "diplomat": [
+    "internationella relationer",
+    "freds- och konflikt",
+    "statsvetenskap",
+    "europaprogrammet",
+    "politices kandidat",
+    "!arkivarie",
+    "!journalistik"
+  ],
+  "sida": [
+    "globala studier",
+    "utvecklingsstudier",
+    "freds- och utveckling",
+    "globala utvecklings",
+    "internationella samhällsvetar"
+  ],
+  "euhandl": [
+    "europaprogram",
+    "europastudier",
+    "europakunskap",
+    "statsvetenskap",
+    "!arkivarie",
+    "!journalistik"
   ]
 }

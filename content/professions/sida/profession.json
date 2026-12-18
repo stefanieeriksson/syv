@@ -1,0 +1,197 @@
+{
+  "playable": true,
+  "t": "Programhandläggare, bistånd",
+  "sub": {
+    "sv": "Pengar som ska göra skillnad, på riktigt",
+    "en": "Money that has to make a real difference"
+  },
+  "sec": "social",
+  "r": "SEI",
+  "s": [
+    "people",
+    "data",
+    "ideas"
+  ],
+  "fc": "crowded",
+  "does": {
+    "sv": "Välja vilka projekt i andra länder som ska få pengar, hålla kontakten med partnerorganisationerna där, och ta reda på om det faktiskt blev bättre. Mycket skärm och Excel, några resor om året.",
+    "en": "Choose which projects in other countries get money, keep in touch with the partner organisations there, and find out whether things actually got better. Lots of screen time and spreadsheets, a few trips a year."
+  },
+  "workplaces": [
+    "hjalporg",
+    "ud"
+  ],
+  "hobbies": [
+    "community",
+    "debate",
+    "translate"
+  ],
+  "gear": "cap",
+  "pay": {
+    "sv": "Runt 32 000 kr som ny, 38 000–45 000 kr med erfarenhet. Ideella organisationer betalar ofta lite mindre än myndigheter.",
+    "en": "Around 32,000 kr as a new starter, 38,000–45,000 kr with experience. Non-profits often pay a bit less than government agencies."
+  },
+  "hours": {
+    "sv": "Kontorstider, plus tidiga eller sena möten med partner i andra tidszoner. Resor några veckor om året.",
+    "en": "Office hours, plus early or late meetings with partners in other time zones. Trips a few weeks a year."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Globala studier eller freds- och utvecklingsstudier (3 år, t.ex. Göteborg, Uppsala eller Lund)",
+            "en": "Global studies or peace and development studies (3 years, e.g. Gothenburg, Uppsala or Lund)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Praktik eller volontärjobb på en hjälporganisation",
+            "en": "An internship or volunteer job at an aid organisation"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Programhandläggare",
+            "en": "Programme officer"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Globala studier (3 år)",
+            "en": "Global studies (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Master i utvecklingsstudier (2 år)",
+            "en": "Master's in development studies (2 years)"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "FN:s program för unga akademiker (JPO), som Sida betalar för",
+            "en": "The UN's programme for young graduates (JPO), funded by Sida"
+          }
+        },
+        {
+          "y": 7,
+          "l": {
+            "sv": "Bistånd på FN, Sida eller en stor organisation",
+            "en": "Aid work at the UN, Sida or a large organisation"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Bli sjuksköterska, ingenjör eller socionom först",
+            "en": "Become a nurse, engineer or social worker first"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Jobba ute på fältet i ett projekt",
+            "en": "Work in the field on a project"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Programhandläggare som kan verkligheten på plats",
+            "en": "A programme officer who knows the reality on the ground"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "diplomat",
+    "euhandl",
+    "socionom",
+    "utredare",
+    "folkh"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "globala studier",
+      "en": "global studies"
+    },
+    "p": [
+      {
+        "to": "euhandl",
+        "e": 0,
+        "x": {
+          "sv": "Samma sorts ansökningar och uppföljning, fast med EU-pengar i Sverige.",
+          "en": "The same kind of applications and follow-up, but with EU money in Sweden."
+        }
+      },
+      {
+        "to": "diplomat",
+        "e": 1,
+        "x": {
+          "sv": "Med ett språk till kan du söka UD:s diplomatprogram.",
+          "en": "With one more language you can apply to the ministry's diplomat programme."
+        }
+      },
+      {
+        "to": "utredare",
+        "e": 0,
+        "x": {
+          "sv": "Utreda och analysera på en myndighet eller ett forskningsinstitut.",
+          "en": "Investigate and analyse at an agency or a research institute."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Integration och mottagande",
+          "en": "Integration and refugee reception"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Kommunen behöver folk som förstår hur det är att komma från ett annat land.",
+          "en": "Councils need people who understand what it's like to come from another country."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Hållbarhet i företag",
+          "en": "Sustainability in companies"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Kolla att leverantörer i andra länder inte använder barnarbete.",
+          "en": "Check that suppliers in other countries don't use child labour."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

@@ -1,0 +1,404 @@
+{
+  "si1": {
+    "g": "weigh",
+    "n": {
+      "sv": "Tre ansökningar",
+      "en": "Three applications"
+    },
+    "conn": {
+      "sv": "…ska välja vad klassen gör med pengarna från kakförsäljningen, och alla har ett förslag.",
+      "en": "…have to choose what the class does with the bake sale money, and everyone has an idea."
+    },
+    "how": {
+      "sv": "Tre projekt, pengar till ett. Ställ in vad som är viktigast, se vilket projekt som vinner, och välj.",
+      "en": "Three projects, money for one. Set what matters most, see which project wins, and choose."
+    },
+    "crit": [
+      {
+        "k": "eff",
+        "n": {
+          "sv": "Många får det bättre",
+          "en": "Many people better off"
+        }
+      },
+      {
+        "k": "hall",
+        "n": {
+          "sv": "Fortsätter när pengarna tar slut",
+          "en": "Keeps going when the money runs out"
+        }
+      },
+      {
+        "k": "lok",
+        "n": {
+          "sv": "Folk på plats bestämmer",
+          "en": "Local people decide"
+        }
+      },
+      {
+        "k": "risk",
+        "n": {
+          "sv": "Låg risk",
+          "en": "Low risk"
+        }
+      }
+    ],
+    "opts": [
+      {
+        "n": {
+          "sv": "Barnmorskor i byarna",
+          "en": "Village midwives"
+        },
+        "v": {
+          "eff": 3,
+          "hall": 5,
+          "lok": 5,
+          "risk": 4
+        },
+        "tag": {
+          "sv": "Utbilda 40 lokala barnmorskor, som stannar i byarna",
+          "en": "Train 40 local midwives, who stay in the villages"
+        },
+        "after": {
+          "sv": "Inte lika synligt som ett bygge, men kunskapen stannar kvar. Om fem år föder kvinnor säkrare i 30 byar.",
+          "en": "Not as visible as a building, but the knowledge stays. In five years women will give birth more safely in 30 villages."
+        }
+      },
+      {
+        "n": {
+          "sv": "Brunnar i 12 byar",
+          "en": "Wells in 12 villages"
+        },
+        "v": {
+          "eff": 5,
+          "hall": 2,
+          "lok": 2,
+          "risk": 3
+        },
+        "tag": {
+          "sv": "Rent vatten direkt, men vem lagar pumparna sen?",
+          "en": "Clean water right away, but who fixes the pumps later?"
+        },
+        "after": {
+          "sv": "Rent vatten till tusentals direkt. Men utan någon i byn som kan laga pumparna står hälften still om tre år. Det har hänt förr.",
+          "en": "Clean water for thousands straight away. But without someone in the village who can fix the pumps, half of them stand still in three years. It's happened before."
+        }
+      },
+      {
+        "n": {
+          "sv": "Ett nytt sjukhus",
+          "en": "A new hospital"
+        },
+        "v": {
+          "eff": 4,
+          "hall": 1,
+          "lok": 1,
+          "risk": 1
+        },
+        "tag": {
+          "sv": "Byggs av ett svenskt företag, invigs med band och sax",
+          "en": "Built by a Swedish company, opened with a ribbon and scissors"
+        },
+        "fail": 1,
+        "after": {
+          "sv": "Sjukhuset blir fint, men ingen har budget för personal och el. Efter två år används det som lager. Byggnader är lätta, drift är svårt.",
+          "en": "The hospital looks great, but nobody has a budget for staff and electricity. After two years it's used as a warehouse. Buildings are easy, running costs are hard."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Biståndsfolk har lärt sig den hårda vägen att det som är lätt att fotografera inte alltid är det som håller. Frågan är alltid: vem äger det här när vi går hem, och har de råd att driva det?",
+      "en": "Aid workers have learned the hard way that what's easy to photograph isn't always what lasts. The question is always: who owns this when we leave, and can they afford to run it?"
+    }
+  },
+  "si2": {
+    "g": "data",
+    "n": {
+      "sv": "Funkade det?",
+      "en": "Did it work?"
+    },
+    "title": {
+      "sv": "Cykelprojektet: 500 cyklar till flickor med lång skolväg",
+      "en": "The bike project: 500 bikes for girls with a long way to school"
+    },
+    "conn": {
+      "sv": "…testar ett nytt pluggknep och undrar om det var knepet eller bara att provet var lätt.",
+      "en": "…try a new study trick and wonder whether it was the trick or just an easy test."
+    },
+    "how": {
+      "sv": "Byt vy med knapparna och svara på frågorna. Fråga dig hela tiden: vad hade hänt utan projektet?",
+      "en": "Switch view with the buttons and answer the questions. Keep asking yourself: what would have happened without the project?"
+    },
+    "views": [
+      {
+        "n": {
+          "sv": "Projektskolan",
+          "en": "Project school"
+        },
+        "unit": "%",
+        "bars": [
+          {
+            "l": {
+              "sv": "Närvaro före",
+              "en": "Attendance before"
+            },
+            "v": 61
+          },
+          {
+            "l": {
+              "sv": "Närvaro efter",
+              "en": "Attendance after"
+            },
+            "v": 78,
+            "hi": 1
+          }
+        ]
+      },
+      {
+        "n": {
+          "sv": "Skola utan cyklar",
+          "en": "School without bikes"
+        },
+        "unit": "%",
+        "bars": [
+          {
+            "l": {
+              "sv": "Närvaro före",
+              "en": "Attendance before"
+            },
+            "v": 60
+          },
+          {
+            "l": {
+              "sv": "Närvaro efter",
+              "en": "Attendance after"
+            },
+            "v": 70
+          }
+        ],
+        "note": {
+          "sv": "En liknande skola i grannbyn, som inte fick några cyklar.",
+          "en": "A similar school in the next village, which got no bikes."
+        }
+      },
+      {
+        "n": {
+          "sv": "Vad rapporten räknar",
+          "en": "What the report counts"
+        },
+        "bars": [
+          {
+            "l": {
+              "sv": "Utdelade cyklar",
+              "en": "Bikes handed out"
+            },
+            "v": 500
+          },
+          {
+            "l": {
+              "sv": "Cyklar som används efter ett år",
+              "en": "Bikes still used after a year"
+            },
+            "v": 410
+          },
+          {
+            "l": {
+              "sv": "Utbildade cykelmekaniker",
+              "en": "Trained bike mechanics"
+            },
+            "v": 12
+          }
+        ]
+      }
+    ],
+    "qs": [
+      {
+        "view": 0,
+        "q": {
+          "sv": "Ökade närvaron i projektskolan?",
+          "en": "Did attendance go up at the project school?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja, från 61 till 78 procent",
+              "en": "Yes, from 61 to 78 percent"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Nej",
+              "en": "No"
+            }
+          },
+          {
+            "t": {
+              "sv": "Det går inte att se",
+              "en": "You can't tell"
+            }
+          }
+        ],
+        "why": {
+          "sv": "17 procentenheter upp. Ser bra ut. Men är det cyklarna?",
+          "en": "Up 17 percentage points. Looks good. But is it the bikes?"
+        }
+      },
+      {
+        "view": 1,
+        "q": {
+          "sv": "Hur stor del av ökningen beror troligen på cyklarna?",
+          "en": "How much of the rise is probably down to the bikes?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Allt, 17 procentenheter",
+              "en": "All of it, 17 points"
+            }
+          },
+          {
+            "t": {
+              "sv": "Ungefär 7 procentenheter, resten hade hänt ändå",
+              "en": "About 7 points, the rest would have happened anyway"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Ingenting",
+              "en": "Nothing"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Närvaron steg med 10 i skolan utan cyklar också, kanske för att skolmaten blev bättre i hela området. Skillnaden, ungefär 7, är det cyklarna troligen gjorde.",
+          "en": "Attendance rose by 10 at the school without bikes too, maybe because school meals improved across the area. The difference, about 7, is what the bikes probably did."
+        }
+      },
+      {
+        "view": 2,
+        "claim": {
+          "sv": "”500 cyklar = 500 flickor i skolan!”",
+          "en": "\"500 bikes = 500 girls in school!\""
+        },
+        "q": {
+          "sv": "Stämmer rubriken i årsrapporten?",
+          "en": "Is the annual report's headline right?"
+        },
+        "o": [
+          {
+            "t": {
+              "sv": "Ja",
+              "en": "Yes"
+            }
+          },
+          {
+            "t": {
+              "sv": "Nej, den räknar cyklar, inte flickor som faktiskt går i skolan mer",
+              "en": "No, it counts bikes, not girls who actually go to school more"
+            },
+            "ok": 1
+          },
+          {
+            "t": {
+              "sv": "Ja, om alla cyklar används",
+              "en": "Yes, if all the bikes are used"
+            }
+          }
+        ],
+        "why": {
+          "sv": "Att dela ut något är inte samma sak som att det gjorde skillnad. Bra uppföljning mäter vad som hände med människorna, inte hur mycket som delades ut.",
+          "en": "Handing something out isn't the same as it making a difference. Good follow-up measures what happened to people, not how much was handed out."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "En programhandläggare frågar alltid: jämfört med vad? Utan en jämförelse går det inte att veta om projektet gjorde skillnad, eller om det bara var ett bra år.",
+      "en": "A programme officer always asks: compared with what? Without a comparison you can't know whether the project made a difference, or it was just a good year."
+    }
+  },
+  "si3": {
+    "g": "spot",
+    "n": {
+      "sv": "Budgeten",
+      "en": "The budget"
+    },
+    "conn": {
+      "sv": "…går igenom klassresekassan och undrar varför ”diverse” är den största posten.",
+      "en": "…go through the class-trip fund and wonder why \"miscellaneous\" is the biggest item."
+    },
+    "how": {
+      "sv": "En ny partner har skickat sin budget för ett litet skolprojekt. Hitta raderna som du måste fråga om innan pengarna betalas ut.",
+      "en": "A new partner has sent the budget for a small school project. Find the lines you have to ask about before the money is paid out."
+    },
+    "title": {
+      "sv": "Budget: läromedel till 15 skolor, 1 år",
+      "en": "Budget: learning materials for 15 schools, 1 year"
+    },
+    "paper": "contract",
+    "doc": [
+      {
+        "t": {
+          "sv": "Skolböcker och skrivmaterial till 15 skolor: 210 000 kr.",
+          "en": "Textbooks and stationery for 15 schools: 210,000 kr."
+        }
+      },
+      {
+        "t": {
+          "sv": "Fortbildning för 60 lärare, tre helger: 85 000 kr.",
+          "en": "Training for 60 teachers, three weekends: 85,000 kr."
+        }
+      },
+      {
+        "t": {
+          "sv": "Tre nya Land Cruisers till kontoret: 1 400 000 kr.",
+          "en": "Three new Land Cruisers for the office: 1,400,000 kr."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Tre dyra bilar till ett litet läromedelsprojekt? Bilarna kostar mer än allt annat tillsammans.",
+          "en": "Three expensive cars for a small materials project? The cars cost more than everything else combined."
+        }
+      },
+      {
+        "t": {
+          "sv": "Lön till en projektkoordinator: 120 000 kr.",
+          "en": "Salary for a project coordinator: 120,000 kr."
+        }
+      },
+      {
+        "t": {
+          "sv": "Konsultarvode till ett bolag som ägs av direktörens bror: 95 000 kr.",
+          "en": "Consulting fee to a company owned by the director's brother: 95,000 kr."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Jäv: pengarna går till släkt. Det kan vara okej, men måste upphandlas öppet och förklaras.",
+          "en": "Conflict of interest: money going to family. It might be fine, but it has to be openly tendered and explained."
+        }
+      },
+      {
+        "t": {
+          "sv": "Revision av en extern revisor: 25 000 kr.",
+          "en": "Audit by an external auditor: 25,000 kr."
+        }
+      },
+      {
+        "t": {
+          "sv": "Diverse kostnader: 180 000 kr.",
+          "en": "Miscellaneous costs: 180,000 kr."
+        },
+        "bad": 1,
+        "why": {
+          "sv": "Nästan lika mycket som skolböckerna, och ingen förklaring. Vad är det?",
+          "en": "Almost as much as the textbooks, and no explanation. What is it?"
+        }
+      }
+    ],
+    "pro": {
+      "sv": "De flesta partner är ärliga, och det är därför man granskar alla lika noga: så att pengarna går dit de ska, och så att den som gör rätt inte misstänkliggörs. Att fråga är inte att anklaga.",
+      "en": "Most partners are honest, and that's exactly why you check everyone equally carefully: so the money goes where it should, and so those who do things right aren't under suspicion. Asking isn't accusing."
+    }
+  }
+}

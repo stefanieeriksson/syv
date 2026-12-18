@@ -1,0 +1,180 @@
+{
+  "playable": true,
+  "t": "Vårdadministratör",
+  "sub": {
+    "sv": "Ordning i vården, bakom kulisserna",
+    "en": "Keeps healthcare running, behind the scenes"
+  },
+  "sec": "vard",
+  "r": "CSI",
+  "s": [
+    "desk",
+    "data",
+    "people"
+  ],
+  "fc": "sun",
+  "does": {
+    "sv": "Skriva journaler från läkarnas diktat, boka patienter så att det går ihop, svara i telefon och veta exakt vad som får sägas till vem. Utan dig hittar ingen något i journalen.",
+    "en": "Write up patient records from the doctors' dictation, book patients so the day adds up, answer the phone and know exactly what can be said to whom. Without you, nobody finds anything in the records."
+  },
+  "workplaces": [
+    "molndalsjh",
+    "sahlgrenska",
+    "vardcentral",
+    "ostra"
+  ],
+  "hobbies": [
+    "translate",
+    "playlist",
+    "friends"
+  ],
+  "gear": "headset",
+  "pay": {
+    "sv": "Runt 30 000 kr som ny, 33 000–37 000 kr med erfarenhet.",
+    "en": "Around 30,000 kr as a new starter, 33,000–37,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Mest dagtid, vardagar. Akuten och vissa avdelningar har kvällspass.",
+    "en": "Mostly daytime on weekdays. A&E and some wards have evening shifts."
+  },
+  "req": {
+    "sv": "Gymnasieexamen räcker för YH-utbildningen. Högskoleprogrammet kräver grundläggande behörighet. Kolla yrkeshogskolan.se och antagning.se.",
+    "en": "A secondary school diploma is enough for the vocational (YH) programme. The university programme needs basic eligibility. Check yrkeshogskolan.se and antagning.se."
+  },
+  "routes": [
+    {
+      "k": "yh",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "YH: vårdadministratör / medicinsk sekreterare (2 år, med praktik)",
+            "en": "Vocational: healthcare administrator / medical secretary (2 years, with placements)"
+          }
+        },
+        {
+          "y": 2,
+          "l": {
+            "sv": "Vårdadministratör på sjukhus eller vårdcentral",
+            "en": "Healthcare administrator at a hospital or health centre"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Vårdadministrativa programmet (3 år, på distans)",
+            "en": "Healthcare administration programme (3 years, distance learning)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Vårdadministratör, ofta med mer ansvar för system och kvalitet",
+            "en": "Healthcare administrator, often with more responsibility for systems and quality"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Jobba som undersköterska några år",
+            "en": "Work as a nursing assistant for a few years"
+          }
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "YH: vårdadministratör (2 år)",
+            "en": "Vocational: healthcare administrator (2 years)"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Vårdadministratör som kan vården inifrån",
+            "en": "A healthcare administrator who knows care from the inside"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "sjukskot",
+    "lakare",
+    "handlagg",
+    "bma",
+    "systemvet"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "vårdadministratörsutbildningen",
+      "en": "the healthcare administration programme"
+    },
+    "p": [
+      {
+        "to": null,
+        "t": {
+          "sv": "Läkarsekreterare på privat klinik",
+          "en": "Medical secretary at a private clinic"
+        },
+        "e": 0,
+        "x": {
+          "sv": "Samma jobb, ofta mindre ställe och närmare patienterna.",
+          "en": "The same job, often a smaller place and closer to the patients."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Systemförvaltare för journalsystemet",
+          "en": "Journal system administrator"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Du kan systemet bäst av alla. Regionen behöver folk som får det att funka.",
+          "en": "You know the system better than anyone. The region needs people who make it work."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Kodare och statistik",
+          "en": "Coding and statistics"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Sätt rätt diagnoskoder så att vården får rätt pengar och forskarna rätt siffror.",
+          "en": "Set the right diagnosis codes so healthcare gets the right money and researchers the right numbers."
+        }
+      },
+      {
+        "to": "systemvet",
+        "e": 2,
+        "x": {
+          "sv": "Med en högskoleutbildning i IT: bygg nästa journalsystem.",
+          "en": "With an IT degree: build the next journal system."
+        }
+      },
+      {
+        "to": "sjukskot",
+        "e": 2,
+        "x": {
+          "sv": "Många som börjat i receptionen läser vidare till sjuksköterska.",
+          "en": "Many who start on the front desk go on to train as nurses."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

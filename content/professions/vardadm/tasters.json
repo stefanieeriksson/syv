@@ -1,0 +1,514 @@
+{
+  "va1": {
+    "g": "bins",
+    "n": {
+      "sv": "Diktatet",
+      "en": "The dictation"
+    },
+    "conn": {
+      "sv": "…sorterar anteckningarna från en lektion under rätt rubriker innan provet.",
+      "en": "…sort your notes from a lesson under the right headings before a test."
+    },
+    "how": {
+      "sv": "Läkaren har dikterat en journalanteckning huller om buller. Dra varje mening till rätt rubrik i journalen.",
+      "en": "The doctor dictated a journal note in a jumble. Drag each sentence to the right heading in the record."
+    },
+    "bins": [
+      {
+        "id": "ana",
+        "n": {
+          "sv": "Anamnes: vad patienten berättar",
+          "en": "History: what the patient says"
+        },
+        "c": "#9fc2ff"
+      },
+      {
+        "id": "sta",
+        "n": {
+          "sv": "Status: vad läkaren ser och känner",
+          "en": "Findings: what the doctor sees and feels"
+        },
+        "c": "#7fe0c2"
+      },
+      {
+        "id": "bed",
+        "n": {
+          "sv": "Bedömning: vad läkaren tror",
+          "en": "Assessment: what the doctor thinks"
+        },
+        "c": "#ffd34d"
+      },
+      {
+        "id": "atg",
+        "n": {
+          "sv": "Åtgärd: vad som händer nu",
+          "en": "Plan: what happens next"
+        },
+        "c": "#ffa3cf"
+      }
+    ],
+    "items": [
+      {
+        "t": {
+          "sv": "Föll på isen utanför Ica i går kväll och tog emot sig med höger hand.",
+          "en": "Fell on the ice outside the supermarket last night and landed on her right hand."
+        },
+        "a": "ana",
+        "k": {
+          "sv": "Det hon berättar om vad som hände. Anamnes.",
+          "en": "What she tells you about what happened. History."
+        }
+      },
+      {
+        "t": {
+          "sv": "Tar blodförtunnande medicin.",
+          "en": "Takes blood-thinning medication."
+        },
+        "a": "ana",
+        "k": {
+          "sv": "Hennes mediciner hör till det hon berättar.",
+          "en": "Her medicines are part of what she tells you."
+        }
+      },
+      {
+        "t": {
+          "sv": "Svullen och öm över höger handled.",
+          "en": "Swollen and tender over the right wrist."
+        },
+        "a": "sta",
+        "k": {
+          "sv": "Det läkaren ser och känner. Status.",
+          "en": "What the doctor sees and feels. Findings."
+        }
+      },
+      {
+        "t": {
+          "sv": "Känsel och blodcirkulation i fingrarna är normala.",
+          "en": "Feeling and circulation in the fingers are normal."
+        },
+        "a": "sta",
+        "k": {
+          "sv": "En undersökning läkaren gör. Status.",
+          "en": "An examination the doctor does. Findings."
+        }
+      },
+      {
+        "t": {
+          "sv": "Bruten handled, men benbitarna sitter kvar på plats.",
+          "en": "Broken wrist, but the bone fragments are still in place."
+        },
+        "a": "bed",
+        "k": {
+          "sv": "Läkarens slutsats av allt det andra. Bedömning.",
+          "en": "The doctor's conclusion from everything else. Assessment."
+        }
+      },
+      {
+        "t": {
+          "sv": "Behöver inte opereras.",
+          "en": "Doesn't need an operation."
+        },
+        "a": "bed",
+        "k": {
+          "sv": "Också en del av bedömningen.",
+          "en": "Also part of the assessment."
+        }
+      },
+      {
+        "t": {
+          "sv": "Gips i fem veckor.",
+          "en": "Plaster cast for five weeks."
+        },
+        "a": "atg",
+        "k": {
+          "sv": "Det som ska göras. Åtgärd.",
+          "en": "What will be done. Plan."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ny röntgen om en vecka, tid skickas hem.",
+          "en": "New X-ray in a week, appointment sent home."
+        },
+        "a": "atg",
+        "k": {
+          "sv": "Och den tiden är det du som bokar.",
+          "en": "And you're the one who books that appointment."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Journalen följer samma ordning överallt, så att en läkare som aldrig träffat patienten hittar rätt på tio sekunder. En vårdadministratör ser till att den ordningen håller, även när läkaren pratar fort och hoppar fram och tillbaka.",
+      "en": "Patient records follow the same order everywhere, so a doctor who has never met the patient finds the right thing in ten seconds. A healthcare administrator keeps that order, even when the doctor talks fast and jumps back and forth."
+    }
+  },
+  "va2": {
+    "g": "booking",
+    "n": {
+      "sv": "Eftermiddagen",
+      "en": "The afternoon"
+    },
+    "conn": {
+      "sv": "…ska få ihop träning, plugg och jobb samma vecka och märker att allt inte får plats.",
+      "en": "…try to fit training, studying and a part-time job into the same week and notice it doesn't all fit."
+    },
+    "how": {
+      "sv": "Doktor Linds eftermiddag ska bokas. Välj en patient och tryck på en tid. Några kan inte vänta, och några kan inte komma när som helst. Får något inte plats kan du flytta det till i morgon.",
+      "en": "Book Dr Lind's afternoon. Pick a patient and tap a time. Some can't wait, and some can't come at just any time. If something doesn't fit, you can move it to tomorrow."
+    },
+    "start": "13:00",
+    "step": 15,
+    "slots": 14,
+    "blocked": [
+      {
+        "at": 4,
+        "len": 2,
+        "n": {
+          "sv": "Röntgenronden",
+          "en": "X-ray round"
+        }
+      }
+    ],
+    "pts": [
+      {
+        "id": "elias",
+        "n": {
+          "sv": "Elias, 15",
+          "en": "Elias, 15"
+        },
+        "len": 2,
+        "before": 4,
+        "stay": 1,
+        "c": "#ff8a7f",
+        "rule": {
+          "sv": "Fotbollsskada, kanske bruten fot. Måste få en tid före röntgenronden.",
+          "en": "Football injury, maybe a broken foot. Has to be seen before the X-ray round."
+        },
+        "why": {
+          "sv": "Den som kan ha en bruten fot kan inte vänta till i morgon.",
+          "en": "Someone who might have a broken foot can't wait until tomorrow."
+        }
+      },
+      {
+        "id": "amina",
+        "n": {
+          "sv": "Amina, med tolk",
+          "en": "Amina, with interpreter"
+        },
+        "len": 2,
+        "at": 6,
+        "stay": 1,
+        "c": "#9fc2ff",
+        "rule": {
+          "sv": "Tolken är bokad klockan 14:30, och bara då.",
+          "en": "The interpreter is booked for 14:30, and only then."
+        },
+        "why": {
+          "sv": "Tolkar är svåra att få tag i. Tiden bestäms av tolken.",
+          "en": "Interpreters are hard to get. The interpreter's time decides."
+        }
+      },
+      {
+        "id": "lena",
+        "n": {
+          "sv": "Lena, efter knäoperation",
+          "en": "Lena, after knee surgery"
+        },
+        "len": 2,
+        "after": 8,
+        "stay": 1,
+        "c": "#7fe0c2",
+        "rule": {
+          "sv": "Kommer med färdtjänst och är här tidigast 15:00.",
+          "en": "Comes by mobility service taxi and is here 15:00 at the earliest."
+        },
+        "why": {
+          "sv": "Färdtjänsten kör när den kör.",
+          "en": "The mobility service runs when it runs."
+        }
+      },
+      {
+        "id": "maja",
+        "n": {
+          "sv": "Maja, 8",
+          "en": "Maja, 8"
+        },
+        "len": 1,
+        "after": 8,
+        "stay": 1,
+        "c": "#ffd34d",
+        "rule": {
+          "sv": "Kontroll efter armbrott. Skolan slutar 14:30, så tidigast 15:00.",
+          "en": "Check-up after a broken arm. School ends at 14:30, so 15:00 at the earliest."
+        },
+        "why": {
+          "sv": "Annars får hon missa skolan, och pappan jobbet.",
+          "en": "Otherwise she misses school, and her dad misses work."
+        }
+      },
+      {
+        "id": "ali",
+        "n": {
+          "sv": "Ali",
+          "en": "Ali"
+        },
+        "len": 1,
+        "stay": 1,
+        "c": "#c9a3ff",
+        "rule": {
+          "sv": "Såret efter operationen ska kollas i dag. Vilken tid som helst.",
+          "en": "The surgery wound must be checked today. Any time."
+        },
+        "why": {
+          "sv": "Ett sår kan bli infekterat. Det ska kollas i dag.",
+          "en": "A wound can get infected. It has to be checked today."
+        }
+      },
+      {
+        "id": "sven",
+        "n": {
+          "sv": "Sven",
+          "en": "Sven"
+        },
+        "len": 1,
+        "c": "#b8c4cf",
+        "rule": {
+          "sv": "Ska ta av gipset. Går att flytta till i morgon.",
+          "en": "Getting his cast off. Can be moved to tomorrow."
+        }
+      },
+      {
+        "id": "gunnar",
+        "n": {
+          "sv": "Gunnar",
+          "en": "Gunnar"
+        },
+        "len": 3,
+        "c": "#ffb070",
+        "rule": {
+          "sv": "Nybesök, ont i höften sedan ett år. Går att flytta, men ring honom.",
+          "en": "New patient, hip pain for a year. Can be moved, but call him."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Ett bra schema börjar med det som inte går att flytta: det akuta, tolken, färdtjänsten. Sen fyller man på. Och när något måste flyttas ringer man patienten själv, i stället för att låta hen sitta i väntrummet och undra.",
+      "en": "A good schedule starts with what can't move: the urgent case, the interpreter, the mobility taxi. Then you fill in the rest. And when something has to move, you call the patient yourself instead of letting them sit in the waiting room wondering."
+    }
+  },
+  "va3": {
+    "g": "stamp",
+    "n": {
+      "sv": "Får jag lämna ut det?",
+      "en": "Can I share this?"
+    },
+    "conn": {
+      "sv": "…får en fråga om en kompis i chatten och vet att det inte är din sak att berätta.",
+      "en": "…get asked about a friend in the group chat and know it isn't yours to tell."
+    },
+    "how": {
+      "sv": "Folk vill ha uppgifter ur journalen. Läs reglerna och bestäm, en förfrågan i taget. (Reglerna är förenklade.)",
+      "en": "People want information from patient records. Read the rules and decide, one request at a time. (The rules are simplified.)"
+    },
+    "rules": [
+      {
+        "sv": "Allt i journalen är sekretess. Även för familjen.",
+        "en": "Everything in the records is confidential. Even from family."
+      },
+      {
+        "sv": "Patienten själv får läsa sin journal.",
+        "en": "Patients may read their own records."
+      },
+      {
+        "sv": "Med patientens samtycke får du lämna ut det som behövs.",
+        "en": "With the patient's consent you may share what's needed."
+      },
+      {
+        "sv": "Är du osäker frågar du ansvarig läkare.",
+        "en": "If you're unsure, ask the responsible doctor."
+      }
+    ],
+    "btns": [
+      {
+        "id": "yes",
+        "n": {
+          "sv": "Lämna ut",
+          "en": "Share it"
+        },
+        "c": "#14b37d"
+      },
+      {
+        "id": "ask",
+        "n": {
+          "sv": "Fråga läkaren",
+          "en": "Ask the doctor"
+        },
+        "c": "#f5a623"
+      },
+      {
+        "id": "no",
+        "n": {
+          "sv": "Nej, sekretess",
+          "en": "No, confidential"
+        },
+        "c": "#ef5f50"
+      }
+    ],
+    "cases": [
+      {
+        "t": {
+          "sv": "Patienten vill ha en kopia av sin journal",
+          "en": "A patient wants a copy of her own records"
+        },
+        "lines": [
+          {
+            "sv": "Legitimerar sig i receptionen.",
+            "en": "Shows ID at the front desk."
+          },
+          {
+            "sv": "Gäller hennes knäoperation i våras.",
+            "en": "It's about her knee operation in the spring."
+          },
+          {
+            "sv": "Inget i den har läkaren markerat.",
+            "en": "The doctor hasn't flagged anything in it."
+          }
+        ],
+        "a": "yes",
+        "k": {
+          "sv": "Det är hennes journal. Hon har rätt att läsa den.",
+          "en": "They're her records. She has the right to read them."
+        }
+      },
+      {
+        "t": {
+          "sv": "En pappa vill veta vad hans dotter, 17, sökt för",
+          "en": "A dad wants to know what his 17-year-old daughter came in for"
+        },
+        "lines": [
+          {
+            "sv": "Han ringer och låter orolig.",
+            "en": "He calls and sounds worried."
+          },
+          {
+            "sv": "Dottern har inte sagt att han får veta.",
+            "en": "His daughter hasn't said he may know."
+          },
+          {
+            "sv": "Hon är nästan vuxen.",
+            "en": "She's almost an adult."
+          }
+        ],
+        "a": "no",
+        "k": {
+          "sv": "En 17-åring som förstår sin situation bestämmer själv. Utan hennes OK säger du ingenting.",
+          "en": "A 17-year-old who understands her situation decides for herself. Without her OK, you say nothing."
+        }
+      },
+      {
+        "t": {
+          "sv": "Vårdcentralen vill ha operationsberättelsen",
+          "en": "The health centre wants the surgery report"
+        },
+        "lines": [
+          {
+            "sv": "Patienten ska följas upp där.",
+            "en": "The patient is being followed up there."
+          },
+          {
+            "sv": "Patienten har skrivit på att det är OK.",
+            "en": "The patient has signed to say it's OK."
+          },
+          {
+            "sv": "De vill ha den i dag.",
+            "en": "They want it today."
+          }
+        ],
+        "a": "yes",
+        "k": {
+          "sv": "Samtycke och ett vårdbehov. Då ska den skickas, och fort.",
+          "en": "Consent and a care need. Then it should go out, and quickly."
+        }
+      },
+      {
+        "t": {
+          "sv": "Ett försäkringsbolag vill ha hela journalen",
+          "en": "An insurance company wants the entire record"
+        },
+        "lines": [
+          {
+            "sv": "Patienten har sökt ersättning för en olycka.",
+            "en": "The patient has claimed compensation for an accident."
+          },
+          {
+            "sv": "Inget samtycke från patienten är bifogat.",
+            "en": "No consent from the patient is attached."
+          },
+          {
+            "sv": "De skriver att det är bråttom.",
+            "en": "They write that it's urgent."
+          }
+        ],
+        "a": "no",
+        "k": {
+          "sv": "Bråttom är inget samtycke. Utan patientens OK får de ingenting.",
+          "en": "Urgent isn't consent. Without the patient's OK they get nothing."
+        }
+      },
+      {
+        "t": {
+          "sv": "En patient vill att en anteckning tas bort",
+          "en": "A patient wants a note removed from her record"
+        },
+        "lines": [
+          {
+            "sv": "Hon tycker att läkaren skrev fel om hennes alkoholvanor.",
+            "en": "She thinks the doctor got her drinking habits wrong."
+          },
+          {
+            "sv": "Anteckningen är ett halvår gammal.",
+            "en": "The note is six months old."
+          },
+          {
+            "sv": "Hon är upprörd.",
+            "en": "She's upset."
+          }
+        ],
+        "a": "ask",
+        "k": {
+          "sv": "Du får aldrig ändra i en journal på egen hand. Läkaren kan skriva till att patienten inte håller med.",
+          "en": "You can never change a record on your own. The doctor can add a note that the patient disagrees."
+        }
+      },
+      {
+        "t": {
+          "sv": "Polisen ringer om en patient",
+          "en": "The police call about a patient"
+        },
+        "lines": [
+          {
+            "sv": "De säger att det gäller en misshandel.",
+            "en": "They say it concerns an assault."
+          },
+          {
+            "sv": "Ingen skriftlig begäran.",
+            "en": "No written request."
+          },
+          {
+            "sv": "De vill veta om personen var här i natt.",
+            "en": "They want to know if the person was here last night."
+          }
+        ],
+        "a": "ask",
+        "k": {
+          "sv": "Ibland får polisen uppgifter, men det avgörs inte i telefon av dig. Begäran ska in skriftligt och prövas.",
+          "en": "Sometimes the police can get information, but you don't decide that on the phone. The request has to come in writing and be assessed."
+        }
+      }
+    ],
+    "pro": {
+      "sv": "Sekretessen är det som gör att folk vågar berätta allt för sin läkare. En vårdadministratör säger nej flera gånger om dagen, vänligt, och vet när det är läkaren som ska avgöra.",
+      "en": "Confidentiality is what makes people dare to tell their doctor everything. A healthcare administrator says no several times a day, kindly, and knows when it's the doctor's call."
+    }
+  }
+}

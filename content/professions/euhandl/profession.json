@@ -1,0 +1,185 @@
+{
+  "playable": true,
+  "t": "EU-handläggare",
+  "sub": {
+    "sv": "Där Bryssel möter Göteborg",
+    "en": "Where Brussels meets Gothenburg"
+  },
+  "sec": "social",
+  "r": "CEI",
+  "s": [
+    "desk",
+    "people",
+    "data"
+  ],
+  "fc": "cloud",
+  "does": {
+    "sv": "Hitta EU-pengar som passar regionen, bygga projekt med partner i andra länder, och se till att reglerna följs så att pengarna inte måste betalas tillbaka. Översätta EU-språk till vanlig svenska, åt alla håll.",
+    "en": "Find EU money that suits the region, build projects with partners in other countries, and make sure the rules are followed so the money doesn't have to be paid back. Translate EU-speak into plain Swedish, in every direction."
+  },
+  "workplaces": [
+    "regionen",
+    "stadsbygg",
+    "gu",
+    "ud"
+  ],
+  "hobbies": [
+    "debate",
+    "translate",
+    "discord"
+  ],
+  "gear": "lanyard",
+  "pay": {
+    "sv": "Runt 34 000 kr som ny, 40 000–48 000 kr med erfarenhet.",
+    "en": "Around 34,000 kr as a new starter, 40,000–48,000 kr with experience."
+  },
+  "hours": {
+    "sv": "Kontorstider, plus resor till Bryssel och partner i andra länder några gånger om året.",
+    "en": "Office hours, plus trips to Brussels and partners in other countries a few times a year."
+  },
+  "req": {
+    "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
+    "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check the programme on antagning.se."
+  },
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Europaprogrammet i Göteborg (3 år, med en termin utomlands)",
+            "en": "The Europe programme in Gothenburg (3 years, with a term abroad)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "EU-handläggare på region, kommun eller myndighet",
+            "en": "EU officer at a region, council or agency"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Statsvetenskap eller ekonomi (3 år)",
+            "en": "Political science or economics (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Praktik på EU-kommissionen i Bryssel (5 månader, betald)",
+            "en": "Internship at the European Commission in Brussels (5 months, paid)"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "EU-handläggare med kontakter i Bryssel",
+            "en": "An EU officer with contacts in Brussels"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Jobba som projektledare eller ekonom",
+            "en": "Work as a project manager or economist"
+          },
+          "gate": 1
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Ta över ett EU-projekt på jobbet",
+            "en": "Take over an EU project at work"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "EU-handläggare",
+            "en": "EU officer"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "diplomat",
+    "sida",
+    "handlagg",
+    "projled",
+    "utredare"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "Europaprogrammet",
+      "en": "the Europe programme"
+    },
+    "p": [
+      {
+        "to": "diplomat",
+        "e": 1,
+        "x": {
+          "sv": "Med ett språk till kan du söka UD:s diplomatprogram.",
+          "en": "With one more language you can apply to the ministry's diplomat programme."
+        }
+      },
+      {
+        "to": "handlagg",
+        "e": 0,
+        "x": {
+          "sv": "Handläggare på en myndighet, med EU-reglerna i bakhuvudet.",
+          "en": "Case officer at an agency, with the EU rules in the back of your mind."
+        }
+      },
+      {
+        "to": "projled",
+        "e": 0,
+        "x": {
+          "sv": "Projektledare: samma planering och budget, andra projekt.",
+          "en": "Project manager: the same planning and budgets, different projects."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Påverkansarbete i Bryssel",
+          "en": "Lobbying in Brussels"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Företag och organisationer har folk i Bryssel som bevakar nya regler.",
+          "en": "Companies and organisations have people in Brussels who follow new rules."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "Tjänsteman på EU-kommissionen",
+          "en": "Official at the European Commission"
+        },
+        "e": 2,
+        "x": {
+          "sv": "Kräver ett tufft uttagningsprov, men många svenskar jobbar där.",
+          "en": "Takes a tough selection exam, but plenty of Swedes work there."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

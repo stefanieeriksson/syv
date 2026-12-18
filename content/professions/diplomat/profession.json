@@ -1,0 +1,193 @@
+{
+  "playable": true,
+  "t": "Diplomat",
+  "sub": {
+    "sv": "Sveriges röst i ett annat land",
+    "en": "Sweden's voice in another country"
+  },
+  "sec": "trygg",
+  "r": "ESI",
+  "s": [
+    "people",
+    "ideas",
+    "moving"
+  ],
+  "fc": "crowded",
+  "does": {
+    "sv": "Företräda Sverige utomlands: läsa av vad som händer i landet, förhandla fram formuleringar som alla kan skriva under, och hjälpa svenskar som hamnat i knipa. Flytta till ett nytt land vart tredje eller fjärde år.",
+    "en": "Represent Sweden abroad: read what's going on in the country, negotiate wording everyone can sign, and help Swedes who've got into trouble. Move to a new country every three or four years."
+  },
+  "workplaces": [
+    "ud"
+  ],
+  "hobbies": [
+    "debate",
+    "translate",
+    "community"
+  ],
+  "gear": "tie",
+  "pay": {
+    "sv": "Runt 35 000 kr i början. Utomlands tillkommer bostad och tillägg.",
+    "en": "Around 35,000 kr at the start. Abroad you also get housing and allowances."
+  },
+  "hours": {
+    "sv": "Kontorstider på papperet. I praktiken kvällar, mottagningar och telefonen på när något händer.",
+    "en": "Office hours on paper. In practice: evenings, receptions, and your phone on whenever something happens."
+  },
+  "req": {
+    "sv": "En avslutad högskoleexamen (vilken som helst), mycket bra svenska och engelska plus ett språk till som UD behöver. Sen söker du till UD:s diplomatprogram. Många söker, få kommer in.",
+    "en": "A completed university degree (any subject), very good Swedish and English plus one more language the ministry needs. Then you apply to the ministry's diplomat programme. Many apply, few get in."
+  },
+  "nocalc": 1,
+  "routes": [
+    {
+      "k": "uni",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Statsvetenskap, internationella relationer eller Europaprogrammet (3 år)",
+            "en": "Political science, international relations or the Europe programme (3 years)"
+          },
+          "gate": 1
+        },
+        {
+          "y": 3,
+          "l": {
+            "sv": "Plugga eller jobba med ett tredje språk: franska, spanska, tyska, ryska, arabiska eller kinesiska",
+            "en": "Study or work in a third language: French, Spanish, German, Russian, Arabic or Chinese"
+          }
+        },
+        {
+          "y": 4,
+          "l": {
+            "sv": "Diplomatprogrammet på UD",
+            "en": "The ministry's diplomat programme"
+          }
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Diplomat på UD och ambassader",
+            "en": "Diplomat at the ministry and embassies"
+          }
+        }
+      ]
+    },
+    {
+      "k": "uni2",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Juristprogrammet eller ekonomprogrammet",
+            "en": "Law or economics"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Diplomatprogrammet på UD",
+            "en": "The ministry's diplomat programme"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Diplomat med juridik eller handel som specialitet",
+            "en": "A diplomat specialising in law or trade"
+          }
+        }
+      ]
+    },
+    {
+      "k": "switch",
+      "stops": [
+        {
+          "y": 0,
+          "l": {
+            "sv": "Plugga något du gillar, jobba några år",
+            "en": "Study something you like, work a few years"
+          },
+          "gate": 1
+        },
+        {
+          "y": 5,
+          "l": {
+            "sv": "Sök till diplomatprogrammet med erfarenhet i bagaget",
+            "en": "Apply to the diplomat programme with experience behind you"
+          }
+        },
+        {
+          "y": 6,
+          "l": {
+            "sv": "Diplomat",
+            "en": "Diplomat"
+          }
+        }
+      ]
+    }
+  ],
+  "nb": [
+    "euhandl",
+    "sida",
+    "utredare",
+    "jurist",
+    "tolk"
+  ],
+  "cut": null,
+  "piv": {
+    "edu": {
+      "sv": "internationella relationer",
+      "en": "international relations"
+    },
+    "p": [
+      {
+        "to": "euhandl",
+        "e": 0,
+        "x": {
+          "sv": "EU-frågor på en region, myndighet eller ett departement.",
+          "en": "EU issues at a region, agency or ministry."
+        }
+      },
+      {
+        "to": "sida",
+        "e": 0,
+        "x": {
+          "sv": "Bistånd: projekt i andra länder, ofta med Sida som finansiär.",
+          "en": "Aid: projects in other countries, often funded by Sida."
+        }
+      },
+      {
+        "to": "utredare",
+        "e": 0,
+        "x": {
+          "sv": "Analysera säkerhetspolitik på en myndighet eller i riksdagen.",
+          "en": "Analyse security policy at an agency or in parliament."
+        }
+      },
+      {
+        "to": null,
+        "t": {
+          "sv": "FN eller EU i Bryssel",
+          "en": "The UN, or the EU in Brussels"
+        },
+        "e": 1,
+        "x": {
+          "sv": "Praktik först, sen kanske jobb. Konkurrensen är hård, men det går.",
+          "en": "Internship first, then maybe a job. Tough competition, but it can be done."
+        }
+      },
+      {
+        "to": "journalist",
+        "e": 1,
+        "x": {
+          "sv": "Utrikesreporter: samma koll på världen, en annan publik.",
+          "en": "Foreign correspondent: the same grasp of the world, a different audience."
+        }
+      }
+    ]
+  },
+  "sticker": "sticker.svg"
+}

@@ -121,7 +121,7 @@
       },
       {
         "to": "systemvet",
-        "f": {"sv": "Systemvetare", "en": "Information systems specialist"},
+        "f": {"sv": "IT-analytiker", "en": "IT analyst"},
         "y": {"sv": "2–4 år", "en": "2–4 years"},
         "w": {"sv": "IT-projekt", "en": "IT projects"}
       },
