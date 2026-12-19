@@ -91,6 +91,9 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - The **welcome page**: 1 2 3 4 at the bottom right of the popup (`nh.wel`). It shows on a first visit and when you
   click the "Vad passar mig?" wordmark (which no longer goes to Om mig).
 - The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
+- The **Kompass page** (route `#nu`, was "Om mig"): 0 1 2 3 4 by the page title (`nh.nuv`: 0 the step-by-step original in
+  `app.js`, 1 Wrapped, 2 chat with the gull, 3 your wall, 4 character builder in `js/nu.js` + `css/nu.css`). A list whose
+  first id is '0' counts from 0.
 - Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
   `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only
@@ -100,7 +103,7 @@ Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can ch
 ## The revamp (try/revamp, Dec 2026)
 
 Work in progress on the `try/revamp` branch, shown on the preview only: Settings and the display alternatives, the skins and the
-welcome page (step 1); a new navigation NU (Om mig: scenarios and hobbies on one page) / UTFORSKA (Yrkesfamiljer,
+welcome page (step 1); a new navigation NU (Kompass, was Om mig: scenarios, hobbies and "later on" on one page) / UTFORSKA (Yrkesfamiljer,
 Svep, Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
 It goes to `main` only when Stefanie says so.
 

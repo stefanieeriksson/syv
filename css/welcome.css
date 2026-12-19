@@ -56,9 +56,9 @@
 .dots button{flex:none;display:grid;place-items:center;width:28px;height:28px;padding:0;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--mute);font:700 13px/1 'Figtree',sans-serif;cursor:pointer;transition:border-color .12s,background .12s,color .12s}
 .dots button:hover{border-color:var(--ink);color:var(--ink)}
 .dots button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--card)}
-/* in the header, next to the gear: follows the header's colours */
-#profbtn{padding:5px 9px}
-#altlook{flex:none;margin-left:-4px}
+/* in the header, just left of the gear: follows the header's colours */
+#profbtn{padding:5px 9px;margin-left:0}
+#altlook{flex:none;margin-left:auto}
 #altlook button{background:transparent;border-color:rgba(255,255,255,.3);color:#e9ecf3}
 #altlook button:hover{border-color:#fff;color:#fff}
 #altlook button[aria-pressed=true]{background:#fff;border-color:#fff;color:#1a45c9}
@@ -74,5 +74,6 @@
 @media(max-width:520px){
  .trow{flex-wrap:wrap;row-gap:4px}
  #altlook{order:9;width:100%;justify-content:flex-end;margin:0 0 2px}
+ #profbtn{margin-left:auto}
  #altlook button{width:26px;height:26px;font-size:12px}
 }

@@ -27,6 +27,7 @@ css/                    Loaded in this order; later files win when two rules are
                         without changing how something looks (see its header). Phase 4 places them by hand.
   explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts): Nu (about me), the Utforska tabs, the job-family graph and its group list.
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
+  nu.css                The Kompass page's display alternatives 1–4 (js/nu.js): Wrapped, chat with the gull, your wall, character builder. Before themes.css.
   themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
@@ -47,7 +48,7 @@ content/                The game's content, as files anyone can edit (see docs/a
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
-  look.js               window.LOOK: the display alternatives: the skin (nh.skin), the welcome variant (nh.wel), the job page layout (nh.jobv)
+  look.js               window.LOOK: the display alternatives: the skin (nh.skin), the welcome variant (nh.wel), the job page layout (nh.jobv), the Kompass page variant (nh.nuv)
                         and whether their pickers show (nh.alts). Loaded first by boot.js so the skin is on from the start.
   boot.js               Has js/look.js run, then js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
   content.js            The content loader (browser and node): reads the files, builds window.NS in the shape the
@@ -62,6 +63,9 @@ js/
     more.js             Fourteen more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal, curve, lens), added to window.GAMES (Dec 2026).
     games.js            window.GAMES: the 32 original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
+  nu.js                 window.nuView / window.nuAfter: the Kompass page (#nu) drawn four other ways (1 Wrapped, 2 chat with the gull,
+                        3 your wall, 4 character builder). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
+                        (data-sc, data-h, data-fut, data-nus, #rescen), so saving and matching are the same in all of them.
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
                         admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
                         verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.
@@ -116,7 +120,7 @@ order.
 - **State** is one object `S` in app.js, saved to localStorage `nh.v2` after every change (`save()`). It keys
   everything by id: `S.days[dayId]`, `S.rate[dayId]`, `S.enj[tasterId]`, `S.sw[jobId]` (swipes), `S.seen`, `S.hob`,
   `S.sc`, `S.badges`, `S.gear`. Hence: never rename ids.
-- **Routing** (revamp, try/revamp): `#nu` (about me: scenarios, hobbies and "and then what?" in `S.fut`), `#familjer`,
+- **Routing** (revamp, try/revamp): `#nu` (Kompass, was "Om mig": scenarios, hobbies and "and then what?" in `S.fut`), `#familjer`,
   `#swipe`, `#overview` (the three Utforska tabs), `#vagen` (Vägen dit). `#map…`, `#hobbies` and `#scenarios` now
   redirect (the map view's code is still in app.js for now). Before the revamp: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
   `#overview`, `#pet`, `#wp-<workplaceId>`, `#job-<jobId>`, `#day-<dayId>`. `route()` in app.js
@@ -146,7 +150,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 | `more` | **Neighbour jobs** (content only, no day). See below. |
 | `styleNames` | Work styles (`people`, `things`, `data`, `ideas`, `desk`, `moving` …) → name. |
 | `riasec` | R I A S E C → `{n, d, c}`. Every choice, hobby and scenario answer nudges the player's profile. |
-| `hobbyGroups`, `hobbies` | Hobbies page: `{id, g: group, n, sk: skills shown, up: level-up tip, r, gear, joke}`, plus `jobs: [job ids]` filled in from the professions' `hobbies`. |
+| `hobbyGroups`, `hobbies` | Hobbies page: `{id, e: emoji (the Kompass variants' tiles and stickers), g: group, n, sk: skills shown, up: level-up tip, r, gear, joke}`, plus `jobs: [job ids]` filled in from the professions' `hobbies`. |
 | `scenarios` | Scenarios page: `{q, ic: icon, o: [[answer, RIASEC letter, icon], …]}`. |
 | `gear`, `levels`, `badges`, `petLines` | The gull: wearable gear (`{slot, n}`), level names, badges (`{id, n, d, c}`), what it says. |
 | `regions` | The six regions for Vägen dit and "where do you live": `{id, n, cities: [city names]}`. |

@@ -1,6 +1,7 @@
 [
   {
     "id": "youtube",
+    "e": "📺",
     "g": "screen",
     "n": {"sv": "Kolla på YouTube", "en": "Watching YouTube"},
     "sk": {"sv": ["Lära dig själv", "Se vad som funkar"], "en": ["Teaching yourself", "Spotting what works"]},
@@ -12,6 +13,7 @@
   },
   {
     "id": "tiktok",
+    "e": "📱",
     "g": "screen",
     "n": {"sv": "Scrolla TikTok", "en": "Scrolling TikTok"},
     "sk": {
@@ -26,6 +28,7 @@
   },
   {
     "id": "gaming",
+    "e": "🎮",
     "g": "screen",
     "n": {"sv": "Gaming", "en": "Gaming"},
     "sk": {
@@ -41,6 +44,7 @@
   },
   {
     "id": "discord",
+    "e": "💬",
     "g": "screen",
     "n": {"sv": "Driva en Discord", "en": "Running a Discord"},
     "sk": {
@@ -55,6 +59,7 @@
   },
   {
     "id": "stream",
+    "e": "🎙️",
     "g": "screen",
     "n": {"sv": "Streama", "en": "Streaming"},
     "sk": {
@@ -69,6 +74,7 @@
   },
   {
     "id": "memes",
+    "e": "😂",
     "g": "screen",
     "n": {"sv": "Göra memes", "en": "Making memes"},
     "sk": {"sv": ["Timing", "Säga mycket med lite"], "en": ["Timing", "Saying a lot with little"]},
@@ -80,6 +86,7 @@
   },
   {
     "id": "playlist",
+    "e": "🎧",
     "g": "screen",
     "n": {"sv": "Bygga spellistor", "en": "Building playlists"},
     "sk": {"sv": ["Läsa av stämningar", "Ordning och flöde"], "en": ["Reading moods", "Order and flow"]},
@@ -91,6 +98,7 @@
   },
   {
     "id": "gym",
+    "e": "🏋️",
     "g": "body",
     "n": {"sv": "Gymma", "en": "Going to the gym"},
     "sk": {"sv": ["Disciplin", "Mäta framsteg"], "en": ["Discipline", "Measuring progress"]},
@@ -102,6 +110,7 @@
   },
   {
     "id": "football",
+    "e": "⚽",
     "g": "body",
     "n": {"sv": "Fotboll eller annan lagsport", "en": "Football or another team sport"},
     "sk": {"sv": ["Lagarbete", "Lugn när det gäller"], "en": ["Teamwork", "Calm when it counts"]},
@@ -114,6 +123,7 @@
   },
   {
     "id": "fantasy",
+    "e": "📊",
     "g": "body",
     "n": {"sv": "Fantasy football", "en": "Fantasy football"},
     "sk": {"sv": ["Statistik", "Riskbedömning"], "en": ["Statistics", "Weighing risk"]},
@@ -125,6 +135,7 @@
   },
   {
     "id": "friends",
+    "e": "🙌",
     "g": "people",
     "n": {"sv": "Hänga med kompisar", "en": "Hanging out with friends"},
     "sk": {"sv": ["Läsa av folk", "Medla när det skaver"], "en": ["Reading people", "Smoothing things over"]},
@@ -136,6 +147,7 @@
   },
   {
     "id": "siblings",
+    "e": "🧸",
     "g": "people",
     "n": {"sv": "Ta hand om syskon", "en": "Looking after siblings"},
     "sk": {
@@ -151,6 +163,7 @@
   },
   {
     "id": "translate",
+    "e": "🗣️",
     "g": "people",
     "n": {"sv": "Tolka åt mina föräldrar", "en": "Translating for my parents"},
     "sk": {
@@ -165,6 +178,7 @@
   },
   {
     "id": "community",
+    "e": "🤝",
     "g": "people",
     "n": {"sv": "Förening, moské, kyrka eller annat", "en": "Club, mosque, church or other community"},
     "sk": {"sv": ["Organisera folk", "Ställa upp"], "en": ["Organising people", "Showing up"]},
@@ -176,6 +190,7 @@
   },
   {
     "id": "job",
+    "e": "💼",
     "g": "people",
     "n": {"sv": "Extrajobb", "en": "Part-time job"},
     "sk": {
@@ -190,6 +205,7 @@
   },
   {
     "id": "coach",
+    "e": "📣",
     "g": "people",
     "n": {"sv": "Träna yngre barn", "en": "Coaching younger kids"},
     "sk": {"sv": ["Lära ut", "Tålamod", "Ledarskap"], "en": ["Teaching", "Patience", "Leadership"]},
@@ -202,6 +218,7 @@
   },
   {
     "id": "cook",
+    "e": "🍳",
     "g": "make",
     "n": {"sv": "Laga mat", "en": "Cooking"},
     "sk": {
@@ -216,6 +233,7 @@
   },
   {
     "id": "makeup",
+    "e": "💄",
     "g": "make",
     "n": {"sv": "Smink och hudvård", "en": "Makeup and skincare"},
     "sk": {
@@ -230,6 +248,7 @@
   },
   {
     "id": "fashion",
+    "e": "👟",
     "g": "make",
     "n": {"sv": "Sneakers och mode", "en": "Sneakers and fashion"},
     "sk": {"sv": ["Koll på värde", "Stil och detaljer"], "en": ["Knowing value", "Style and detail"]},
@@ -241,6 +260,7 @@
   },
   {
     "id": "draw",
+    "e": "✏️",
     "g": "make",
     "n": {"sv": "Rita eller anime/manga", "en": "Drawing or anime/manga"},
     "sk": {
@@ -255,6 +275,7 @@
   },
   {
     "id": "video",
+    "e": "🎬",
     "g": "make",
     "n": {"sv": "Klippa video", "en": "Editing videos"},
     "sk": {"sv": ["Berätta i bild", "Öga för detaljer"], "en": ["Visual storytelling", "Eye for detail"]},
@@ -266,6 +287,7 @@
   },
   {
     "id": "music",
+    "e": "🎹",
     "g": "make",
     "n": {"sv": "Göra musik", "en": "Making music"},
     "sk": {"sv": ["Öva disciplinerat", "Lyssna noga"], "en": ["Practice discipline", "Listening closely"]},
@@ -277,6 +299,7 @@
   },
   {
     "id": "fix",
+    "e": "🔧",
     "g": "make",
     "n": {"sv": "Meka med cykel, moped eller bil", "en": "Fixing bikes, mopeds or cars"},
     "sk": {
@@ -292,6 +315,7 @@
   },
   {
     "id": "code",
+    "e": "💻",
     "g": "make",
     "n": {"sv": "Koda eller pilla med tech", "en": "Coding or tech tinkering"},
     "sk": {
@@ -306,6 +330,7 @@
   },
   {
     "id": "debate",
+    "e": "📚",
     "g": "misc",
     "n": {"sv": "Läsa, diskutera, ha åsikter", "en": "Reading, debating, having opinions"},
     "sk": {
@@ -320,6 +345,7 @@
   },
   {
     "id": "animals",
+    "e": "🐶",
     "g": "misc",
     "n": {"sv": "Djur", "en": "Animals"},
     "sk": {
@@ -334,6 +360,7 @@
   },
   {
     "id": "sleep",
+    "e": "😴",
     "g": "misc",
     "n": {"sv": "Sova länge", "en": "Sleeping in"},
     "sk": {"sv": ["Återhämtning (på riktigt viktigt)"], "en": ["Recovery (genuinely important)"]},

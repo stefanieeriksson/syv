@@ -24,16 +24,16 @@ const UI = {
  'sk.original':['Original','Original'],'sk.tidtabell':['Tidtabell','Timetable'],'sk.nord':['Nord','Nord'],'sk.kvall':['Kväll','Evening'],
  'wv.steg':['Tre steg','Three steps'],'wv.gosta':['Truten pratar','The gull talks'],'wv.fraga':['En fråga','One question'],'wv.bro':['Bron','The bridge'],
  'w.t':['Vad passar mig?','What suits me?'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
- 'w.now':['Nu','Now'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
+ 'w.now':['Kompass','Compass'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
  'w.exp':['Utforska','Explore'],'w.expT':['Yrken som hänger ihop, svep, och spela en dag på jobbet.','Jobs that hang together, swiping, and playing a day at work.'],
  'w.gap':['Vägen dit','The way there'],'w.gapT':['Dina betyg mot förra årets antagning. Var kommer du in, och vad saknas?','Your grades against last year’s admissions. Where do you get in, and what is missing?'],
- 'w.go':['Börja med Nu','Start with Now'],'w.skip':['Jag kikar runt själv','I’ll look around myself'],'w.soon':['snart','soon'],
+ 'w.go':['Börja med Kompass','Start with Compass'],'w.skip':['Jag kikar runt själv','I’ll look around myself'],'w.soon':['snart','soon'],
  'w.g1':['Hej! Jag är {0}, en trut. Jag har sett många jobb uppifrån.','Hi! I am {0}, a gull. I have seen a lot of jobs from above.'],'w.g2':['Ingen här kommer att säga åt dig vad du ska bli. Men vi kan ta reda på vad du verkar gilla, och hur du tar dig dit.','Nobody here will tell you what to become. But we can find out what you seem to like, and how to get there.'],'w.g3':['Börjar vi med dig?','Shall we start with you?'],'w.gGo':['Kör!','Let’s go!'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
- 'nav.nu':['Om mig','About me'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],
+ 'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep','Swipe'],'x.match':['Min matchning','My match'],
- 'nu.t':['Nu: om dig','Now: about you'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
+ 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.1':['Wrapped','Wrapped'],'nv.2':['Chatta med truten','Chat with the gull'],'nv.3':['Din vägg','Your wall'],'nv.4':['Bygg din karaktär','Build your character'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
  'nu.sum':['{0} av {1} lägen · {2} hobbys · {3} av {4} framtidsfrågor','{0} of {1} situations · {2} hobbies · {3} of {4} future questions'],
  'nu.sc':['Hur tänker du?','How you think'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
  'nu.hob':['Fritiden','Free time'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
@@ -646,7 +646,7 @@ document.addEventListener('click', e => {
   if(e.target.closest('#rescen')){ S.sc = {}; save(); reNu(); }
 });
 
-/* ---------- NU: about me (scenarios, hobbies and "and then what?" on one page) ---------- */
+/* ---------- KOMPASS (route #nu; was "Om mig"): scenarios, hobbies and "and then what?" on one page ---------- */
 // The "and then what?" questions. Answers are saved in S.fut; home region and moving are used by Vägen dit.
 const FUT = [['move', 3], ['study', 4], ['pay', 3]];
 function futHTML(){
@@ -663,7 +663,12 @@ function vNu(){
   const n = Object.keys(S.sc).length, all = N.scenarios.length, fn = futN();
   if(NUS == null) NUS = n < all ? 0 : !S.hob.length ? 1 : 2;
   const steps = [['nu.sc', t('s.of', [n, all]), n === all], ['nu.hob', t('nu.hobN', S.hob.length), S.hob.length > 0], ['nu.fut', t('s.of', [fn, 5]), fn === 5]];
-  let h = ptitle(t('nu.t'), t('nu.l'));
+  const dots = altDots('nu', 'nudots');
+  // Display alternative (the 0 1 2 3 4 by the title): 0 is the page below, 1–4 are drawn by js/nu.js from the same state
+  // and the same buttons (data-sc, data-h, data-fut, data-nus), so answers and matching work the same in every variant.
+  const nv = LK.nuv || '0';
+  if(nv !== '0' && window.nuView) return ptitle(t('nu.t'), t('nu.l'), dots) + window.nuView(nv, {S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, n, all});
+  let h = ptitle(t('nu.t'), t('nu.l'), dots);
   h += '<ol class="nusteps">' + steps.map((x, i) => '<li><button type="button" data-nus="' + i + '"' + (NUS === i ? ' aria-current="step"' : '') + (x[2] ? ' class="done"' : '') + '><span class="nn">' + (x[2] ? ic('check') : i + 1) + '</span><span class="nt"><b>' + t(x[0]) + '</b><small>' + x[1] + '</small></span></button></li>').join('') + '</ol>';
   let main = '';
   if(NUS === 0) main = '<p class="nul">' + t('nu.scL') + '</p>' + vScen(true);
@@ -683,7 +688,7 @@ function nuSide(){
   h += '<h4 class="nuh">' + t('nu.jobs') + '</h4><ul class="nujobs">' + topJobs(4).map(id => '<li><a href="#job-' + id + '">' + thumb(id, 'xs') + '<b>' + esc(ALL[id].t) + '</b><small>' + Math.round(fit(id) * 100) + '%</small></a></li>').join('') + '</ul>';
   return h + '<a class="btn sm" href="#overview">' + t('nu.all') + '</a></div>';
 }
-function reNu(){ if(V !== 'nu') return; const y = window.scrollY; $('#view').innerHTML = vNu(); window.scrollTo(0, y); }
+function reNu(){ if(V !== 'nu') return; const y = window.scrollY; $('#view').innerHTML = vNu(); window.scrollTo(0, y); if(window.nuAfter) window.nuAfter(LK.nuv || '0'); }
 document.addEventListener('click', e => {
   if(V !== 'nu') return;
   const st = e.target.closest('[data-nus]'); if(st){ NUS = +st.dataset.nus; reNu(); const m = $('.nusteps'); if(m && m.getBoundingClientRect().top < 0) m.scrollIntoView({block:'start'}); return; }
@@ -865,10 +870,10 @@ const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentCol
 const LK = window.LOOK || {skins:['original'], welcomes:['steg'], jobvs:['a'], alts:false, skin:'original', welcome:'steg', jobv:'a', setAlts(){}, setSkin(){}, setWelcome(){}, setJobv(){}, shownWelcome(){ return 'steg'; }, shownJobv(){ return 'a'; }};
 /* ---------- display alternatives: small round pickers, A B C D for the look (global), 1 2 3 … for one page (local).
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
-const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], jv:['jobvs', 'jobv', 'jv.', 'set.jobv']};
+const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], jv:['jobvs', 'jobv', 'jv.', 'set.jobv'], nu:['nuvs', 'nuv', 'nv.', 'set.nu']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
-  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'skin' ? 'ABCDEFGH'[i] : i + 1) + '</button>').join('') + '</div>';
+  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'skin' ? 'ABCDEFGH'[i] : list[0] === '0' ? i : i + 1) + '</button>').join('') + '</div>';
 }
 function renderAlts(){ const el = $('#altlook'); if(el) el.outerHTML = altDots('skin', '').replace('class="alt dots "', 'id="altlook" class="alt dots"'); }
 function profMenu(open){
@@ -894,6 +899,7 @@ document.addEventListener('click', e => {
     if(kind === 'skin'){ LK.setSkin(k); renderAlts(); }
     else if(kind === 'wel'){ LK.setWelcome(k); welcome(); }
     else if(kind === 'jv'){ LK.setJobv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }
+    else if(kind === 'nu'){ LK.setNuv(k); reNu(); }
     return;
   }
   const sg = e.target.closest('.top .sign'); if(sg){ e.preventDefault(); profMenu(false); welcome(); return; }
