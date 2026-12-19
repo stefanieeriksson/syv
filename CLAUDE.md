@@ -111,7 +111,7 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - **Yrkesfamiljer**: 0 1 2 by the title (`nh.famv`, default 2: the title and area graph stay at the top, area labels beside
   their clusters, educations below can be picked several at a time and light up their jobs, a job opens in a pop-up).
   1: the area graph with area buttons and single-pick filters.
-- **Översikt / Shortlist** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
+- **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
   0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
   headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
 - **Vägen dit** (no versions): a star on every programme (`S.pinp`, {programme code: 1}) and a "Stjärnmärkta" filter.
@@ -126,7 +126,7 @@ Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can ch
 
 Work in progress on the `try/revamp` branch, shown on the preview only: Settings and the display alternatives, the skins and the
 welcome page (step 1); a new navigation KOMPASS (was Om mig: scenarios, hobbies and "later on" on one page) / UTFORSKA
-(Yrkesfamiljer, Svep) / ÖVERSIKT (Shortlist in English; was Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
+(Yrkesfamiljer, Svep) / ÖVERSIKT (Overview in English; was Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
 It goes to `main` only when Stefanie says so.
 
 ## Where this is heading
