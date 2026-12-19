@@ -20,7 +20,7 @@ try{ LANG = localStorage.getItem(LKEY) === 'en' ? 'en' : 'sv'; }catch(e){}
 const tx = v => v == null ? '' : (typeof v === 'object' && !Array.isArray(v) && 'sv' in v) ? v[LANG] : v;
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
- 'set':['Inställningar','Settings'],'set.test':['Testläge','Test mode'],'set.testN':['Visar det vi provar just nu: utseenden och välkomstsidor.','Shows what we are trying out: looks and welcome pages.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],'set.welShow':['Visa välkomstsidan','Show the welcome page'],
+ 'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['A B C D byter utseende på allt, 1 2 3 … byter en enskild sida. Dolt behåller det du valt.','A B C D switch the look of everything, 1 2 3 … switch a single page. Hidden keeps what you picked.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],
  'sk.original':['Original','Original'],'sk.tidtabell':['Tidtabell','Timetable'],'sk.nord':['Nord','Nord'],'sk.kvall':['Kväll','Evening'],
  'wv.steg':['Tre steg','Three steps'],'wv.gosta':['Truten pratar','The gull talks'],'wv.fraga':['En fråga','One question'],'wv.bro':['Bron','The bridge'],
  'w.t':['Vad passar mig?','What suits me?'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
@@ -324,9 +324,9 @@ function vWP(id){
 /* job */
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
-  // The page is built in parts, so Test mode can try other orders and layouts (LK.shownJobv(): a original, b compact, c story).
+  // The page is built in parts, so we can try other orders and layouts (LK.shownJobv(): a original, b compact, c story; the 1 2 3 in the hero).
   let back = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>', hero = '', where = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
-  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + (j.gem ? gemChip() : '') + '</div>';
+  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + altDots('jv', 'jvdots') + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + (j.gem ? gemChip() : '') + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
     else { const d = S.days[id]; hero += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(j.t))) + '</a></div>'; } }
@@ -855,26 +855,29 @@ function renderChrome(){
   const nav = [['nu', 'user', 'nav.nu'], ['utforska', 'grid', 'nav.exp'], ['vagen', 'pin', 'nav.gap']];
   const links = nav.map(n => '<a href="#' + n[0] + '" data-v="' + n[0] + '">' + ic(n[1]) + '<span>' + t(n[2]) + '</span></a>').join('');
   $('#tabs').innerHTML = links;
-  $('#profbtn').innerHTML = GEAR + '<span>' + t('set') + '</span>';
+  $('#profbtn').innerHTML = GEAR;
   $('#profbtn').setAttribute('aria-label', t('set'));
+  $('#profbtn').title = t('set');
+  renderAlts();
   $('#toast').setAttribute('aria-label', t('nav.pet'));
 }
 const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
-const LK = window.LOOK || {skins:['original'], welcomes:['steg'], test:false, skin:'original', welcome:'steg', setTest(){}, setSkin(){}, setWelcome(){}, shownWelcome(){ return 'steg'; }};
+const LK = window.LOOK || {skins:['original'], welcomes:['steg'], jobvs:['a'], alts:false, skin:'original', welcome:'steg', jobv:'a', setAlts(){}, setSkin(){}, setWelcome(){}, setJobv(){}, shownWelcome(){ return 'steg'; }, shownJobv(){ return 'a'; }};
+/* ---------- display alternatives: small round pickers, A B C D for the look (global), 1 2 3 … for one page (local).
+   Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
+const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], jv:['jobvs', 'jobv', 'jv.', 'set.jobv']};
+function altDots(kind, cls){
+  const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
+  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'skin' ? 'ABCDEFGH'[i] : i + 1) + '</button>').join('') + '</div>';
+}
+function renderAlts(){ const el = $('#altlook'); if(el) el.outerHTML = altDots('skin', '').replace('class="alt dots "', 'id="altlook" class="alt dots"'); }
 function profMenu(open){
   const m = $('#prof');
   if(!open){ m.hidden = true; $('#profbtn').setAttribute('aria-expanded', 'false'); return; }
   let h = '<div class="pmh">' + gullSVG('happy', true) + '<div><small>' + t('prof.name') + '</small><b>' + esc(S.name || 'Gösta') + '</b></div></div>';
   h += '<div class="pml"><button type="button" class="btn sm" data-rename>' + t('prof.rename') + '</button><a class="btn sm" href="#pet">' + t('prof.see') + ' · ' + S.badges.length + '/' + N.badges.length + '</a></div>';
   h += '<label class="lab">' + ic('globe') + t('prof.lang') + '</label><div class="seg lang"><button type="button" data-lang="sv" aria-pressed="' + (LANG === 'sv') + '">Svenska</button><button type="button" data-lang="en" aria-pressed="' + (LANG === 'en') + '">English</button></div>';
-  h += '<label class="tmode"><input type="checkbox" data-test' + (LK.test ? ' checked' : '') + '><span class="sw" aria-hidden="true"></span><span><b>' + t('set.test') + '</b><small>' + t('set.testN') + '</small></span></label>';
-  if(LK.test){
-    h += '<div class="tbox"><span class="lab">' + t('set.look') + '</span><div class="seg grid3">' + LK.skins.map(k => '<button type="button" data-skn="' + k + '" aria-pressed="' + (LK.skin === k) + '">' + t('sk.' + k) + '</button>').join('') + '</div>';
-    h += '<span class="lab">' + t('set.wel') + '</span><div class="seg grid2">' + LK.welcomes.map(k => '<button type="button" data-wv="' + k + '" aria-pressed="' + (LK.welcome === k) + '">' + t('wv.' + k) + '</button>').join('') + '</div>';
-    h += '<button type="button" class="btn sm" data-welshow>' + t('set.welShow') + '</button>';
-    if(LK.jobvs) h += '<span class="lab">' + t('set.jobv') + '</span><div class="seg grid3">' + LK.jobvs.map(k => '<button type="button" data-jv="' + k + '" aria-pressed="' + (LK.jobv === k) + '">' + t('jv.' + k) + '</button>').join('') + '</div>';
-    h += '</div>';
-  }
+  h += '<label class="tmode"><input type="checkbox" data-alts' + (LK.alts ? ' checked' : '') + '><span class="sw" aria-hidden="true"></span><span><b>' + t('set.alts') + '</b><small>' + t('set.altsN') + '</small></span></label>';
   h += '<button type="button" class="btn sm danger" data-reset>' + t('prof.reset') + '</button>';
   m.innerHTML = h;
   m.hidden = false; $('#profbtn').setAttribute('aria-expanded', 'true');
@@ -884,11 +887,16 @@ function setLang(l){ LANG = l; try{ localStorage.setItem(LKEY, l); }catch(e){} r
 document.addEventListener('click', e => {
   if(e.target.closest('#profbtn')){ profMenu($('#prof').hidden); return; }
   const lb = e.target.closest('[data-lang]'); if(lb){ setLang(lb.dataset.lang); return; }
-  if(e.target.closest('[data-test]')){ LK.setTest(e.target.closest('[data-test]').checked); profMenu(true); return; }
-  const skb = e.target.closest('[data-skn]'); if(skb){ LK.setSkin(skb.dataset.skn); profMenu(true); return; }
-  const wvb = e.target.closest('[data-wv]'); if(wvb){ LK.setWelcome(wvb.dataset.wv); profMenu(true); return; }
-  const jvb = e.target.closest('[data-jv]'); if(jvb){ LK.setJobv(jvb.dataset.jv); profMenu(true); if(V === 'job') route(); return; }
-  if(e.target.closest('[data-welshow]')){ profMenu(false); welcome(); return; }
+  if(e.target.closest('[data-alts]')){ LK.setAlts(e.target.closest('[data-alts]').checked); profMenu(true); return; }
+  const alt = e.target.closest('[data-alt]');
+  if(alt){
+    const kind = alt.dataset.alt, k = alt.dataset.k;
+    if(kind === 'skin'){ LK.setSkin(k); renderAlts(); }
+    else if(kind === 'wel'){ LK.setWelcome(k); welcome(); }
+    else if(kind === 'jv'){ LK.setJobv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }
+    return;
+  }
+  const sg = e.target.closest('.top .sign'); if(sg){ e.preventDefault(); profMenu(false); welcome(); return; }
   if(!e.target.closest('#prof') && !$('#prof').hidden) profMenu(false);
   if(e.target.closest('#prof a')) profMenu(false);
   const g = e.target.closest('[data-gear]');
@@ -929,7 +937,7 @@ function welcome(){
   } else {
     h = '<h2 class="h1">' + t('w.t') + '</h2><p class="lede">' + t('w.l') + '</p><div class="wsteps">' + step('now', 'user', 1) + step('explore', 'grid', 2) + step('gap', 'pin', 3) + '</div><div class="cta center"><button type="button" class="btn pri big" data-wgo="now">' + t('w.go') + '</button><button type="button" class="btn" data-wgo="">' + t('w.skip') + '</button></div>';
   }
-  m.innerHTML = '<div class="box" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button>' + h + '</div>';
+  m.innerHTML = '<div class="box" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button>' + h + altDots('wel', 'wdots') + '</div>';
   document.body.appendChild(m);
   const close = to => { m.remove(); if(!S.wel){ S.wel = 1; save(); } if(to) location.hash = to; if(!S.name) nameModal(); };
   m.addEventListener('click', e => { const b = e.target.closest('[data-wgo]'); if(b) close(GO[b.dataset.wgo] || ''); else if(e.target === m) close(''); });

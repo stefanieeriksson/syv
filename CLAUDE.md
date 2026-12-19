@@ -8,8 +8,8 @@
   Layout, theme, colours, design, texts and docs: no tests at all, she looks at them on the preview.
   `python3 tests/smoke.py` **never runs without her permission**, not parts of it either. `node tools/check.js` only when
   content files changed. A quick `node --check` of a changed script is fine.
-- **Never write a test for a Test mode feature** (Settings → Test mode): we are still working out how it should behave.
-  Tests come when a feature has left Test mode.
+- **Never write a test for a display alternative** (the A B C D / 1 2 3 pickers, see below): we are still working out
+  how they should behave. Tests come when one is locked in.
 - **Don't lie:** never say something is pushed, merged or on `main` without checking (`git fetch`, look at the remote).
   Show the push output.
 - She works in English on the preview, but the game is for Swedish students: Swedish stays first in every text.
@@ -79,18 +79,27 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
    have it). Profession order in `content/professions/index.json` matters: it is the order of `NS.jobs` / `NS.more`,
    which the swipe deck shuffles from and workplace and hobby job lists follow; add new ones at the end.
 
-## Settings and Test mode (Dec 2026)
+## Settings and display alternatives (Dec 2026)
 
-The header has a Settings gear (it replaced "Profil"): the gull's name, language, Test mode and starting over.
-Test mode (`nh.test`) shows what we are trying out: the **look** (`nh.skin`: original plus the looks Tidtabell, Nord and Kväll in
-`css/themes.css`, set as `data-skin` on `<html>` by `js/look.js`; only applied while Test mode is on) and the
-**welcome page** variant (`nh.wel`, four variants, shown on a first visit and from Settings). The **job page layout** (`nh.jobv`: a original, b Kompakt, c Berättelse). The game is light only
+The header has a Settings gear, icon only (it replaced "Profil"): the gull's name, language, show/hide display
+alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing reads it, don't reuse the name).
+
+**Display alternatives** are what we are trying out, each switched by small round pickers with no label but a hover name:
+**A B C D** for something global, **1 2 3 …** for something on one page.
+- The **look**: A B C D to the right of the gear (`nh.skin`: A original, B Tidtabell, C Nord, D Kväll in `css/themes.css`,
+  set as `data-skin` on `<html>` by `js/look.js`).
+- The **welcome page**: 1 2 3 4 at the bottom right of the popup (`nh.wel`). It shows on a first visit and when you
+  click the "Vad passar mig?" wordmark (which no longer goes to Om mig).
+- The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
+- Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
+  (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
+  `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only
 (`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.
 Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can change it.
 
 ## The revamp (try/revamp, Dec 2026)
 
-Work in progress on the `try/revamp` branch, shown on the preview only: Settings and Test mode, the skins and the
+Work in progress on the `try/revamp` branch, shown on the preview only: Settings and the display alternatives, the skins and the
 welcome page (step 1); a new navigation NU (Om mig: scenarios and hobbies on one page) / UTFORSKA (Yrkesfamiljer,
 Svep, Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
 It goes to `main` only when Stefanie says so.

@@ -1,4 +1,4 @@
-/* css/welcome.css: the Settings gear and menu (Test mode switch, look and welcome pickers) and the welcome popup's four variants */
+/* css/welcome.css: the Settings gear and menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup's four variants */
 #profbtn{padding:5px 12px}
 #profbtn .ic{width:20px;height:20px}
 .tmode{display:flex;align-items:flex-start;gap:10px;margin:14px 0 8px;padding:10px 12px;border-radius:10px;background:var(--card2);border:1.5px solid var(--line);cursor:pointer}
@@ -48,3 +48,31 @@
 .wbk{display:block;font:800 28px/1 'Bricolage Grotesque',sans-serif;margin-bottom:8px}
 .wbm{display:grid;justify-items:center;gap:6px;text-align:center;color:var(--acc,#2c62e3);padding-bottom:20px}.wbm svg{width:100%}.wbm b{color:var(--ink);font-size:15px}
 @media(max-width:700px){.wsteps,.wbro{grid-template-columns:1fr}.wg{grid-template-columns:1fr}.wgull{max-width:180px;margin:0 auto}.wbub::before{display:none}}
+
+/* the display alternatives: round pickers. A B C D (the look) in the header, 1 2 3 … (one page) on the page itself.
+   Settings can hide them all (:root[data-noalts]); what is picked stays. */
+:root[data-noalts] .alt{display:none!important}
+.dots{display:flex;gap:5px;align-items:center}
+.dots button{flex:none;display:grid;place-items:center;width:28px;height:28px;padding:0;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--mute);font:700 13px/1 'Figtree',sans-serif;cursor:pointer;transition:border-color .12s,background .12s,color .12s}
+.dots button:hover{border-color:var(--ink);color:var(--ink)}
+.dots button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--card)}
+/* in the header, next to the gear: follows the header's colours */
+#profbtn{padding:5px 9px}
+#altlook{flex:none;margin-left:-4px}
+#altlook button{background:transparent;border-color:rgba(255,255,255,.3);color:#e9ecf3}
+#altlook button:hover{border-color:#fff;color:#fff}
+#altlook button[aria-pressed=true]{background:#fff;border-color:#fff;color:#1a45c9}
+:root[data-skin] #altlook button{border-color:var(--tabbd);color:var(--tab);border-width:1px}
+:root[data-skin] #altlook button:hover{border-color:var(--tabh);color:var(--tabh)}
+:root[data-skin] #altlook button[aria-pressed=true]{background:var(--taba);border-color:var(--taba);color:var(--tabat)}
+:root[data-skin=tidtabell] #altlook button[aria-pressed=true]{background:#ffcc00;border-color:#ffcc00;color:var(--hdr)}
+/* the welcome popup: bottom right */
+.modal.wel .wdots{justify-self:end;margin-top:6px}
+/* the job page hero: top right, above the coloured block on phones too */
+.jhero .jvdots{position:absolute;top:10px;right:12px;z-index:2}
+/* phones: the header gets crowded, so the look picker drops to its own line on the right */
+@media(max-width:520px){
+ .trow{flex-wrap:wrap;row-gap:4px}
+ #altlook{order:9;width:100%;justify-content:flex-end;margin:0 0 2px}
+ #altlook button{width:26px;height:26px;font-size:12px}
+}

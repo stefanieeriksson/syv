@@ -141,7 +141,7 @@
 .gside .gp{grid-template-columns:minmax(0,2fr) minmax(0,1.5fr) 150px}.gside .gpt{display:none}
 @media(max-width:900px){.gmapw{grid-template-columns:1fr}.gmapc{position:static}.gmap{max-height:70vh}}
 .gtag{display:inline-block;margin:2px 0;padding:1px 8px;border-radius:999px;background:var(--card2);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mute)}
-/* JOB PAGE: the "getting in" box with real cut-offs, and the Test mode layouts (compact, story) */
+/* JOB PAGE: the "getting in" box with real cut-offs, and the alternative layouts (compact, story) */
 .gjsum .h2{margin-bottom:6px}
 .gjsc{position:relative;height:34px;margin:14px 8px 18px;border-radius:6px;background:var(--card2);border:1px solid var(--line)}
 .gjsc .band{position:absolute;top:6px;bottom:6px;border-radius:4px;background:color-mix(in srgb,var(--acc,#2c62e3) 30%,var(--card))}

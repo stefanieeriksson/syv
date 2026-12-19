@@ -25,9 +25,9 @@ css/                    Loaded in this order; later files win when two rules are
   pages.css             Swipe, hobbies, scenarios, overview and the gull page.
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
-  explore.css           The revamp's pages (and the job page's "getting in" box and Test mode layouts): Nu (about me), the Utforska tabs, the job-family graph and its group list.
-  welcome.css           The Settings menu's Test mode switch and pickers, and the welcome popup (four variants).
-  themes.css            The looks tried in Test mode (Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
+  explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts): Nu (about me), the Utforska tabs, the job-family graph and its group list.
+  welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
+  themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
     index.json          Every profession id, in order: the 16 playable ones, then the 43 neighbour jobs. This order is
@@ -47,8 +47,8 @@ content/                The game's content, as files anyone can edit (see docs/a
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
-  look.js               window.LOOK: Test mode (nh.test), the skin (nh.skin), the welcome variant (nh.wel) and the job page layout (nh.jobv). Loaded
-                        first by boot.js so the skin is on from the start; a skin only applies while Test mode is on.
+  look.js               window.LOOK: the display alternatives: the skin (nh.skin), the welcome variant (nh.wel), the job page layout (nh.jobv)
+                        and whether their pickers show (nh.alts). Loaded first by boot.js so the skin is on from the start.
   boot.js               Has js/look.js run, then js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
   content.js            The content loader (browser and node): reads the files, builds window.NS in the shape the
                         app uses and window.STICKERS (sticker id -> SVG); fills in the reverse links.
@@ -126,7 +126,7 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/workplace/<id>`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en); `nh.test`, `nh.skin`, `nh.wel`, `nh.jobv` (Test mode, js/look.js). `S.wel` = the welcome popup
+- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.jobv` (display alternatives, js/look.js; `nh.test` is retired). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 

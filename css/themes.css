@@ -1,4 +1,4 @@
-/* css/themes.css: the looks tried in Test mode (js/look.js sets data-skin on <html>); loaded last. Light only. */
+/* css/themes.css: the looks we are trying, A B C D (js/look.js sets data-skin on <html>); loaded last. Light only. */
 /* Every look starts from the same calm base (below): no tilted cards, no bouncing hovers, no 3D button shadows, thin
    lines, one type scale. Each look then sets its colours, fonts and corner sizes as variables. A look that wants a
    darker block (Kväll) redefines the colour variables on that block only. Without data-skin only the first line applies. */
