@@ -1,13 +1,18 @@
 // js/look.js: the display alternatives we are trying out: the look (skin, css/themes.css), the welcome page variant and the job page layout.
 // Runs first (js/boot.js), before the content loads, so the skin is on the page from the start. Fills window.LOOK.
 // Saved in localStorage: nh.alts ('0' = the A B C D / 1 2 3 pickers are hidden; shown by default), nh.skin (skin id),
-// nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant). What is picked always applies; hiding the pickers keeps it.
+// nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant), nh.famv (Yrkesfamiljer), nh.topv (Topplistan). What is picked always applies; hiding the pickers keeps it.
 // (nh.test, the old Test mode switch, is retired: nothing reads it.)
 (function () {
   const SKINS = ['original', 'tidtabell', 'nord', 'kvall'];
   const WELCOMES = ['steg', 'gosta', 'fraga', 'bro'];
   const JOBVS = ['a', 'b', 'c']; // job page layouts: original, compact (facts in a side column), story (a peek at the day first, long parts folded)
-  const NUVS = ['0', '1', '2', '3', '4']; // Kompass page: 0 the step-by-step original, 1 Wrapped, 2 chat with the gull, 3 your wall, 4 character builder (js/nu.js)
+  // Kompass page (js/nu.js): 0 the step-by-step original, 2 chat with the gull, 3a/3b your wall (calm / colourful),
+  // 4a/4b character builder (one at a time / all at once). Dropped versions keep their number free (1 was Wrapped).
+  const NUVS = ['0', '2', '3a', '3b', '4a', '4b'];
+  const NUOLD = { '1': '0', '3': '3a', '4': '4a' };
+  const FAMVS = ['0', '1']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with education cards that filter it
+  const TOPVS = ['0', '1']; // Topplistan: 0 the old list, 1 grouped, with area toggles and stars
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.
   const FONTS = {
     tidtabell: 'family=Schibsted+Grotesk:wght@400..800',
@@ -36,8 +41,14 @@
     setJobv(id) { if (!JOBVS.includes(id)) return; L.jobv = id; put('nh.jobv', id); },
     shownJobv() { return L.jobv; },
     nuvs: NUVS,
-    nuv: NUVS.includes(get('nh.nuv', '')) ? get('nh.nuv', '') : '0',
+    nuv: (v => NUVS.includes(v) ? v : NUOLD[v] || '0')(get('nh.nuv', '')),
     setNuv(id) { if (!NUVS.includes(id)) return; L.nuv = id; put('nh.nuv', id); },
+    famvs: FAMVS,
+    famv: FAMVS.includes(get('nh.famv', '')) ? get('nh.famv', '') : '1',
+    setFamv(id) { if (!FAMVS.includes(id)) return; L.famv = id; put('nh.famv', id); },
+    topvs: TOPVS,
+    topv: TOPVS.includes(get('nh.topv', '')) ? get('nh.topv', '') : '1',
+    setTopv(id) { if (!TOPVS.includes(id)) return; L.topv = id; put('nh.topv', id); },
     alts: get('nh.alts', '') !== '0',
     skin: SKINS.includes(get('nh.skin', '')) ? get('nh.skin', '') : 'original',
     welcome: WELCOMES.includes(get('nh.wel', '')) ? get('nh.wel', '') : 'steg',
