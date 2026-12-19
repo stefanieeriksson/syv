@@ -1,0 +1,20 @@
+[
+  {"id": "samhalle", "e": "🏛️", "n": {"sv": "Samhälle och politik", "en": "Society and politics"}, "r": "ESI", "sec": ["trygg", "social", "pengar"]},
+  {"id": "historia", "e": "📜", "n": {"sv": "Historia", "en": "History"}, "r": "IAS", "sec": ["skola", "kultur", "forsk"]},
+  {"id": "sprak", "e": "🗣️", "n": {"sv": "Språk", "en": "Languages"}, "r": "ASE", "sec": ["social", "skola", "kultur"]},
+  {"id": "filosofi", "e": "🤔", "n": {"sv": "Religion och filosofi", "en": "Religion and philosophy"}, "r": "IAS", "sec": ["skola", "forsk", "social"]},
+  {"id": "psykologi", "e": "🧠", "n": {"sv": "Människor och psykologi", "en": "People and psychology"}, "r": "SIA", "sec": ["forsk", "social", "vard"]},
+  {"id": "halsa", "e": "🩺", "n": {"sv": "Kropp och hälsa", "en": "Body and health"}, "r": "SIR", "sec": ["vard"]},
+  {"id": "natur", "e": "🦊", "n": {"sv": "Natur och djur", "en": "Nature and animals"}, "r": "RIS", "sec": ["hav", "forsk"]},
+  {"id": "klimat", "e": "🌍", "n": {"sv": "Klimat och miljö", "en": "Climate and environment"}, "r": "IRS", "sec": ["hav", "teknik", "forsk"]},
+  {"id": "nv", "e": "🧪", "n": {"sv": "Kemi, fysik, biologi", "en": "Chemistry, physics, biology"}, "r": "IRC", "sec": ["forsk", "vard", "teknik"]},
+  {"id": "matte", "e": "🧮", "n": {"sv": "Matte och kluringar", "en": "Maths and puzzles"}, "r": "ICR", "sec": ["teknik", "pengar", "forsk"]},
+  {"id": "teknik", "e": "⚙️", "n": {"sv": "Teknik och hur saker funkar", "en": "Tech and how things work"}, "r": "RIC", "sec": ["teknik"]},
+  {"id": "data", "e": "💻", "n": {"sv": "Datorer och programmering", "en": "Computers and coding"}, "r": "IRC", "sec": ["teknik"]},
+  {"id": "ekonomi", "e": "💰", "n": {"sv": "Pengar och ekonomi", "en": "Money and economics"}, "r": "ECI", "sec": ["pengar"]},
+  {"id": "design", "e": "🎨", "n": {"sv": "Konst, form och design", "en": "Art and design"}, "r": "AR", "sec": ["kultur", "teknik"]},
+  {"id": "media", "e": "🎬", "n": {"sv": "Musik, film och media", "en": "Music, film and media"}, "r": "AE", "sec": ["kultur"]},
+  {"id": "mat", "e": "🍳", "n": {"sv": "Mat och matlagning", "en": "Food and cooking"}, "r": "RAS", "sec": ["kultur", "vard"]},
+  {"id": "idrott", "e": "🏃", "n": {"sv": "Idrott och träning", "en": "Sport and training"}, "r": "RSE", "sec": ["vard", "skola"]},
+  {"id": "hantverk", "e": "🔨", "n": {"sv": "Bygga och hantverk", "en": "Building and crafts"}, "r": "RA", "sec": ["teknik"]}
+]

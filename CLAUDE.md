@@ -96,11 +96,18 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
   a fanned hand). It shows on a first visit and when you
   click the "Vad passar mig?" wordmark (which no longer goes to Om mig).
 - The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
-- The **Kompass page** (route `#nu`, was "Om mig"): 0 3a 3d 4c 4d by the page title (`nh.nuv`: 0 the step-by-step
-  original in `app.js`; in `js/nu.js` + `css/nu.css`: 3a/3d your wall calm / polished, 4c/4d character builder with emoji
-  tiles and "later on" one at a time / text tiles and "later on" as rows like 0). A list whose first id is '0' shows the ids
-  themselves; a dropped version leaves a gap and nothing is renumbered (dropped: 1, 2, 3b, 3c, 4a, 4b; a saved dropped one
-  falls back, see `NUOLD` in look.js). Finishing Kompass goes to Översikt.
+- The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
+  original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
+  only show when ready, picked options stay lit, the answer notes keep the colour clicked; 3f: 3e with the board as a
+  profile of you so far: the interest mix split by step, curious about, what matters, no jobs). A list whose first id is '0'
+  shows the ids themselves; a dropped version leaves a gap and nothing is renumbered (dropped: 1, 2, 3a–3c, 4a–4d; a saved
+  dropped one falls back, see `NUOLD` in look.js). Finishing Kompass goes to Översikt.
+  **Every version** has four steps: Hur tänker du? / Fritiden / **Nyfiken på** (topics the player likes learning about,
+  `content/world/topics.json`, saved in `S.learn`; each topic has RIASEC letters that count in the match like hobbies,
+  and `sec`, the job areas it points to, for Vägen dit later) / Sen då?. A step is ready with one pick or after "Inget av
+  det här" (`S.none.hob` / `S.none.learn`). In the situations you can step back (`SCQ`, the dots and "Föregående");
+  changing an answer swaps its points in the interest mix, and starting over takes them back out.
+- **Utforska** tabs: Yrkesfamiljer and **Svep (Ja eller nej)** / Swipe (Yes or no).
 - **Yrkesfamiljer**: 0 1 2 by the title (`nh.famv`, default 2: the title and area graph stay at the top, area labels beside
   their clusters, educations below can be picked several at a time and light up their jobs, a job opens in a pop-up).
   1: the area graph with area buttons and single-pick filters.

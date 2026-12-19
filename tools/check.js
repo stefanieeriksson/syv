@@ -211,6 +211,13 @@ function linkChecks(N, A, G) {
   const wpIds = keys(N.workplaces);
   wpIds.forEach((id, i) => wpIds.indexOf(id) !== i && err(`content/world/workplaces.json: id "${id}" is used twice`));
 
+  // Nyfiken på (topics): what the player likes learning about, a step in Kompass
+  (N.topics || []).forEach((tp, i, a) => {
+    const x = `content/world/topics.json: ${tp.id}`;
+    if (a.findIndex(o => o.id === tp.id) !== i) err(`${x}: id is used twice`);
+    riasecOk(x, tp.r);
+    (tp.sec || []).forEach(sc => sectors.has(sc) || err(`${x}: unknown sector "${sc}"`));
+  });
   // hobbies, scenarios
   (N.hobbies || []).forEach(h => {
     const x = `content/world/hobbies.json: ${h.id}`;

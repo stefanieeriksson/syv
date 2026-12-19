@@ -31,8 +31,8 @@ const UI = {
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
  'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],
- 'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep','Swipe'],'x.match':['Min matchning','My match'],
- 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3a':['Din vägg, lugn','Your wall, calm'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.4c':['Karaktär, kompakt','Character, compact'],'nv.4d':['Karaktär, utan emojis','Character, without emoji'],'fv.2':['Fast karta, flera utbildningar','Sticky map, several educations'],'f2.tap':['Välj en eller flera utbildningar så lyser deras yrken upp i kartan.','Pick one or more educations and their jobs light up in the map.'],'f2.close':['Stäng','Close'],
+ 'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep (Ja eller nej)','Swipe (Yes or no)'],'x.match':['Min matchning','My match'],
+ 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.3e':['Din vägg, steg för steg','Your wall, step by step'],'nv.3f':['Din vägg som profil','Your wall as a profile'],'fv.2':['Fast karta, flera utbildningar','Sticky map, several educations'],'f2.tap':['Välj en eller flera utbildningar så lyser deras yrken upp i kartan.','Pick one or more educations and their jobs light up in the map.'],'f2.close':['Stäng','Close'],
  'set.fam':['Yrkesfamiljer','Job families'],'fv.0':['Som förut','As before'],'fv.1':['Område + utbildningar','Area + educations'],'set.top':['Översikt','Shortlist'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
  'nav.top':['Översikt','Shortlist'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
  'f1.flt':['Visar','Showing'],'f1.clear':['Visa alla','Show all'],'f1.areas':['Område','Area'],'f1.list':['Grupper','Groups'],'f1.byA':['Område','Area'],'f1.byE':['Utbildning','Education'],'f1.tapA':['Tryck på ett område för att lysa upp det i kartan.','Tap an area to light it up in the map.'],'f1.tapE':['Tryck på en utbildning för att se vilka yrken den leder till.','Tap an education to see which jobs it leads to.'],'f1.more':['och {0} dörrar till utanför kartan','and {0} more doors outside the map'],
@@ -41,7 +41,7 @@ const UI = {
  'nu.sc':['Hur tänker du?','How you think'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
  'nu.hob':['Fritiden','Free time'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
  'nu.fut':['Sen då?','Later on'],'nu.futL':['Inga måsten. Men det hjälper oss att visa rätt saker i Vägen dit.','No musts. But it helps us show the right things in The way there.'],
- 'nu.next':['Klart: till översikten','Done: to your shortlist'],'j.peekGo':['Spela hela dagen','Play the whole day'],'j.foldRoutes':['Vägar in','Ways in'],'j.foldPiv':['Samma utbildning, andra dörrar','Same training, other doors'],'set.jobv':['Yrkessidan','Job page'],'jv.a':['Original','Original'],'jv.b':['Kompakt','Compact'],'jv.c':['Berättelse','Story'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: sen då','Next: later on'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
+ 'nu.next':['Klart: till översikten','Done: to your shortlist'],'j.peekGo':['Spela hela dagen','Play the whole day'],'j.foldRoutes':['Vägar in','Ways in'],'j.foldPiv':['Samma utbildning, andra dörrar','Same training, other doors'],'set.jobv':['Yrkessidan','Job page'],'jv.a':['Original','Original'],'jv.b':['Kompakt','Compact'],'jv.c':['Berättelse','Story'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: nyfiken på','Next: curious about'],'nu.next3':['Nästa: sen då','Next: later on'],'nu.lt':['Nyfiken på','Curious about'],'nu.ltL':['Vad gillar du att lära dig om? Välj allt som lockar, även sånt som inte är ett skolämne.','What do you like learning about? Pick everything that tempts you, even things that are not a school subject.'],'nu.none':['Inget av det här','None of these'],'s.prev':['Föregående','Previous'],'s.back':['Tillbaka till där jag var','Back to where I was'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
  'f.home':['Var bor du nu?','Where do you live now?'],
  'f.move':['Kan du tänka dig att flytta för att plugga?','Could you move to study?'],'f.move0':['Nej, helst inte','No, rather not'],'f.move1':['Kanske, inte för långt','Maybe, not too far'],'f.move2':['Ja, gärna!','Yes, happily!'],
  'f.study':['Hur länge orkar du plugga efter gymnasiet?','How long could you study after school?'],'f.study0':['Helst inte alls','Rather not at all'],'f.study1':['Upp till 2 år','Up to 2 years'],'f.study2':['3–4 år','3–4 years'],'f.study3':['5 år eller mer','5 years or more'],
@@ -112,7 +112,7 @@ const UI = {
 const t = (k, a) => { let s = (UI[k] || [k, k])[LANG === 'en' ? 1 : 0]; if(a != null) [].concat(a).forEach((v, i) => { s = s.split('{' + i + '}').join(v); }); return s; };
 
 /* ---------- state ---------- */
-const fresh = () => ({name:'', xp:0, r:{R:0,I:0,A:0,S:0,E:0,C:0}, lk:{}, nk:{}, sw:{}, hob:[], sc:{}, days:{}, rate:{}, enj:{}, seen:{}, gear:['rakmacka'], eq:{hold:'rakmacka'}, mood:'smug', last:'', badges:[], fut:{}, pin:{}, pinp:{}});
+const fresh = () => ({name:'', xp:0, r:{R:0,I:0,A:0,S:0,E:0,C:0}, lk:{}, nk:{}, sw:{}, hob:[], sc:{}, days:{}, rate:{}, enj:{}, seen:{}, gear:['rakmacka'], eq:{hold:'rakmacka'}, mood:'smug', last:'', badges:[], fut:{}, pin:{}, pinp:{}, learn:[], none:{}});
 let S = fresh();
 const doneOf = jid => daysOf(jid).some(d => S.days[d] && S.days[d].done);
 const rateOf = jid => Math.max(0, ...daysOf(jid).map(d => S.rate[d] || 0));
@@ -520,6 +520,15 @@ function vHobbies(bare){
   return h;
 }
 document.addEventListener('click', e => {
+  if(V !== 'nu') return;
+  const lt = e.target.closest('[data-lt]');
+  if(lt){ const id = lt.dataset.lt, x = (N.topics || []).find(q => q.id === id); if(!x) return; S.learn = S.learn || [];
+    if(S.learn.includes(id)){ S.learn = S.learn.filter(k => k !== id); addR(x.r, -1.5); } else { S.learn.push(id); addR(x.r, 1.5); gain(2); }
+    save(); reNu(); return; }
+  const no = e.target.closest('[data-none]');
+  if(no){ S.none = S.none || {}; S.none[no.dataset.none] = 1; save(); NUS = Math.min(3, NUS + 1); reNu(); return; }
+});
+document.addEventListener('click', e => {
   const b = e.target.closest('[data-h]'); if(!b || V !== 'nu') return;
   const id = b.dataset.h, x = N.hobbies.find(q => q.id === id);
   if(S.hob.includes(id)){ S.hob = S.hob.filter(k => k !== id); addR(x.r, -1.5); }
@@ -528,17 +537,31 @@ document.addEventListener('click', e => {
 });
 
 /* ---------- scenarios ---------- */
+// Which situation is open: SCQ when the player stepped back to an earlier one, otherwise the first unanswered.
+// Answering an earlier one again swaps its points in the interest mix (data-sc handler below).
+let SCQ = null;
+const curSc = () => SCQ != null ? SCQ : Object.keys(S.sc).length;
+// The progress dots: answered ones are buttons that open that situation again; plus a "previous" button.
+function scDots(cls){
+  const n = Object.keys(S.sc).length, cur = curSc();
+  return '<div class="prog scdots ' + (cls || '') + '">' + N.scenarios.map((s, i) => S.sc[i] != null || i === n ? '<button type="button" class="' + (i === cur ? 'c' : S.sc[i] != null ? 'd' : '') + '" data-scq="' + i + '" aria-label="' + t('s.of', [i + 1, N.scenarios.length]) + '"></button>' : '<i></i>').join('') + '</div>';
+}
+function scBack(cls){
+  const n = Object.keys(S.sc).length, cur = curSc();
+  return (cur > 0 ? '<button type="button" class="' + cls + '" data-scq="' + (cur - 1) + '">' + ic('back') + t('s.prev') + '</button>' : '') + (SCQ != null && SCQ < n ? '<button type="button" class="' + cls + '" data-scq="' + n + '">' + t('s.back') + '</button>' : '');
+}
 function vScen(bare){
-  const n = Object.keys(S.sc).length, all = N.scenarios.length;
+  const n = Object.keys(S.sc).length, all = N.scenarios.length, cur = curSc();
   let h = bare ? '' : ptitle(t('s.t'), t('s.l'));
-  h += '<div class="prog" aria-hidden="true">' + N.scenarios.map((s, i) => '<i class="' + (S.sc[i] != null ? 'd' : i === n ? 'c' : '') + '"></i>').join('') + '</div>';
-  if(n < all){
-    const s = N.scenarios[n];
-    h += '<div class="scq"><span class="scn">' + t('s.of', [n + 1, all]) + '</span><span class="scic">' + ic(s.ic) + '</span><p class="sx">' + esc(tx(s.q)) + '</p></div><div class="choices n4">' + s.o.map((o, k) => '<button type="button" class="ch" data-sc="' + k + '" style="--tilt:' + ((k % 2) ? .7 : -.7) + 'deg"><span class="in"><span class="fr"><span class="cic">' + ic(o[2]) + '</span><b>' + esc(tx(o[0])) + '</b></span></span></button>').join('') + '</div>';
+  h += scDots();
+  if(cur < all){
+    const s = N.scenarios[cur];
+    h += '<div class="scq"><span class="scn">' + t('s.of', [cur + 1, all]) + '</span><span class="scic">' + ic(s.ic) + '</span><p class="sx">' + esc(tx(s.q)) + '</p></div><div class="choices n4">' + s.o.map((o, k) => '<button type="button" class="ch' + (S.sc[cur] === k ? ' was' : '') + '" data-sc="' + k + '" style="--tilt:' + ((k % 2) ? .7 : -.7) + 'deg"><span class="in"><span class="fr"><span class="cic">' + ic(o[2]) + '</span><b>' + esc(tx(o[0])) + '</b></span></span></button>').join('') + '</div>';
   }
   const tot = evidence();
-  if(bare && n < all) return h;
-  if(n === all || tot > 0){
+  if(cur > 0 || SCQ != null) h += '<div class="scback">' + scBack('btn sm') + '</div>';
+  if(bare && cur < all) return h;
+  if(cur === all && (n === all || tot > 0)){
     const sorted = Object.keys(S.r).sort((a, b) => S.r[b] - S.r[a]), mx = Math.max(1, ...Object.values(S.r));
     h += '<section class="sec"><h2 class="h2">' + (n === all ? t('s.mix') : t('s.mixSo')) + '</h2><p class="muted">' + t('s.mixL') + '</p><div class="panel bars mix">' + sorted.map(L => '<div class="row"><span><b>' + esc(tx(N.riasec[L].n)) + '</b></span><span class="tr"><i style="width:' + Math.max(0, S.r[L]) / mx * 100 + '%;background:' + N.riasec[L].c + '"></i></span><span class="v">' + Math.round(Math.max(0, S.r[L])) + '</span></div>').join('') + '</div>';
     if(n === all){ const a = sorted[0], b = sorted[1];
@@ -550,8 +573,14 @@ function vScen(bare){
 document.addEventListener('click', e => {
   if(V !== 'nu') return;
   const b = e.target.closest('[data-sc]');
-  if(b){ const n = Object.keys(S.sc).length, o = N.scenarios[n].o[+b.dataset.sc]; S.sc[n] = +b.dataset.sc; addR(o[1], 2); gain(4); if(Math.random() < .4) say(pick(tx(N.petLines.scen)), 'smug'); checkBadges(); save(); b.classList.add('picked'); setTimeout(reNu, 260); }
-  if(e.target.closest('#rescen')){ S.sc = {}; save(); reNu(); }
+  if(b){
+    const k = curSc(), sc = N.scenarios[k], o = sc.o[+b.dataset.sc], old = S.sc[k];
+    if(old != null) addR(sc.o[old][1], -2); else { gain(4); if(Math.random() < .4) say(pick(tx(N.petLines.scen)), 'smug'); }
+    S.sc[k] = +b.dataset.sc; addR(o[1], 2); SCQ = null; checkBadges(); save(); b.classList.add('picked'); setTimeout(reNu, 260);
+  }
+  const q = e.target.closest('[data-scq]'); if(q){ const k = +q.dataset.scq, n = Object.keys(S.sc).length; SCQ = k >= n ? null : k; reNu(); return; }
+  // starting over takes the situations' points back out of the interest mix
+  if(e.target.closest('#rescen')){ Object.keys(S.sc).forEach(k => { const sc = N.scenarios[k]; if(sc) addR(sc.o[S.sc[k]][1], -2); }); S.sc = {}; SCQ = null; save(); reNu(); }
 });
 
 /* ---------- KOMPASS (route #nu; was "Om mig"): scenarios, hobbies and "and then what?" on one page ---------- */
@@ -566,23 +595,33 @@ function futHTML(){
   return h;
 }
 const futN = () => { const f = S.fut || {}; return ['home', 'move', 'study', 'pay'].filter(k => f[k] != null).length + ((f.life || []).length ? 1 : 0); };
-let NUS = null; // which step of the Nu page is open (0 scenarios, 1 free time, 2 later); null = the first unfinished one
+let NUS = null; // which step of Kompass is open (0 situations, 1 free time, 2 curious about, 3 later on); null = the first unfinished one
+// "Nyfiken på" (Curious about): topics the player likes learning about (content/world/topics.json), saved in S.learn.
+// A step counts as ready with one pick or after "none of these" (S.none.hob / S.none.learn).
+function vLearn(){
+  return '<div class="hchips ltchips">' + (N.topics || []).map(x => '<button type="button" class="hchip" data-lt="' + x.id + '" aria-pressed="' + S.learn.includes(x.id) + '">' + ic(S.learn.includes(x.id) ? 'check' : 'plus') + '<span>' + esc(tx(x.n)) + '</span></button>').join('') + '</div>';
+}
+const noneBtn = (k, cls) => '<button type="button" class="' + cls + '" data-none="' + k + '">' + t('nu.none') + '</button>';
 function vNu(){
+  S.learn = S.learn || []; S.none = S.none || {};
   const n = Object.keys(S.sc).length, all = N.scenarios.length, fn = futN();
-  if(NUS == null) NUS = n < all ? 0 : !S.hob.length ? 1 : 2;
-  const steps = [['nu.sc', t('s.of', [n, all]), n === all], ['nu.hob', t('nu.hobN', S.hob.length), S.hob.length > 0], ['nu.fut', t('s.of', [fn, 5]), fn === 5]];
+  const ready = [n === all, S.hob.length > 0 || !!S.none.hob, S.learn.length > 0 || !!S.none.learn, true];
+  if(NUS == null) NUS = !ready[0] ? 0 : !ready[1] ? 1 : !ready[2] ? 2 : 3;
+  const steps = [['nu.sc', t('s.of', [n, all]), n === all], ['nu.hob', t('nu.hobN', S.hob.length), S.hob.length > 0], ['nu.lt', t('nu.hobN', S.learn.length), S.learn.length > 0], ['nu.fut', t('s.of', [fn, 5]), fn === 5]];
   const dots = altDots('nu', 'nudots');
-  // Display alternative (the 0 1 2 3 4 by the title): 0 is the page below, 1–4 are drawn by js/nu.js from the same state
-  // and the same buttons (data-sc, data-h, data-fut, data-nus), so answers and matching work the same in every variant.
+  // Display alternative (0 3d 3e 3f by the title): 0 is the page below, the walls are drawn by js/nu.js from the same state
+  // and the same buttons (data-sc, data-scq, data-h, data-lt, data-none, data-fut, data-nus), so answers and matching work
+  // the same in every version.
   const nv = LK.nuv || '0';
-  if(nv !== '0' && window.nuView) return ptitle(t('nu.t'), t('nu.l'), dots) + window.nuView(nv, {S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, n, all, re:reNu, go:i => { NUS = i; reNu(); }});
+  if(nv !== '0' && window.nuView) return ptitle(t('nu.t'), t('nu.l'), dots) + window.nuView(nv, {S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, ready, n, all, W3, cur:curSc(), scDots, scBack, re:reNu, go:i => { NUS = i; reNu(); }});
   let h = ptitle(t('nu.t'), t('nu.l'), dots);
   h += '<ol class="nusteps">' + steps.map((x, i) => '<li><button type="button" data-nus="' + i + '"' + (NUS === i ? ' aria-current="step"' : '') + (x[2] ? ' class="done"' : '') + '><span class="nn">' + (x[2] ? ic('check') : i + 1) + '</span><span class="nt"><b>' + t(x[0]) + '</b><small>' + x[1] + '</small></span></button></li>').join('') + '</ol>';
   let main = '';
   if(NUS === 0) main = '<p class="nul">' + t('nu.scL') + '</p>' + vScen(true);
   else if(NUS === 1) main = '<p class="nul">' + t('nu.hobL') + '</p><div class="nuhob">' + vHobbies(true) + '</div>';
+  else if(NUS === 2) main = '<p class="nul">' + t('nu.ltL') + '</p><div class="nuhob">' + vLearn() + '</div>';
   else main = '<p class="nul">' + t('nu.futL') + '</p><div class="nufut">' + futHTML() + '</div>';
-  main += '<div class="nunav">' + (NUS > 0 ? '<button type="button" class="btn" data-nus="' + (NUS - 1) + '">' + ic('back') + t(steps[NUS - 1][0]) + '</button>' : '<span></span>') + (NUS < 2 ? '<button type="button" class="btn pri" data-nus="' + (NUS + 1) + '">' + t('nu.next' + (NUS + 1)) + '</button>' : '<a class="btn pri" href="#overview">' + t('nu.next') + '</a>') + '</div>';
+  main += '<div class="nunav">' + (NUS > 0 ? '<button type="button" class="btn" data-nus="' + (NUS - 1) + '">' + ic('back') + t(steps[NUS - 1][0]) + '</button>' : '<span></span>') + (NUS < 3 ? '<button type="button" class="btn pri" data-nus="' + (NUS + 1) + '">' + t('nu.next' + (NUS + 1)) + '</button>' : '<a class="btn pri" href="#overview">' + t('nu.next') + '</a>') + '</div>';
   h += '<div class="nugrid"><section class="numain panel">' + main + '</section><aside class="nuside">' + nuSide() + '</aside></div>';
   return h;
 }

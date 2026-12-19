@@ -236,3 +236,14 @@ body.noscroll{overflow:hidden}
 .gstar{margin-top:8px}
 .gside .gp{grid-template-columns:auto minmax(0,2fr) minmax(0,1.5fr) 150px}
 @media(max-width:900px){.gp{grid-template-columns:auto minmax(0,1fr) auto}.gp .gpin{grid-row:1/span 3}.gpf,.gpt{grid-column:2}.gst{grid-row:1;grid-column:3}}
+
+/* KOMPASS, every version: the situation dots are buttons (go back to an answered one); the earlier answer is marked */
+.scdots{display:flex}
+.numain .scdots{display:flex}
+.scdots button{flex:1;height:10px;padding:0;border:0;border-radius:5px;background:var(--line);cursor:pointer;transition:background .3s}
+.scdots button.d{background:var(--acc,#2c62e3)}
+.scdots button.c{background:var(--yel);box-shadow:0 0 0 3px color-mix(in srgb,var(--yel) 35%,transparent)}
+.scdots button:hover{box-shadow:0 0 0 2px var(--acc,#2c62e3)}
+.scdots i{flex:1;height:10px;border-radius:5px;background:var(--line)}
+.scback{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ch.was .fr{outline:3px solid var(--acc,#2c62e3);outline-offset:-3px}

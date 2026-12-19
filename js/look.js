@@ -10,11 +10,10 @@
   const WELCOMES = ['steg', 'fraga', 'fragb', 'fragc', 'bro'];
   const WELLAB = { steg: '1', fraga: '3a', fragb: '3b', fragc: '3c', bro: '4' };
   const JOBVS = ['a', 'b', 'c']; // job page layouts: original, compact (facts in a side column), story (a peek at the day first, long parts folded)
-  // Kompass page (js/nu.js): 0 the step-by-step original, 3a/3d your wall (calm / polished), 4c/4d character builder
-  // (low tiles with emoji and "later on" one at a time / tiles without emoji and "later on" as rows like 0). Dropped versions
-  // keep their number free (1 Wrapped, 2 chat, 3b, 3c, 4a, 4b); a saved dropped one falls back to its nearest.
-  const NUVS = ['0', '3a', '3d', '4c', '4d'];
-  const NUOLD = { '1': '0', '2': '0', '3': '3a', '3b': '3a', '3c': '3a', '4': '4c', '4a': '4c', '4b': '4c' };
+  // Kompass page (js/nu.js): 0 the step-by-step original; your wall 3d (polished), 3e (step by step), 3f (3e with the board
+  // as a profile). Dropped versions keep their number free (1, 2, 3a, 3b, 3c, 4, 4a to 4d); a saved dropped one falls back.
+  const NUVS = ['0', '3d', '3e', '3f'];
+  const NUOLD = { '1': '0', '2': '0', '3': '3d', '3a': '3d', '3b': '3d', '3c': '3d', '4': '0', '4a': '0', '4b': '0', '4c': '0', '4d': '0' };
   const FAMVS = ['0', '1', '2']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with filters, 2 sticky graph, education multi-select, job pop-up
   const TOPVS = ['0', '1']; // Översikt (was Topplistan): 0 the old list, 1 grouped, with area toggles and stars
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.

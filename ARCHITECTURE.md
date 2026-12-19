@@ -26,7 +26,7 @@ css/                    Loaded in this order; later files win when two rules are
                         without changing how something looks (see its header). Phase 4 places them by hand.
   explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1 and 2 with the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph and its group list.
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
-  nu.css                The Kompass page's display alternatives (js/nu.js): 3a/3d your wall, 4c/4d character builder. Before themes.css.
+  nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f. Before themes.css.
   themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
@@ -45,7 +45,7 @@ content/                The game's content, as files anyone can edit (see docs/a
     map.json            Made by tools/build_map.js: Sweden's outline (Natural Earth) and x,y for every study town
                         (GeoNames), for the map mode in Vägen dit.
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
-                        hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces, regions.
+                        hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
   look.js               window.LOOK: the display alternatives: the skin (nh.skin), the welcome variant (nh.wel), the job page layout (nh.jobv), the Kompass page variant (nh.nuv), Yrkesfamiljer (nh.famv) and Topplistan (nh.topv)
                         and whether their pickers show (nh.alts). Loaded first by boot.js so the skin is on from the start.
@@ -62,10 +62,10 @@ js/
     more.js             Fourteen more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal, curve, lens), added to window.GAMES (Dec 2026).
     games.js            window.GAMES: the 32 original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
-  nu.js                 window.nuView / nuAfter / nuSay: the Kompass page (#nu) drawn other ways (3a/3d your wall, 4c/4d
-                        character builder). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
+  nu.js                 window.nuView / nuAfter / nuSay: the Kompass page (#nu) drawn other ways (your wall: 3d polished,
+                        3e step by step, 3f with the board as a profile). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
                         (data-sc, data-h, data-fut, data-nus, #rescen), so saving and matching are the same in all of them.
-                        nuSay lets the gull talk from the character card instead of from the header.
+                        nuAfter and nuSay are no-ops kept as hooks (the chat and the character card used them).
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
                         admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
                         verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.
@@ -130,7 +130,7 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.jobv`, `nh.nuv`, `nh.famv`, `nh.topv` (display alternatives, js/look.js; `nh.test` is retired). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
+- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.jobv`, `nh.nuv`, `nh.famv`, `nh.topv` (display alternatives, js/look.js; `nh.test` is retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 
@@ -154,6 +154,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 | `scenarios` | Scenarios page: `{q, ic: icon, o: [[answer, RIASEC letter, icon], …]}`. |
 | `gear`, `levels`, `badges`, `petLines` | The gull: wearable gear (`{slot, n}`), level names, badges (`{id, n, d, c}`), what it says. |
 | `regions` | The six regions for Vägen dit and "where do you live": `{id, n, cities: [city names]}`. |
+| `topics` | Nyfiken på (Kompass): `{id, e: emoji, n, r: RIASEC letters (count in the match like a hobby), sec: job areas it points to}`. |
 | `workplaces` | Kept, not shown in the app (Dec 2026). Was: buildings on the map: `{id, x, y, n, ty: building type, sec, d, g: 1 if it's an example of a kind of place}`, plus `j: [job ids]` filled in from the professions' `workplaces`. This is how jobs are placed: every profession must list at least one workplace. |
 | `engBranches` | The engineer branches shown on the Ingenjör page: `{id, t, sub, sec, art, day, does, emp …}`. From `branches` in `content/professions/ingenjor/profession.json`. |
 | `dayJob` | Days that belong to a job but aren't the job's own day: id → `{base: job id, t, art, sub, gear, r}`. From `branchDays` (Ingenjör's Byggingenjör and Kemiingenjör days). |
