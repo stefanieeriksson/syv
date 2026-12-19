@@ -79,3 +79,40 @@
  #profbtn{margin-left:auto}
  #altlook button{width:26px;height:26px;font-size:12px}
 }
+
+/* welcome 3a / 3b / 3c: the one question as three cards. Same copy, three looks. */
+.wqt{margin:4px 40px 4px 0;text-wrap:balance}
+.wcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.wcard{position:relative;display:grid;align-content:start;gap:6px;padding:18px 16px 18px;border:0;border-radius:16px;text-align:left;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.wcard b{font:800 19px/1.2 var(--fd,'Bricolage Grotesque'),sans-serif}
+.wcard .wct{font-size:14.5px;line-height:1.4;font-weight:600}
+/* 3a: white cards with a coloured top and a big icon */
+.wc-fraga .wcard{padding-top:0;overflow:hidden;background:var(--card);border:1.5px solid var(--line);color:var(--ink);box-shadow:0 10px 22px -16px rgba(20,25,40,.5)}
+.wc-fraga .wci{display:grid;place-items:center;height:86px;margin:0 -16px 8px;background:var(--wc);color:#fff}
+.wc-fraga .wci .ic{width:38px;height:38px}
+.wc-fraga .c0{--wc:#7c5cff}.wc-fraga .c1{--wc:var(--acc,#2c62e3)}.wc-fraga .c2{--wc:#14b37d}
+.wc-fraga .wct{color:var(--mute)}
+.wc-fraga .wcard:hover,.wc-fraga .wcard:focus-visible{transform:translateY(-4px);border-color:var(--wc);box-shadow:0 16px 26px -16px rgba(20,25,40,.55)}
+/* 3b: the gull asks; the answers are soft coloured cards with a big emoji */
+.wgq{grid-template-columns:150px minmax(0,1fr)}
+.wgq .wbub{font-size:20px;line-height:1.3}
+.wgq .wbub b{font-family:var(--fd,'Bricolage Grotesque'),sans-serif}
+.wc-fragb .wcard{justify-items:start;background:var(--wc);color:#1d1b2e;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.05)}
+.wc-fragb .wci{font-size:40px;line-height:1}
+.wc-fragb .c0{--wc:#efeaff}.wc-fragb .c1{--wc:#e3eeff}.wc-fragb .c2{--wc:#dff6ec}
+.wc-fragb .wct{color:#4b4a5e}
+.wc-fragb .wcard:hover,.wc-fragb .wcard:focus-visible{transform:translateY(-3px) rotate(-1deg);box-shadow:0 12px 22px -14px rgba(20,25,40,.5)}
+/* 3c: a fanned hand of numbered cards on a dark box */
+.modal.wel[data-variant=fragc] .box{background:#1b1d36;color:#f1f0fa}
+.modal.wel[data-variant=fragc] .wx{color:#b8b5d6}
+.modal.wel[data-variant=fragc] .wx:hover{background:#2a2c4f}
+.modal.wel[data-variant=fragc] .h1{color:#fff}
+.modal.wel[data-variant=fragc] .cta .btn{background:transparent;border-color:#4a4c7a;color:#dcdaf0}
+.wc-fragc{gap:10px;padding:18px 6px 8px}
+.wc-fragc .wcard{min-height:220px;background:#fff;color:#1b1d36;box-shadow:0 16px 30px -14px rgba(0,0,0,.6)}
+.wc-fragc .c0{transform:rotate(-4deg) translateY(6px)}.wc-fragc .c2{transform:rotate(4deg) translateY(6px)}
+.wc-fragc .wci{display:grid;place-items:center;width:44px;height:44px;margin-bottom:6px;border-radius:12px;background:var(--wc);color:#fff;font:800 22px var(--fd,'Bricolage Grotesque'),sans-serif}
+.wc-fragc .c0{--wc:#ff4fa3}.wc-fragc .c1{--wc:#f5a300}.wc-fragc .c2{--wc:#14b37d}
+.wc-fragc .wct{color:#55577a}
+.wc-fragc .wcard:hover,.wc-fragc .wcard:focus-visible{transform:rotate(0) translateY(-10px);z-index:2}
+@media(max-width:700px){.wcards{grid-template-columns:1fr}.wc-fragc .wcard{transform:none!important;min-height:0}.wgq{grid-template-columns:1fr}}

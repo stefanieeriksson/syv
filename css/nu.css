@@ -60,24 +60,29 @@
 .v3link{margin-top:10px;padding:0;border:0;background:none;color:#b03a2e;font-size:16px;font-weight:700;text-decoration:underline;cursor:pointer}
 @keyframes v3drop{from{opacity:0;transform:translateY(-14px) rotate(-8deg)}}
 @media(max-width:899px){.v3grid{grid-template-columns:1fr}}
-/* 3c: 3a with more contrast: whiter paper, white cards with a coloured band, free-time stickers with a coloured edge per group */
-.w3c{--g1:#f5b700;--g2:#ff6fa5;--g3:#2fa7e6;--g4:#3cb371;--g5:#8b5cf6}
-.w3c .g-screen{--gc:#2fa7e6}.w3c .g-body{--gc:#3cb371}.w3c .g-people{--gc:#ff6fa5}.w3c .g-make{--gc:#f59e0b}.w3c .g-misc{--gc:#8b5cf6}
-.w3c .v3work{background:#fff repeating-linear-gradient(transparent 0 31px,#edf1f8 31px 32px)}
-.w3c .v3card{border-color:#e4e7ee}
-.w3c .v3gh{display:flex;align-items:center;gap:8px}
-.w3c .v3gh::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--gc)}
-.w3c .v3stk{border:1.5px solid #e2e5ec;border-left:6px solid var(--gc);background:#fff;color:#1f2330;box-shadow:0 3px 8px -5px rgba(0,0,0,.3)}
-.w3c .v3stk:hover{border-color:var(--gc);border-left-width:6px}
-.w3c .v3post{border:0;border-top:8px solid var(--g1);background:#fff;box-shadow:0 10px 22px -12px rgba(0,0,0,.35)}
-.w3c .v3post:nth-child(2){border-top-color:var(--g2)}.w3c .v3post:nth-child(3){border-top-color:var(--g3)}.w3c .v3post:nth-child(4){border-top-color:var(--g4)}.w3c .v3post:nth-child(5){border-top-color:var(--g5)}
-.w3c .v3post .stamp{border-color:#cfd5e0}
-#view .w3c .v3post h3{color:#1f2330}
-.w3c .v3opts button{border-color:#cfd5e0;color:#1f2330}
-.w3c .v3opts button:hover{border-color:#1f2330}
-.w3c .v3opts button[aria-pressed=true]{border-color:#1f2330;background:#1f2330;color:#fff;box-shadow:none}
+/* 3d: 3a polished. White paper and cards instead of cream on cream, crisper buttons with one accent colour for what you
+   picked, steady heights (both panels keep a minimum height, the buttons sit at the bottom), the empty-wall line under
+   the heading, and no emoji on the free-time buttons (they stay on the board). */
+.w3d .v3grid{align-items:stretch}
+.w3d .v3work{display:flex;flex-direction:column;min-height:620px;background:#fff repeating-linear-gradient(transparent 0 31px,#edf1f7 31px 32px);box-shadow:0 1px 0 #e6e9ef,0 14px 30px -18px rgba(20,25,40,.4)}
+.w3d .v3nav{margin-top:auto;padding-top:20px}
+.w3d .v3board{min-height:620px}
+#view .w3d .v3board h2{display:table}
+.w3d .v3empty{display:table;margin-top:2px}
+.w3d .v3card{border-color:#e6e9ef}
+.w3d .v3gh{color:#2b2410}
+.w3d .v3stk{padding:8px 13px;border:1.5px solid #d9cfba;border-radius:10px;background:#fff;color:#2b2410;font-size:14.5px;box-shadow:0 2px 0 #ece4d2}
+.w3d .v3stk:hover{transform:translateY(-1px);border-color:var(--acc,#2c62e3);color:var(--acc,#2c62e3)}
+.w3d .v3post{border:1px solid #e7dfcd;background:#fff;box-shadow:0 10px 20px -14px rgba(60,40,10,.45)}
+#view .w3d .v3post h3{color:#2b2410}
+.w3d .v3opts button{border:1.5px solid #d9cfba;background:#fff;color:#2b2410}
+.w3d .v3opts button:hover{border-color:var(--acc,#2c62e3)}
+.w3d .v3opts button[aria-pressed=true]{border-color:var(--acc,#2c62e3);background:var(--acc,#2c62e3);color:#fff;box-shadow:none}
+.w3d .v3btn{border-color:var(--acc,#2c62e3);background:var(--acc,#2c62e3)}
+.w3d .v3btn.bk{background:#fff;color:var(--acc,#2c62e3)}
+@media(max-width:899px){.w3d .v3work,.w3d .v3board{min-height:0}}
 
-/* ---------- 4a / 4b / 4c Character builder: a game card (the gull speaks from it) next to the quests ---------- */
+/* ---------- 4c / 4d Character builder: a game card (the gull speaks from it) next to the quests ---------- */
 .nuv4{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start;--gp:#7c5cff}
 .v4card{padding:16px;border:2px solid #2c3060;border-radius:18px;background:#14162a;color:#eef0ff;box-shadow:0 0 0 4px rgba(124,92,255,.15)}
 .v4av{display:grid;place-items:center;height:130px;border-radius:14px;background:radial-gradient(circle,#2e3578,#14162a 72%)}
@@ -143,15 +148,6 @@
 .v4grp h3 b{font:800 17px var(--fd,'Bricolage Grotesque'),sans-serif}
 .v4grp h3 small{color:var(--mute);font-weight:700;font-size:13px}
 .v4ge{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#ece8ff;font-size:19px}
-.v4grp.open{padding:14px;border:2px solid var(--gp);border-radius:16px;background:rgba(124,92,255,.04)}
-.v4grp.row{display:flex;align-items:center;gap:10px;width:100%;padding:8px 14px 8px 8px;border:2px solid var(--line);border-radius:14px;background:var(--card2);color:var(--ink);text-align:left;cursor:pointer}
-.v4grp.row b{font:800 15px var(--fd,'Bricolage Grotesque'),sans-serif}
-.v4grp.row .v4gp{flex:1;font-size:20px;letter-spacing:2px}
-.v4grp.row .v4gp i{font-size:13px;letter-spacing:0;color:var(--mute);font-style:normal}
-.v4grp.row small{color:var(--gp);font-weight:800;font-size:13px}
-.v4grp.row:hover{border-color:var(--gp)}
-.v4grp.lock{opacity:.5;border-style:dashed;cursor:default}
-.v4grp.lock small{color:var(--mute)}
 .v4grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
 .v4perk{display:grid;justify-items:center;gap:6px;padding:12px 8px;border:2px solid var(--line);border-radius:14px;background:var(--card2);color:var(--ink);text-align:center;font:700 13px/1.2 var(--fb,'Figtree'),sans-serif;cursor:pointer}
 .v4perk span{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--card);font-size:29px}
@@ -162,7 +158,6 @@
 .v4opts button{padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card2);color:var(--ink);font:700 15px var(--fb,'Figtree'),sans-serif;cursor:pointer;transition:border-color .12s,transform .12s}
 .v4opts button:hover{border-color:var(--gp)}
 .v4opts button[aria-pressed=true]{border-color:var(--gp);background:var(--gp);color:#fff}
-/* 4a: one question at a time */
 .v4dots{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:6px}
 .v4dots button{display:grid;place-items:center;width:46px;height:46px;border:2px solid var(--line);border-radius:50%;background:var(--card2);font-size:21px;cursor:pointer;transition:transform .12s}
 .v4dots button.done{border-color:#14b37d;background:#e5f7ef}
@@ -180,25 +175,26 @@
 .v4sum span{grid-row:span 2;font-size:26px}
 .v4sum small{color:var(--mute);font-weight:700;font-size:12.5px}
 .v4sum b{font-size:15px}
-/* 4b: every question as a game card */
-.v4cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-.v4qc{border:2px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
-.v4qh{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#14162a;color:#fff}
-.v4qh span{font-size:24px}
-#view .v4qh b{font:800 16px/1.25 var(--fd,'Bricolage Grotesque'),sans-serif}
-.v4qc.done .v4qh{background:linear-gradient(135deg,#7c5cff,#5235e8)}
-.v4qc .v4opts{padding:14px}
 .v4nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
 .v4btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:800 15px var(--fb,'Figtree'),sans-serif;text-decoration:none;cursor:pointer}
 .v4btn .ic{width:16px;height:16px}
 .v4btn.fw{border-color:var(--gp);background:var(--gp);color:#fff}
-/* 4c: low, wide hobby tiles with big icons and no ring, more air between groups; "later on" one at a time, left-aligned */
-.g4c .v4grp{margin-top:28px}
-.g4c .v4lead+.v4grp{margin-top:8px}
-.g4c .v4grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
-.g4c .v4perk{display:flex;align-items:center;gap:10px;min-height:58px;padding:5px 12px 5px 6px;text-align:left;font-size:14px}
+/* 4c / 4d: low, wide hobby tiles, more air between groups. 4c with big emoji and no ring; 4d text only */
+:is(.g4c,.g4d) .v4grp{margin-top:28px}
+:is(.g4c,.g4d) .v4lead+.v4grp{margin-top:8px}
+:is(.g4c,.g4d) .v4grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+:is(.g4c,.g4d) .v4perk{display:flex;align-items:center;gap:10px;min-height:58px;padding:5px 12px 5px 6px;text-align:left;font-size:14px}
 .g4c .v4perk span{flex:none;width:48px;height:48px;background:none;border-radius:0;font-size:38px;line-height:1}
 .g4c .v4perk[aria-pressed=true] span{box-shadow:none}
+.g4d .v4perk.noe{min-height:46px;padding:8px 14px;font-size:14.5px}
+/* 4d "later on": every question as a row, the question with its emoji on the left and the answers on the right (like 0) */
+.v4rows{display:grid}
+.v4row{display:grid;grid-template-columns:minmax(180px,.75fr) minmax(0,2fr);gap:10px 18px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.v4row:last-child{border-bottom:0}
+.v4row h3{display:flex;align-items:center;gap:10px;margin:4px 0 0;font:800 16px/1.25 var(--fd,'Bricolage Grotesque'),sans-serif}
+.v4row h3 span{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#ece8ff;font-size:19px}
+.v4row.done h3 span{background:#e5f7ef}
+@media(max-width:700px){.v4row{grid-template-columns:1fr}}
 .v4dots.left{justify-content:flex-start}
 .v4one.left{justify-items:start;text-align:left;padding-left:0}
 .v4one.left .v4opts.big{justify-content:flex-start}

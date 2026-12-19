@@ -1,8 +1,9 @@
 # Vad passar mig?
 
-A career-exploration game for Swedish 16–19-year-olds, set on a map of Gothenburg. Swedish first, English second.
-Browse jobs on the map, swipe through the deck, match hobbies and scenarios to your interests, and play a day in the
-life of a job, with short mini-games along the way. A gull rides along.
+A career-exploration game for Swedish 16–19-year-olds. Swedish first, English second.
+Start with your Kompass (how you think, your free time, later on), explore job families, swipe through the deck, keep a
+shortlist, play a day in the life of a job with short mini-games, and check your grades against real admission cut-offs.
+A gull rides along.
 
 Plain HTML, CSS and JavaScript: no build step, no dependencies. Published on Netlify. The content (professions,
 workplaces, hobbies …) is JSON in `content/`: one folder per profession.

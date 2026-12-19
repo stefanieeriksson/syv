@@ -5,13 +5,16 @@
 // (nh.test, the old Test mode switch, is retired: nothing reads it.)
 (function () {
   const SKINS = ['original', 'tidtabell', 'nord', 'kvall'];
-  const WELCOMES = ['steg', 'gosta', 'fraga', 'bro'];
+  // welcome page: shown as 1 3a 3b 3c 4 (WELLAB). 2 (gosta, the gull talks) was dropped; 3a/3b/3c are the one-question page as
+  // cards: plain cards, with the gull, and a fanned hand of cards.
+  const WELCOMES = ['steg', 'fraga', 'fragb', 'fragc', 'bro'];
+  const WELLAB = { steg: '1', fraga: '3a', fragb: '3b', fragc: '3c', bro: '4' };
   const JOBVS = ['a', 'b', 'c']; // job page layouts: original, compact (facts in a side column), story (a peek at the day first, long parts folded)
-  // Kompass page (js/nu.js): 0 the step-by-step original, 3a/3c your wall (calm / with more contrast), 4a/4b/4c character
-  // builder (one at a time / all at once / 4b with low tiles and later-on one at a time). Dropped versions keep their number
-  // free (1 Wrapped, 2 chat, 3b colourful wall); a saved dropped one falls back to its nearest.
-  const NUVS = ['0', '3a', '3c', '4a', '4b', '4c'];
-  const NUOLD = { '1': '0', '2': '0', '3': '3a', '3b': '3a', '4': '4a' };
+  // Kompass page (js/nu.js): 0 the step-by-step original, 3a/3d your wall (calm / polished), 4c/4d character builder
+  // (low tiles with emoji and "later on" one at a time / tiles without emoji and "later on" as rows like 0). Dropped versions
+  // keep their number free (1 Wrapped, 2 chat, 3b, 3c, 4a, 4b); a saved dropped one falls back to its nearest.
+  const NUVS = ['0', '3a', '3d', '4c', '4d'];
+  const NUOLD = { '1': '0', '2': '0', '3': '3a', '3b': '3a', '3c': '3a', '4': '4c', '4a': '4c', '4b': '4c' };
   const FAMVS = ['0', '1', '2']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with filters, 2 sticky graph, education multi-select, job pop-up
   const TOPVS = ['0', '1']; // Översikt (was Topplistan): 0 the old list, 1 grouped, with area toggles and stars
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.
@@ -37,6 +40,7 @@
   const L = {
     skins: SKINS,
     welcomes: WELCOMES,
+    welLab: WELLAB,
     jobvs: JOBVS,
     jobv: JOBVS.includes(get('nh.jobv', '')) ? get('nh.jobv', '') : 'a',
     setJobv(id) { if (!JOBVS.includes(id)) return; L.jobv = id; put('nh.jobv', id); },

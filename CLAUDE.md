@@ -27,8 +27,8 @@ window names `NH_CONTENT`, `NH_COVERAGE` too. Never rename the keys. "Nästa hå
 lines means "next stop" and is not the app's name.
 
 A career-exploration game for Swedish 16–19-year-olds, in Swedish with English as the second language.
-It is set on a map of Gothenburg: workplaces are small buildings on the map and jobs live in them. The tram stops
-and lines are only scenery (nothing links a job to a stop). A gull rides along and has opinions. Players browse jobs, swipe through a deck, match hobbies and
+It used to be set on a map of Gothenburg with workplaces as buildings; the map and the workplace links were removed from
+the app in Dec 2026 (the data stays in `content/world/` and the professions' `workplaces`, and `check.js` still checks it). A gull rides along and has opinions. Players browse jobs, swipe through a deck, match hobbies and
 scenarios to interests (RIASEC), and play "a day in the life" of a job, with short mini-games (tasters)
 along the way. The tone is cheeky and warm, honest about jobs, never a verdict.
 
@@ -91,14 +91,16 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 **A B C D** for something global, **1 2 3 …** for something on one page.
 - The **look**: A B C D to the right of the gear (`nh.skin`: A original, B Tidtabell, C Nord, D Kväll in `css/themes.css`,
   set as `data-skin` on `<html>` by `js/look.js`).
-- The **welcome page**: 1 2 3 4 at the bottom right of the popup (`nh.wel`). It shows on a first visit and when you
+- The **welcome page**: 1 3a 3b 3c 4 at the bottom right of the popup (`nh.wel`: steg, fraga, fragb, fragc, bro; the labels
+  are `WELLAB` in look.js; 2, the gull talking, was dropped). 3a/3b/3c: the one question as cards (plain, with the gull,
+  a fanned hand). It shows on a first visit and when you
   click the "Vad passar mig?" wordmark (which no longer goes to Om mig).
 - The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
-- The **Kompass page** (route `#nu`, was "Om mig"): 0 3a 3c 4a 4b 4c by the page title (`nh.nuv`: 0 the step-by-step
-  original in `app.js`; in `js/nu.js` + `css/nu.css`: 3a/3c your wall calm / more contrast, 4a/4b/4c character builder
-  one-at-a-time / all-at-once / compact tiles with "later on" one at a time). A list whose first id is '0' shows the ids
-  themselves; a dropped version leaves a gap and nothing is renumbered (dropped: 1 Wrapped, 2 chat, 3b colourful wall; a
-  saved dropped one falls back, see `NUOLD` in look.js). Finishing Kompass goes to Översikt.
+- The **Kompass page** (route `#nu`, was "Om mig"): 0 3a 3d 4c 4d by the page title (`nh.nuv`: 0 the step-by-step
+  original in `app.js`; in `js/nu.js` + `css/nu.css`: 3a/3d your wall calm / polished, 4c/4d character builder with emoji
+  tiles and "later on" one at a time / text tiles and "later on" as rows like 0). A list whose first id is '0' shows the ids
+  themselves; a dropped version leaves a gap and nothing is renumbered (dropped: 1, 2, 3b, 3c, 4a, 4b; a saved dropped one
+  falls back, see `NUOLD` in look.js). Finishing Kompass goes to Översikt.
 - **Yrkesfamiljer**: 0 1 2 by the title (`nh.famv`, default 2: the title and area graph stay at the top, area labels beside
   their clusters, educations below can be picked several at a time and light up their jobs, a job opens in a pop-up).
   1: the area graph with area buttons and single-pick filters.

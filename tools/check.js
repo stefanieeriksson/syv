@@ -82,7 +82,8 @@ for (const id of ids) {
   if (typeof p.playable !== 'boolean') err(`${at}: "playable" must be true (has a day) or false (a neighbour job)`);
   const kind = p.playable ? 'playable' : 'neighbour';
   NEED[kind].forEach(k => has(p, k) || err(`${at}: a ${kind} profession needs "${k}" (see docs/profession-schema.md)`));
-  if (!Array.isArray(p.workplaces) || !p.workplaces.length) err(`${at}: "workplaces" must list at least one workplace (the job page shows them)`);
+  // workplaces are kept in the data but no longer shown in the app (Dec 2026), so they are optional; if listed they must exist
+  if (p.workplaces != null && !Array.isArray(p.workplaces)) err(`${at}: "workplaces" must be a list`);
   (p.workplaces || []).forEach((w, i, a) => {
     if (!worldWP.has(w)) err(`${at}: workplace "${w}" does not exist in content/world/workplaces.json`);
     if (a.indexOf(w) !== i) err(`${at}: workplace "${w}" is listed twice`);
@@ -149,7 +150,6 @@ function linkChecks(N, A, G) {
   const routeTypes = new Set(keys(N.routeTypes));
   const hobbyGroups = new Set(keys(N.hobbyGroups));
   const scenes = new Set(keys(A._S));
-  const buildings = new Set(keys(A._T));
   const stickers = new Set(keys(A._J));
   const fc = new Set(keys(A.fc));
   const engines = new Set(Object.keys(G).filter(k => k[0] !== '_'));
@@ -200,15 +200,13 @@ function linkChecks(N, A, G) {
     if (!b.job && !stickers.has(b.art || b.id)) warn(`no sticker yet: branch ${b.id}`);
   });
 
-  // map: stations, lines, workplaces
+  // map data (stations, lines, workplaces): kept in content/ but no longer drawn in the app (Dec 2026)
   (N.stations || []).forEach(s => 'emp' in s && err(`content/world/stations.json: ${s.id} has "emp", but stops are only drawn on the map now`));
   (N.lines || []).forEach((l, i) => (l.p || []).forEach(s => stations.has(s) || err(`content/world/lines.json: line ${l.n || i}: unknown station "${s}"`)));
   (N.workplaces || []).forEach(w => {
     const x = `content/world/workplaces.json: ${w.id}`;
-    if (!buildings.has(w.ty)) err(`${x}: no building drawing for type "${w.ty}" (one of ${[...buildings].join(', ')})`);
     if (w.sec && !sectors.has(w.sec)) err(`${x}: unknown sector "${w.sec}"`);
     if ('near' in w) err(`${x}: has "near", but tram stops are only drawn on the map now`);
-    if (!w.j.length) warn(`${x}: no profession lists this workplace, so it shows no jobs`);
   });
   const wpIds = keys(N.workplaces);
   wpIds.forEach((id, i) => wpIds.indexOf(id) !== i && err(`content/world/workplaces.json: id "${id}" is used twice`));

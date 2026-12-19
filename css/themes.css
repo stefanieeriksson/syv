@@ -124,5 +124,4 @@
 
 /* quieter details on every look: answer icons and the job page's "where" box */
 :root[data-skin] .cic{background:var(--sel);color:var(--selt);border-radius:var(--rs)}
-:root[data-skin] .where{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
 :root[data-skin=tidtabell] .cic{background:#e8edf3;color:#0b3d6e}

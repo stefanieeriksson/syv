@@ -17,7 +17,6 @@ css/                    Loaded in this order; later files win when two rules are
   base.css              The design brief (voice, idea, picture) as a comment, colour tokens, base page styles.
   header.css            Top bar: gull, destination-sign wordmark, nav, profile menu.
   shared.css            Shared blocks: hero, cards, chips, buttons, stickers, the gull's speech bubble.
-  map.css               The tram map with its workplace buildings, the tooltip, the workplace page.
   job.css               The job page: hero, facts, ways in (journey planner), pivots, branches, the grade calculator.
   day.css               The day player: moments, choices, meters, rating, the tram ticket.
   games.css             The taster mini-games (the original engines) and drag and drop.
@@ -27,7 +26,7 @@ css/                    Loaded in this order; later files win when two rules are
                         without changing how something looks (see its header). Phase 4 places them by hand.
   explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1 and 2 with the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph and its group list.
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
-  nu.css                The Kompass page's display alternatives (js/nu.js): 3a/3c your wall, 4a/4b/4c character builder. Before themes.css.
+  nu.css                The Kompass page's display alternatives (js/nu.js): 3a/3d your wall, 4c/4d character builder. Before themes.css.
   themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
@@ -58,12 +57,12 @@ js/
   art/
     art.js              window.ART: job stickers (A.job, from window.STICKERS, with a placeholder for missing ones),
                         sky by clock time, scene backdrops (400x220), icons (24x24), forecast icons, the gull
-                        (with gear), workplace buildings (60x60).
+                        (with gear). (The workplace buildings went with the map, Dec 2026.)
   games/
     more.js             Fourteen more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal, curve, lens), added to window.GAMES (Dec 2026).
     games.js            window.GAMES: the 32 original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
-  nu.js                 window.nuView / nuAfter / nuSay: the Kompass page (#nu) drawn other ways (3a/3c your wall, 4a/4b/4c
+  nu.js                 window.nuView / nuAfter / nuSay: the Kompass page (#nu) drawn other ways (3a/3d your wall, 4c/4d
                         character builder). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
                         (data-sc, data-h, data-fut, data-nus, #rescen), so saving and matching are the same in all of them.
                         nuSay lets the gull talk from the character card instead of from the header.
@@ -71,7 +70,7 @@ js/
                         admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
                         verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.
   app.js                The app, one block: language and UI strings, saved state, interest profile (RIASEC fit),
-                        XP/gear/badges/gull talk, the views (map, workplace, job, ways in, pivots, day player, swipe,
+                        XP/gear/badges/gull talk, the views (job, ways in, pivots, day player, swipe,
                         hobbies, scenarios, overview, gull page), header and profile menu, routing and boot.
 docs/
   adding-a-profession.md  Step-by-step guide to adding or changing a profession, for anyone.
@@ -108,7 +107,7 @@ a `file://` page, the browser refuses to read the content files.
 
 **What the loader builds** (so the app's code didn't have to change): `NS.jobs` (playable professions) and `NS.more`
 (neighbours), in `index.json` order, each with the fields of its `profession.json` except the loader's own
-(`playable`, `hobbies`, `sticker`, `branches`, `branchDays`); `workplaces` stays on the job (the job page and swipe
+(`playable`, `hobbies`, `sticker`, `branches`, `branchDays`); `workplaces` stays on the job (no longer shown in the app; the job page and swipe used to
 card use it, via `wpsFor`). `NS.engBranches` and `NS.dayJob` come from `branches` / `branchDays` (with `base` set to the
 profession). `NS.days`: every main day in profession order, then the branch days. `NS.tasters`: all `tasters.json`
 merged. Each workplace's `j` and each hobby's `jobs` are filled in from the professions that list them, in profession
@@ -122,14 +121,14 @@ order.
   everything by id: `S.days[dayId]`, `S.rate[dayId]`, `S.enj[tasterId]`, `S.sw[jobId]` (swipes), `S.seen`, `S.hob`,
   `S.sc`, `S.badges`, `S.gear`. Hence: never rename ids.
 - **Routing** (revamp, try/revamp): `#nu` (Kompass, was "Om mig": scenarios, hobbies and "and then what?" in `S.fut`), `#familjer`,
-  `#swipe` (the two Utforska tabs), `#overview` (Översikt / Shortlist, its own menu item), `#vagen` (Vägen dit). `#map…`, `#hobbies` and `#scenarios` now
-  redirect (the map view's code is still in app.js for now). Before the revamp: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
+  `#swipe` (the two Utforska tabs), `#overview` (Översikt / Shortlist, its own menu item), `#vagen` (Vägen dit). `#map…`, `#wp-…`, `#hobbies` and `#scenarios` now
+  redirect (the map and the workplace pages were removed from the app in Dec 2026; their data stays in content/). Before the revamp: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
   `#overview`, `#pet`, `#wp-<workplaceId>`, `#job-<jobId>`, `#day-<dayId>`. `route()` in app.js
   picks the view; each view is a function returning HTML (`vMap`, `vJob`, `vDay` …) plus a `bind…` for events.
 - **Analytics:** Google Analytics (`G-KGDQT8Z060`) is loaded by an inline script in `index.html`'s `<head>`, only when
   the page is not on localhost (so never locally or in the tests). `route()` and `startGame()` in app.js call
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
-  `/scenarios`, `/overview`, `/gull`, `/workplace/<id>`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
+  `/scenarios`, `/overview`, `/gull`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
 - **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.jobv`, `nh.nuv`, `nh.famv`, `nh.topv` (display alternatives, js/look.js; `nh.test` is retired). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
@@ -155,7 +154,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 | `scenarios` | Scenarios page: `{q, ic: icon, o: [[answer, RIASEC letter, icon], …]}`. |
 | `gear`, `levels`, `badges`, `petLines` | The gull: wearable gear (`{slot, n}`), level names, badges (`{id, n, d, c}`), what it says. |
 | `regions` | The six regions for Vägen dit and "where do you live": `{id, n, cities: [city names]}`. |
-| `workplaces` | Buildings on the map: `{id, x, y, n, ty: building type (a drawing in `ART._T`), sec, d, g: 1 if it's an example of a kind of place}`, plus `j: [job ids]` filled in from the professions' `workplaces`. This is how jobs are placed: every profession must list at least one workplace. |
+| `workplaces` | Kept, not shown in the app (Dec 2026). Was: buildings on the map: `{id, x, y, n, ty: building type, sec, d, g: 1 if it's an example of a kind of place}`, plus `j: [job ids]` filled in from the professions' `workplaces`. This is how jobs are placed: every profession must list at least one workplace. |
 | `engBranches` | The engineer branches shown on the Ingenjör page: `{id, t, sub, sec, art, day, does, emp …}`. From `branches` in `content/professions/ingenjor/profession.json`. |
 | `dayJob` | Days that belong to a job but aren't the job's own day: id → `{base: job id, t, art, sub, gear, r}`. From `branchDays` (Ingenjör's Byggingenjör and Kemiingenjör days). |
 | `days` | id (a job id or a dayJob id) → `{who, steps: [...]}`. |

@@ -8,11 +8,6 @@
 .jtxt{position:relative}.jtitle{font-size:clamp(42px,7vw,64px);color:var(--sc)}
 .jsub{font:700 19px Figtree,sans-serif;margin-top:2px}
 .chip.sect{background:var(--sc);border-color:var(--sc);color:#fff}
-.where{margin-top:18px;padding:16px;border-radius:13px;background:color-mix(in srgb,var(--yel) 22%,var(--card));border:2px dashed color-mix(in srgb,var(--yel) 70%,var(--line))}
-.wh{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:16.5px}.wh>.ic{width:28px;height:28px;color:var(--coral)}.wh>div{flex:1 1 260px}
-.wlist{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
-.wlist li{display:flex;flex-direction:column;padding:8px 12px;border-radius:8px;background:var(--card);border:1.5px solid var(--line);font-size:14.5px}
-.wlist a{text-decoration:none}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}
 .fact{position:relative;padding:14px 16px 14px 52px;border-radius:12px;background:var(--card);border:2px solid var(--line);box-shadow:0 2px 0 var(--shade);font-weight:600}
 .fact>.ic{position:absolute;left:14px;top:14px;width:26px;height:26px;padding:4px;border-radius:7px;color:#fff;box-sizing:content-box;margin:-4px}

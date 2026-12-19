@@ -12,7 +12,6 @@ const XPL = [0, 40, 100, 180, 280, 400];
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pick = a => a[Math.floor(Math.random() * a.length)];
-const stOf = id => N.stations.find(s => s.id === id);
 
 /* ---------- language ---------- */
 let LANG = 'sv';
@@ -22,7 +21,7 @@ const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
  'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['A B C D byter utseende på allt, 1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','A B C D switch the look of everything, 1 2 3 ... switch a single page. Hidden keeps what you picked.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],
  'sk.original':['Original','Original'],'sk.tidtabell':['Tidtabell','Timetable'],'sk.nord':['Nord','Nord'],'sk.kvall':['Kväll','Evening'],
- 'wv.steg':['Tre steg','Three steps'],'wv.gosta':['Truten pratar','The gull talks'],'wv.fraga':['En fråga','One question'],'wv.bro':['Bron','The bridge'],
+ 'wv.steg':['Tre steg','Three steps'],'wv.fraga':['En fråga: kort','One question: cards'],'wv.fragb':['En fråga: med truten','One question: with the gull'],'wv.fragc':['En fråga: kortlek','One question: a hand of cards'],'wv.bro':['Bron','The bridge'],
  'w.t':['Vad passar mig?','What suits me?'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
  'w.now':['Kompass','Compass'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
  'w.exp':['Utforska','Explore'],'w.expT':['Yrken som hänger ihop, svep, och spela en dag på jobbet.','Jobs that hang together, swiping, and playing a day at work.'],
@@ -33,7 +32,7 @@ const UI = {
  'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
  'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep','Swipe'],'x.match':['Min matchning','My match'],
- 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3a':['Din vägg, lugn','Your wall, calm'],'nv.3c':['Din vägg, mer kontrast','Your wall, more contrast'],'nv.4a':['Karaktär, en sak i taget','Character, one thing at a time'],'nv.4b':['Karaktär, allt på en gång','Character, all at once'],'nv.4c':['Karaktär, kompakt','Character, compact'],'fv.2':['Fast karta, flera utbildningar','Sticky map, several educations'],'f2.tap':['Välj en eller flera utbildningar så lyser deras yrken upp i kartan.','Pick one or more educations and their jobs light up in the map.'],'f2.close':['Stäng','Close'],
+ 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3a':['Din vägg, lugn','Your wall, calm'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.4c':['Karaktär, kompakt','Character, compact'],'nv.4d':['Karaktär, utan emojis','Character, without emoji'],'fv.2':['Fast karta, flera utbildningar','Sticky map, several educations'],'f2.tap':['Välj en eller flera utbildningar så lyser deras yrken upp i kartan.','Pick one or more educations and their jobs light up in the map.'],'f2.close':['Stäng','Close'],
  'set.fam':['Yrkesfamiljer','Job families'],'fv.0':['Som förut','As before'],'fv.1':['Område + utbildningar','Area + educations'],'set.top':['Översikt','Shortlist'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
  'nav.top':['Översikt','Shortlist'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
  'f1.flt':['Visar','Showing'],'f1.clear':['Visa alla','Show all'],'f1.areas':['Område','Area'],'f1.list':['Grupper','Groups'],'f1.byA':['Område','Area'],'f1.byE':['Utbildning','Education'],'f1.tapA':['Tryck på ett område för att lysa upp det i kartan.','Tap an area to light it up in the map.'],'f1.tapE':['Tryck på en utbildning för att se vilka yrken den leder till.','Tap an education to see which jobs it leads to.'],'f1.more':['och {0} dörrar till utanför kartan','and {0} more doors outside the map'],
@@ -42,7 +41,7 @@ const UI = {
  'nu.sc':['Hur tänker du?','How you think'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
  'nu.hob':['Fritiden','Free time'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
  'nu.fut':['Sen då?','Later on'],'nu.futL':['Inga måsten. Men det hjälper oss att visa rätt saker i Vägen dit.','No musts. But it helps us show the right things in The way there.'],
- 'nu.next':['Klart: till översikten','Done: to your shortlist'],'j.peekGo':['Spela hela dagen','Play the whole day'],'j.foldRoutes':['Vägar in','Ways in'],'j.foldPiv':['Samma utbildning, andra dörrar','Same training, other doors'],'j.foldWhere':['Var jobbar man?','Where do you work?'],'set.jobv':['Yrkessidan','Job page'],'jv.a':['Original','Original'],'jv.b':['Kompakt','Compact'],'jv.c':['Berättelse','Story'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: sen då','Next: later on'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
+ 'nu.next':['Klart: till översikten','Done: to your shortlist'],'j.peekGo':['Spela hela dagen','Play the whole day'],'j.foldRoutes':['Vägar in','Ways in'],'j.foldPiv':['Samma utbildning, andra dörrar','Same training, other doors'],'set.jobv':['Yrkessidan','Job page'],'jv.a':['Original','Original'],'jv.b':['Kompakt','Compact'],'jv.c':['Berättelse','Story'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: sen då','Next: later on'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
  'f.home':['Var bor du nu?','Where do you live now?'],
  'f.move':['Kan du tänka dig att flytta för att plugga?','Could you move to study?'],'f.move0':['Nej, helst inte','No, rather not'],'f.move1':['Kanske, inte för långt','Maybe, not too far'],'f.move2':['Ja, gärna!','Yes, happily!'],
  'f.study':['Hur länge orkar du plugga efter gymnasiet?','How long could you study after school?'],'f.study0':['Helst inte alls','Rather not at all'],'f.study1':['Upp till 2 år','Up to 2 years'],'f.study2':['3–4 år','3–4 years'],'f.study3':['5 år eller mer','5 years or more'],
@@ -55,9 +54,9 @@ const UI = {
  'fam.big':['spelbart yrke','playable job'],'fam.list':['Alla grupper','All groups'],'fam.loose':['Inte kopplade än','Not linked yet'],'fam.looseN':['De här yrkena saknar en koppling i det här läget. Det är en lucka i vårt innehåll, inte i yrket.','These jobs have no link in this view. That is a gap in our content, not in the job.'],
  'gap.t':['Vägen dit','The way there'],'gap.l':['Dina betyg mot förra årets antagning. Var kommer du in?','Your grades against last year\'s admissions. Where do you get in?'],
  'prof':['Profil','Profile'],'prof.lang':['Språk','Language'],'prof.name':['Din trut heter','Your gull is called'],'prof.rename':['Byt namn','Rename'],'prof.reset':['Börja om från noll','Start over from scratch'],'prof.sure':['Tryck igen för att radera allt','Tap again to erase everything'],'prof.badges':['Klistermärken','Stickers'],'prof.see':['Se truten','See your gull'],
- 'map.t':['Kartan','The map'],
- 'map.show':['Visa var jobbet finns','Show where a job is'],'map.all':['Alla','All'],
- 'map.start':['Börja här','Start here'],'map.swipe':['Börja svepa','Start swiping'],'map.hob':['Lägg till hobbys','Add your hobbies'],'map.play':['Spela en dag','Play a day'],'map.done':['Klar','Done'],'map.more':['{0} jobb till','{0} more jobs'],'map.moreT':['Svep dem alla','Swipe them all'],
+ 
+ 
+ 
  'back.map':['Utforska','Explore'],
  'j.play':['Spelbar dag','Playable day'],'j.gem':['Dold pärla','Hidden gem'],'j.exL':['Hållplatsen är bara ett exempel. Jobbet finns på många ställen:','The stop is just an example. This job is in many places:'],
  'j.pay':['Lön (ungefär)','Pay (approx.)'],'j.hours':['Arbetstider','Hours'],'j.way':['Vägen in','Way in'],'j.close':['Granne till','Next door to'],'j.closeP':['som du kan spela','which you can play'],
@@ -89,16 +88,16 @@ const UI = {
  'o.fit':['Passar dig','Fits you'],'o.little':['För lite data','Not enough data'],'o.y':['Gillad','Liked'],'o.n':['Nej tack','Passed'],'o.x':['Inte svept','Not swiped'],'o.seen':['Besökt','Visited'],'o.day':['Dag spelad','Day played'],'o.notSeen':['Inte besökt','Not visited'],
  'o.stats':['{0} av {1} svepta · {2} av {3} dagar spelade · {4} besökta','{0} of {1} swiped · {2} of {3} days played · {4} visited'],'o.empty':['Inga jobb matchar filtret.','No jobs match this filter.'],'o.help':['Matchningen räknas fram av dina svep, hobbys, scenarier, tester och betyg på dagarna.','The fit is worked out from your swipes, hobbies, scenarios, tasters and day ratings.'],
  'p.lvl':['Nivå {0}: {1}','Level {0}: {1}'],'p.next':['{0} XP till nästa nivå.','{0} XP to the next level.'],'p.adult':[' Vuxna fjädrar på nivå 3.',' Adult feathers at level 3.'],'p.max':['Maxnivå. Legend.','Max level. Legend.'],'p.gear':['Grejer','Gear'],'p.gearN':['Spela klart en dag eller lägg till hobbys för att låsa upp mer.','Finish a day or add hobbies to unlock more.'],
- 'p.lit':['Byggnader som tänds för dig','Buildings lighting up for you'],'p.litN':['Svep, lägg till hobbys eller spela en dag så dyker jobben som passar dig upp här, och deras byggnader tänds på kartan.','Swipe, add hobbies or play a day and the jobs that suit you show up here, and their buildings light up on the map.'],'p.poke':['Peta på truten','Poke your gull'],
+ 'p.lit':['Jobb som passar dig just nu','Jobs that fit you right now'],'p.litN':['Svep, lägg till hobbys eller spela en dag så dyker jobben som passar dig upp här.','Swipe, add hobbies or play a day and the jobs that suit you show up here.'],'p.poke':['Peta på truten','Poke your gull'],
  'p.mT':['En trut har landat på din spårvagn.','A gull just landed on your tram.'],'p.mX':['Den tänker inte gå. Den är din nu. Den växer när du utforskar jobb, och den har åsikter.','It won\'t leave. It\'s yours now. It grows as you explore jobs, and it has opinions.'],'p.mN':['Döp din trut','Name your gull'],'p.mB':['Det heter den','That\'s its name'],
  'p.hi':['Hej. Jag heter {0}. Jag gillar räkmackor och att döma. Börja med att svepa.','Hi. I\'m {0}. I like prawn sandwiches and judging. Start with Swipe.'],'p.newGear':['Ny grej: {0}. Jag ser fantastisk ut.','New gear: {0}. I look incredible.'],'p.look':['Ja. Det här är min look nu.','Yes. This is my look now.'],'p.naked':['Naken. Befriande.','Naked. Liberating.'],'p.now':[' Jag är nu: {0}.',' I\'m now: {0}.'],'p.badge':['Nytt klistermärke: {0}!','New sticker: {0}!'],'p.badgesN':['{0} av {1}','{0} of {1}'],
- 'map.lB':['Varje byggnad är en arbetsplats. Peka på en för att se vilka jobb som finns där, eller välj ett jobb och se var det finns.','Every building is a workplace. Point at one to see which jobs are there, or pick a job to see where it exists.'],
- 'map.lgB1':['Arbetsplats: peka för att se jobben','Workplace: point at it to see the jobs'],'map.lgB3':['Lyser när det passar dig','Lights up when it fits you'],'map.lgB4':['Här finns jobbet','The job is here'],
- 'map.noteB':['Byggnaderna är förenklade och placerade ungefär. Riktiga namn är bara för orientering, ingen koppling till företagen. Byggnader utan företagsnamn är exempel på en sorts arbetsplats som finns på många ställen.','Buildings are simplified and roughly placed. Real names are for orientation only, with no affiliation. Buildings without a company name are examples of a kind of workplace found in many places.'],
- 'wp.gen':['Exempel','Example'],'wp.genL':['En sorts arbetsplats, det finns många sådana i stan.','A kind of workplace, there are lots of these around the city.'],'wp.realL':['Namnet är bara för orientering. Ingen koppling till företaget.','The name is for orientation only, with no affiliation.'],
- 'wp.more':['+{0} till','+{0} more'],'wp.open':['Klicka för att se alla jobb','Click to see all the jobs'],'wp.tap':['Tryck igen för att öppna','Tap again to open'],'wp.jobs':['Jobb här','Jobs here'],'wp.jobsL':['{0} olika jobb på den här arbetsplatsen. Tryck på ett för att läsa mer.','{0} different jobs at this workplace. Tap one to read more.'],
- 'map.startTB':['Svep några jobb först så tänds byggnaderna som passar dig. Eller hoppa rakt in i en dag.','Swipe a few jobs first and the buildings that fit you light up. Or jump straight into a day.'],
- 'j.exB':['Till exempel på {0}','For example at {0}'],'j.alsoB':['...men också på','...but also at'],
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  'loading':['Laddar kartan...','Loading the map...'],
  'j.ticketS':['klar','done'],'j.contS':['fortsätt','continue'],'j.dHs':['Högskole\u00adprov','Aptitude test'],
  'rp.t':['Vägar in','Ways in'],'rp.l':['Som en reseplanerare: välj var du står, se hur lång resan är och var du kan byta. Tryck på en resa för alla hållplatser. År 0 är när du tar studenten.','Like a journey planner: pick where you are now, see how long the trip takes and where you can change. Tap a trip for every stop. Year 0 is when you finish upper secondary.'],
@@ -203,14 +202,15 @@ function jcard(id){
 let V = 'map', TIM = [];
 function clearTimers(){ TIM.forEach(x => { clearInterval(x); clearTimeout(x); }); TIM = []; }
 function route(){
-  clearTimers(); TIP = null; closeJobModal();
+  clearTimers(); closeJobModal();
   { const tt = $('#toast'); if(tt) tt.classList.remove('on'); }
   const h = (location.hash || '#nu').slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
   V = v;
-  document.querySelectorAll('[data-v]').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'utforska' && ['familjer', 'swipe', 'wp', 'job', 'day'].includes(v)); if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('[data-v]').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'utforska' && ['familjer', 'swipe', 'job', 'day'].includes(v)); if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const view = $('#view');
-  if(v === 'map'){ location.replace(arg && ALL[arg] ? '#job-' + arg : '#familjer'); return; }
+  // the map and the workplace pages are retired (the workplace data stays in content/): old links land on Yrkesfamiljer or the job
+  if(v === 'map' || v === 'wp'){ location.replace(v === 'map' && arg && ALL[arg] ? '#job-' + arg : '#familjer'); return; }
   if(v === 'hobbies' || v === 'scenarios'){ location.replace('#nu'); return; }
   if(v === 'utforska'){ location.replace('#familjer'); return; }
   if(v === 'swipe') view.innerHTML = xtabs('swipe') + vSwipe();
@@ -219,7 +219,6 @@ function route(){
   else if(v === 'vagen') view.innerHTML = vGap();
   else if(v === 'overview') view.innerHTML = vOver();
   else if(v === 'pet') view.innerHTML = sideHTML(true);
-  else if(v === 'wp' && wpOf(arg)) view.innerHTML = vWP(arg);
   else if(v === 'job' && ALL[arg]){ S.seen[arg] = 1; save(); view.innerHTML = vJob(arg); }
   else if(v === 'day' && N.days[arg]) view.innerHTML = vDay(arg);
   else { V = 'nu'; view.innerHTML = vNu(); }
@@ -234,113 +233,16 @@ function route(){
   if(window.pageView) window.pageView(V, arg || '');
 }
 
-/* ---------- map: workplaces drawn as small buildings on the tram map ---------- */
-function centerMap(){ const w = $('#mapwrap'); if(w && w.scrollWidth > w.clientWidth) w.scrollLeft = (w.scrollWidth - w.clientWidth) / 2; }
-
-const WPS = N.workplaces || [];
-const wpOf = id => WPS.find(w => w.id === id);
-const wpsFor = id => ((ALL[id] && ALL[id].workplaces) || []).map(wpOf).filter(Boolean); /* in the order profession.json lists them; the first is the main one */
-(function checkCoverage(){
-  const bad = []; WPS.forEach(w => w.j.forEach(k => { if(!ALL[k]) bad.push(w.id + ':' + k); }));
-  const unc = Object.keys(ALL).filter(k => !WPS.some(w => w.j.includes(k)));
-  console.assert(!bad.length && !unc.length, 'Workplace coverage failed. Unknown jobs: ' + bad.join(', ') + ' Jobs without a workplace: ' + unc.join(', '));
-  window.NH_COVERAGE = {workplaces: WPS.length, jobs: Object.keys(ALL).length, uncovered: unc, unknown: bad};
-})();
-function litWPs(){ if(evidence() < 5) return new Set(); const top = topJobs(3), s = new Set(); WPS.forEach(w => { if(top.some(id => w.j.includes(id))) s.add(w.id); }); return s; }
-function mapSVG(hl){
-  const P = id => stOf(id), hc = hl ? sec(ALL[hl]).c : null, lit = hl ? new Set() : litWPs();
-  let s = '<svg viewBox="0 0 1000 700" role="group" aria-label="' + esc(t('map.t')) + '">';
-  s += '<rect width="1000" height="700" fill="var(--land)"/>';
-  s += '<path d="M0 0 L858 0 C848 120 838 205 786 242 C730 280 650 292 560 298 C450 304 350 290 250 304 C160 316 80 312 0 318Z" fill="var(--land2)"/>';
-  s += '<rect x="0" y="0" width="34" height="700" fill="var(--water)"/><g fill="var(--land2)"><ellipse cx="18" cy="420" rx="14" ry="22"/><ellipse cx="22" cy="520" rx="10" ry="16"/><ellipse cx="14" cy="610" rx="12" ry="18"/></g>';
-  s += '<path d="M860 -10 C850 120 840 205 788 245 C732 284 652 297 560 303 C450 309 350 295 250 309 C160 321 80 317 0 323" fill="none" stroke="var(--water)" stroke-width="46" stroke-linecap="round"/>';
-  s += '<text x="300" y="86" class="area">Hisingen</text><text x="250" y="318" class="river">Göta älv</text><text x="40" y="690" class="river">Kattegatt</text>';
-  s += '<g class="bline">';
-  N.lines.forEach((L, li) => { const off = (li % 3 - 1) * 3; s += '<polyline points="' + L.p.map(id => (P(id).x + off) + ',' + (P(id).y + off)).join(' ') + '" fill="none" stroke="' + L.c + '" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'; });
-  s += '</g><g class="bstops" aria-hidden="true">';
-  N.stations.forEach(st => { const tx0 = st.x + (st.lx || 0), ty = st.y + (st.ly || 0), ta = st.ta || 'middle'; s += '<circle cx="' + st.x + '" cy="' + st.y + '" r="6.5" fill="var(--stop)" stroke="var(--mute)" stroke-width="3"/><text x="' + tx0 + '" y="' + (ty - (st.ly > 0 ? 4 : -2)) + '" text-anchor="' + ta + '">' + esc(st.name) + '</text>'; });
-  s += '</g><g class="wps">';
-  WPS.slice().sort((a, b) => a.y - b.y).forEach(w => {
-    const here = hl && w.j.includes(hl);
-    s += '<g class="wp' + (hl && !here ? ' dim' : '') + (here ? ' here' : '') + (lit.has(w.id) ? ' lit' : '') + '" tabindex="0" role="link" data-wp="' + w.id + '" aria-label="' + esc(tx(w.n) + ': ' + w.j.map(k => ALL[k].t).join(', ')) + '">';
-    if(here) s += '<circle class="ping" cx="' + w.x + '" cy="' + (w.y + 2) + '" r="30" fill="' + hc + '" opacity=".35"/><circle cx="' + w.x + '" cy="' + (w.y + 2) + '" r="29" fill="none" stroke="' + hc + '" stroke-width="3.5"/>';
-    else if(lit.has(w.id)) s += '<circle cx="' + w.x + '" cy="' + (w.y + 2) + '" r="29" fill="#f5c842" opacity=".55"/>';
-    s += '<rect class="hit" x="' + (w.x - 25) + '" y="' + (w.y - 25) + '" width="50" height="50" rx="10" fill="transparent"/>';
-    s += '<g class="b"><svg x="' + (w.x - 23) + '" y="' + (w.y - 25) + '" width="46" height="46" viewBox="0 0 60 60" overflow="visible">' + A.bldG(w.ty, w.sec) + '</svg></g>';
-    s += '</g>';
-  });
-  return s + '</g></svg>';
-}
-function vMap(hl){
-  const ev = evidence();
-  let h = ptitle(t('map.t'), t('map.lB'));
-  h += '<div class="jobpick" role="group" aria-label="' + esc(t('map.show')) + '"><span class="lab">' + ic('pin') + t('map.show') + '</span><div class="chips scr"><a class="chip pk' + (!hl ? ' on' : '') + '" href="#map">' + t('map.all') + '</a>' + Object.keys(N.jobs).map(id => '<a class="chip pk' + (hl === id ? ' on' : '') + '" href="#map-' + id + '" style="--sc:' + sec(N.jobs[id]).c + '">' + esc(N.jobs[id].t) + '</a>').join('') + (hl && !N.jobs[hl] ? '<a class="chip pk on" href="#map-' + hl + '">' + esc(ALL[hl].t) + '</a>' : '') + '</div></div>';
-  h += '<div class="mapwrap mb" id="mapwrap">' + mapSVG(hl) + '<div class="wptip" id="wptip" role="tooltip" hidden></div></div>';
-  h += '<div class="legend">' + (hl ? '<span><i class="lg" style="background:' + sec(ALL[hl]).c + '"></i>' + t('map.lgB4') + '</span>' : '<span>' + A.bld('office', 'teknik', 'lgb') + t('map.lgB1') + '</span>' + (ev >= 5 ? '<span><i class="lg lit"></i>' + t('map.lgB3') + '</span>' : '')) + '</div>';
-  if(hl) h += '<div class="hlcard">' + jcard(hl) + '</div>';
-  h += '<p class="note">' + t('map.noteB') + '</p>';
-  h += '<section class="sec"><h2 class="h2">' + (ev < 5 ? t('map.start') : t('map.play')) + '</h2>';
-  if(ev < 5) h += '<p class="muted">' + t('map.startTB') + '</p><div class="cta"><a class="btn pri" href="#swipe">' + ic('cards') + t('map.swipe') + '</a><a class="btn" href="#hobbies">' + ic('star') + t('map.hob') + '</a></div>';
-  h += '<div class="starter">' + Object.keys(N.jobs).map((id, i) => { const j = N.jobs[id], dn = doneOf(id); return '<a href="#job-' + id + '" class="stc' + (dn ? ' done' : '') + '" style="--sc:' + sec(j).c + ';--sd:' + sec(j).d + ';--tilt:' + ((i % 3) - 1) * .8 + 'deg">' + thumb(id) + '<b>' + esc(j.t) + '</b><span>' + esc(tx(j.sub)) + '</span>' + (dn ? '<em>' + ic('check') + t('map.done') + '</em>' : '') + '</a>'; }).join('') + '<a href="#swipe" class="stc more"><span class="th">' + ic('cards') + '</span><b>' + t('map.more', Object.keys(ALL).length) + '</b><span>' + t('map.moreT') + '</span></a></div></section>';
-  return h;
-}
-/* tooltip */
-let TIP = null, PTR = 'mouse', PTRT = 0;
-function tipHTML(w){
-  const hl = (location.hash.match(/^#map-(.+)$/) || [])[1];
-  let ids = w.j.slice(); if(hl && ids.includes(hl)) ids = [hl].concat(ids.filter(k => k !== hl));
-  const shown = ids.slice(0, 4), more = ids.length - shown.length;
-  return '<div class="tph">' + A.bld(w.ty, w.sec, 'tpb') + '<div><b>' + esc(tx(w.n)) + '</b>' + (w.g ? '<small><span class="tg">' + t('wp.gen') + '</span></small>' : '') + '</div></div>' +
-    '<ul class="tpj">' + shown.map(k => '<li>' + thumb(k, 'xs') + '<span>' + esc(ALL[k].t) + '</span></li>').join('') + '</ul>' +
-    '<div class="tpf">' + (more > 0 ? '<span class="tpm">' + t('wp.more', more) + '</span>' : '<span></span>') + '<span class="tpo">' + (PTR === 'touch' ? t('wp.tap') : t('wp.open')) + '</span></div>';
-}
-function showTip(g){
-  const tip = $('#wptip'), wrap = $('#mapwrap'), w = wpOf(g.dataset.wp); if(!tip || !wrap || !w) return;
-  if(TIP === w.id && !tip.hidden) return;
-  TIP = w.id; tip.innerHTML = tipHTML(w); tip.hidden = false;
-  document.querySelectorAll('.wp.hov').forEach(x => x.classList.remove('hov')); g.classList.add('hov');
-  const wr = wrap.getBoundingClientRect(), br = g.querySelector('.b').getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
-  let x = br.left + br.width / 2 - wr.left - tw / 2; x = Math.max(8, Math.min(wr.width - tw - 8, x));
-  let y = br.top - wr.top - th - 10, below = false; if(y < 6){ y = br.bottom - wr.top + 10; below = true; }
-  tip.style.left = x + 'px'; tip.style.top = y + 'px'; tip.classList.toggle('below', below);
-  tip.style.setProperty('--ax', (br.left + br.width / 2 - wr.left - x) + 'px');
-}
-function hideTip(){ const tip = $('#wptip'); if(tip) tip.hidden = true; TIP = null; document.querySelectorAll('.wp.hov').forEach(x => x.classList.remove('hov')); }
-document.addEventListener('pointerdown', e => { PTR = e.pointerType || 'mouse'; PTRT = Date.now(); }, true);
-document.addEventListener('pointerover', e => { if(e.pointerType === 'touch') return; const g = e.target.closest && e.target.closest('.wp'); if(g) showTip(g); });
-document.addEventListener('pointerout', e => { if(e.pointerType === 'touch') return; const g = e.target.closest && e.target.closest('.wp'); if(g && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.wp') === g)) hideTip(); });
-document.addEventListener('focusin', e => { if(PTR === 'touch' && Date.now() - PTRT < 800) return; const g = e.target.closest && e.target.closest('.wp'); if(g) showTip(g); });
-document.addEventListener('focusout', e => { if(PTR === 'touch') return; const g = e.target.closest && e.target.closest('.wp'); if(g) hideTip(); });
-document.addEventListener('click', e => {
-  const g = e.target.closest && e.target.closest('.wp[data-wp]');
-  if(!g){ if(PTR === 'touch' && TIP && !e.target.closest('#wptip')) hideTip(); return; }
-  if(PTR === 'touch' && TIP !== g.dataset.wp){ showTip(g); return; }
-  location.hash = '#wp-' + g.dataset.wp;
-});
-document.addEventListener('keydown', e => { const g = e.target.closest && e.target.closest('.wp[data-wp]'); if(g && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); location.hash = '#wp-' + g.dataset.wp; } if(e.key === 'Escape') hideTip(); });
-/* workplace page */
-function vWP(id){
-  const w = wpOf(id), s = N.sectors[w.sec];
-  let h = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>';
-  h += '<section class="jhero wph" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="jart wpart">' + A.bld(w.ty, w.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (w.g ? ' <span class="chip gen">' + t('wp.gen') + '</span>' : '') + '<h2 class="jtitle">' + esc(tx(w.n)) + '</h2><p class="lede">' + esc(tx(w.d)) + '</p><p class="small muted">' + (w.g ? t('wp.genL') : t('wp.realL')) + '</p></div></section>';
-  h += '<section class="sec"><h2 class="h2">' + t('wp.jobs') + '</h2><p class="muted">' + t('wp.jobsL', w.j.length) + '</p><div class="grid">' + w.j.map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
-  return h;
-}
-
 /* job */
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
   // The page is built in parts, so we can try other orders and layouts (LK.shownJobv(): a original, b compact, c story; the 1 2 3 in the hero).
-  let back = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>', hero = '', where = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
+  let back = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>', hero = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
   hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + altDots('jv', 'jvdots') + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
     else { const d = S.days[id]; hero += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(j.t))) + '</a></div>'; } }
   hero += '</div></section>';
-  const ws = wpsFor(id), w0 = ws[0];
-  where += '<section class="where"><div class="wh">' + ic('pin') + '<div><b>' + t('j.exB', '<a href="#wp-' + w0.id + '">' + esc(tx(w0.n)) + '</a>') + '</b>' + (ws.length > 1 ? ' ' + t('j.alsoB') + ' ' + ws.slice(1).map(w => '<a href="#wp-' + w.id + '">' + esc(tx(w.n)) + '</a>').join(', ') + '.' : '') + '</div></div>';
-  where += '<ul class="wlist wpl">' + ws.map(w => '<li><a href="#wp-' + w.id + '">' + A.bld(w.ty, w.sec, 'wli') + '<b>' + esc(tx(w.n)) + '</b></a><span>' + (w.g ? t('wp.gen') : '') + '</span></li>').join('') + '</ul>';
-  where += '</section>';
   facts += '<div class="facts">';
   if(anchor) facts += '<div class="fact f1">' + ic('chart') + '<b>' + t('j.pay') + '</b>' + esc(tx(j.pay)) + '<small>' + t('j.payN') + '</small></div><div class="fact f2">' + ic('clock') + '<b>' + t('j.hours') + '</b>' + esc(tx(j.hours)) + '</div><div class="fact f3">' + ic('doc') + '<b>' + t('j.need') + '</b>' + esc(tx(j.req)) + '</div>';
   else { facts += '<div class="fact f1">' + ic('next') + '<b>' + t('j.way') + '</b>' + esc(tx(j.route)) + '</div>'; if(j.p) facts += '<div class="fact f2">' + ic('play') + '<b>' + t('j.close') + '</b><a href="#job-' + j.p + '">' + esc(N.jobs[j.p].t) + '</a>, ' + t('j.closeP') + '</div>'; }
@@ -355,14 +257,14 @@ function vJob(id){
   } else note = '<p class="note">' + t('j.fcN') + '</p>';
   const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
   const v = LK.shownJobv ? LK.shownJobv() : 'a';
-  if(v === 'b') return back + hero + '<div class="jcols"><div class="jmain">' + where + extra + routes + piv + nbs + note + '</div><aside class="jside">' + facts + getin + '</aside></div>';
+  if(v === 'b') return back + hero + '<div class="jcols"><div class="jmain">' + extra + routes + piv + nbs + note + '</div><aside class="jside">' + facts + getin + '</aside></div>';
   if(v === 'c'){
     const day = anchor && N.days[id], m = day && day.steps.find(x => x.x);
     const peek = m ? '<section class="sec jpeek panel"><span class="jpt">' + esc(m.tm) + '</span><p>' + esc(tx(m.x)) + '</p><a class="btn yel" href="#day-' + id + '">' + ic('play') + t('j.peekGo') + '</a></section>' : '';
     const fold = (title, inner) => inner ? '<details class="sec jfold"><summary class="h2">' + title + '</summary>' + inner + '</details>' : '';
-    return back + hero + peek + getin + facts + fold(t('j.foldRoutes'), routes) + fold(t('j.foldPiv'), piv) + fold(t('j.foldWhere'), where) + extra + nbs + note;
+    return back + hero + peek + getin + facts + fold(t('j.foldRoutes'), routes) + fold(t('j.foldPiv'), piv) + extra + nbs + note;
   }
-  return back + hero + where + facts + extra + getin + routes + piv + nbs + note;
+  return back + hero + facts + extra + getin + routes + piv + nbs + note;
 }
 /* ---------- ways in (routes): a journey planner ---------- */
 const SEGC = {study:'#2c62e3', work:'#14b37d', prep:'#f08a2c', abroad:'#e2558f'};
@@ -555,8 +457,8 @@ function bindTicket(id){ setTimeout(() => { const a = $('#again'); if(a) a.oncli
 const DECK = (() => { const r = Object.keys(ALL); let s = 2026; for(let i = r.length - 1; i > 0; i--){ s = s * 16807 % 2147483647; const k = s % (i + 1); [r[i], r[k]] = [r[k], r[i]]; } return r; })();
 const nextCard = () => DECK.find(id => S.sw[id] == null);
 function cardHTML(id, under){
-  const j = ALL[id], s = sec(j), ws = wpsFor(id);
-  return '<div class="card' + (under ? ' under' : '') + '" data-id="' + id + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + (under ? '' : '<span class="stamp2 y">' + t('sw.y') + '</span><span class="stamp2 n">' + t('sw.n') + '</span>') + '<div class="cart"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (j.gem ? '<span class="gemst">' + ic('star') + t('j.gem') + '</span>' : '') + A.job(j.art, j.sec) + '</div><div class="cbody"><h3>' + esc(j.t) + '</h3><div class="sub">' + esc(tx(j.sub)) + '</div><p>' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + '<span class="chip">' + ic('pin') + esc(tx(ws[0].n)) + (ws.length > 1 ? ' +' + (ws.length - 1) : '') + '</span></div></div></div>';
+  const j = ALL[id], s = sec(j);
+  return '<div class="card' + (under ? ' under' : '') + '" data-id="' + id + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + (under ? '' : '<span class="stamp2 y">' + t('sw.y') + '</span><span class="stamp2 n">' + t('sw.n') + '</span>') + '<div class="cart"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (j.gem ? '<span class="gemst">' + ic('star') + t('j.gem') + '</span>' : '') + A.job(j.art, j.sec) + '</div><div class="cbody"><h3>' + esc(j.t) + '</h3><div class="sub">' + esc(tx(j.sub)) + '</div><p>' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + '</div></div></div>';
 }
 function pattern(){
   const n = Object.keys(S.sw).length; if(n < 12) return null;
@@ -1052,7 +954,7 @@ const LK = window.LOOK || {skins:['original'], welcomes:['steg'], jobvs:['a'], a
 const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], jv:['jobvs', 'jobv', 'jv.', 'set.jobv'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], fam:['famvs', 'famv', 'fv.', 'set.fam'], top:['topvs', 'topv', 'tv.', 'set.top']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
-  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'skin' ? 'ABCDEFGH'[i] : list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
+  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'skin' ? 'ABCDEFGH'[i] : kind === 'wel' && LK.welLab ? LK.welLab[k] : list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
 }
 function renderAlts(){ const el = $('#altlook'); if(el) el.outerHTML = altDots('skin', '').replace('class="alt dots "', 'id="altlook" class="alt dots"'); }
 function profMenu(open){
@@ -1115,10 +1017,13 @@ function welcome(){
   const v = LK.shownWelcome(), m = document.createElement('div'); m.className = 'modal wel'; m.dataset.variant = v;
   const step = (k, icn, n) => '<button type="button" class="wstep" data-wgo="' + k + '"' + (GO[k] ? '' : ' disabled') + '><span class="wn">' + n + '</span><span class="wic">' + ic(icn) + '</span><b>' + t('w.' + k.replace('explore', 'exp')) + (GO[k] ? '' : ' <small class="pill">' + t('w.soon') + '</small>') + '</b><span>' + t('w.' + k.replace('explore', 'exp') + 'T') + '</span></button>';
   let h = '';
-  if(v === 'gosta'){
-    h = '<div class="wg"><div class="wgull">' + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div><div class="wbub"><p>' + t('w.g1', esc(S.name || 'Gösta')) + '</p><p>' + t('w.g2') + '</p><p><b>' + t('w.g3') + '</b></p></div></div><div class="cta center"><button type="button" class="btn pri big" data-wgo="now">' + t('w.gGo') + '</button><button type="button" class="btn" data-wgo="">' + t('w.skip') + '</button></div>';
-  } else if(v === 'fraga'){
-    h = '<h2 class="h2">' + t('w.q') + '</h2><div class="wq">' + [['now', 'w.q1'], ['explore', 'w.q2'], ['gap', 'w.q3']].map(a => '<button type="button" class="wqa" data-wgo="' + a[0] + '"' + (GO[a[0]] ? '' : ' disabled') + '><b>' + t(a[1]) + '</b><span>' + t(a[1] + 't') + '</span></button>').join('') + '</div><div class="cta center"><button type="button" class="btn sm" data-wgo="">' + t('w.skip') + '</button></div>';
+  // 3a / 3b / 3c: the one question as three cards (the same copy, three looks): plain cards with an icon, the gull asking
+  // with cards to answer, and a fanned hand of numbered cards.
+  const Q3 = [['now', 'w.q1', 'user', '🤷'], ['explore', 'w.q2', 'grid', '💡'], ['gap', 'w.q3', 'pin', '🎯']];
+  if(v === 'fraga' || v === 'fragb' || v === 'fragc'){
+    const cards = '<div class="wcards wc-' + v + '">' + Q3.map((a, i) => '<button type="button" class="wcard c' + i + '" data-wgo="' + a[0] + '"><span class="wci">' + (v === 'fragb' ? a[3] : v === 'fragc' ? i + 1 : ic(a[2])) + '</span><b>' + t(a[1]) + '</b><span class="wct">' + t(a[1] + 't') + '</span></button>').join('') + '</div>';
+    h = (v === 'fragb' ? '<div class="wg wgq"><div class="wgull">' + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div><div class="wbub"><p><b>' + t('w.q') + '</b></p></div></div>' : '<h2 class="h1 wqt">' + t('w.q') + '</h2>')
+      + cards + '<div class="cta center"><button type="button" class="btn sm" data-wgo="">' + t('w.skip') + '</button></div>';
   } else if(v === 'bro'){
     h = '<h2 class="h2">' + t('w.t') + '</h2><div class="wbro"><div class="wb1"><span class="wbk">' + t('w.bNow') + '</span><p>' + t('w.bNowT') + '</p></div><div class="wbm"><svg viewBox="0 0 200 60" aria-hidden="true"><path d="M4 50 Q100 -10 196 50" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M4 50H196" stroke="currentColor" stroke-width="4"/>' + [40, 70, 100, 130, 160].map(x => '<path d="M' + x + ' 50V' + (50 - 46 * (1 - Math.pow((x - 100) / 96, 2)) + 4) + '" stroke="currentColor" stroke-width="3"/>').join('') + '</svg><b>' + t('w.bMid') + '</b></div><div class="wb2"><span class="wbk">' + t('w.bLater') + '</span><p>' + t('w.bLaterT') + '</p></div></div><div class="cta center"><button type="button" class="btn pri big" data-wgo="now">' + t('w.bGo') + '</button><button type="button" class="btn" data-wgo="">' + t('w.skip') + '</button></div>';
   } else {
@@ -1129,7 +1034,7 @@ function welcome(){
   const close = to => { m.remove(); if(!S.wel){ S.wel = 1; save(); } if(to) location.hash = to; if(!S.name) nameModal(); };
   m.addEventListener('click', e => { const b = e.target.closest('[data-wgo]'); if(b) close(GO[b.dataset.wgo] || ''); else if(e.target === m) close(''); });
   const k = e => { if(e.key === 'Escape'){ document.removeEventListener('keydown', k); if(m.isConnected) close(''); } }; document.addEventListener('keydown', k);
-  const f = m.querySelector('.btn.pri,.wqa'); if(f) f.focus();
+  const f = m.querySelector('.btn.pri,.wcard'); if(f) f.focus();
 }
 
 /* ---------- boot ---------- */

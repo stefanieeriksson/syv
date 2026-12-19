@@ -41,7 +41,7 @@ uses the engine to see its settings.
 | `s` | Work styles, from `people`, `things`, `data`, `ideas`, `outdoor`, `moving`, `desk`. | `["things", "data", "desk"]` |
 | `fc` | Job outlook (placeholder): `sun` many jobs, `cloud` some competition, `crowded` crowded. | `"sun"` |
 | `does` | What you actually do, 1–2 sentences. | `{"sv": "…", "en": "…"}` |
-| `workplaces` | **Where the job is**: ids from `content/world/workplaces.json`, at least one. The first one is the main example; the job page and the swipe card show them in this order, and each workplace's page lists the jobs that name it. | `["sahlgrenska", "molndalsjh", "azn"]` |
+| `workplaces` | **Where the job is** (optional): ids from `content/world/workplaces.json`. (Not shown in the app since Dec 2026: the map and the workplace links were removed. The data is kept and still checked.)  The first one is the main example; the job page and the swipe card show them in this order, and each workplace's page lists the jobs that name it. | `["sahlgrenska", "molndalsjh", "azn"]` |
 | `hobbies` | Hobbies that point at this job, ids from `content/world/hobbies.json` (the hobbies page lists the jobs that name it). May be empty. | `["gaming", "code"]` |
 | `sticker` | The file name of the drawing in this folder, usually `"sticker.svg"`. Leave it out if there is no drawing yet. | `"sticker.svg"` |
 | `gem` | `1` marks a hidden gem: it gets a "Dold pärla" chip, and swiping right on one earns a badge. Optional. | `1` |
