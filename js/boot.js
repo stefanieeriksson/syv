@@ -1,5 +1,5 @@
 // js/boot.js: starts Vad passar mig?: reads the content/ files (js/content.js), then loads the scripts below in order.
-// Classic scripts, no modules, no build step: every file's top-level names (window.NS, window.ART, window.GAMES …)
+// Classic scripts, no modules, no build step: every file's top-level names (window.NS, window.ART, window.GAMES ...)
 // are shared. A new script goes in SCRIPTS at the right place, and in ARCHITECTURE.md.
 // The page must be served over http (tools/serve.sh locally, Netlify live): opened as file:// the browser refuses
 // to fetch the content files.

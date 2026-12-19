@@ -3,8 +3,8 @@
     "g": "spot",
     "n": {"sv": "Det finstilta", "en": "The small print"},
     "conn": {
-      "sv": "…skummar villkoren innan du trycker ”Godkänn” – fast nu läser du på riktigt.",
-      "en": "…skim the terms before tapping \"Accept\", except now you read them for real."
+      "sv": "...skummar villkoren innan du trycker ”Godkänn”, fast nu läser du på riktigt.",
+      "en": "...skim the terms before tapping \"Accept\", except now you read them for real."
     },
     "how": {
       "sv": "Ett mobilavtal. Tryck på meningarna som kan bli dyra eller orättvisa för kunden. Fyra stycken gömmer sig.",
@@ -36,7 +36,7 @@
         },
         "bad": 1,
         "why": {
-          "sv": "Prishöjningar ska meddelas i förväg – och då ska du kunna säga upp avtalet.",
+          "sv": "Prishöjningar ska meddelas i förväg, och då ska du kunna säga upp avtalet.",
           "en": "Price rises must be announced in advance, and you should be able to cancel."
         }
       },
@@ -65,7 +65,7 @@
         },
         "bad": 1,
         "why": {
-          "sv": "Sånt kräver ett eget, frivilligt samtycke enligt GDPR – inte en rad i avtalet.",
+          "sv": "Sånt kräver ett eget, frivilligt samtycke enligt GDPR, inte en rad i avtalet.",
           "en": "Under GDPR that needs separate, freely given consent, not a line in the contract."
         }
       },
@@ -77,7 +77,7 @@
       }
     ],
     "pro": {
-      "sv": "Jurister läser avtal mening för mening och frågar: vad händer om något går fel? Konsumentlagar skyddar dig – men bara om någon märker problemet.",
+      "sv": "Jurister läser avtal mening för mening och frågar: vad händer om något går fel? Konsumentlagar skyddar dig, men bara om någon märker problemet.",
       "en": "Lawyers read contracts sentence by sentence and ask: what happens if something goes wrong? Consumer law protects you, but only if someone spots the problem."
     }
   },
@@ -85,11 +85,11 @@
     "g": "bins",
     "n": {"sv": "Bevisen", "en": "The evidence"},
     "conn": {
-      "sv": "…listar ut vem som ljuger när två kompisar berättar olika versioner av samma fest.",
-      "en": "…work out who is lying when two friends tell different versions of the same party."
+      "sv": "...listar ut vem som ljuger när två kompisar berättar olika versioner av samma fest.",
+      "en": "...work out who is lying when two friends tell different versions of the same party."
     },
     "how": {
-      "sv": "Leo säger att han fick låna mopeden. Sortera bevisen: stöder de Leo, talar de emot honom – eller spelar de ingen roll?",
+      "sv": "Leo säger att han fick låna mopeden. Sortera bevisen: stöder de Leo, talar de emot honom, eller spelar de ingen roll?",
       "en": "Leo says he was allowed to borrow the moped. Sort the evidence: does it support Leo, count against him, or not matter?"
     },
     "bins": [
@@ -105,7 +105,7 @@
         },
         "a": "for",
         "k": {
-          "sv": "Visar att han fått lov – åtminstone tidigare.",
+          "sv": "Visar att han fått lov, åtminstone tidigare.",
           "en": "Shows he had permission, at least before."
         }
       },
@@ -127,7 +127,7 @@
         },
         "a": "for",
         "k": {
-          "sv": "Så beter sig någon som lånat – inte stulit.",
+          "sv": "Så beter sig någon som lånat, inte stulit.",
           "en": "That's how someone who borrowed it behaves, not someone who stole it."
         }
       },
@@ -146,7 +146,7 @@
         },
         "a": "for",
         "k": {
-          "sv": "Kan förklara varför grannen anmälde – det gör anmälan mindre tung.",
+          "sv": "Kan förklara varför grannen anmälde. Det gör anmälan mindre tung.",
           "en": "Could explain why the neighbour reported it, which makes the report weigh less."
         }
       },
@@ -183,8 +183,8 @@
     "g": "dialog",
     "n": {"sv": "Förhöret", "en": "The cross-examination"},
     "conn": {
-      "sv": "…frågar ut lillebror om vem som åt sista glassen – utan att han slutar prata.",
-      "en": "…question your little brother about who ate the last ice cream, without him clamming up."
+      "sv": "...frågar ut lillebror om vem som åt sista glassen, utan att han slutar prata.",
+      "en": "...question your little brother about who ate the last ice cream, without him clamming up."
     },
     "how": {
       "sv": "Ett vittne säger sig ha sett Leo ta mopeden. Välj dina frågor. Mätaren visar hur stark er sida står i rättens ögon.",
@@ -206,8 +206,8 @@
           {
             "t": {"sv": "Hur långt ifrån stod du?", "en": "How far away were you?"},
             "r": {
-              "sv": "”Typ… femtio meter. Jag var på balkongen.”",
-              "en": "\"Like… fifty metres. I was on the balcony.\""
+              "sv": "”Typ... femtio meter. Jag var på balkongen.”",
+              "en": "\"Like... fifty metres. I was on the balcony.\""
             },
             "d": 15
           },
@@ -245,7 +245,7 @@
               "sv": "Kan du se någons ansiktsuttryck på femtio meter?",
               "en": "Can you see someone's expression at fifty metres?"
             },
-            "r": {"sv": "”Eh… alltså, det kändes stressat.”", "en": "\"Er… well, it felt stressed.\""},
+            "r": {"sv": "”Eh... alltså, det kändes stressat.”", "en": "\"Er... well, it felt stressed.\""},
             "d": 18
           },
           {
@@ -269,7 +269,7 @@
               "sv": "Hörde du grannen säga det själv?",
               "en": "Did you hear the neighbour say that yourself?"
             },
-            "r": {"sv": "”Nej… hans fru sa det till mig.”", "en": "\"No… his wife told me.\""},
+            "r": {"sv": "”Nej... hans fru sa det till mig.”", "en": "\"No... his wife told me.\""},
             "d": 16
           },
           {

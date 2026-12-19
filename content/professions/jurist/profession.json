@@ -3,13 +3,13 @@
   "t": "Jurist",
   "sec": "trygg",
   "art": "jurist",
-  "sub": {"sv": "Tingsnotarie, advokat, bolagsjurist…", "en": "Court clerk, lawyer, in-house counsel…"},
+  "sub": {"sv": "Tingsnotarie, advokat, bolagsjurist...", "en": "Court clerk, lawyer, in-house counsel..."},
   "r": "EIC",
   "s": ["people", "desk", "ideas"],
   "gear": "gavel",
   "fc": "cloud",
   "does": {
-    "sv": "Läsa, tolka och använda lagen – i rätten, på en byrå eller på en myndighet. Mycket text och mycket argumenterande, och ibland ett fall som avgör någons framtid.",
+    "sv": "Läsa, tolka och använda lagen: i rätten, på en byrå eller på en myndighet. Mycket text och mycket argumenterande, och ibland ett fall som avgör någons framtid.",
     "en": "Read, interpret and use the law: in court, at a firm or at an agency. Lots of text, lots of arguing, and sometimes a case that decides someone's future."
   },
   "pay": {
@@ -21,7 +21,7 @@
     "en": "Office hours at agencies. At law firms, often long days before a hearing."
   },
   "req": {
-    "sv": "Grundläggande behörighet plus samhällskunskap. Juristprogrammet har höga antagningspoäng – men högskoleprovet är en lika bra dörr.",
+    "sv": "Grundläggande behörighet plus samhällskunskap. Juristprogrammet har höga antagningspoäng, men högskoleprovet är en lika bra dörr.",
     "en": "Basic eligibility plus social studies. The law programme has high admission scores, but the aptitude test is just as good a door."
   },
   "routes": [
@@ -93,7 +93,7 @@
           "sc": 1,
           "gate": 1,
           "l": {
-            "sv": "Byt till juristprogrammet – en del poäng kan räknas",
+            "sv": "Byt till juristprogrammet, en del poäng kan räknas",
             "en": "Switch to law: some credits may count"
           }
         },
@@ -128,7 +128,7 @@
         "to": "hr",
         "t": {"sv": "HR med arbetsrätt", "en": "HR with employment law"},
         "e": 0,
-        "x": {"sv": "Inget extra – du kan arbetsrätten", "en": "Nothing extra: you know employment law"}
+        "x": {"sv": "Inget extra, du kan arbetsrätten", "en": "Nothing extra: you know employment law"}
       },
       {
         "to": "handlagg",

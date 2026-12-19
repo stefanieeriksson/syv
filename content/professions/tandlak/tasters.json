@@ -7,8 +7,8 @@
     },
     "mode": "xray",
     "conn": {
-      "sv": "…hittar det enda fotot där en kompis blundar, i en hel serie, på en sekund.",
-      "en": "…spot the one photo in a whole series where a friend has their eyes closed, in a second."
+      "sv": "...hittar det enda fotot där en kompis blundar, i en hel serie, på en sekund.",
+      "en": "...spot the one photo in a whole series where a friend has their eyes closed, in a second."
     },
     "how": {
       "sv": "Bilden visar tänderna på vänster sida, uppe och nere. Mörka fläckar är hål: ju större, desto djupare. Tryck på en tand och välj vad du gör. Laga inte i onödan, men missa inget.",
@@ -163,8 +163,8 @@
       "en": "Afraid of the dentist"
     },
     "conn": {
-      "sv": "…lugnar en kompis innan hen ska ta en spruta, och vet att ”det gör inte ont” inte hjälper.",
-      "en": "…calm a friend down before a jab, knowing \"it won't hurt\" doesn't help."
+      "sv": "...lugnar en kompis innan hen ska ta en spruta, och vet att ”det gör inte ont” inte hjälper.",
+      "en": "...calm a friend down before a jab, knowing \"it won't hurt\" doesn't help."
     },
     "how": {
       "sv": "Erik, 52, svimmade hos tandläkaren för tjugo år sedan och har inte varit där sedan dess. Nu har han så ont att han måste. Välj vad du säger. Mätaren visar hur trygg han känner sig.",
@@ -198,8 +198,8 @@
               "en": "\"Then we'll lower the chair right away. Tell me if you feel dizzy.\""
             },
             "r": {
-              "sv": "”…Okej. Det hjälper faktiskt.”",
-              "en": "\"…Okay. That actually helps.\""
+              "sv": "”...Okej. Det hjälper faktiskt.”",
+              "en": "\"...Okay. That actually helps.\""
             },
             "d": 25
           },
@@ -250,8 +250,8 @@
               "en": "\"A root canal on 36, probably pulpitis.\""
             },
             "r": {
-              "sv": "”…Vad betyder det?”",
-              "en": "\"…What does that mean?\""
+              "sv": "”...Vad betyder det?”",
+              "en": "\"...What does that mean?\""
             },
             "d": -10
           },
@@ -322,8 +322,8 @@
       "en": "How urgent is it?"
     },
     "conn": {
-      "sv": "…bestämmer vad som måste fixas före provet och vad som kan vänta till helgen.",
-      "en": "…decide what has to be sorted before the test and what can wait until the weekend."
+      "sv": "...bestämmer vad som måste fixas före provet och vad som kan vänta till helgen.",
+      "en": "...decide what has to be sorted before the test and what can wait until the weekend."
     },
     "how": {
       "sv": "Receptionen har tagit emot samtal. Dra varje samtal till när patienten behöver komma. (Förenklat.)",

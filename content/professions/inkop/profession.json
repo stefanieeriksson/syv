@@ -9,7 +9,7 @@
   "gear": "calc",
   "fc": "cloud",
   "does": {
-    "sv": "Köpa in det en organisation behöver – från stål till skolmat – till rätt pris, kvalitet och miljökrav. I kommuner och regioner heter det upphandling och har egna lagar.",
+    "sv": "Köpa in det en organisation behöver, från stål till skolmat, till rätt pris, kvalitet och miljökrav. I kommuner och regioner heter det upphandling och har egna lagar.",
     "en": "Buy what an organisation needs, from steel to school lunches, at the right price, quality and environmental standard. In councils and regions it is called procurement and has its own laws."
   },
   "pay": {
@@ -113,7 +113,7 @@
         "t": {"sv": "Säljare (key account)", "en": "Sales (key account)"},
         "e": 0,
         "x": {
-          "sv": "Inget extra – du vet hur köpare tänker",
+          "sv": "Inget extra, du vet hur köpare tänker",
           "en": "Nothing extra: you know how buyers think"
         }
       },

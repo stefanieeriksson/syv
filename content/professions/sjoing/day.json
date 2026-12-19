@@ -32,7 +32,7 @@
           {"h": 2, "s": 1, "e": -3},
           "C",
           {
-            "sv": "Systematiskt – men larm tar man oftast först. Den här gången gick det bra.",
+            "sv": "Systematiskt, men larm tar man oftast först. Den här gången gick det bra.",
             "en": "Systematic, but alarms usually come first. It was fine this time."
           }
         ]
@@ -49,7 +49,7 @@
       "pet": {"sv": "Kiel. Tyska måsar. Så ordningsamma.", "en": "Kiel. German gulls. So orderly."},
       "c": [
         [
-          {"sv": "Övervaka bunkringen noga – inget spill", "en": "Watch the fuelling closely: no spills"},
+          {"sv": "Övervaka bunkringen noga, inget spill", "en": "Watch the fuelling closely: no spills"},
           "drop",
           {"h": 2, "e": -3},
           "C",

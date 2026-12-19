@@ -9,7 +9,7 @@
   "gear": "hardhat",
   "fc": "sun",
   "does": {
-    "sv": "Konstruera, testa och förbättra saker – från bilmjukvara till kullager och elnät. Mest problemlösning i team, ibland ute i fabriken.",
+    "sv": "Konstruera, testa och förbättra saker: från bilmjukvara till kullager och elnät. Mest problemlösning i team, ibland ute i fabriken.",
     "en": "Design, test and improve things, from car software to bearings to power grids. Mostly problem-solving in a team, some time on the factory floor."
   },
   "pay": {
@@ -101,7 +101,7 @@
         "t": null,
         "e": 0,
         "x": {
-          "sv": "Inget extra – ingenjörer blir ofta projektledare",
+          "sv": "Inget extra, ingenjörer blir ofta projektledare",
           "en": "Nothing extra: engineers often become project managers"
         }
       },
@@ -158,7 +158,7 @@
       "art": "ingmaskin",
       "day": "ingenjor",
       "does": {
-        "sv": "Konstruera och förbättra allt som rör sig – och fabrikerna som bygger det: robotar, kullager, motorer.",
+        "sv": "Konstruera och förbättra allt som rör sig, och fabrikerna som bygger det: robotar, kullager, motorer.",
         "en": "Design and improve everything that moves, and the factories that build it: robots, bearings, engines."
       },
       "emp": {"sv": "Volvo Cars, SKF, teknikkonsulter", "en": "Volvo Cars, SKF, tech consultancies"},
@@ -191,7 +191,7 @@
       "art": "ingkemi",
       "day": "ingkemi",
       "does": {
-        "sv": "Ta fram nya läkemedel, material och renare processer – från provröret i labbet till stora tankar i fabriken.",
+        "sv": "Ta fram nya läkemedel, material och renare processer, från provröret i labbet till stora tankar i fabriken.",
         "en": "Develop new medicines, materials and cleaner processes, from the test tube in the lab to big tanks in the plant."
       },
       "emp": {
@@ -208,7 +208,7 @@
       "sec": "teknik",
       "art": "ingel",
       "does": {
-        "sv": "Elsystem, sensorer, laddning och mobilnät – från chip till kraftnät.",
+        "sv": "Elsystem, sensorer, laddning och mobilnät: från chip till kraftnät.",
         "en": "Power systems, sensors, charging and mobile networks, from chips to the grid."
       },
       "emp": {"sv": "Ericsson, Göteborg Energi, Volvo", "en": "Ericsson, Göteborg Energi, Volvo"},
@@ -222,7 +222,7 @@
       "sec": "teknik",
       "art": "ingdata",
       "does": {
-        "sv": "Skriv koden i allt från bilar till appar – och testa den så att den inte kraschar på motorvägen.",
+        "sv": "Skriv koden i allt från bilar till appar, och testa den så att den inte kraschar på motorvägen.",
         "en": "Write the code in everything from cars to apps, and test it so it doesn't crash on the motorway."
       },
       "emp": {"sv": "Zenseact, Ericsson, spelstudior", "en": "Zenseact, Ericsson, game studios"},
@@ -250,7 +250,7 @@
       "sec": "hav",
       "art": "ingenergi",
       "does": {
-        "sv": "Fjärrvärme, sol, vind och vätgas – se till att staden har energi utan att klimatet får ta smällen.",
+        "sv": "Fjärrvärme, sol, vind och vätgas: se till att staden har energi utan att klimatet får ta smällen.",
         "en": "District heating, solar, wind and hydrogen: keep the city powered without the climate taking the hit."
       },
       "emp": {

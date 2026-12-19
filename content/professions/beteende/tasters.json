@@ -3,11 +3,11 @@
     "g": "survey",
     "n": {"sv": "Fixa enkäten", "en": "Fix the survey"},
     "conn": {
-      "sv": "…formulerar en fråga i klassens gruppchatt så att alla svarar som du vill. Eller inte.",
-      "en": "…phrase a question in the class group chat so everyone answers the way you want. Or not."
+      "sv": "...formulerar en fråga i klassens gruppchatt så att alla svarar som du vill. Eller inte.",
+      "en": "...phrase a question in the class group chat so everyone answers the way you want. Or not."
     },
     "how": {
-      "sv": "Enkäten om skollunchen har tre dåliga frågor. Tryck på en fråga du tycker leder svaret – och välj en bättre.",
+      "sv": "Enkäten om skollunchen har tre dåliga frågor. Tryck på en fråga du tycker leder svaret, och välj en bättre.",
       "en": "The school lunch survey has three bad questions. Tap a question you think pushes people towards an answer, then pick a better one."
     },
     "qs": [
@@ -71,11 +71,11 @@
     "g": "nudge",
     "n": {"sv": "Nudge-matsalen", "en": "The nudge canteen"},
     "conn": {
-      "sv": "…ställer chipsen långt bort från soffan för att du ska orka plugga.",
-      "en": "…put the crisps far from the sofa so you can actually study."
+      "sv": "...ställer chipsen långt bort från soffan för att du ska orka plugga.",
+      "en": "...put the crisps far from the sofa so you can actually study."
     },
     "how": {
-      "sv": "Få fler elever att ta grönsaker – utan att förbjuda något. Placera maten i kön och testa skyltarna. Mätaren uppdateras direkt.",
+      "sv": "Få fler elever att ta grönsaker, utan att förbjuda något. Placera maten i kön och testa skyltarna. Mätaren uppdateras direkt.",
       "en": "Get more students to take vegetables, without banning anything. Place the food along the line and try the signs. The meter updates live."
     },
     "base": 30,
@@ -128,7 +128,7 @@
       }
     ],
     "pro": {
-      "sv": "En nudge är en liten knuff som gör det lättare att välja något – utan att tvinga. Det som står först och är lätt att nå väljs oftare. Skrämselskyltar funkar sämre än man tror.",
+      "sv": "En nudge är en liten knuff som gör det lättare att välja något, utan att tvinga. Det som står först och är lätt att nå väljs oftare. Skrämselskyltar funkar sämre än man tror.",
       "en": "A nudge is a small push that makes a choice easier without forcing it. What comes first and is easy to reach gets picked more. Scare signs work worse than you'd think."
     }
   },
@@ -136,8 +136,8 @@
     "g": "affinity",
     "n": {"sv": "Lapparna från fokusgruppen", "en": "The focus-group notes"},
     "conn": {
-      "sv": "…sorterar anteckningar inför ett prov i högar som hör ihop.",
-      "en": "…sort notes before a test into piles that belong together."
+      "sv": "...sorterar anteckningar inför ett prov i högar som hör ihop.",
+      "en": "...sort notes before a test into piles that belong together."
     },
     "how": {
       "sv": "Unga har skrivit lappar om varför de inte går till fritidsgården. Tryck på en lapp och sen på högen där den hör hemma.",
@@ -204,7 +204,7 @@
       {"t": {"sv": "\"Ingen av mina kompisar går dit.\"", "en": "\"None of my friends go.\""}, "a": "vibe"}
     ],
     "pro": {
-      "sv": "Att sortera citat i teman kallas affinitetsanalys. Den största högen blir ofta rubriken i rapporten – här: öppettiderna.",
+      "sv": "Att sortera citat i teman kallas affinitetsanalys. Den största högen blir ofta rubriken i rapporten, här öppettiderna.",
       "en": "Sorting quotes into themes is called affinity mapping. The biggest pile often becomes the report's headline: here, opening hours."
     }
   }

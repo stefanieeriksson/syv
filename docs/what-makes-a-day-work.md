@@ -55,6 +55,8 @@ on the way home. Texts are short: one or two sentences per moment, one line per 
 - Swedish first, and Swedish that sounds like a person; English second. Both always.
 - Written for 16–19-year-olds: concrete, a bit funny, never preachy, never a verdict on the student.
 - Real places, real tools, real words from the job (and explain a jargon word in passing).
+- No characters that only AI uses: no ’ (type '), no →, no … (type ...), no — and no spaced " – " as a sentence
+  break (a comma, colon or full stop instead). Swedish ”quotes” and – in ranges (3–4 år) are fine.
 - At least one moment that shows the hard or boring side honestly.
 - At least one moment where the job matters to someone.
 - Every taster: the core skill, `conn`, `how`, `pro`, and a fair challenge (you can do it on the first try, but you

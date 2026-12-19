@@ -71,6 +71,9 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
    cut-off (`cut`) on job pages is no longer shown (revamp): Vägen dit uses **real** cut-offs from UHR
    (`content/admissions/programs.json`, built by `tools/build_admissions.py`; how to refresh: WORKFLOW.md).
 6. Write for 16–19-year-olds: short, concrete, a bit funny, never preachy. Swedish that sounds like a person.
+   No characters that only AI uses: no curly apostrophe ’ (use '), no → arrows, no … (write ...), no — long dash, and no
+   spaced dash " – " as a sentence break (use a comma, colon or full stop). Fine: Swedish quote marks ”…”, – in ranges
+   (3–4 år), × in maths, · as a separator in the interface.
    Before writing or changing a day in the life, read `docs/what-makes-a-day-work.md`: a new day must never feel weaker
    than the existing ones.
 
@@ -91,15 +94,19 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - The **welcome page**: 1 2 3 4 at the bottom right of the popup (`nh.wel`). It shows on a first visit and when you
   click the "Vad passar mig?" wordmark (which no longer goes to Om mig).
 - The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
-- The **Kompass page** (route `#nu`, was "Om mig"): 0 2 3a 3b 4a 4b by the page title (`nh.nuv`: 0 the step-by-step
-  original in `app.js`; in `js/nu.js` + `css/nu.css`: 2 chat with the gull, 3a/3b your wall calm/colourful, 4a/4b character
-  builder one-at-a-time/all-at-once). A list whose first id is '0' shows the ids themselves; a dropped version leaves a gap
-  and nothing is renumbered (1, Wrapped, was dropped; old saved '1', '3', '4' fall back to '0', '3a', '4a').
-- **Yrkesfamiljer**: 0 1 by the title (`nh.famv`, default 1: the area graph only, with the groups below by area or by
-  education, coloured by area, as filters that fade the rest of the graph).
-- **Topplistan / Shortlist** (route `#overview`, was "Min matchning" under Utforska, now its own menu item): 0 1 by the
-  title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group headings, and
-  stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
+- The **Kompass page** (route `#nu`, was "Om mig"): 0 3a 3c 4a 4b 4c by the page title (`nh.nuv`: 0 the step-by-step
+  original in `app.js`; in `js/nu.js` + `css/nu.css`: 3a/3c your wall calm / more contrast, 4a/4b/4c character builder
+  one-at-a-time / all-at-once / compact tiles with "later on" one at a time). A list whose first id is '0' shows the ids
+  themselves; a dropped version leaves a gap and nothing is renumbered (dropped: 1 Wrapped, 2 chat, 3b colourful wall; a
+  saved dropped one falls back, see `NUOLD` in look.js). Finishing Kompass goes to Översikt.
+- **Yrkesfamiljer**: 0 1 2 by the title (`nh.famv`, default 2: the title and area graph stay at the top, area labels beside
+  their clusters, educations below can be picked several at a time and light up their jobs, a job opens in a pop-up).
+  1: the area graph with area buttons and single-pick filters.
+- **Översikt / Shortlist** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
+  0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
+  headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
+- **Vägen dit** (no versions): a star on every programme (`S.pinp`, {programme code: 1}) and a "Stjärnmärkta" filter.
+  Figures keep two decimals, as UHR publishes them.
 - Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
   `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only
@@ -110,7 +117,7 @@ Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can ch
 
 Work in progress on the `try/revamp` branch, shown on the preview only: Settings and the display alternatives, the skins and the
 welcome page (step 1); a new navigation KOMPASS (was Om mig: scenarios, hobbies and "later on" on one page) / UTFORSKA
-(Yrkesfamiljer, Svep) / TOPPLISTAN (was Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
+(Yrkesfamiljer, Svep) / ÖVERSIKT (Shortlist in English; was Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
 It goes to `main` only when Stefanie says so.
 
 ## Where this is heading

@@ -1,6 +1,6 @@
 // js/content.js: reads content/ (JSON + SVG files) and builds window.NS and window.STICKERS, the shapes the rest of the app uses.
 /* The content lives in plain files so it can be edited without touching code:
-     content/world/<key>.json                     one file per NS key (sectors, stations, workplaces, hobbies …)
+     content/world/<key>.json                     one file per NS key (sectors, stations, workplaces, hobbies ...)
      content/professions/index.json               every profession id, in order (playable ones first, then neighbours)
      content/professions/<id>/profession.json     everything about one profession
      content/professions/<id>/day.json            playable only: the day in the life
@@ -19,10 +19,10 @@
   // Fields in profession.json that the loader reads itself and does not pass on to NS.jobs / NS.more.
   var OWN = ['playable', 'hobbies', 'sticker', 'branches', 'branchDays'];
 
-  // Takes the inner drawing out of a sticker file: everything between <svg …> and </svg>.
+  // Takes the inner drawing out of a sticker file: everything between <svg ...> and </svg>.
   function svgInner(text, where) {
     var m = /<svg\b[^>]*>([\s\S]*)<\/svg>\s*$/.exec(text);
-    if (!m) throw new Error(where + ': not an <svg>…</svg> file');
+    if (!m) throw new Error(where + ': not an <svg>...</svg> file');
     return m[1];
   }
 

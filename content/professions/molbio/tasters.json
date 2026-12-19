@@ -7,8 +7,8 @@
     },
     "picks": 3,
     "conn": {
-      "sv": "…listar ut varför kakan inte jäste: var det jästen, ugnen eller receptet?",
-      "en": "…work out why the cake didn't rise: was it the yeast, the oven or the recipe?"
+      "sv": "...listar ut varför kakan inte jäste: var det jästen, ugnen eller receptet?",
+      "en": "...work out why the cake didn't rise: was it the yeast, the oven or the recipe?"
     },
     "how": {
       "sv": "Det negativa kontrollprovet innehåller allt utom DNA, så det ska vara tomt. Ändå syns ett band. Kolla tre saker. Sen bestämmer du vad som troligen hänt.",
@@ -125,8 +125,8 @@
       "en": "Read the gel"
     },
     "conn": {
-      "sv": "…jämför två streckkoder och ser direkt om det är samma vara.",
-      "en": "…compare two barcodes and see at once whether it's the same product."
+      "sv": "...jämför två streckkoder och ser direkt om det är samma vara.",
+      "en": "...compare two barcodes and see at once whether it's the same product."
     },
     "how": {
       "sv": "På en gel vandrar DNA-bitar olika långt beroende på storlek. Varje prov blir ett mönster av band. Jämför med referensen och tryck på den brunn som matchar.",
@@ -311,8 +311,8 @@
       "en": "PCR in the right order"
     },
     "conn": {
-      "sv": "…följer ett recept där ordningen spelar roll: först smält smör, sen socker, sist mjöl.",
-      "en": "…follow a recipe where the order matters: melt the butter first, then sugar, flour last."
+      "sv": "...följer ett recept där ordningen spelar roll: först smält smör, sen socker, sist mjöl.",
+      "en": "...follow a recipe where the order matters: melt the butter first, then sugar, flour last."
     },
     "how": {
       "sv": "PCR kopierar en bit DNA miljontals gånger. Tryck på stegen i den ordning de görs.",

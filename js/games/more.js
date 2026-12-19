@@ -265,7 +265,7 @@ G.treaty = function(el, c, X, done){
     var all = c.slots.every(function(s){ return pick[s.id] != null; });
     var h = '<div class="trg"><div class="psb">' + e(X, c.brief) + '</div><p class="muted small">' + S(X, 'tNeed', need) + ' · ' + S(X, 'tries', [Math.min(tries + 1, maxT), maxT]) + '</p><div class="trcols"><div>';
     h += c.slots.map(function(s){ return '<div class="psl"><h5>' + e(X, s.n) + '</h5><div class="opts2">' + s.o.map(function(o, k){ return '<button type="button" class="opt' + (pick[s.id] === k ? ' sel' : '') + '" data-s="' + s.id + '" data-o="' + k + '"' + (fin ? ' disabled' : '') + '>' + e(X, o.t) + '</button>'; }).join('') + '</div></div>'; }).join('');
-    h += '</div><div class="trside"><div class="trdoc"><h5>' + S(X, 'tStatement') + '</h5><p>' + c.slots.map(function(s){ return pick[s.id] != null ? e(X, s.o[pick[s.id]].t) : '<span class="trgap">…</span>'; }).join(' ') + '</p></div>';
+    h += '</div><div class="trside"><div class="trdoc"><h5>' + S(X, 'tStatement') + '</h5><p>' + c.slots.map(function(s){ return pick[s.id] != null ? e(X, s.o[pick[s.id]].t) : '<span class="trgap">...</span>'; }).join(' ') + '</p></div>';
     if(last){ h += '<div class="pres">' + c.parties.map(function(p, k){ return meter(e(X, p.n), last.v[k], need, p.c); }).join('') + meter(S(X, 'tSubst'), last.s, needS) + (last.say.length ? '<ul class="pcom">' + last.say.map(function(t){ return '<li>' + X.esc(t) + '</li>'; }).join('') + '</ul>' : '') + '</div>'; }
     h += '</div></div>';
     if(!fin) h += '<div class="gact"><button type="button" class="btn pri" data-send' + (all ? '' : ' disabled') + '>' + (tries ? S(X, 'tAgain') : S(X, 'tSend')) + '</button></div>' + (all ? '' : '<p class="muted small center">' + S(X, 'tPick') + '</p>');
@@ -499,7 +499,7 @@ G.lens = function(el, c, X, done){
   }
   function answer(){ var p = P(), a = L, b = L - step, ra = rows(a), rb = rows(b), en = X.lang === 'en';
     if(rb > ra) return en ? '“Two is sharper.”' : '”Tvåan är skarpare.”';
-    if(b < p.rx) return en ? '“The same… but two looks smaller and darker.”' : '”Samma… men tvåan ser mindre och mörkare ut.”';
+    if(b < p.rx) return en ? '“The same... but two looks smaller and darker.”' : '”Samma... men tvåan ser mindre och mörkare ut.”';
     return en ? '“About the same.”' : '”Ungefär samma.”'; }
   el.onclick = function(ev){ if(fin) return; var b;
     if((b = ev.target.closest('[data-ld]'))){ L = Math.round((L + +b.dataset.ld) * 100) / 100; L = Math.max(-10, Math.min(6, L)); said = ''; draw(); return; }

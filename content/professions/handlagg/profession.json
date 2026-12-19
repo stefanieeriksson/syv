@@ -9,7 +9,7 @@
   "gear": "stamp",
   "fc": "sun",
   "does": {
-    "sv": "Utreda ärenden och fatta beslut enligt lagen: föräldrapenning, bostadsbidrag, uppehållstillstånd, bygglov. Rättvist, noggrant – och skrivet så att folk förstår.",
+    "sv": "Utreda ärenden och fatta beslut enligt lagen: föräldrapenning, bostadsbidrag, uppehållstillstånd, bygglov. Rättvist, noggrant, och skrivet så att folk förstår.",
     "en": "Investigate cases and make decisions by law: parental benefit, housing allowance, residence permits, building permits. Fair, careful, and written so people understand."
   },
   "pay": {
@@ -46,7 +46,7 @@
           "y": 0,
           "ty": "work",
           "l": {
-            "sv": "Kundtjänst på en myndighet – direkt efter studenten",
+            "sv": "Kundtjänst på en myndighet, direkt efter studenten",
             "en": "Customer service at an agency, straight after school"
           }
         },
@@ -105,7 +105,7 @@
         "to": null,
         "t": {"sv": "Politisk sekreterare", "en": "Political adviser"},
         "e": 0,
-        "x": {"sv": "Inget extra – engagemang räknas", "en": "Nothing extra: involvement counts"}
+        "x": {"sv": "Inget extra, engagemang räknas", "en": "Nothing extra: involvement counts"}
       },
       {"to": "hr", "t": null, "e": 1, "x": {"sv": "En kurs i arbetsrätt", "en": "A course in employment law"}},
       {"to": "jurist", "t": null, "e": 2, "x": {"sv": "Juristprogrammet", "en": "The law programme"}}

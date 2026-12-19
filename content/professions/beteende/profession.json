@@ -9,7 +9,7 @@
   "gear": "notebook",
   "fc": "cloud",
   "does": {
-    "sv": "Ta reda på varför folk gör som de gör och använda det: intervjuer, enkäter, analys – och bättre tjänster och arbetsplatser.",
+    "sv": "Ta reda på varför folk gör som de gör och använda det: intervjuer, enkäter, analys, och bättre tjänster och arbetsplatser.",
     "en": "Study why people do what they do, then use it: interviews, surveys, analysis, and better services and workplaces."
   },
   "pay": {
@@ -114,7 +114,7 @@
         "t": null,
         "e": 0,
         "x": {
-          "sv": "Inget extra – många beteendevetare jobbar med HR",
+          "sv": "Inget extra, många beteendevetare jobbar med HR",
           "en": "Nothing extra: many behavioural scientists work in HR"
         }
       },

@@ -3,13 +3,13 @@
   "t": "HR-specialist",
   "sec": "social",
   "art": "hr",
-  "sub": {"sv": "Rätt folk – och att de trivs", "en": "The right people, and keeping them happy"},
+  "sub": {"sv": "Rätt folk, och att de trivs", "en": "The right people, and keeping them happy"},
   "r": "SEC",
   "s": ["people", "desk"],
   "gear": "lanyard",
   "fc": "cloud",
   "does": {
-    "sv": "Rekrytera, utveckla och stötta medarbetare – och ta de svåra samtalen när det skaver. Arbetsrätt, löner, arbetsmiljö och massor av prat.",
+    "sv": "Rekrytera, utveckla och stötta medarbetare, och ta de svåra samtalen när det skaver. Arbetsrätt, löner, arbetsmiljö och massor av prat.",
     "en": "Recruit, develop and support staff, and have the hard conversations when things rub. Employment law, pay, the work environment and lots of talking."
   },
   "pay": {

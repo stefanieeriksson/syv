@@ -3,7 +3,7 @@
 // content/professions/index.json (and the other way round), the fields each kind of profession needs, the files a
 // profession declares (day, tasters, sticker) exist, and every {sv, en} text has both languages.
 // Part 2 builds the game's content the way the page does (tools/load.js) and checks that every id one thing points to
-// exists: sectors, workplaces, hobbies, jobs, days, tasters, game engines, scenes, icons, gear …
+// exists: sectors, workplaces, hobbies, jobs, days, tasters, game engines, scenes, icons, gear ...
 // Prints "ok" (plus any warnings) and exits 0, or lists the errors and exits 1.
 // Errors break something a player sees. Warnings are allowed but worth fixing (e.g. a profession with no sticker yet).
 'use strict';
@@ -58,7 +58,7 @@ for (const f of fs.readdirSync(path.join(CONTENT, 'world'))) {
 }
 
 const index = readJSON(path.join(PROF, 'index.json')) || [];
-if (!Array.isArray(index)) err('content/professions/index.json: must be a list of profession ids ["larare", …]');
+if (!Array.isArray(index)) err('content/professions/index.json: must be a list of profession ids ["larare", ...]');
 const ids = Array.isArray(index) ? index : [];
 ids.forEach((id, i) => {
   if (ids.indexOf(id) !== i) err(`content/professions/index.json: "${id}" is listed twice`);

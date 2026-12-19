@@ -20,29 +20,29 @@ try{ LANG = localStorage.getItem(LKEY) === 'en' ? 'en' : 'sv'; }catch(e){}
 const tx = v => v == null ? '' : (typeof v === 'object' && !Array.isArray(v) && 'sv' in v) ? v[LANG] : v;
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
- 'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['A B C D byter utseende på allt, 1 2 3 … byter en enskild sida. Dolt behåller det du valt.','A B C D switch the look of everything, 1 2 3 … switch a single page. Hidden keeps what you picked.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],
+ 'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['A B C D byter utseende på allt, 1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','A B C D switch the look of everything, 1 2 3 ... switch a single page. Hidden keeps what you picked.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],
  'sk.original':['Original','Original'],'sk.tidtabell':['Tidtabell','Timetable'],'sk.nord':['Nord','Nord'],'sk.kvall':['Kväll','Evening'],
  'wv.steg':['Tre steg','Three steps'],'wv.gosta':['Truten pratar','The gull talks'],'wv.fraga':['En fråga','One question'],'wv.bro':['Bron','The bridge'],
  'w.t':['Vad passar mig?','What suits me?'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
  'w.now':['Kompass','Compass'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
  'w.exp':['Utforska','Explore'],'w.expT':['Yrken som hänger ihop, svep, och spela en dag på jobbet.','Jobs that hang together, swiping, and playing a day at work.'],
- 'w.gap':['Vägen dit','The way there'],'w.gapT':['Dina betyg mot förra årets antagning. Var kommer du in, och vad saknas?','Your grades against last year’s admissions. Where do you get in, and what is missing?'],
- 'w.go':['Börja med Kompass','Start with Compass'],'w.skip':['Jag kikar runt själv','I’ll look around myself'],'w.soon':['snart','soon'],
- 'w.g1':['Hej! Jag är {0}, en trut. Jag har sett många jobb uppifrån.','Hi! I am {0}, a gull. I have seen a lot of jobs from above.'],'w.g2':['Ingen här kommer att säga åt dig vad du ska bli. Men vi kan ta reda på vad du verkar gilla, och hur du tar dig dit.','Nobody here will tell you what to become. But we can find out what you seem to like, and how to get there.'],'w.g3':['Börjar vi med dig?','Shall we start with you?'],'w.gGo':['Kör!','Let’s go!'],
+ 'w.gap':['Vägen dit','The way there'],'w.gapT':['Dina betyg mot förra årets antagning. Var kommer du in, och vad saknas?','Your grades against last year\'s admissions. Where do you get in, and what is missing?'],
+ 'w.go':['Börja med Kompass','Start with Compass'],'w.skip':['Jag kikar runt själv','I will look around myself'],'w.soon':['snart','soon'],
+ 'w.g1':['Hej! Jag är {0}, en trut. Jag har sett många jobb uppifrån.','Hi! I am {0}, a gull. I have seen a lot of jobs from above.'],'w.g2':['Ingen här kommer att säga åt dig vad du ska bli. Men vi kan ta reda på vad du verkar gilla, och hur du tar dig dit.','Nobody here will tell you what to become. But we can find out what you seem to like, and how to get there.'],'w.g3':['Börjar vi med dig?','Shall we start with you?'],'w.gGo':['Kör!','Let\'s go!'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
  'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep','Swipe'],'x.match':['Min matchning','My match'],
- 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.2':['Chatta med truten','Chat with the gull'],'nv.3a':['Din vägg, lugn','Your wall, calm'],'nv.3b':['Din vägg, färg','Your wall, colour'],'nv.4a':['Karaktär, en sak i taget','Character, one thing at a time'],'nv.4b':['Karaktär, allt på en gång','Character, all at once'],
- 'set.fam':['Yrkesfamiljer','Job families'],'fv.0':['Som förut','As before'],'fv.1':['Område + utbildningar','Area + educations'],'set.top':['Topplistan','Shortlist'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
- 'nav.top':['Topplistan','Shortlist'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
+ 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3a':['Din vägg, lugn','Your wall, calm'],'nv.3c':['Din vägg, mer kontrast','Your wall, more contrast'],'nv.4a':['Karaktär, en sak i taget','Character, one thing at a time'],'nv.4b':['Karaktär, allt på en gång','Character, all at once'],'nv.4c':['Karaktär, kompakt','Character, compact'],'fv.2':['Fast karta, flera utbildningar','Sticky map, several educations'],'f2.tap':['Välj en eller flera utbildningar så lyser deras yrken upp i kartan.','Pick one or more educations and their jobs light up in the map.'],'f2.close':['Stäng','Close'],
+ 'set.fam':['Yrkesfamiljer','Job families'],'fv.0':['Som förut','As before'],'fv.1':['Område + utbildningar','Area + educations'],'set.top':['Översikt','Shortlist'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
+ 'nav.top':['Översikt','Shortlist'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
  'f1.flt':['Visar','Showing'],'f1.clear':['Visa alla','Show all'],'f1.areas':['Område','Area'],'f1.list':['Grupper','Groups'],'f1.byA':['Område','Area'],'f1.byE':['Utbildning','Education'],'f1.tapA':['Tryck på ett område för att lysa upp det i kartan.','Tap an area to light it up in the map.'],'f1.tapE':['Tryck på en utbildning för att se vilka yrken den leder till.','Tap an education to see which jobs it leads to.'],'f1.more':['och {0} dörrar till utanför kartan','and {0} more doors outside the map'],
  't1.st':['Stjärnmärkta','Starred'],'t1.sort':['Sortera','Sort'],'t1.sFit':['Intresse','Interest'],'t1.sArea':['Område','Area'],'t1.sEdu':['Utbildning','Education'],'t1.areas':['Områden','Areas'],'t1.allA':['Alla','All'],'t1.other':['Andra vägar in','Other ways in'],'t1.pinT':['Dina stjärnor','Your stars'],'t1.pinN':['Tryck på stjärnan vid ett yrke för att spara det här uppe.','Tap the star by a job to keep it up here.'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
  'nu.sum':['{0} av {1} lägen · {2} hobbys · {3} av {4} framtidsfrågor','{0} of {1} situations · {2} hobbies · {3} of {4} future questions'],
  'nu.sc':['Hur tänker du?','How you think'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
  'nu.hob':['Fritiden','Free time'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
  'nu.fut':['Sen då?','Later on'],'nu.futL':['Inga måsten. Men det hjälper oss att visa rätt saker i Vägen dit.','No musts. But it helps us show the right things in The way there.'],
- 'nu.next':['Klart: utforska yrken','Done: explore jobs'],'j.peekGo':['Spela hela dagen','Play the whole day'],'j.foldRoutes':['Vägar in','Ways in'],'j.foldPiv':['Samma utbildning, andra dörrar','Same training, other doors'],'j.foldWhere':['Var jobbar man?','Where do you work?'],'set.jobv':['Yrkessidan','Job page'],'jv.a':['Original','Original'],'jv.b':['Kompakt','Compact'],'jv.c':['Berättelse','Story'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: sen då','Next: later on'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
+ 'nu.next':['Klart: till översikten','Done: to your shortlist'],'j.peekGo':['Spela hela dagen','Play the whole day'],'j.foldRoutes':['Vägar in','Ways in'],'j.foldPiv':['Samma utbildning, andra dörrar','Same training, other doors'],'j.foldWhere':['Var jobbar man?','Where do you work?'],'set.jobv':['Yrkessidan','Job page'],'jv.a':['Original','Original'],'jv.b':['Kompakt','Compact'],'jv.c':['Berättelse','Story'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: sen då','Next: later on'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
  'f.home':['Var bor du nu?','Where do you live now?'],
  'f.move':['Kan du tänka dig att flytta för att plugga?','Could you move to study?'],'f.move0':['Nej, helst inte','No, rather not'],'f.move1':['Kanske, inte för långt','Maybe, not too far'],'f.move2':['Ja, gärna!','Yes, happily!'],
  'f.study':['Hur länge orkar du plugga efter gymnasiet?','How long could you study after school?'],'f.study0':['Helst inte alls','Rather not at all'],'f.study1':['Upp till 2 år','Up to 2 years'],'f.study2':['3–4 år','3–4 years'],'f.study3':['5 år eller mer','5 years or more'],
@@ -53,7 +53,7 @@ const UI = {
  'fam.lgE0':['samma utbildning räcker','the same education is enough'],'fam.lgE1':['en kurs eller två extra','a course or two extra'],'fam.lgE2':['längre påbyggnad','a longer top-up'],
  'fam.lgK':['nära jobb (grannar)','close jobs (neighbours)'],'fam.lgA':['hör till familjen','belongs to the family'],'fam.lgX':['samma utbildning, annan dörr','same education, other door'],
  'fam.big':['spelbart yrke','playable job'],'fam.list':['Alla grupper','All groups'],'fam.loose':['Inte kopplade än','Not linked yet'],'fam.looseN':['De här yrkena saknar en koppling i det här läget. Det är en lucka i vårt innehåll, inte i yrket.','These jobs have no link in this view. That is a gap in our content, not in the job.'],
- 'gap.t':['Vägen dit','The way there'],'gap.l':['Dina betyg mot förra årets antagning. Var kommer du in?','Your grades against last year’s admissions. Where do you get in?'],
+ 'gap.t':['Vägen dit','The way there'],'gap.l':['Dina betyg mot förra årets antagning. Var kommer du in?','Your grades against last year\'s admissions. Where do you get in?'],
  'prof':['Profil','Profile'],'prof.lang':['Språk','Language'],'prof.name':['Din trut heter','Your gull is called'],'prof.rename':['Byt namn','Rename'],'prof.reset':['Börja om från noll','Start over from scratch'],'prof.sure':['Tryck igen för att radera allt','Tap again to erase everything'],'prof.badges':['Klistermärken','Stickers'],'prof.see':['Se truten','See your gull'],
  'map.t':['Kartan','The map'],
  'map.show':['Visa var jobbet finns','Show where a job is'],'map.all':['Alla','All'],
@@ -63,10 +63,10 @@ const UI = {
  'j.pay':['Lön (ungefär)','Pay (approx.)'],'j.hours':['Arbetstider','Hours'],'j.way':['Vägen in','Way in'],'j.close':['Granne till','Next door to'],'j.closeP':['som du kan spela','which you can play'],
  'j.start':['Spela en dag som {0}','Play a day as {0}'],'j.cont':['Fortsätt dagen','Continue the day'],'j.ticket':['Se din biljett','See your ticket'],'j.showMap':['Visa på kartan','Show on the map'],
  'j.need':['Du behöver','You need'],'j.sc':['Andra chans','Second chance'],
- 'j.dG':['Betyg','Grades'],'j.dP':['Polisens tester','Police tests'],'j.pol':['Polisutbildningen har egen antagning. Betygen gör dig behörig – sen avgör tester och intervjuer.','Police education has its own admission. Grades make you eligible; then tests and interviews decide.'],
+ 'j.dG':['Betyg','Grades'],'j.dP':['Polisens tester','Police tests'],'j.pol':['Polisutbildningen har egen antagning. Betygen gör dig behörig, sen avgör tester och intervjuer.','Police education has its own admission. Grades make you eligible; then tests and interviews decide.'],
  'j.grades':['Betygskoll (demo)','Grades check (demo)'],'j.mv':['Ditt meritvärde','Your merit value'],'j.mvN':['Max är 22,5 (20 från betygen plus upp till 2,5 meritpoäng). Gränserna är påhittade exempel, inte riktiga siffror. Riktiga finns på antagning.se.','Max is 22.5 (20 from grades plus up to 2.5 merit points). The cut-offs are made-up examples, not real figures. Real ones are on antagning.se.'],
  'j.in':['In','In'],'j.polCut':['Polis: antagningen avgörs av tester och intervjuer, inte bara betyg.','Police: admission is decided by tests and interviews, not only grades.'],'j.below':['Under strecket? Kolla de gula andra-chans-hållplatserna: komvux, basår, högskoleprovet eller en annan linje in.','Below the line? Look at the yellow second-chance stops: komvux, a foundation year, the aptitude test or another line in.'],
- 'j.nb':['Grannar till {0}','Next door to {0}'],'j.nbL':['Samma sorts jobb – fast färre har hört talas om dem.','Same kind of work, but fewer people have heard of them.'],
+ 'j.nb':['Grannar till {0}','Next door to {0}'],'j.nbL':['Samma sorts jobb, fast färre har hört talas om dem.','Same kind of work, but fewer people have heard of them.'],
  'j.fcN':['Jobbutsikterna är demovärden i prototypen. En riktig version skulle använda Arbetsförmedlingens Yrkesbarometer, som är öppen data.','Job outlooks are demo values in this prototype. A real version would use Arbetsförmedlingen\'s Yrkesbarometer, which is open data.'],
  'j.payN':['Avrundad lön per månad före skatt, ungefär. Riktiga siffror finns hos SCB.','Rounded monthly pay before tax, approximate. Real figures are at Statistics Sweden (SCB).'],
  'fc.sun':['Många jobb','Many jobs'],'fc.cloud':['Viss konkurrens','Some competition'],'fc.crowded':['Trångt','Crowded'],
@@ -74,46 +74,46 @@ const UI = {
  'd.try':['Testa jobbet','Try the job'],'d.drag':['Du kan också dra och släppa.','You can also drag and drop.'],'d.youDo':['Du gör redan det här när du','You already do this when you'],'d.go':['Kör!','Let\'s go!'],'d.pro':['Så tänker ett proffs','How a pro thinks'],'d.feel':['Hur kändes det?','How did that feel?'],'d.f0':['Inte min grej','Not my thing'],'d.f1':['Helt okej','It was okay'],'d.f2':['Det här var kul','That was fun'],'d.noScore':['Inga poäng. Det här är bara för dig.','No score. This is just for you.'],
  'd.rateQ':['Skulle du vilja jobba som {0}?','Would you want to work as {0}?'],'d.r1':['Nej tack','No thanks'],'d.r2':['Tveksamt','Doubtful'],'d.r3':['Kanske','Maybe'],'d.r4':['Gärna','Sure'],'d.r5':['Ja, direkt!','Yes, right now!'],'d.over':['Dagen är slut!','That\'s the day!'],
  'd.tk':['Enkelbiljett','Single ticket'],'d.tkSub':['En dag som {0}','A day as {0}'],'d.made':['Dagen var gjord av','The day was made of'],'d.eLeft':['Energi kvar','Energy left'],'d.tst':['Test: {0}','Taster: {0}'],'d.lines':['Linjer in','Lines in'],'d.out':['Utsikter (demo)','Outlook (demo)'],'d.gear':['Ny grej till truten','New gear for the gull'],'d.rating':['Ditt betyg','Your rating'],
- 'd.l2':['Du gillade de flesta testerna. Värt att lägga märke till.','You enjoyed most of the tasters. Worth noticing.'],'d.l1':['Ett test klickade. Kolla grannjobben – de använder samma sorts tänkande.','One taster clicked. Look at the jobs next door: they use the same kind of thinking.'],'d.l0':['Inte din grej? Bra att veta. Grannjobben funkar ganska annorlunda.','Not your thing? Useful to know. The jobs next door work quite differently.'],
+ 'd.l2':['Du gillade de flesta testerna. Värt att lägga märke till.','You enjoyed most of the tasters. Worth noticing.'],'d.l1':['Ett test klickade. Kolla grannjobben, de använder samma sorts tänkande.','One taster clicked. Look at the jobs next door: they use the same kind of thinking.'],'d.l0':['Inte din grej? Bra att veta. Grannjobben funkar ganska annorlunda.','Not your thing? Useful to know. The jobs next door work quite differently.'],
  'd.seeLines':['Linjer in och grannjobb','Lines in and jobs next door'],'d.again':['Spela igen','Play again'],'d.stamp':['GODKÄND','VALID'],
  'sw.t':['Svep din framtid','Swipe your future'],'sw.l':['{0} jobb, ca fem minuter. Höger = kanske jag, vänster = nej tack.','{0} jobs, about five minutes. Right = maybe me, left = no thanks.'],
  'sw.c':['{0} av {1} svepta','{0} of {1} swiped'],'sw.k':['Piltangenterna funkar också.','Arrow keys work too.'],'sw.y':['Japp','Into it'],'sw.n':['Nej','Nope'],'sw.done':['Leken är slut!','Deck done!'],'sw.doneT':['Kartan lyser nu där du kanske passar. Dina bästa matchningar:','The map now lights up where you might fit. Your top matches:'],'sw.map':['Se yrkesfamiljerna','See the job families'],'sw.again':['Svep igen','Swipe again'],
  'sw.p1':['Du väljer hela tiden jobb med {0}','You keep picking jobs with {0}'],'sw.p2':[', och skippar de som handlar om {0}',', and skipping ones built around {0}'],'sw.p3':[' På väg som kanske passar: {0}.',' Coming up that might fit: {0}.'],'and':[' och ',' and '],
- 'h.t':['Dina hobbys är redan skills','Your hobbies are already skills'],'h.l':['Tryck på allt du gör utanför skolan – även det som inte känns "nyttigt".','Tap everything you do outside school, even the stuff that doesn\'t feel "useful".'],
+ 'h.t':['Dina hobbys är redan skills','Your hobbies are already skills'],'h.l':['Tryck på allt du gör utanför skolan, även det som inte känns "nyttigt".','Tap everything you do outside school, even the stuff that doesn\'t feel "useful".'],
  'h.shows':['Visar redan','Already shows'],'h.up':['Nivå upp','Level up'],'h.jobs':['Jobb som använder det','Jobs that use it'],'h.none':['Inget valt än. Att ta hand om syskon räknas. Gaming också.','Nothing picked yet. Looking after siblings counts. So does gaming.'],'h.learn':['Jag lärde mig: {0}.','I learned: {0}.'],'h.joke':['skämt, typ','sort of a joke'],
- 's.t':['Vad gör du?','What would you do?'],'s.l':['Åtta vardagslägen, inga rätta svar – bara vad du dras mot.','Eight everyday situations, no right answers – just what you lean towards.'],
- 's.of':['{0} av {1}','{0} of {1}'],'s.mix':['Din intressemix','Your interest mix'],'s.mixSo':['Din intressemix hittills','Your interest mix so far'],'s.mixL':['Byggd av allt du gör här: svep, hobbys, dagar och scenarierna. Den bygger på RIASEC, en modell som studie- och yrkesvägledare använder. Det är en mix, inte en etikett – och den ändras.','Built from everything you do here: swipes, hobbies, days and these scenarios. It\'s based on RIASEC, a model career counsellors use. It\'s a mix, not a label, and it will change.'],
+ 's.t':['Vad gör du?','What would you do?'],'s.l':['Åtta vardagslägen, inga rätta svar, bara vad du dras mot.','Eight everyday situations, no right answers, just what you lean towards.'],
+ 's.of':['{0} av {1}','{0} of {1}'],'s.mix':['Din intressemix','Your interest mix'],'s.mixSo':['Din intressemix hittills','Your interest mix so far'],'s.mixL':['Byggd av allt du gör här: svep, hobbys, dagar och scenarierna. Den bygger på RIASEC, en modell som studie- och yrkesvägledare använder. Det är en mix, inte en etikett, och den ändras.','Built from everything you do here: swipes, hobbies, days and these scenarios. It\'s based on RIASEC, a model career counsellors use. It\'s a mix, not a label, and it will change.'],
  's.pull':['Starkast drag: {0} ({1}) och {2} ({3}).','Strongest pull: {0} ({1}) and {2} ({3}).'],'s.redo':['Gör scenarierna igen','Do the scenarios again'],
- 'o.t':['Topplistan','Shortlist'],'o.l':['Alla jobb: vad du svept, vilka dagar du spelat och hur bra de passar dig.','Every job: what you swiped, which days you played and how well they fit you.'],
+ 'o.t':['Översikt','Shortlist'],'o.l':['Alla jobb: vad du svept, vilka dagar du spelat och hur bra de passar dig.','Every job: what you swiped, which days you played and how well they fit you.'],
  'o.all':['Alla','All'],'o.ns':['Inte svepta','Not swiped'],'o.lk':['Gillade','Liked'],'o.pa':['Nej tack','Passed'],'o.vi':['Besökta','Visited'],'o.nv':['Inte besökta','Not visited'],'o.pl':['Spelbara','Playable'],'o.sFit':['Bäst match först','Best fit first'],'o.sAz':['A–Ö','A–Z'],'o.sort':['Sortera','Sort'],
  'o.fit':['Passar dig','Fits you'],'o.little':['För lite data','Not enough data'],'o.y':['Gillad','Liked'],'o.n':['Nej tack','Passed'],'o.x':['Inte svept','Not swiped'],'o.seen':['Besökt','Visited'],'o.day':['Dag spelad','Day played'],'o.notSeen':['Inte besökt','Not visited'],
  'o.stats':['{0} av {1} svepta · {2} av {3} dagar spelade · {4} besökta','{0} of {1} swiped · {2} of {3} days played · {4} visited'],'o.empty':['Inga jobb matchar filtret.','No jobs match this filter.'],'o.help':['Matchningen räknas fram av dina svep, hobbys, scenarier, tester och betyg på dagarna.','The fit is worked out from your swipes, hobbies, scenarios, tasters and day ratings.'],
  'p.lvl':['Nivå {0}: {1}','Level {0}: {1}'],'p.next':['{0} XP till nästa nivå.','{0} XP to the next level.'],'p.adult':[' Vuxna fjädrar på nivå 3.',' Adult feathers at level 3.'],'p.max':['Maxnivå. Legend.','Max level. Legend.'],'p.gear':['Grejer','Gear'],'p.gearN':['Spela klart en dag eller lägg till hobbys för att låsa upp mer.','Finish a day or add hobbies to unlock more.'],
- 'p.lit':['Byggnader som tänds för dig','Buildings lighting up for you'],'p.litN':['Svep, lägg till hobbys eller spela en dag så dyker jobben som passar dig upp här – och deras byggnader tänds på kartan.','Swipe, add hobbies or play a day and the jobs that suit you show up here, and their buildings light up on the map.'],'p.poke':['Peta på truten','Poke your gull'],
- 'p.mT':['En trut har landat på din spårvagn.','A gull just landed on your tram.'],'p.mX':['Den tänker inte gå. Den är din nu. Den växer när du utforskar jobb – och den har åsikter.','It won\'t leave. It\'s yours now. It grows as you explore jobs, and it has opinions.'],'p.mN':['Döp din trut','Name your gull'],'p.mB':['Det heter den','That\'s its name'],
+ 'p.lit':['Byggnader som tänds för dig','Buildings lighting up for you'],'p.litN':['Svep, lägg till hobbys eller spela en dag så dyker jobben som passar dig upp här, och deras byggnader tänds på kartan.','Swipe, add hobbies or play a day and the jobs that suit you show up here, and their buildings light up on the map.'],'p.poke':['Peta på truten','Poke your gull'],
+ 'p.mT':['En trut har landat på din spårvagn.','A gull just landed on your tram.'],'p.mX':['Den tänker inte gå. Den är din nu. Den växer när du utforskar jobb, och den har åsikter.','It won\'t leave. It\'s yours now. It grows as you explore jobs, and it has opinions.'],'p.mN':['Döp din trut','Name your gull'],'p.mB':['Det heter den','That\'s its name'],
  'p.hi':['Hej. Jag heter {0}. Jag gillar räkmackor och att döma. Börja med att svepa.','Hi. I\'m {0}. I like prawn sandwiches and judging. Start with Swipe.'],'p.newGear':['Ny grej: {0}. Jag ser fantastisk ut.','New gear: {0}. I look incredible.'],'p.look':['Ja. Det här är min look nu.','Yes. This is my look now.'],'p.naked':['Naken. Befriande.','Naked. Liberating.'],'p.now':[' Jag är nu: {0}.',' I\'m now: {0}.'],'p.badge':['Nytt klistermärke: {0}!','New sticker: {0}!'],'p.badgesN':['{0} av {1}','{0} of {1}'],
- 'map.lB':['Varje byggnad är en arbetsplats. Peka på en för att se vilka jobb som finns där – eller välj ett jobb och se var det finns.','Every building is a workplace. Point at one to see which jobs are there, or pick a job to see where it exists.'],
- 'map.lgB1':['Arbetsplats – peka för att se jobben','Workplace – point at it to see the jobs'],'map.lgB3':['Lyser när det passar dig','Lights up when it fits you'],'map.lgB4':['Här finns jobbet','The job is here'],
- 'map.noteB':['Byggnaderna är förenklade och placerade ungefär. Riktiga namn är bara för orientering – ingen koppling till företagen. Byggnader utan företagsnamn är exempel på en sorts arbetsplats som finns på många ställen.','Buildings are simplified and roughly placed. Real names are for orientation only, with no affiliation. Buildings without a company name are examples of a kind of workplace found in many places.'],
- 'wp.gen':['Exempel','Example'],'wp.genL':['En sorts arbetsplats – det finns många sådana i stan.','A kind of workplace – there are lots of these around the city.'],'wp.realL':['Namnet är bara för orientering. Ingen koppling till företaget.','The name is for orientation only, with no affiliation.'],
+ 'map.lB':['Varje byggnad är en arbetsplats. Peka på en för att se vilka jobb som finns där, eller välj ett jobb och se var det finns.','Every building is a workplace. Point at one to see which jobs are there, or pick a job to see where it exists.'],
+ 'map.lgB1':['Arbetsplats: peka för att se jobben','Workplace: point at it to see the jobs'],'map.lgB3':['Lyser när det passar dig','Lights up when it fits you'],'map.lgB4':['Här finns jobbet','The job is here'],
+ 'map.noteB':['Byggnaderna är förenklade och placerade ungefär. Riktiga namn är bara för orientering, ingen koppling till företagen. Byggnader utan företagsnamn är exempel på en sorts arbetsplats som finns på många ställen.','Buildings are simplified and roughly placed. Real names are for orientation only, with no affiliation. Buildings without a company name are examples of a kind of workplace found in many places.'],
+ 'wp.gen':['Exempel','Example'],'wp.genL':['En sorts arbetsplats, det finns många sådana i stan.','A kind of workplace, there are lots of these around the city.'],'wp.realL':['Namnet är bara för orientering. Ingen koppling till företaget.','The name is for orientation only, with no affiliation.'],
  'wp.more':['+{0} till','+{0} more'],'wp.open':['Klicka för att se alla jobb','Click to see all the jobs'],'wp.tap':['Tryck igen för att öppna','Tap again to open'],'wp.jobs':['Jobb här','Jobs here'],'wp.jobsL':['{0} olika jobb på den här arbetsplatsen. Tryck på ett för att läsa mer.','{0} different jobs at this workplace. Tap one to read more.'],
  'map.startTB':['Svep några jobb först så tänds byggnaderna som passar dig. Eller hoppa rakt in i en dag.','Swipe a few jobs first and the buildings that fit you light up. Or jump straight into a day.'],
- 'j.exB':['Till exempel på {0}','For example at {0}'],'j.alsoB':['…men också på','…but also at'],
- 'loading':['Laddar kartan…','Loading the map…'],
+ 'j.exB':['Till exempel på {0}','For example at {0}'],'j.alsoB':['...men också på','...but also at'],
+ 'loading':['Laddar kartan...','Loading the map...'],
  'j.ticketS':['klar','done'],'j.contS':['fortsätt','continue'],'j.dHs':['Högskole\u00adprov','Aptitude test'],
  'rp.t':['Vägar in','Ways in'],'rp.l':['Som en reseplanerare: välj var du står, se hur lång resan är och var du kan byta. Tryck på en resa för alla hållplatser. År 0 är när du tar studenten.','Like a journey planner: pick where you are now, see how long the trip takes and where you can change. Tap a trip for every stop. Year 0 is when you finish upper secondary.'],
- 'rp.doors':['Två dörrar in till högskolan – alltid.','Two doors into university, always.'],'rp.doorsT':['Du kommer in med betygen eller med högskoleprovet. Du kan söka med båda samtidigt, och provet kan du skriva flera gånger.','You get in with your grades or with the aptitude test (högskoleprovet). You can apply with both at once, and you can take the test several times.'],
- 'rp.from':['Jag…','I…'],'rp.s_have':['har rätt kurser','have the right courses'],'rp.s_miss':['saknar några kurser','am missing some courses'],'rp.s_work':['vill jobba först','want to work first'],
+ 'rp.doors':['Två dörrar in till högskolan, alltid.','Two doors into university, always.'],'rp.doorsT':['Du kommer in med betygen eller med högskoleprovet. Du kan söka med båda samtidigt, och provet kan du skriva flera gånger.','You get in with your grades or with the aptitude test (högskoleprovet). You can apply with both at once, and you can take the test several times.'],
+ 'rp.from':['Jag...','I...'],'rp.s_have':['har rätt kurser','have the right courses'],'rp.s_miss':['saknar några kurser','am missing some courses'],'rp.s_work':['vill jobba först','want to work first'],
  'rp.y0':['Studenten','Graduation'],'rp.yr':['år {0}','year {0}'],'rp.ca':['ca {0} år','about {0} yrs'],'rp.byten':['{0} byten','{0} changes'],'rp.byte1':['1 byte','1 change'],
  'rp.common':['Vanligast','Most common'],'rp.fast':['Snabbast','Fastest'],'rp.twoD':['betyg eller högskoleprov','grades or aptitude test'],
  'rp.ty_study':['Plugga','Study'],'rp.ty_work':['Jobba','Work'],'rp.ty_prep':['Komvux/basår','Komvux/foundation'],'rp.ty_abroad':['Utomlands','Abroad'],
- 'pv.t':['Samma utbildning, andra dörrar','Same training, other doors'],'pv.l':['En bonus: om du pluggar {0} kan du också bli…','A bonus: if you study {0}, you could also become…'],'pv.e0':['Inget extra','Nothing extra'],'pv.e1':['Lite extra','A little extra'],'pv.e2':['Påbyggnad','Further study'],
- 'br.t':['Olika sorters ingenjörer','Different kinds of engineer'],'br.l':['Ingenjör är inte ett jobb utan många. Samma start – matte och fysik – men väldigt olika vardagar. Tre av dem kan du spela.','Engineer isn\'t one job but many. The same start (maths and physics), but very different days. You can play three of them.'],'br.play':['Spela en dag','Play a day'],'br.read':['Läs mer','Read more'],
+ 'pv.t':['Samma utbildning, andra dörrar','Same training, other doors'],'pv.l':['En bonus: om du pluggar {0} kan du också bli...','A bonus: if you study {0}, you could also become...'],'pv.e0':['Inget extra','Nothing extra'],'pv.e1':['Lite extra','A little extra'],'pv.e2':['Påbyggnad','Further study'],
+ 'br.t':['Olika sorters ingenjörer','Different kinds of engineer'],'br.l':['Ingenjör är inte ett jobb utan många. Samma start (matte och fysik) men väldigt olika vardagar. Tre av dem kan du spela.','Engineer isn\'t one job but many. The same start (maths and physics), but very different days. You can play three of them.'],'br.play':['Spela en dag','Play a day'],'br.read':['Läs mer','Read more'],
 };
 const t = (k, a) => { let s = (UI[k] || [k, k])[LANG === 'en' ? 1 : 0]; if(a != null) [].concat(a).forEach((v, i) => { s = s.split('{' + i + '}').join(v); }); return s; };
 
 /* ---------- state ---------- */
-const fresh = () => ({name:'', xp:0, r:{R:0,I:0,A:0,S:0,E:0,C:0}, lk:{}, nk:{}, sw:{}, hob:[], sc:{}, days:{}, rate:{}, enj:{}, seen:{}, gear:['rakmacka'], eq:{hold:'rakmacka'}, mood:'smug', last:'', badges:[], fut:{}, pin:{}});
+const fresh = () => ({name:'', xp:0, r:{R:0,I:0,A:0,S:0,E:0,C:0}, lk:{}, nk:{}, sw:{}, hob:[], sc:{}, days:{}, rate:{}, enj:{}, seen:{}, gear:['rakmacka'], eq:{hold:'rakmacka'}, mood:'smug', last:'', badges:[], fut:{}, pin:{}, pinp:{}});
 let S = fresh();
 const doneOf = jid => daysOf(jid).some(d => S.days[d] && S.days[d].done);
 const rateOf = jid => Math.max(0, ...daysOf(jid).map(d => S.rate[d] || 0));
@@ -203,7 +203,7 @@ function jcard(id){
 let V = 'map', TIM = [];
 function clearTimers(){ TIM.forEach(x => { clearInterval(x); clearTimeout(x); }); TIM = []; }
 function route(){
-  clearTimers(); TIP = null;
+  clearTimers(); TIP = null; closeJobModal();
   { const tt = $('#toast'); if(tt) tt.classList.remove('on'); }
   const h = (location.hash || '#nu').slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
@@ -562,7 +562,7 @@ function pattern(){
   const n = Object.keys(S.sw).length; if(n < 12) return null;
   const top = o => Object.entries(o).sort((a, b) => b[1] - a[1])[0];
   const l = top(S.lk), d = top(S.nk);
-  let s = t('sw.p1', l ? tx(N.styleNames[l[0]]) : '…');
+  let s = t('sw.p1', l ? tx(N.styleNames[l[0]]) : '...');
   if(d && (!l || d[0] !== l[0])) s += t('sw.p2', tx(N.styleNames[d[0]]));
   const gems = topJobs(12).filter(id => S.sw[id] == null).slice(0, 2).map(id => ALL[id].t);
   return s + '.' + (gems.length ? t('sw.p3', gems.join(t('and'))) : '');
@@ -680,7 +680,7 @@ function vNu(){
   if(NUS === 0) main = '<p class="nul">' + t('nu.scL') + '</p>' + vScen(true);
   else if(NUS === 1) main = '<p class="nul">' + t('nu.hobL') + '</p><div class="nuhob">' + vHobbies(true) + '</div>';
   else main = '<p class="nul">' + t('nu.futL') + '</p><div class="nufut">' + futHTML() + '</div>';
-  main += '<div class="nunav">' + (NUS > 0 ? '<button type="button" class="btn" data-nus="' + (NUS - 1) + '">' + ic('back') + t(steps[NUS - 1][0]) + '</button>' : '<span></span>') + (NUS < 2 ? '<button type="button" class="btn pri" data-nus="' + (NUS + 1) + '">' + t('nu.next' + (NUS + 1)) + '</button>' : '<a class="btn pri" href="#familjer">' + t('nu.next') + '</a>') + '</div>';
+  main += '<div class="nunav">' + (NUS > 0 ? '<button type="button" class="btn" data-nus="' + (NUS - 1) + '">' + ic('back') + t(steps[NUS - 1][0]) + '</button>' : '<span></span>') + (NUS < 2 ? '<button type="button" class="btn pri" data-nus="' + (NUS + 1) + '">' + t('nu.next' + (NUS + 1)) + '</button>' : '<a class="btn pri" href="#overview">' + t('nu.next') + '</a>') + '</div>';
   h += '<div class="nugrid"><section class="numain panel">' + main + '</section><aside class="nuside">' + nuSide() + '</aside></div>';
   return h;
 }
@@ -777,14 +777,15 @@ function famLayout(G){
   ns.forEach(n => { n.x = 70 + (n.x - x0) / Math.max(1, x1 - x0) * (W - 140); n.y = 46 + (n.y - y0) / Math.max(1, y1 - y0) * (H - 100); });
   return G;
 }
-function famSVG(G){
+function famSVG(G, lab){
   const W = 1200, H = 660;
+  const P = i => (lab && lab[i]) || G.nodes[i]; // version 2 moves the area labels off their clusters (famLabels)
   let h = '<svg class="fgraph" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(t('fam.t')) + '"><g class="fe">';
-  h += G.edges.map((e, i) => { const a = G.nodes[e.a], b = G.nodes[e.b]; return '<line data-e="' + i + '" data-a="' + e.a + '" data-b="' + e.b + '" class="w' + e.w + '" x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1) + '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1) + '"/>'; }).join('');
+  h += G.edges.map((e, i) => { const a = P(e.a), b = P(e.b); return '<line data-e="' + i + '" data-a="' + e.a + '" data-b="' + e.b + '" class="w' + e.w + '" x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1) + '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1) + '"/>'; }).join('');
   h += '</g><g class="fnodes">';
   // hubs first, jobs on top
-  G.nodes.forEach((n, i) => { if(n.k !== 'hub') return; const s = N.sectors[n.sec], w = Math.max(60, n.label.length * 7.6 + 22);
-    h += '<g class="fh" data-n="' + i + '" transform="translate(' + n.x.toFixed(1) + ',' + n.y.toFixed(1) + ')" style="--sc:' + s.c + ';--sd:' + s.d + '"><rect x="' + (-w / 2) + '" y="-14" width="' + w + '" height="28" rx="14"/><text y="5">' + esc(n.label) + '</text></g>'; });
+  G.nodes.forEach((n, i) => { if(n.k !== 'hub') return; const s = N.sectors[n.sec], w = Math.max(60, n.label.length * 7.6 + 22), p = P(i);
+    h += '<g class="fh" data-n="' + i + '" transform="translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')" style="--sc:' + s.c + ';--sd:' + s.d + '"><rect x="' + (-w / 2) + '" y="-14" width="' + w + '" height="28" rx="14"/><text y="5">' + esc(n.label) + '</text></g>'; });
   G.nodes.forEach((n, i) => { if(n.k !== 'job') return; const j = ALL[n.id], s = sec(j), r = n.play ? 24 : 17;
     h += '<a href="#job-' + n.id + '" class="fn' + (n.play ? ' pl' : '') + '" data-n="' + i + '" transform="translate(' + n.x.toFixed(1) + ',' + n.y.toFixed(1) + ')" style="--sc:' + s.c + ';--sd:' + s.d + '"><circle r="' + r + '"/>' + A.job(j.art, j.sec).replace('<svg ', '<svg x="' + (-r * .8) + '" y="' + (-r * .8) + '" width="' + (r * 1.6) + '" height="' + (r * 1.6) + '" ') + '<text y="' + (r + 14) + '">' + esc(j.t) + '</text></a>'; });
   return h + '</g></svg>';
@@ -792,7 +793,7 @@ function famSVG(G){
 // Version 1 (display alternative, the 0 1 by the title): only the area graph; the groups below (by area or by
 // education, coloured by area) are filters: tap one and the jobs outside it fade in the graph (FSEL).
 let FSEL = null, FL = 'a'; // FSEL: null, {k:'a', v:sector} or {k:'e', v:index in eduGroups()}; FL: the list below by area or education
-const famKey = () => (LK.famv === '1' ? 'area' : FM) + (FP ? 'p' : '') + LANG;
+const famKey = () => (LK.famv !== '0' ? 'area' : FM) + (FP ? 'p' : '') + LANG;
 function fselJobs(){
   if(!FSEL) return null;
   if(FSEL.k === 'a') return {label:tx(N.sectors[FSEL.v].n), jobs:Object.keys(ALL).filter(id => ALL[id].sec === FSEL.v)};
@@ -835,7 +836,70 @@ document.addEventListener('click', e => {
   FSEL = FSEL && FSEL.k === nx.k && FSEL.v === nx.v ? null : nx; reFam();
   const w = $('.fwrap'); if(FSEL && w && w.getBoundingClientRect().bottom < 120) w.scrollIntoView({block:'start', behavior:'smooth'});
 });
+// Version 2: the title and the graph stay at the top while the groups below scroll; the area labels sit beside their
+// clusters instead of on top of them; educations can be picked several at a time (F2) and light up their jobs; a job
+// opens in a pop-up (jobModal) instead of leaving the page.
+let F2 = [];
+function famLabels(G){
+  const W = 1200, H = 660, cx = W / 2, cy = H / 2;
+  return G.nodes.map(n => {
+    if(n.k !== 'hub') return null;
+    const mem = G.nodes.filter(m => m.k === 'job' && m.sec === n.sec); if(!mem.length) return null;
+    const mx = mem.reduce((a, m) => a + m.x, 0) / mem.length, my = mem.reduce((a, m) => a + m.y, 0) / mem.length;
+    let dx = mx - cx, dy = my - cy; const d = Math.hypot(dx, dy) || 1; dx /= d; dy /= d;
+    const ext = Math.max(...mem.map(m => (m.x - mx) * dx + (m.y - my) * dy)), w = Math.max(60, n.label.length * 7.6 + 22);
+    return {x:Math.max(w / 2 + 6, Math.min(W - w / 2 - 6, mx + dx * (ext + 50))), y:Math.max(18, Math.min(H - 18, my + dy * (ext + 42)))};
+  });
+}
+function vFam2(){
+  const key = famKey(), G = FCACHE[key] || (FCACHE[key] = famLayout(famData('area', FP)));
+  const lab = G.lab2 || (G.lab2 = famLabels(G)), eg = eduGroups(), order = Object.keys(N.sectors);
+  F2 = F2.filter(i => eg[i]);
+  let top = ptitle(t('fam.t'), t('fam.l'), altDots('fam', 'nudots'));
+  top += '<div class="f2bar"><span class="f2now">' + (F2.length ? t('f1.flt') + ': <b>' + F2.map(i => esc(eg[i].label)).join(', ') + '</b>' : '<span class="muted">' + t('f2.tap') + '</span>') + '</span>' + (F2.length ? '<button type="button" class="btn sm" data-f2x>' + t('f1.clear') + ' ×</button>' : '') + '<label class="fpl"><input type="checkbox" data-fp' + (FP ? ' checked' : '') + '> ' + t('fam.play') + '</label></div>';
+  top += '<div class="panel fwrap">' + famSVG(G, lab) + '</div>';
+  let h = '<div class="f2stick">' + top + '</div>';
+  h += '<section class="sec f1list"><div class="f1head"><h2 class="h2">' + t('f1.list') + '</h2><div class="seg">' + [['a', 'f1.byA'], ['e', 'f1.byE']].map(x => '<button type="button" data-f1l="' + x[0] + '" aria-pressed="' + (FL === x[0]) + '">' + t(x[1]) + '</button>').join('') + '</div></div>';
+  if(FL === 'a'){
+    h += '<div class="fgroups">' + order.map(sc => { const m = Object.keys(ALL).filter(id => ALL[id].sec === sc && (!FP || N.jobs[id])); if(!m.length) return '';
+      return '<div class="fgr" style="--sc:' + N.sectors[sc].c + '"><b>' + esc(tx(N.sectors[sc].n)) + ' <small class="muted">' + m.length + '</small></b><div class="jl">' + m.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + '</div></div>'; }).join('') + '</div>';
+  } else {
+    h += '<p class="muted">' + t('f2.tap') + '</p>' + order.map(sc => { const gs = eg.map((g, i) => [g, i]).filter(x => x[0].sec === sc); if(!gs.length) return '';
+      return '<div class="f1sec" style="--sc:' + N.sectors[sc].c + '"><h3 class="f2st"><i></i>' + esc(tx(N.sectors[sc].n)) + '</h3><div class="f1edus">' + gs.map(x => { const g = x[0];
+        return '<button type="button" class="f1edu" data-f2e="' + x[1] + '" aria-pressed="' + F2.includes(x[1]) + '"><b>' + esc(g.label) + '</b><span>' + g.jobs.map(id => esc(ALL[id].t)).join(' · ') + '</span>' + (g.extra.length ? '<small>' + t('f1.more', g.extra.length) + '</small>' : '') + '</button>'; }).join('') + '</div></div>'; }).join('');
+  }
+  return h + '</section>';
+}
+function famFilter2(){
+  const svg = $('.fgraph'); if(!svg) return;
+  const eg = eduGroups(), on = new Set(); F2.forEach(i => eg[i] && eg[i].jobs.forEach(id => on.add(id)));
+  svg.classList.toggle('flt', on.size > 0); if(!on.size) return;
+  const G = FCACHE[famKey()], inN = G.nodes.map(n => n.k === 'job' && on.has(n.id));
+  svg.querySelectorAll('[data-n]').forEach(g => g.classList.toggle('in', inN[+g.dataset.n]));
+  svg.querySelectorAll('[data-e]').forEach(l => l.classList.toggle('in', inN[+l.dataset.a] && inN[+l.dataset.b]));
+}
+// The job page in a pop-up (Yrkesfamiljer 2): × or Escape or a click outside closes it; going to another page closes it too.
+function jobModal(id){
+  if(!ALL[id]) return;
+  closeJobModal(); S.seen[id] = 1; save();
+  const m = document.createElement('div'); m.className = 'modal jobm'; m.dataset.id = id;
+  m.innerHTML = '<div class="box jobbox" role="dialog" aria-modal="true" aria-label="' + esc(ALL[id].t) + '"><button type="button" class="jobx" data-jobx aria-label="' + esc(t('f2.close')) + '">×</button>' + vJob(id) + '</div>';
+  document.body.appendChild(m); document.body.classList.add('noscroll'); bindCalc();
+  m.querySelector('.jobx').focus();
+}
+function closeJobModal(){ document.querySelectorAll('.modal.jobm').forEach(m => m.remove()); document.body.classList.remove('noscroll'); }
+document.addEventListener('click', e => {
+  const jm = document.querySelector('.modal.jobm');
+  if(jm && (e.target === jm || e.target.closest('[data-jobx]'))){ closeJobModal(); return; }
+  if(V !== 'familjer' || LK.famv !== '2') return;
+  const a = e.target.closest('a[href^="#job-"]'); if(a && !e.ctrlKey && !e.metaKey){ e.preventDefault(); jobModal(a.getAttribute('href').slice(5)); return; }
+  const ed = e.target.closest('[data-f2e]'); if(ed){ const i = +ed.dataset.f2e; F2 = F2.includes(i) ? F2.filter(x => x !== i) : F2.concat(i); reFam(); return; }
+  if(e.target.closest('[data-f2x]')){ F2 = []; reFam(); return; }
+  const l = e.target.closest('[data-f1l]'); if(l){ FL = l.dataset.f1l; reFam(); }
+});
+document.addEventListener('keydown', e => { if(e.key === 'Escape' && document.querySelector('.modal.jobm')) closeJobModal(); });
 function vFam(){
+  if(LK.famv === '2') return vFam2();
   if(LK.famv === '1') return vFam1();
   const key = famKey();
   const G = FCACHE[key] || (FCACHE[key] = famLayout(famData(FM, FP)));
@@ -853,6 +917,7 @@ function bindFam(){
   const svg = $('.fgraph'); if(!svg) return;
   const key = famKey(), G = FCACHE[key];
   if(LK.famv === '1') famFilter();
+  if(LK.famv === '2') famFilter2();
   const clear = () => { svg.classList.remove('hl'); svg.querySelectorAll('.on').forEach(x => x.classList.remove('on')); };
   svg.addEventListener('mouseover', e => { const g = e.target.closest('[data-n]'); if(!g) return; clear(); const i = +g.dataset.n; svg.classList.add('hl'); g.classList.add('on');
     G.edges.forEach((ed, k) => { if(ed.a === i || ed.b === i){ svg.querySelector('[data-e="' + k + '"]').classList.add('on'); svg.querySelector('[data-n="' + (ed.a === i ? ed.b : ed.a) + '"]').classList.add('on'); } }); });
@@ -867,7 +932,7 @@ document.addEventListener('change', e => { if(V === 'familjer' && e.target.match
 /* ---------- VÄGEN DIT: grades against real admission cut-offs (js/gap.js fills this in, step 3) ---------- */
 function vGap(){ return window.gapView ? window.gapView({S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : ptitle(t('gap.t'), t('gap.l')); }
 
-/* ---------- TOPPLISTAN (route #overview; was "Min matchning" under Utforska) ---------- */
+/* ---------- ÖVERSIKT / Shortlist (route #overview; was "Min matchning" under Utforska, then Topplistan) ---------- */
 // Stars: S.pin {jobId: 1}, set on this page (version 1) and on the job page.
 const pinBtn = (id, label) => '<button type="button" class="pinb' + (label ? ' lab' : '') + '" data-pin="' + id + '" aria-pressed="' + !!S.pin[id] + '" title="' + esc(t(S.pin[id] ? 'pinned' : 'pin')) + '">' + (S.pin[id] ? '★' : '☆') + (label ? '<span>' + t(S.pin[id] ? 'pinned' : 'pin') + '</span>' : '') + '</button>';
 document.addEventListener('click', e => {
@@ -982,7 +1047,7 @@ function renderChrome(){
 }
 const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
 const LK = window.LOOK || {skins:['original'], welcomes:['steg'], jobvs:['a'], alts:false, skin:'original', welcome:'steg', jobv:'a', setAlts(){}, setSkin(){}, setWelcome(){}, setJobv(){}, shownWelcome(){ return 'steg'; }, shownJobv(){ return 'a'; }};
-/* ---------- display alternatives: small round pickers, A B C D for the look (global), 1 2 3 … for one page (local).
+/* ---------- display alternatives: small round pickers, A B C D for the look (global), 1 2 3 ... for one page (local).
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
 const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], jv:['jobvs', 'jobv', 'jv.', 'set.jobv'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], fam:['famvs', 'famv', 'fv.', 'set.fam'], top:['topvs', 'topv', 'tv.', 'set.top']};
 function altDots(kind, cls){
@@ -1012,7 +1077,7 @@ document.addEventListener('click', e => {
     const kind = alt.dataset.alt, k = alt.dataset.k;
     if(kind === 'skin'){ LK.setSkin(k); renderAlts(); }
     else if(kind === 'wel'){ LK.setWelcome(k); welcome(); }
-    else if(kind === 'jv'){ LK.setJobv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }
+    else if(kind === 'jv'){ LK.setJobv(k); const jm = document.querySelector('.modal.jobm'); if(jm) jobModal(jm.dataset.id); else { const y = window.scrollY; route(); window.scrollTo(0, y); } }
     else if(kind === 'nu'){ LK.setNuv(k); reNu(); }
     else if(kind === 'fam'){ LK.setFamv(k); reFam(); }
     else if(kind === 'top'){ LK.setTopv(k); reOver(); }

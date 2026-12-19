@@ -9,7 +9,7 @@
   "gear": "glasses",
   "fc": "sun",
   "does": {
-    "sv": "Planera och hålla lektioner, rätta, och få 30 tonåringar att lära sig något – även de som helst vill något annat.",
+    "sv": "Planera och hålla lektioner, rätta, och få 30 tonåringar att lära sig något, även de som helst vill något annat.",
     "en": "Plan and teach lessons, mark work, and keep 30 teenagers learning, including the ones who would rather not."
   },
   "pay": {
@@ -111,7 +111,7 @@
         "to": "hr",
         "t": {"sv": "Utbildningsansvarig på ett företag", "en": "Training lead at a company"},
         "e": 0,
-        "x": {"sv": "Inget extra – du kan redan lära ut", "en": "Nothing extra: you can already teach"}
+        "x": {"sv": "Inget extra, du kan redan lära ut", "en": "Nothing extra: you can already teach"}
       },
       {
         "to": "utredare",

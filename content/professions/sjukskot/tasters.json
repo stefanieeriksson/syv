@@ -6,8 +6,8 @@
       "en": "The medication round"
     },
     "conn": {
-      "sv": "…kollar att det verkligen är din beställning innan du tar påsen från disken.",
-      "en": "…check it's really your order before you grab the bag from the counter."
+      "sv": "...kollar att det verkligen är din beställning innan du tar påsen från disken.",
+      "en": "...check it's really your order before you grab the bag from the counter."
     },
     "how": {
       "sv": "Sex patienter. Jämför läkarens ordination med det du håller i handen vid sängen. Stämmer allt? Ge den. Något fel? Stoppa, och tryck på raden som är fel.",
@@ -737,8 +737,8 @@
     },
     "every": 3000,
     "conn": {
-      "sv": "…har tre kompisar som skriver samtidigt och måste välja vem som behöver svar nu.",
-      "en": "…have three friends messaging at once and have to choose who needs an answer now."
+      "sv": "...har tre kompisar som skriver samtidigt och måste välja vem som behöver svar nu.",
+      "en": "...have three friends messaging at once and have to choose who needs an answer now."
     },
     "how": {
       "sv": "Klockorna ringer, en i taget. Tryck på en och sen på hur bråttom det är. Allt måste inte du göra själv.",
@@ -880,8 +880,8 @@
       "en": "The report to the doctor"
     },
     "conn": {
-      "sv": "…ringer någon och måste förklara snabbt vad som hänt, utan att börja med vad du åt till frukost.",
-      "en": "…call someone and have to explain quickly what happened, without starting with what you had for breakfast."
+      "sv": "...ringer någon och måste förklara snabbt vad som hänt, utan att börja med vad du åt till frukost.",
+      "en": "...call someone and have to explain quickly what happened, without starting with what you had for breakfast."
     },
     "how": {
       "sv": "Fru Ali blir sämre och du ringer läkaren. Sortera det du ska säga enligt SBAR: Situation, Bakgrund, Aktuellt, Rekommendation.",

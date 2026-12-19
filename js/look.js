@@ -1,18 +1,19 @@
 // js/look.js: the display alternatives we are trying out: the look (skin, css/themes.css), the welcome page variant and the job page layout.
 // Runs first (js/boot.js), before the content loads, so the skin is on the page from the start. Fills window.LOOK.
 // Saved in localStorage: nh.alts ('0' = the A B C D / 1 2 3 pickers are hidden; shown by default), nh.skin (skin id),
-// nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant), nh.famv (Yrkesfamiljer), nh.topv (Topplistan). What is picked always applies; hiding the pickers keeps it.
+// nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant), nh.famv (Yrkesfamiljer), nh.topv (Översikt). What is picked always applies; hiding the pickers keeps it.
 // (nh.test, the old Test mode switch, is retired: nothing reads it.)
 (function () {
   const SKINS = ['original', 'tidtabell', 'nord', 'kvall'];
   const WELCOMES = ['steg', 'gosta', 'fraga', 'bro'];
   const JOBVS = ['a', 'b', 'c']; // job page layouts: original, compact (facts in a side column), story (a peek at the day first, long parts folded)
-  // Kompass page (js/nu.js): 0 the step-by-step original, 2 chat with the gull, 3a/3b your wall (calm / colourful),
-  // 4a/4b character builder (one at a time / all at once). Dropped versions keep their number free (1 was Wrapped).
-  const NUVS = ['0', '2', '3a', '3b', '4a', '4b'];
-  const NUOLD = { '1': '0', '3': '3a', '4': '4a' };
-  const FAMVS = ['0', '1']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with education cards that filter it
-  const TOPVS = ['0', '1']; // Topplistan: 0 the old list, 1 grouped, with area toggles and stars
+  // Kompass page (js/nu.js): 0 the step-by-step original, 3a/3c your wall (calm / with more contrast), 4a/4b/4c character
+  // builder (one at a time / all at once / 4b with low tiles and later-on one at a time). Dropped versions keep their number
+  // free (1 Wrapped, 2 chat, 3b colourful wall); a saved dropped one falls back to its nearest.
+  const NUVS = ['0', '3a', '3c', '4a', '4b', '4c'];
+  const NUOLD = { '1': '0', '2': '0', '3': '3a', '3b': '3a', '4': '4a' };
+  const FAMVS = ['0', '1', '2']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with filters, 2 sticky graph, education multi-select, job pop-up
+  const TOPVS = ['0', '1']; // Översikt (was Topplistan): 0 the old list, 1 grouped, with area toggles and stars
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.
   const FONTS = {
     tidtabell: 'family=Schibsted+Grotesk:wght@400..800',
@@ -44,7 +45,7 @@
     nuv: (v => NUVS.includes(v) ? v : NUOLD[v] || '0')(get('nh.nuv', '')),
     setNuv(id) { if (!NUVS.includes(id)) return; L.nuv = id; put('nh.nuv', id); },
     famvs: FAMVS,
-    famv: FAMVS.includes(get('nh.famv', '')) ? get('nh.famv', '') : '1',
+    famv: FAMVS.includes(get('nh.famv', '')) ? get('nh.famv', '') : '2',
     setFamv(id) { if (!FAMVS.includes(id)) return; L.famv = id; put('nh.famv', id); },
     topvs: TOPVS,
     topv: TOPVS.includes(get('nh.topv', '')) ? get('nh.topv', '') : '1',

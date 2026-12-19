@@ -3,8 +3,8 @@
     "g": "spot",
     "n": {"sv": "Den skeva annonsen", "en": "The biased job ad"},
     "conn": {
-      "sv": "…märker när en gruppchatt råkar stänga ute någon – fast ingen menade något.",
-      "en": "…notice when a group chat accidentally leaves someone out, even though nobody meant to."
+      "sv": "...märker när en gruppchatt råkar stänga ute någon, fast ingen menade något.",
+      "en": "...notice when a group chat accidentally leaves someone out, even though nobody meant to."
     },
     "how": {
       "sv": "En chef har skrivit en platsannons. Hitta formuleringarna som kan diskriminera eller skrämma bort bra sökande.",
@@ -40,7 +40,7 @@
         "t": {"sv": "och har svenska som modersmål.", "en": "and are a native Swedish speaker."},
         "bad": 1,
         "why": {
-          "sv": "Man får kräva de språkkunskaper jobbet behöver – inte vilket språk man pratade som barn.",
+          "sv": "Man får kräva de språkkunskaper jobbet behöver, inte vilket språk man pratade som barn.",
           "en": "You can require the language skills the job needs, not which language someone spoke as a child."
         }
       },
@@ -64,14 +64,14 @@
         },
         "bad": 1,
         "why": {
-          "sv": "Det behövs inte för att bedöma om någon kan jobbet – och öppnar för diskriminering.",
+          "sv": "Det behövs inte för att bedöma om någon kan jobbet, och öppnar för diskriminering.",
           "en": "None of that is needed to judge whether someone can do the job, and it opens the door to discrimination."
         }
       },
       {"t": {"sv": "Välkommen med din ansökan senast 15 maj!", "en": "Apply by 15 May!"}}
     ],
     "pro": {
-      "sv": "Diskrimineringslagen skyddar sökande på sju grunder, bland annat kön, ålder och etnisk tillhörighet. HR läser annonser för att hitta det chefen inte tänkte på – och för att fler bra människor ska söka.",
+      "sv": "Diskrimineringslagen skyddar sökande på sju grunder, bland annat kön, ålder och etnisk tillhörighet. HR läser annonser för att hitta det chefen inte tänkte på, och för att fler bra människor ska söka.",
       "en": "Swedish discrimination law protects applicants on seven grounds, including sex, age and ethnicity. HR reads ads to catch what the manager didn't think of, so that more good people apply."
     }
   },
@@ -79,8 +79,8 @@
     "g": "bins",
     "n": {"sv": "Rätt person, rätt plats", "en": "Right person, right place"},
     "conn": {
-      "sv": "…väljer lag i idrotten så att alla får spela där de är bäst.",
-      "en": "…pick teams in PE so everyone plays where they're best."
+      "sv": "...väljer lag i idrotten så att alla får spela där de är bäst.",
+      "en": "...pick teams in PE so everyone plays where they're best."
     },
     "how": {
       "sv": "Fyra sökande, fyra jobb. Dra varje person till det jobb där hen passar bäst.",
@@ -147,7 +147,7 @@
       }
     ],
     "pro": {
-      "sv": "Bra rekrytering börjar med vad jobbet faktiskt kräver – inte med magkänsla. HR jämför kraven med vad personen visat att den kan, ofta i sådant som inte står i cv:t.",
+      "sv": "Bra rekrytering börjar med vad jobbet faktiskt kräver, inte med magkänsla. HR jämför kraven med vad personen visat att den kan, ofta i sådant som inte står i cv:t.",
       "en": "Good recruiting starts with what the job really needs, not gut feeling. HR compares the requirements with what a person has shown they can do, often in things that aren't on the CV."
     }
   },
@@ -155,8 +155,8 @@
     "g": "dialog",
     "n": {"sv": "Det svåra samtalet", "en": "The difficult conversation"},
     "conn": {
-      "sv": "…säger till en kompis att det inte är okej att alltid komma sent – utan att ni blir osams.",
-      "en": "…tell a friend it's not okay to always be late, without falling out."
+      "sv": "...säger till en kompis att det inte är okej att alltid komma sent, utan att ni blir osams.",
+      "en": "...tell a friend it's not okay to always be late, without falling out."
     },
     "how": {
       "sv": "Ali har kommit för sent sju gånger den här månaden. Du är med på samtalet. Välj vad du säger. Mätaren visar förtroendet.",
@@ -177,7 +177,7 @@
               "sv": "”Vi har märkt att du kommit sent flera gånger. Hur har du det?”",
               "en": "\"We've noticed you've been late several times. How are things?\""
             },
-            "r": {"sv": "”…Det har varit stökigt hemma.”", "en": "\"…Things have been messy at home.\""},
+            "r": {"sv": "”...Det har varit stökigt hemma.”", "en": "\"...Things have been messy at home.\""},
             "d": 20
           },
           {
@@ -251,14 +251,14 @@
               "sv": "”Kommer du sent igen blir det en varning.”",
               "en": "\"If you're late again, you'll get a warning.\""
             },
-            "r": {"sv": "”…Okej.” Tydligt, men kallt.", "en": "\"…Okay.\" Clear, but cold."},
+            "r": {"sv": "”...Okej.” Tydligt, men kallt.", "en": "\"...Okay.\" Clear, but cold."},
             "d": 0
           }
         ]
       }
     ],
     "pro": {
-      "sv": "Ett bra svårt samtal är tydligt om problemet och nyfiket på orsaken. HR hjälper chefen att hitta en lösning – och att skriva ner den, så att alla vet vad som gäller.",
+      "sv": "Ett bra svårt samtal är tydligt om problemet och nyfiket på orsaken. HR hjälper chefen att hitta en lösning, och att skriva ner den, så att alla vet vad som gäller.",
       "en": "A good difficult conversation is clear about the problem and curious about the cause. HR helps the manager find a solution and write it down, so everyone knows what was agreed."
     }
   }

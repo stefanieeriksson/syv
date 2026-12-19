@@ -3,8 +3,8 @@
     "g": "bins",
     "n": {"sv": "Önskelistan", "en": "The wish list"},
     "conn": {
-      "sv": "…bestämmer vad som verkligen ska med i packningen när väskan redan är full.",
-      "en": "…decide what really goes in when your bag is already full."
+      "sv": "...bestämmer vad som verkligen ska med i packningen när väskan redan är full.",
+      "en": "...decide what really goes in when your bag is already full."
     },
     "how": {
       "sv": "Elever och lärare har tio önskemål om skolans nya app. Sortera: måste med nu, senare, eller inte alls. Bara fyra får plats i första versionen.",
@@ -65,7 +65,7 @@
         "t": {"sv": "Betyg i realtid efter varje prov", "en": "Live grades after every test"},
         "a": "nej",
         "k": {
-          "sv": "Betyg sätts när kursen är slut – det skulle skapa förvirring.",
+          "sv": "Betyg sätts när kursen är slut. Det skulle skapa förvirring.",
           "en": "Grades are set at the end of a course; this would cause confusion."
         }
       },
@@ -91,8 +91,8 @@
     "g": "query",
     "n": {"sv": "Hitta rätt elever", "en": "Find the right students"},
     "conn": {
-      "sv": "…filtrerar Vinted på storlek, pris och märke tills bara det du vill ha är kvar.",
-      "en": "…filter Vinted by size, price and brand until only what you want is left."
+      "sv": "...filtrerar Vinted på storlek, pris och märke tills bara det du vill ha är kvar.",
+      "en": "...filter Vinted by size, price and brand until only what you want is left."
     },
     "how": {
       "sv": "Ett testregister med tio påhittade elever. Hitta exakt de som ska få ett sms om en inställd skolbuss: årskurs 1 som åker skolbuss från Angered. Klicka på filtren.",
@@ -142,7 +142,7 @@
     ],
     "ans": ["Alva", "Bilal", "Gustav"],
     "pro": {
-      "sv": "Det här är en databasfråga – precis vad IT-analytiker gör för att få rätt information till rätt person. Ett filter för lite och Juni i trean får ett sms hon inte behöver. Ett för mycket, och någon står ensam vid hållplatsen.",
+      "sv": "Det här är en databasfråga: precis vad IT-analytiker gör för att få rätt information till rätt person. Ett filter för lite och Juni i trean får ett sms hon inte behöver. Ett för mycket, och någon står ensam vid hållplatsen.",
       "en": "This is a database query: exactly what information systems people do to get the right information to the right person. One filter too few and Juni in year 3 gets a text she doesn't need. One too many, and someone is left alone at the bus stop."
     }
   },
@@ -150,8 +150,8 @@
     "g": "wire",
     "n": {"sv": "Koppla ihop systemen", "en": "Connect the systems"},
     "conn": {
-      "sv": "…kopplar ihop mobilen med högtalaren, klockan och bilen – och undrar varför inget pratar med något.",
-      "en": "…pair your phone with the speaker, the watch and the car, and wonder why nothing talks to anything."
+      "sv": "...kopplar ihop mobilen med högtalaren, klockan och bilen, och undrar varför inget pratar med något.",
+      "en": "...pair your phone with the speaker, the watch and the car, and wonder why nothing talks to anything."
     },
     "how": {
       "sv": "Appen måste hämta data från skolans andra system. Dra en linje från varje funktion till systemet som har informationen. Ett system behövs inte alls.",
@@ -179,7 +179,7 @@
         "en": "Absence is saved against the right student in the register."
       },
       "schema": {
-        "sv": "Schemat finns redan – appen ska bara visa det.",
+        "sv": "Schemat finns redan. Appen ska bara visa det.",
         "en": "The timetable already exists; the app just shows it."
       },
       "mat": {"sv": "Köket publicerar en fil varje vecka.", "en": "The kitchen publishes a file each week."},
@@ -189,7 +189,7 @@
       }
     },
     "pro": {
-      "sv": "En karta över vilka system som pratar med vilka är ett av IT-analytikerns viktigaste verktyg. Ekonomisystemet behövdes inte – och varje koppling man låter bli minskar risken för läckor.",
+      "sv": "En karta över vilka system som pratar med vilka är ett av IT-analytikerns viktigaste verktyg. Ekonomisystemet behövdes inte, och varje koppling man låter bli minskar risken för läckor.",
       "en": "A map of which systems talk to which is one of the most important tools in this job. The finance system wasn't needed, and every connection you skip lowers the risk of leaks."
     }
   }

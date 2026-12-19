@@ -210,3 +210,29 @@
 .pinb[aria-pressed=true]{color:#e0a100;border-color:#f5c542;background:#fff6d6}
 .pinb.lab{display:inline-flex;gap:6px;width:auto;height:34px;padding:0 12px;border-radius:999px;font-size:17px}
 .pinb.lab span{font:700 14px var(--fb,'Figtree'),sans-serif}
+
+/* YRKESFAMILJER 2: the title and the graph stay at the top while the groups scroll; the graph is sized to fit the screen */
+.f2stick{position:sticky;top:66px;z-index:6;margin:0 -6px;padding:6px 6px 10px;background:var(--bg)}
+.f2stick .ptitle{margin-bottom:6px}
+.f2stick .fwrap{padding:4px}
+.f2stick .fgraph{height:min(48vh,560px);width:100%}
+.f2bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;min-height:38px;margin-bottom:6px}
+.f2bar .f2now{flex:1 1 300px}
+.f2st{display:flex;align-items:center;gap:8px;margin:0;font:700 16px var(--fd,'Bricolage Grotesque'),sans-serif}
+.f2st i{width:12px;height:12px;border-radius:50%;background:var(--sc)}
+@media(max-height:700px){.f2stick{position:static}}
+/* the job page as a pop-up */
+.modal.jobm{place-items:start center;overflow-y:auto;padding:24px 16px}
+.modal.jobm .box.jobbox{position:relative;display:block;max-width:980px;padding:22px clamp(14px,3vw,28px) 28px;background:var(--bg)}
+.jobbox .back{display:none}
+.jobx{position:sticky;top:0;float:right;z-index:3;width:40px;height:40px;margin:-8px -8px 0 8px;border:1.5px solid var(--line);border-radius:50%;background:var(--card);color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+.jobx:hover{border-color:var(--ink)}
+body.noscroll{overflow:hidden}
+
+/* VÄGEN DIT: a star in front of every programme (S.pinp) and a "starred" filter */
+.gp{grid-template-columns:auto minmax(0,2.2fr) minmax(0,1.7fr) 110px 170px}
+.gp .gpin{width:34px;height:34px;font-size:18px}
+.gp.pinned{border-color:#f5c542;background:color-mix(in srgb,#ffd24d 8%,var(--card))}
+.gstar{margin-top:8px}
+.gside .gp{grid-template-columns:auto minmax(0,2fr) minmax(0,1.5fr) 150px}
+@media(max-width:900px){.gp{grid-template-columns:auto minmax(0,1fr) auto}.gp .gpin{grid-row:1/span 3}.gpf,.gpt{grid-column:2}.gst{grid-row:1;grid-column:3}}

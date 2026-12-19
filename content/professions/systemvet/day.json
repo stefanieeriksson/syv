@@ -1,6 +1,6 @@
 {
   "who": {
-    "sv": "IT-analytiker på kommunens IT-avdelning – ni bygger skolornas nya app",
+    "sv": "IT-analytiker på kommunens IT-avdelning: ni bygger skolornas nya app",
     "en": "IT analyst at the council IT department, building the schools' new app"
   },
   "steps": [
@@ -57,8 +57,8 @@
           {"p": 2, "e": -2},
           "I",
           {
-            "sv": "”Jag letar under Schema… nej… Meddelanden?” Nu vet du var knappen ska ligga.",
-            "en": "\"I'm looking under Timetable… no… Messages?\" Now you know where the button belongs."
+            "sv": "”Jag letar under Schema... nej... Meddelanden?” Nu vet du var knappen ska ligga.",
+            "en": "\"I'm looking under Timetable... no... Messages?\" Now you know where the button belongs."
           }
         ],
         [
@@ -104,7 +104,7 @@
           }
         ],
         [
-          {"sv": "Lita på henne – hon kan koden", "en": "Trust her: she knows the code"},
+          {"sv": "Lita på henne, hon kan koden", "en": "Trust her: she knows the code"},
           "heart",
           {"p": 1, "e": 1},
           "S",

@@ -3,7 +3,7 @@
   "t": "Projektledare",
   "sec": "pengar",
   "art": "projled",
-  "sub": {"sv": "Får saker att hända – i tid", "en": "Makes things happen, on time"},
+  "sub": {"sv": "Får saker att hända, i tid", "en": "Makes things happen, on time"},
   "r": "ECS",
   "s": ["people", "desk", "ideas"],
   "gear": "clipboard",
@@ -109,7 +109,7 @@
   "grow": {
     "t": {"sv": "Vanliga vägar hit", "en": "Common ways here"},
     "x": {
-      "sv": "De flesta blir inte projektledare direkt. Man blir något först, jobbar några år – och tar sen över projekten.",
+      "sv": "De flesta blir inte projektledare direkt. Man blir något först, jobbar några år, och tar sen över projekten.",
       "en": "Most people don't start as project managers. You become something first, work a few years, and then take over the projects."
     },
     "p": [
@@ -145,7 +145,7 @@
       }
     ],
     "rx": {
-      "sv": "Det här jobbet växer man oftast in i – från ett annat yrke.",
+      "sv": "Det här jobbet växer man oftast in i, från ett annat yrke.",
       "en": "People usually grow into this job, from another profession."
     }
   },

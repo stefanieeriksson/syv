@@ -40,7 +40,7 @@
   "ty": "hospital",
   "sec": "vard",
   "d": {
-   "sv": "Sjukhus söder om stan, känt för ortopedi – trasiga knän och höfter.",
+   "sv": "Sjukhus söder om stan, känt för ortopedi: trasiga knän och höfter.",
    "en": "Hospital south of the city, known for orthopaedics: broken knees and hips."
   }
  },
@@ -103,7 +103,7 @@
   "ty": "factory",
   "sec": "teknik",
   "d": {
-   "sv": "Bilfabriken och utvecklingscentret på Torslanda – tusentals jobb från robot till kalkyl.",
+   "sv": "Bilfabriken och utvecklingscentret på Torslanda: tusentals jobb från robot till kalkyl.",
    "en": "The car plant and R&D centre at Torslanda: thousands of jobs, from robots to spreadsheets."
   }
  },
@@ -241,7 +241,7 @@
   "ty": "transit",
   "sec": "teknik",
   "d": {
-   "sv": "Kollektivtrafiken i hela Västra Götaland – spårvagnar, bussar och båtar.",
+   "sv": "Kollektivtrafiken i hela Västra Götaland: spårvagnar, bussar och båtar.",
    "en": "Public transport in the whole region: trams, buses and boats."
   }
  },
@@ -287,7 +287,7 @@
   "ty": "agency",
   "sec": "trygg",
   "d": {
-   "sv": "Kollar vad som kommer in och går ut ur landet – i hamnen, på flyget och på vägen.",
+   "sv": "Kollar vad som kommer in och går ut ur landet, i hamnen, på flyget och på vägen.",
    "en": "Checks what comes into and leaves the country, at the port, airport and on the roads."
   }
  },
@@ -332,7 +332,7 @@
   "ty": "prison",
   "sec": "trygg",
   "d": {
-   "sv": "Häktet i Göteborg och frivården – att hålla folk inlåsta och hjälpa dem att inte komma tillbaka.",
+   "sv": "Häktet i Göteborg och frivården: att hålla folk inlåsta och hjälpa dem att inte komma tillbaka.",
    "en": "The Gothenburg remand prison and probation: keeping people locked up and helping them not come back."
   }
  },
@@ -518,7 +518,7 @@
   "ty": "office",
   "sec": "forsk",
   "d": {
-   "sv": "Tar reda på vad som funkar – till exempel varför vissa unga slutar skolan, och vad som hjälper.",
+   "sv": "Tar reda på vad som funkar, till exempel varför vissa unga slutar skolan, och vad som hjälper.",
    "en": "Finds out what works, for example why some young people drop out of school and what helps."
   }
  },
@@ -580,7 +580,7 @@
   "ty": "law",
   "sec": "trygg",
   "d": {
-   "sv": "Jurister som hjälper företag och privatpersoner – med avtal, tvister och brottmål.",
+   "sv": "Jurister som hjälper företag och privatpersoner, med avtal, tvister och brottmål.",
    "en": "Lawyers who help companies and people with contracts, disputes and criminal cases."
   }
  },
@@ -611,7 +611,7 @@
   "ty": "agency",
   "sec": "social",
   "d": {
-   "sv": "Betalar ut föräldrapenning, sjukpenning och bostadsbidrag – och utreder vem som har rätt till vad.",
+   "sv": "Betalar ut föräldrapenning, sjukpenning och bostadsbidrag, och utreder vem som har rätt till vad.",
    "en": "Pays out parental benefit, sickness benefit and housing allowance, and investigates who is entitled to what."
   }
  },

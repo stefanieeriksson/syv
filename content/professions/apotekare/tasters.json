@@ -22,8 +22,8 @@
       "en": "Stop, call the doctor"
     },
     "conn": {
-      "sv": "…läser en kompis recept på en kladdkaka och säger ”vänta, 3 dl salt?”",
-      "en": "…read a friend's brownie recipe and say \"wait, 300 ml of salt?\""
+      "sv": "...läser en kompis recept på en kladdkaka och säger ”vänta, 3 dl salt?”",
+      "en": "...read a friend's brownie recipe and say \"wait, 300 ml of salt?\""
     },
     "how": {
       "sv": "Sex recept. Till vänster: det du vet om kunden. Till höger: receptet. Stämmer allt? Lämna ut. Något farligt? Stoppa och tryck på raden.",
@@ -431,8 +431,8 @@
       "en": "Self-care, health centre or emergency?"
     },
     "conn": {
-      "sv": "…vet när en kompis bara behöver en Alvedon och när hen behöver ringa någon.",
-      "en": "…know when a friend just needs a paracetamol and when they need to call someone."
+      "sv": "...vet när en kompis bara behöver en Alvedon och när hen behöver ringa någon.",
+      "en": "...know when a friend just needs a paracetamol and when they need to call someone."
     },
     "how": {
       "sv": "Kunderna beskriver vad de har. Sortera: kan apoteket hjälpa, ska de till vårdcentralen, eller är det akut?",
@@ -546,8 +546,8 @@
       "en": "The antibiotics"
     },
     "conn": {
-      "sv": "…förklarar för en kompis varför hen inte ska kopiera någon annans läxa, utan att låta som en förälder.",
-      "en": "…explain to a friend why they shouldn't copy someone else's homework, without sounding like a parent."
+      "sv": "...förklarar för en kompis varför hen inte ska kopiera någon annans läxa, utan att låta som en förälder.",
+      "en": "...explain to a friend why they shouldn't copy someone else's homework, without sounding like a parent."
     },
     "how": {
       "sv": "En student vill ha antibiotika mot sin förkylning. Välj vad du säger. Mätaren visar hennes humör.",
@@ -593,8 +593,8 @@
             },
             "d": 20,
             "r": {
-              "sv": "”…Snorig, ont i halsen. Ingen feber egentligen.”",
-              "en": "\"…Runny nose, sore throat. No fever really.\""
+              "sv": "”...Snorig, ont i halsen. Ingen feber egentligen.”",
+              "en": "\"...Runny nose, sore throat. No fever really.\""
             }
           },
           {
@@ -675,8 +675,8 @@
             },
             "d": -5,
             "r": {
-              "sv": "”Typ… tack?”",
-              "en": "\"Like… thanks?\""
+              "sv": "”Typ... tack?”",
+              "en": "\"Like... thanks?\""
             }
           },
           {

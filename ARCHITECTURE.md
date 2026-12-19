@@ -25,9 +25,9 @@ css/                    Loaded in this order; later files win when two rules are
   pages.css             Swipe, hobbies, scenarios, overview and the gull page.
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
-  explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1, Topplistan 1 and the star button): Nu (about me), the Utforska tabs, the job-family graph and its group list.
+  explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1 and 2 with the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph and its group list.
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
-  nu.css                The Kompass page's display alternatives (js/nu.js): 2 chat with the gull, 3a/3b your wall, 4a/4b character builder. Before themes.css.
+  nu.css                The Kompass page's display alternatives (js/nu.js): 3a/3c your wall, 4a/4b/4c character builder. Before themes.css.
   themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
@@ -63,10 +63,10 @@ js/
     more.js             Fourteen more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal, curve, lens), added to window.GAMES (Dec 2026).
     games.js            window.GAMES: the 32 original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
-  nu.js                 window.nuView / nuAfter / nuSay: the Kompass page (#nu) drawn other ways (2 chat with the gull, 3a/3b your
-                        wall, 4a/4b character builder). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
+  nu.js                 window.nuView / nuAfter / nuSay: the Kompass page (#nu) drawn other ways (3a/3c your wall, 4a/4b/4c
+                        character builder). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
                         (data-sc, data-h, data-fut, data-nus, #rescen), so saving and matching are the same in all of them.
-                        nuSay lets the gull talk inside the chat or the character card instead of from the header.
+                        nuSay lets the gull talk from the character card instead of from the header.
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
                         admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
                         verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.
@@ -122,7 +122,7 @@ order.
   everything by id: `S.days[dayId]`, `S.rate[dayId]`, `S.enj[tasterId]`, `S.sw[jobId]` (swipes), `S.seen`, `S.hob`,
   `S.sc`, `S.badges`, `S.gear`. Hence: never rename ids.
 - **Routing** (revamp, try/revamp): `#nu` (Kompass, was "Om mig": scenarios, hobbies and "and then what?" in `S.fut`), `#familjer`,
-  `#swipe` (the two Utforska tabs), `#overview` (Topplistan, its own menu item), `#vagen` (Vägen dit). `#map…`, `#hobbies` and `#scenarios` now
+  `#swipe` (the two Utforska tabs), `#overview` (Översikt / Shortlist, its own menu item), `#vagen` (Vägen dit). `#map…`, `#hobbies` and `#scenarios` now
   redirect (the map view's code is still in app.js for now). Before the revamp: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
   `#overview`, `#pet`, `#wp-<workplaceId>`, `#job-<jobId>`, `#day-<dayId>`. `route()` in app.js
   picks the view; each view is a function returning HTML (`vMap`, `vJob`, `vDay` …) plus a `bind…` for events.
@@ -131,7 +131,7 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/workplace/<id>`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.jobv`, `nh.nuv`, `nh.famv`, `nh.topv` (display alternatives, js/look.js; `nh.test` is retired). `S.pin` = starred jobs ({jobId: 1}). `S.wel` = the welcome popup
+- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.jobv`, `nh.nuv`, `nh.famv`, `nh.topv` (display alternatives, js/look.js; `nh.test` is retired). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 

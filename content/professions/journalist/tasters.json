@@ -12,8 +12,8 @@
     },
     "every": 3200,
     "conn": {
-      "sv": "…bestämmer vad som är värt att berätta i klasschatten, och vad som bara är skvaller.",
-      "en": "…decide what's worth sharing in the class chat, and what's just gossip."
+      "sv": "...bestämmer vad som är värt att berätta i klasschatten, och vad som bara är skvaller.",
+      "en": "...decide what's worth sharing in the class chat, and what's just gossip."
     },
     "how": {
       "sv": "Tipsen kommer in, ett i taget. Tryck på ett och sen på vad redaktionen ska göra med det.",
@@ -133,8 +133,8 @@
       "en": "Is it true?"
     },
     "conn": {
-      "sv": "…kollar om ett citat som delas på nätet verkligen sades av den personen.",
-      "en": "…check whether a quote shared online was really said by that person."
+      "sv": "...kollar om ett citat som delas på nätet verkligen sades av den personen.",
+      "en": "...check whether a quote shared online was really said by that person."
     },
     "how": {
       "sv": "Till vänster: vad källan faktiskt säger. Till höger: vad som sprids. Stämmer allt? Dela. Något fel? Stoppa, och tryck på raden.",
@@ -469,8 +469,8 @@
       "en": "The source"
     },
     "conn": {
-      "sv": "…lovar att inte berätta vem som sa något, och håller det.",
-      "en": "…promise not to tell who said something, and keep that promise."
+      "sv": "...lovar att inte berätta vem som sa något, och håller det.",
+      "en": "...promise not to tell who said something, and keep that promise."
     },
     "how": {
       "sv": "En fritidsledare vill berätta att kommunen visste om stängningen i ett halvår, men är rädd för att förlora jobbet. Välj vad du säger. Mätaren visar förtroendet.",

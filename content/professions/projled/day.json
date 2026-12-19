@@ -1,6 +1,6 @@
 {
   "who": {
-    "sv": "Projektledare för en ny idrottshall i Gamlestaden – började som byggingenjör",
+    "sv": "Projektledare för en ny idrottshall i Gamlestaden, började som byggingenjör",
     "en": "Project manager for a new sports hall in Gamlestaden, who started out as a civil engineer"
   },
   "steps": [
@@ -60,7 +60,7 @@
       "c": [
         [
           {
-            "sv": "Säg ja – men förklara vad det kostar i tid och pengar",
+            "sv": "Säg ja, men förklara vad det kostar i tid och pengar",
             "en": "Say yes, but explain the cost in time and money"
           },
           "chart",
@@ -162,7 +162,7 @@
           {"p": 1, "e": -1},
           "C",
           {
-            "sv": "Fel prio – det här måste fixas direkt. Ingen skadades den här gången.",
+            "sv": "Fel prio. Det här måste fixas direkt. Ingen skadades den här gången.",
             "en": "Wrong priority: this needs fixing now. Nobody got hurt this time."
           }
         ]
@@ -197,7 +197,7 @@
           {"s": 1, "e": -1},
           "E",
           {
-            "sv": "Riskabelt. Om en månad är gult rött – och ingen var varnad.",
+            "sv": "Riskabelt. Om en månad är gult rött, och ingen var varnad.",
             "en": "Risky. In a month amber turns red, and nobody was warned."
           }
         ]

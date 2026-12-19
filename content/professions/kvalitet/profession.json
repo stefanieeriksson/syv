@@ -8,7 +8,7 @@
   "fc": "cloud",
   "sub": {"sv": "Varför gick den sönder?", "en": "Quality technician"},
   "does": {
-    "sv": "Ta reda på varför en del gick sönder – och se till att det aldrig händer igen.",
+    "sv": "Ta reda på varför en del gick sönder, och se till att det aldrig händer igen.",
     "en": "Find out why a part failed, then make sure it never happens again."
   },
   "route": {"sv": "YH eller högskoleingenjör", "en": "YH or bachelor of engineering"},

@@ -6,8 +6,8 @@
       "en": "The phishing"
     },
     "conn": {
-      "sv": "…ser direkt att ett sms om ett vunnet presentkort är för bra för att vara sant.",
-      "en": "…see straight away that a text about a free gift card is too good to be true."
+      "sv": "...ser direkt att ett sms om ett vunnet presentkort är för bra för att vara sant.",
+      "en": "...see straight away that a text about a free gift card is too good to be true."
     },
     "how": {
       "sv": "Det här mejlet fick 17-åringen innan pengarna försvann. Hitta tecknen på att det är falskt.",
@@ -97,8 +97,8 @@
       "en": "Find every successful login from a new device abroad."
     },
     "conn": {
-      "sv": "…kollar i appen vilka enheter som är inloggade på ditt konto och hittar en du inte känner igen.",
-      "en": "…check in the app which devices are logged into your account and find one you don't recognise."
+      "sv": "...kollar i appen vilka enheter som är inloggade på ditt konto och hittar en du inte känner igen.",
+      "en": "...check in the app which devices are logged into your account and find one you don't recognise."
     },
     "how": {
       "sv": "Det här är bankens inloggningslogg för offrets konto. Välj filter så att bara de misstänkta inloggningarna blir kvar.",
@@ -262,8 +262,8 @@
       "en": "Build the timeline"
     },
     "conn": {
-      "sv": "…lägger ihop skärmdumpar från en gruppchatt för att visa vem som skrev vad först.",
-      "en": "…put together screenshots from a group chat to show who wrote what first."
+      "sv": "...lägger ihop skärmdumpar från en gruppchatt för att visa vem som skrev vad först.",
+      "en": "...put together screenshots from a group chat to show who wrote what first."
     },
     "how": {
       "sv": "Spåren kommer från mobilen, banken och operatören, huller om buller. Tryck på dem i den ordning de hände.",

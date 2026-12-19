@@ -3,15 +3,15 @@
     "g": "cafe",
     "n": {"sv": "Bullförsäljningen", "en": "The bun sale"},
     "conn": {
-      "sv": "…och kompisarna säljer något för att samla in till klassresan.",
-      "en": "…and your friends sell something to raise money for the class trip."
+      "sv": "...och kompisarna säljer något för att samla in till klassresan.",
+      "en": "...and your friends sell something to raise money for the class trip."
     },
     "how": {
       "sv": "Klassen säljer kanelbullar på lunchen. Ingredienserna kostar 6 kr per bulle. Dra i reglagen och se vad som händer.",
       "en": "The class sells cinnamon buns at lunch. Ingredients cost 6 kr per bun. Move the sliders and watch what happens."
     },
     "pro": {
-      "sv": "Högt pris ger mer per bulle men färre köpare. Bakar ni för mycket blir det svinn. Ekonomer letar efter balansen – och kollar alltid kostnaderna, inte bara intäkterna.",
+      "sv": "Högt pris ger mer per bulle men färre köpare. Bakar ni för mycket blir det svinn. Ekonomer letar efter balansen, och kollar alltid kostnaderna, inte bara intäkterna.",
       "en": "A high price earns more per bun but fewer people buy. Bake too many and you waste. Economists look for the balance, and always check costs, not just income."
     }
   },
@@ -19,8 +19,8 @@
     "g": "receipts",
     "n": {"sv": "Kvittokollen", "en": "The receipt check"},
     "conn": {
-      "sv": "…delar notan efter middagen och någon \"glömt\" att de tog en extra drink.",
-      "en": "…split the bill after dinner and someone \"forgot\" they had an extra drink."
+      "sv": "...delar notan efter middagen och någon \"glömt\" att de tog en extra drink.",
+      "en": "...split the bill after dinner and someone \"forgot\" they had an extra drink."
     },
     "how": {
       "sv": "En chef har lämnat in kvitton. Godkänn eller ifrågasätt, ett i taget.",
@@ -85,8 +85,8 @@
     "g": "dialog",
     "n": {"sv": "Förhandla om tröjorna", "en": "Negotiate the hoodies"},
     "conn": {
-      "sv": "…prutar på Blocket eller kommer överens om vem som betalar vad.",
-      "en": "…haggle on a second-hand app, or agree on who pays for what."
+      "sv": "...prutar på Blocket eller kommer överens om vem som betalar vad.",
+      "en": "...haggle on a second-hand app, or agree on who pays for what."
     },
     "how": {
       "sv": "Avgångsklassen vill ha 120 studenttröjor. Leverantören börjar på 349 kr styck. Välj dina drag.",

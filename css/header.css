@@ -19,7 +19,7 @@
 .pmh{display:flex;align-items:center;gap:10px}.pmh .gull{width:52px;height:52px;border-radius:50%;background:#cfeaff}.pmh b{display:block;font:700 22px/1 'Bricolage Grotesque',sans-serif}.pmh small{color:var(--mute);font-weight:700}
 .pml{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .seg{display:flex;gap:4px;padding:4px;border-radius:8px;background:var(--card2);border:2px solid var(--line)}
-.seg button{flex:1;min-height:40px;border:0;border-radius:6px;background:none;font:600 16px 'Bricolage Grotesque',sans-serif}
+.seg button{flex:1 0 auto;padding:0 14px;white-space:nowrap;min-height:40px;border:0;border-radius:6px;background:none;font:600 16px 'Bricolage Grotesque',sans-serif}
 .seg button[aria-pressed=true]{background:var(--acc,#2c62e3);color:#fff;box-shadow:0 3px 0 var(--blueD)}
 #btabs{display:none}
 @media(max-width:899px){#tabs a span{display:none}#tabs a{padding:6px 10px}}

@@ -6,8 +6,8 @@
       "en": "Dark patterns"
     },
     "conn": {
-      "sv": "…märker när en app försöker lura dig att prenumerera på något.",
-      "en": "…notice when an app tries to trick you into a subscription."
+      "sv": "...märker när en app försöker lura dig att prenumerera på något.",
+      "en": "...notice when an app tries to trick you into a subscription."
     },
     "how": {
       "sv": "Konkurrentens kassa är full av knep som lurar användarna. Hitta dem.",
@@ -94,8 +94,8 @@
       "en": "The test notes"
     },
     "conn": {
-      "sv": "…ser att flera i klassen har frågat samma sak om läxan, och förstår att det var instruktionen som var otydlig.",
-      "en": "…notice several classmates have asked the same thing about the homework, and realise the instructions were unclear."
+      "sv": "...ser att flera i klassen har frågat samma sak om läxan, och förstår att det var instruktionen som var otydlig.",
+      "en": "...notice several classmates have asked the same thing about the homework, and realise the instructions were unclear."
     },
     "how": {
       "sv": "Det här sa och gjorde testpersonerna. Tryck på en lapp och sen på högen där den hör hemma.",
@@ -152,7 +152,7 @@
       },
       {
         "t": {
-          "sv": "”Vad betyder ’zon A+B’?”",
+          "sv": "”Vad betyder 'zon A+B'?”",
           "en": "\"What does 'zone A+B' mean?\""
         },
         "a": "word"
@@ -209,8 +209,8 @@
       "en": "Old checkout (A) versus new checkout (B)"
     },
     "conn": {
-      "sv": "…testar två profilbilder och kollar vilken som får flest likes, men bara efter en hel dag.",
-      "en": "…test two profile pictures and check which gets more likes, but only after a whole day."
+      "sv": "...testar två profilbilder och kollar vilken som får flest likes, men bara efter en hel dag.",
+      "en": "...test two profile pictures and check which gets more likes, but only after a whole day."
     },
     "how": {
       "sv": "Hälften av användarna fick version A, hälften B. Byt vy med knapparna och svara på frågorna.",

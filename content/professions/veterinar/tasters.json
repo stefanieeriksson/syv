@@ -12,8 +12,8 @@
     },
     "every": 3000,
     "conn": {
-      "sv": "…vet att kompisen som säger ”det är ingen fara” ibland är den som mår sämst.",
-      "en": "…know the friend who says \"it's fine\" is sometimes the one doing worst."
+      "sv": "...vet att kompisen som säger ”det är ingen fara” ibland är den som mår sämst.",
+      "en": "...know the friend who says \"it's fine\" is sometimes the one doing worst."
     },
     "how": {
       "sv": "Djuren kommer in, ett i taget. Tryck på ett och sen på hur bråttom det är. Vissa saker som låter små är livsfarliga för djur.",
@@ -126,8 +126,8 @@
     },
     "picks": 3,
     "conn": {
-      "sv": "…listar ut varför du får utslag: nytt tvättmedel, ny tröja eller något du åt?",
-      "en": "…work out why you've got a rash: new detergent, new jumper, or something you ate?"
+      "sv": "...listar ut varför du får utslag: nytt tvättmedel, ny tröja eller något du åt?",
+      "en": "...work out why you've got a rash: new detergent, new jumper, or something you ate?"
     },
     "how": {
       "sv": "Bamse, 4 år, kliar sig och har tappat päls på tassarna. Undersök tre saker. Sen bestämmer du vad som troligen ligger bakom.",
@@ -244,8 +244,8 @@
       "en": "We can't afford it"
     },
     "conn": {
-      "sv": "…hjälper en kompis när något dyrt gått sönder och föräldrarna inte har råd med ett nytt.",
-      "en": "…help a friend when something expensive breaks and their parents can't afford a new one."
+      "sv": "...hjälper en kompis när något dyrt gått sönder och föräldrarna inte har råd med ett nytt.",
+      "en": "...help a friend when something expensive breaks and their parents can't afford a new one."
     },
     "how": {
       "sv": "Katten Sixten har ett brutet ben. En operation kostar 25 000 kr, och familjen har ingen försäkring. Välj vad du säger. Mätaren visar om ni hittar en väg.",
@@ -269,8 +269,8 @@
     "rounds": [
       {
         "say": {
-          "sv": "Pappan: ”25 000? Det har vi inte. Då får vi väl … avliva honom?”",
-          "en": "The dad: \"25,000? We don't have that. So we'll have to … put him down?\""
+          "sv": "Pappan: ”25 000? Det har vi inte. Då får vi väl ... avliva honom?”",
+          "en": "The dad: \"25,000? We don't have that. So we'll have to ... put him down?\""
         },
         "o": [
           {
@@ -279,8 +279,8 @@
               "en": "\"Wait. There's more than one way to treat this. Can I explain?\""
             },
             "r": {
-              "sv": "”…Ja. Gärna.”",
-              "en": "\"…Yes. Please.\""
+              "sv": "”...Ja. Gärna.”",
+              "en": "\"...Yes. Please.\""
             },
             "d": 25
           },
@@ -331,8 +331,8 @@
               "en": "\"There are no good alternatives.\""
             },
             "r": {
-              "sv": "”Okej…”",
-              "en": "\"Okay…\""
+              "sv": "”Okej...”",
+              "en": "\"Okay...\""
             },
             "d": -15
           },

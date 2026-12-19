@@ -6,8 +6,8 @@
       "en": "Deductible or not?"
     },
     "conn": {
-      "sv": "…delar upp en kostnad med kompisar: vad var gemensamt, och vad var bara ditt?",
-      "en": "…split costs with friends: what was shared, and what was just yours?"
+      "sv": "...delar upp en kostnad med kompisar: vad var gemensamt, och vad var bara ditt?",
+      "en": "...split costs with friends: what was shared, and what was just yours?"
     },
     "how": {
       "sv": "Leila har egen frisörsalong. Här är hennes kvitton. Dra varje kvitto dit det hör. (Förenklat.)",
@@ -141,8 +141,8 @@
       "en": "A bit of cash on the side"
     },
     "conn": {
-      "sv": "…säger nej till en kompis som vill att du ljuger för hens föräldrar, utan att ni blir ovänner.",
-      "en": "…say no to a friend who wants you to lie to their parents, without falling out."
+      "sv": "...säger nej till en kompis som vill att du ljuger för hens föräldrar, utan att ni blir ovänner.",
+      "en": "...say no to a friend who wants you to lie to their parents, without falling out."
     },
     "how": {
       "sv": "Café-ägaren Sanna föreslår att hon inte slår in alla kontantköp i kassan. ”Alla gör det.” Välj vad du säger. Mätaren visar om hon väljer att göra rätt.",
@@ -187,8 +187,8 @@
               "en": "\"Why do you want to do that? Is the café struggling?\""
             },
             "r": {
-              "sv": "”…Hyran gick upp 30 procent. Jag vet inte hur jag ska klara det.”",
-              "en": "\"…The rent went up 30 percent. I don't know how I'll manage.\""
+              "sv": "”...Hyran gick upp 30 procent. Jag vet inte hur jag ska klara det.”",
+              "en": "\"...The rent went up 30 percent. I don't know how I'll manage.\""
             },
             "d": 20
           },
@@ -228,8 +228,8 @@
               "en": "\"They don't, and those who do ruin it for honest people like you.\""
             },
             "r": {
-              "sv": "”Hm. Det är ju sant att de kan ta lägre priser…”",
-              "en": "\"Hm. It's true they can charge lower prices…\""
+              "sv": "”Hm. Det är ju sant att de kan ta lägre priser...”",
+              "en": "\"Hm. It's true they can charge lower prices...\""
             },
             "d": 10
           },
@@ -300,8 +300,8 @@
       "en": "Which kind of company?"
     },
     "conn": {
-      "sv": "…väljer mellan att starta ett UF-företag själv eller med kompisar.",
-      "en": "…choose between starting a school company alone or with friends."
+      "sv": "...väljer mellan att starta ett UF-företag själv eller med kompisar.",
+      "en": "...choose between starting a school company alone or with friends."
     },
     "how": {
       "sv": "Ahmed ska starta eget som snickare. Ställ in vad som är viktigast för honom, se vilken företagsform som vinner, och välj.",

@@ -6,8 +6,8 @@
       "en": "The first session"
     },
     "conn": {
-      "sv": "…märker att en kompis inte vill prata, och låter bli att ge råd direkt.",
-      "en": "…notice a friend doesn't want to talk, and hold back from giving advice straight away."
+      "sv": "...märker att en kompis inte vill prata, och låter bli att ge råd direkt.",
+      "en": "...notice a friend doesn't want to talk, and hold back from giving advice straight away."
     },
     "how": {
       "sv": "Noah vill inte riktigt vara här. Välj vad du säger. Mätaren visar hur öppen han blir.",
@@ -42,8 +42,8 @@
             },
             "d": 20,
             "r": {
-              "sv": "”…Jag somnar typ tre.”",
-              "en": "\"…I fall asleep at like three.\""
+              "sv": "”...Jag somnar typ tre.”",
+              "en": "\"...I fall asleep at like three.\""
             }
           },
           {
@@ -83,8 +83,8 @@
             },
             "d": 20,
             "r": {
-              "sv": "”Typ… ja. Fast jag hade A i matte i nian.”",
-              "en": "\"Kind of… yeah. Even though I got an A in maths in year nine.\""
+              "sv": "”Typ... ja. Fast jag hade A i matte i nian.”",
+              "en": "\"Kind of... yeah. Even though I got an A in maths in year nine.\""
             }
           },
           {
@@ -105,8 +105,8 @@
             },
             "d": -15,
             "r": {
-              "sv": "”…Ja. Hela tiden. Det är därför jag inte sover.”",
-              "en": "\"…Yes. All the time. That's why I don't sleep.\""
+              "sv": "”...Ja. Hela tiden. Det är därför jag inte sover.”",
+              "en": "\"...Yes. All the time. That's why I don't sleep.\""
             }
           }
         ]
@@ -165,8 +165,8 @@
       "en": "What's going on in you?"
     },
     "conn": {
-      "sv": "…märker att du blir arg och hungrig samtidigt, och fattar att det ena hänger ihop med det andra.",
-      "en": "…notice you're angry and hungry at the same time, and realise one is connected to the other."
+      "sv": "...märker att du blir arg och hungrig samtidigt, och fattar att det ena hänger ihop med det andra.",
+      "en": "...notice you're angry and hungry at the same time, and realise one is connected to the other."
     },
     "how": {
       "sv": "Noah berättar om måndagens prov. Sortera det han säger: är det en tanke, en känsla, något i kroppen eller något han gör?",
@@ -193,8 +193,8 @@
         },
         "c": "#ff5a4e",
         "d": {
-          "sv": "Ett ord: rädd, arg, ledsen …",
-          "en": "One word: scared, angry, sad …"
+          "sv": "Ett ord: rädd, arg, ledsen ...",
+          "en": "One word: scared, angry, sad ..."
         }
       },
       {
@@ -293,8 +293,8 @@
     },
     "picks": 3,
     "conn": {
-      "sv": "…märker att en kompis har slutat höra av sig, och frågar istället för att anta.",
-      "en": "…notice a friend has stopped getting in touch, and ask instead of assuming."
+      "sv": "...märker att en kompis har slutat höra av sig, och frågar istället för att anta.",
+      "en": "...notice a friend has stopped getting in touch, and ask instead of assuming."
     },
     "how": {
       "sv": "Maja, 18, är trött, har slutat träffa vänner och dansa. Ställ tre frågor. Sen gör du en första bedömning.",

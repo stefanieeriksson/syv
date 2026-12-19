@@ -6,8 +6,8 @@
       "en": "Are you eligible?"
     },
     "conn": {
-      "sv": "…kollar om du har tillräckligt med pengar på kortet innan du lägger varorna på bandet.",
-      "en": "…check you've got enough money on your card before putting your shopping on the belt."
+      "sv": "...kollar om du har tillräckligt med pengar på kortet innan du lägger varorna på bandet.",
+      "en": "...check you've got enough money on your card before putting your shopping on the belt."
     },
     "how": {
       "sv": "Elever vill veta om de kan söka sin drömutbildning. Läs reglerna och bestäm, en elev i taget. (Förenklat, kolla alltid antagning.se.)",
@@ -213,8 +213,8 @@
       "en": "I want to drop out"
     },
     "conn": {
-      "sv": "…pratar med en kompis som vill sluta i laget, och försöker förstå varför innan du säger något.",
-      "en": "…talk to a friend who wants to quit the team, and try to understand why before you say anything."
+      "sv": "...pratar med en kompis som vill sluta i laget, och försöker förstå varför innan du säger något.",
+      "en": "...talk to a friend who wants to quit the team, and try to understand why before you say anything."
     },
     "how": {
       "sv": "Kevin går i tvåan och har underkänt i fyra ämnen. Han kommer in och säger att han vill hoppa av. Välj vad du säger. Mätaren visar hur mycket hopp han har.",
@@ -248,8 +248,8 @@
               "en": "\"That sounds hard. What's the worst part?\""
             },
             "r": {
-              "sv": "”…Matten. Och att alla tror att jag är lat.”",
-              "en": "\"…Maths. And that everyone thinks I'm lazy.\""
+              "sv": "”...Matten. Och att alla tror att jag är lat.”",
+              "en": "\"...Maths. And that everyone thinks I'm lazy.\""
             },
             "d": 25
           },
@@ -372,8 +372,8 @@
       "en": "Which route?"
     },
     "conn": {
-      "sv": "…tipsar en kompis om vägen till ett nytt ställe: snabbast, billigast eller enklast?",
-      "en": "…give a friend directions to a new place: fastest, cheapest or easiest?"
+      "sv": "...tipsar en kompis om vägen till ett nytt ställe: snabbast, billigast eller enklast?",
+      "en": "...give a friend directions to a new place: fastest, cheapest or easiest?"
     },
     "how": {
       "sv": "Eleverna berättar vad de vill bli och var de står i dag. Dra varje elev till den väg som passar bäst just nu.",

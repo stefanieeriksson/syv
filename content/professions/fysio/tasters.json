@@ -6,8 +6,8 @@
       "en": "Where does it come from?"
     },
     "conn": {
-      "sv": "…märker att det är fel kabel och inte fel laddare när mobilen inte laddar.",
-      "en": "…notice it's the cable and not the charger when your phone won't charge."
+      "sv": "...märker att det är fel kabel och inte fel laddare när mobilen inte laddar.",
+      "en": "...notice it's the cable and not the charger when your phone won't charge."
     },
     "how": {
       "sv": "Tre patienter. Det röda visar var det gör ont, men det är inte alltid där felet sitter. Välj två undersökningar, och tryck sen på kroppen där problemet börjar.",
@@ -229,8 +229,8 @@
     "str0": 20,
     "pain0": 30,
     "conn": {
-      "sv": "…börjar träna inför ett lopp och märker att för mycket för tidigt ger ont, och för lite ger ingenting.",
-      "en": "…start training for a race and notice too much too soon hurts, and too little does nothing."
+      "sv": "...börjar träna inför ett lopp och märker att för mycket för tidigt ger ont, och för lite ger ingenting.",
+      "en": "...start training for a race and notice too much too soon hurts, and too little does nothing."
     },
     "how": {
       "sv": "Elins knä ska bli starkt igen. Välj hur hårt hon tränar varje vecka och kör veckan. Staplarna är styrkan, den röda linjen smärtan.",
@@ -312,8 +312,8 @@
       "en": "Why didn't it happen?"
     },
     "conn": {
-      "sv": "…peppar en kompis som tänkte börja träna men aldrig kommer iväg, utan att tjata.",
-      "en": "…encourage a friend who meant to start training but never gets going, without nagging."
+      "sv": "...peppar en kompis som tänkte börja träna men aldrig kommer iväg, utan att tjata.",
+      "en": "...encourage a friend who meant to start training but never gets going, without nagging."
     },
     "how": {
       "sv": "Ahmed är tillbaka. Han har inte gjort övningarna. Välj vad du säger. Mätaren visar hans motivation.",
@@ -359,8 +359,8 @@
             },
             "d": 25,
             "r": {
-              "sv": "”…De tar typ 20 minuter, och jag kommer hem sju.”",
-              "en": "\"…They take like 20 minutes, and I get home at seven.\""
+              "sv": "”...De tar typ 20 minuter, och jag kommer hem sju.”",
+              "en": "\"...They take like 20 minutes, and I get home at seven.\""
             }
           },
           {
@@ -411,8 +411,8 @@
             },
             "d": 5,
             "r": {
-              "sv": "”Okej… men hur vet jag då?”",
-              "en": "\"Okay… but how do I know, then?\""
+              "sv": "”Okej... men hur vet jag då?”",
+              "en": "\"Okay... but how do I know, then?\""
             }
           }
         ]

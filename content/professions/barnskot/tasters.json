@@ -3,8 +3,8 @@
     "g": "pack",
     "n": {"sv": "Packa utflykten", "en": "Pack for the trip"},
     "conn": {
-      "sv": "…packar inför en heldag på Liseberg och inte vill bära på onödiga grejer.",
-      "en": "…pack for a day at Liseberg without lugging useless stuff around."
+      "sv": "...packar inför en heldag på Liseberg och inte vill bära på onödiga grejer.",
+      "en": "...pack for a day at Liseberg without lugging useless stuff around."
     },
     "how": {
       "sv": "Ni ska till skogen med åtta barn i tre timmar, och det kan börja regna. Dra det som behövs till ryggsäcken. Den rymmer 20 enheter.",
@@ -77,7 +77,7 @@
       }
     ],
     "pro": {
-      "sv": "Barnskötare tänker säkerhet först (första hjälpen, telefon, vatten), sen värme och mat – och sist kul grejer. Packlistan sitter ofta på kylskåpet så att alla gör likadant.",
+      "sv": "Barnskötare tänker säkerhet först (första hjälpen, telefon, vatten), sen värme och mat, och sist kul grejer. Packlistan sitter ofta på kylskåpet så att alla gör likadant.",
       "en": "Childcare workers think safety first (first aid, phone, water), then warmth and food, and fun stuff last. The packing list is often on the fridge so everyone does the same."
     }
   },
@@ -85,8 +85,8 @@
     "g": "dialog",
     "n": {"sv": "Utbrottet", "en": "The meltdown"},
     "conn": {
-      "sv": "…lugnar en kompis som är rasande efter en förlorad match – utan att säga ”lugna ner dig”.",
-      "en": "…calm down a friend who's furious after losing a match, without saying \"calm down\"."
+      "sv": "...lugnar en kompis som är rasande efter en förlorad match, utan att säga ”lugna ner dig”.",
+      "en": "...calm down a friend who's furious after losing a match, without saying \"calm down\"."
     },
     "how": {
       "sv": "Elsa, 4, skriker för att hennes strumpa är ”fel”. Hela matsalen tittar. Välj vad du säger. Mätaren visar hur lugn hon är.",
@@ -139,7 +139,7 @@
               "sv": "”Vill du ta av den och gå barfota en stund?”",
               "en": "\"Want to take it off and go barefoot for a bit?\""
             },
-            "r": {"sv": "”…Ja.” Hon drar av strumpan.", "en": "\"…Yes.\" She pulls the sock off."},
+            "r": {"sv": "”...Ja.” Hon drar av strumpan.", "en": "\"...Yes.\" She pulls the sock off."},
             "d": 25
           },
           {
@@ -188,7 +188,7 @@
       }
     ],
     "pro": {
-      "sv": "Ett utbrott handlar sällan om strumpan. Barnskötare möter känslan först (”den känns fel”), ger val och lugn – och skäller inte. Hjärnan måste lugna sig innan den kan lyssna.",
+      "sv": "Ett utbrott handlar sällan om strumpan. Barnskötare möter känslan först (”den känns fel”), ger val och lugn, och skäller inte. Hjärnan måste lugna sig innan den kan lyssna.",
       "en": "A meltdown is rarely about the sock. Childcare workers meet the feeling first (\"it feels wrong\"), offer choices and calm, and don't tell off. The brain has to calm down before it can listen."
     }
   },
@@ -196,8 +196,8 @@
     "g": "pickup",
     "n": {"sv": "Hämtningen", "en": "Pick-up time"},
     "conn": {
-      "sv": "…håller koll på vem som ska åka med vem efter träningen – och vem som glömt sin vattenflaska.",
-      "en": "…keep track of who's getting a lift with whom after practice, and who forgot their water bottle."
+      "sv": "...håller koll på vem som ska åka med vem efter träningen, och vem som glömt sin vattenflaska.",
+      "en": "...keep track of who's getting a lift with whom after practice, and who forgot their water bottle."
     },
     "how": {
       "sv": "Klockan är 15:30 och föräldrarna kommer en i taget. Dra rätt barn till dörren. Har du ett besked att lämna, välj rätt.",
@@ -256,7 +256,7 @@
         "kid": "noor",
         "c": "#f5c842",
         "note": {
-          "sv": "Noor åt nästan ingen lunch – hon kan vara hungrig.",
+          "sv": "Noor åt nästan ingen lunch, hon kan vara hungrig.",
           "en": "Noor hardly ate any lunch, so she might be hungry."
         },
         "wrong": [
@@ -266,7 +266,7 @@
       },
       {
         "say": {
-          "sv": "Jag ska hämta min dotter – hon har glasögon och röd mössa.",
+          "sv": "Jag ska hämta min dotter, hon har glasögon och röd mössa.",
           "en": "I'm here for my daughter: glasses and a red hat."
         },
         "kid": "sara",
@@ -290,7 +290,7 @@
         "kid": "liam",
         "c": "#2f6bff",
         "note": {
-          "sv": "Liam slog i knät i skogen – det har ett plåster, men titta på det ikväll.",
+          "sv": "Liam slog i knät i skogen. Det har ett plåster, men titta på det ikväll.",
           "en": "Liam bumped his knee in the woods. It has a plaster, but have a look tonight."
         },
         "wrong": [
@@ -303,7 +303,7 @@
         "kid": "omar",
         "c": "#ff8a1f",
         "note": {
-          "sv": "Omar var lite varm efter vilan – håll koll ikväll.",
+          "sv": "Omar var lite varm efter vilan, håll koll ikväll.",
           "en": "Omar felt a bit warm after nap time, so keep an eye on him tonight."
         },
         "wrong": [
@@ -313,7 +313,7 @@
       }
     ],
     "pro": {
-      "sv": "Barnskötare lämnar bara över barn till den som står på hämtlistan, och ser till att det viktiga – mat, skador, känslor – når hem. Det låter litet, men det är det föräldrar minns.",
+      "sv": "Barnskötare lämnar bara över barn till den som står på hämtlistan, och ser till att det viktiga (mat, skador, känslor) når hem. Det låter litet, men det är det föräldrar minns.",
       "en": "Childcare workers only hand children to people on the pick-up list, and make sure the important things (food, bumps, feelings) get home. It sounds small, but it's what parents remember."
     }
   }

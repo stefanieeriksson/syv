@@ -113,7 +113,7 @@
         "to": null,
         "t": {"sv": "Säkerhetschef på ett företag", "en": "Head of security at a company"},
         "e": 0,
-        "x": {"sv": "Inget extra – erfarenheten räcker", "en": "Nothing extra: the experience is enough"}
+        "x": {"sv": "Inget extra, erfarenheten räcker", "en": "Nothing extra: the experience is enough"}
       },
       {
         "to": "tull",

@@ -6,8 +6,8 @@
       "en": "Reading aloud"
     },
     "conn": {
-      "sv": "…hör att lillasyster säger ”spagetti” på fel sätt hela tiden, och fattar varför.",
-      "en": "…hear your little sister keep saying \"spaghetti\" wrong, and work out why."
+      "sv": "...hör att lillasyster säger ”spagetti” på fel sätt hela tiden, och fattar varför.",
+      "en": "...hear your little sister keep saying \"spaghetti\" wrong, and work out why."
     },
     "how": {
       "sv": "Ella läser högt. Texten nedan är det hon faktiskt sa. Tryck på orden där hon läste fel, och se om det finns ett mönster.",
@@ -101,8 +101,8 @@
     },
     "picks": 3,
     "conn": {
-      "sv": "…hjälper en kompis med matten och märker att hen gör samma fel varje gång, inte slarvfel.",
-      "en": "…help a friend with maths and notice they make the same mistake every time, not careless ones."
+      "sv": "...hjälper en kompis med matten och märker att hen gör samma fel varje gång, inte slarvfel.",
+      "en": "...help a friend with maths and notice they make the same mistake every time, not careless ones."
     },
     "how": {
       "sv": "Leo har fått flera tal fel på provet. Titta på tre saker. Sen bestämmer du vad det är han inte har förstått.",
@@ -219,8 +219,8 @@
       "en": "The fight at break"
     },
     "conn": {
-      "sv": "…medlar när två kompisar är sura på varandra och båda tycker att de har rätt.",
-      "en": "…mediate when two friends are angry at each other and both think they're right."
+      "sv": "...medlar när två kompisar är sura på varandra och båda tycker att de har rätt.",
+      "en": "...mediate when two friends are angry at each other and both think they're right."
     },
     "how": {
       "sv": "Omar och Elsa bråkar om fotbollen. Välj vad du säger. Mätaren visar stämningen.",
@@ -296,8 +296,8 @@
             },
             "d": 20,
             "r": {
-              "sv": "Elsa: ”…Nej. Vi trodde du inte ville.”",
-              "en": "Elsa: \"…No. We thought you didn't want to.\""
+              "sv": "Elsa: ”...Nej. Vi trodde du inte ville.”",
+              "en": "Elsa: \"...No. We thought you didn't want to.\""
             }
           },
           {

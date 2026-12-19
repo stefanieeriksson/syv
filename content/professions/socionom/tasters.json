@@ -3,8 +3,8 @@
     "g": "planner",
     "n": {"sv": "Fredag 08:00", "en": "Friday 08:00"},
     "conn": {
-      "sv": "…har tre prov samma vecka och måste välja vad du pluggar på först.",
-      "en": "…have three tests in the same week and have to choose what to study first."
+      "sv": "...har tre prov samma vecka och måste välja vad du pluggar på först.",
+      "en": "...have three tests in the same week and have to choose what to study first."
     },
     "how": {
       "sv": "Du har åtta timmar. Allt får inte plats. Tryck på det du lägger in i dagen, i den ordning du gör det.",
@@ -63,7 +63,7 @@
       }
     ],
     "pro": {
-      "sv": "Barnets säkerhet först, sen akuta behov som hyran. Dokumentationen är lag. Lunch är inte lyx – trötta socionomer fattar sämre beslut. Möten och utbildning kan oftast flyttas.",
+      "sv": "Barnets säkerhet först, sen akuta behov som hyran. Dokumentationen är lag. Lunch är inte lyx. Trötta socionomer fattar sämre beslut. Möten och utbildning kan oftast flyttas.",
       "en": "Child safety first, then urgent needs like rent. Documentation is the law. Lunch isn't a luxury: tired social workers make worse decisions. Meetings and training can usually move."
     }
   },
@@ -71,8 +71,8 @@
     "g": "tram",
     "n": {"sv": "Rätt hjälp, rätt hållplats", "en": "The right help, the right stop"},
     "conn": {
-      "sv": "…vet precis vem en kompis borde prata med när hen har det jobbigt.",
-      "en": "…know exactly who a friend should talk to when they're struggling."
+      "sv": "...vet precis vem en kompis borde prata med när hen har det jobbigt.",
+      "en": "...know exactly who a friend should talk to when they're struggling."
     },
     "how": {
       "sv": "Fem personer kliver på. Tryck på en person och sen på hållplatsen där de får rätt hjälp.",
@@ -105,7 +105,7 @@
       {"t": {"sv": "Kvinna som är rädd för sin partner", "en": "Woman afraid of her partner"}, "a": "skydd"}
     ],
     "pro": {
-      "sv": "En stor del av socionomens jobb är att veta vilken hjälp som finns och hur man kommer dit – och att följa med en bit på vägen.",
+      "sv": "En stor del av socionomens jobb är att veta vilken hjälp som finns och hur man kommer dit, och att följa med en bit på vägen.",
       "en": "A big part of the job is knowing what help exists and how to get there, and walking part of the way with people."
     }
   },
@@ -113,8 +113,8 @@
     "g": "dialog",
     "n": {"sv": "Samtalet", "en": "The conversation"},
     "conn": {
-      "sv": "…medlar i gruppchatten när två kompisar bråkar.",
-      "en": "…calm things down in the group chat when two friends are fighting."
+      "sv": "...medlar i gruppchatten när två kompisar bråkar.",
+      "en": "...calm things down in the group chat when two friends are fighting."
     },
     "how": {
       "sv": "En pappa är arg. Välj vad du säger. Mätaren visar hur upprörd han är.",

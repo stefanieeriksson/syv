@@ -6,8 +6,8 @@
       "en": "From order to cash"
     },
     "conn": {
-      "sv": "…förklarar för en kompis hur ett paket kommer från en nätbutik till din dörr.",
-      "en": "…explain to a friend how a parcel gets from an online shop to your door."
+      "sv": "...förklarar för en kompis hur ett paket kommer från en nätbutik till din dörr.",
+      "en": "...explain to a friend how a parcel gets from an online shop to your door."
     },
     "how": {
       "sv": "I affärssystemet hänger allt ihop. Tryck på stegen i den ordning de sker, från att kunden beställer tills pengarna finns på kontot.",
@@ -55,8 +55,8 @@
       "en": "The master data"
     },
     "conn": {
-      "sv": "…märker att en kompis sparat ditt nummer med fel siffra, och förstår varför du aldrig får sms.",
-      "en": "…notice a friend saved your number with one wrong digit, and realise why you never get their texts."
+      "sv": "...märker att en kompis sparat ditt nummer med fel siffra, och förstår varför du aldrig får sms.",
+      "en": "...notice a friend saved your number with one wrong digit, and realise why you never get their texts."
     },
     "how": {
       "sv": "Artiklarna ska föras över till det nya systemet. Till vänster: leverantörens produktblad. Till höger: det som lagts in. Stämmer det? OK. Fel? Stoppa, och tryck på raden.",
@@ -457,8 +457,8 @@
       "en": "The handheld"
     },
     "conn": {
-      "sv": "…lär farmor att använda en ny app, och hon säger att den gamla var bättre.",
-      "en": "…teach your grandma to use a new app, and she says the old one was better."
+      "sv": "...lär farmor att använda en ny app, och hon säger att den gamla var bättre.",
+      "en": "...teach your grandma to use a new app, and she says the old one was better."
     },
     "how": {
       "sv": "Jonny har jobbat på lagret i 18 år. Nu ska han plocka med handdator i stället för papperslappar. Välj vad du säger. Mätaren visar om han vill prova.",
@@ -492,8 +492,8 @@
               "en": "\"You're probably the best picker here. Could you help me find what doesn't work with it?\""
             },
             "r": {
-              "sv": "”…Jaha. Ja, jag kan ju kolla.”",
-              "en": "\"…Oh. Well, I could have a look.\""
+              "sv": "”...Jaha. Ja, jag kan ju kolla.”",
+              "en": "\"...Oh. Well, I could have a look.\""
             },
             "d": 30
           },

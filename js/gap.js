@@ -4,7 +4,9 @@
 // app.js calls window.gapView(ctx) to draw the page and window.bindGap() after it is on the page.
 (function () {
   let DATA = null, MAP = null, LOADING = false, FAIL = '';
-  const F = { reg: null, sec: '', job: '', q: '', sort: 'job', town: '' }; // filters; reg null = from the player's answers in Nu
+  const F = { reg: null, sec: '', job: '', q: '', sort: 'job', town: '', star: false }; // filters; reg null = from the player's answers in Kompass; star = only starred programmes
+  // Starred programmes are saved in S.pinp ({programme code: 1})
+  const pinned = p => !!(C.S.pinp && C.S.pinp[p.c]);
   const STR = {
     t: ['Vägen dit', 'The way there'],
     l: ['Dina betyg mot förra hösten. Var kommer du in, och vad saknas?', 'Your grades against last autumn. Where do you get in, and what is missing?'],
@@ -20,10 +22,11 @@
     help: ['<b>Säker</b> = över det högsta antagningspoänget de senaste tre höstarna. <b>På gränsen</b> = inom spannet: det kan gå, och står många på exakt samma poäng lottas platserna. <b>Under</b> = då finns andra vägar: högskoleprovet, komvux för att höja betyg, basår, eller ett liknande program någon annanstans.',
       '<b>Safe</b> = above the highest cut-off of the last three autumns. <b>On the edge</b> = inside the range: it can work, and when many have exactly the same score the places are drawn by lot. <b>Under</b> = then there are other ways: the SweSAT, komvux to raise grades, a foundation year, or a similar programme somewhere else.'],
     src: ['Källa: UHR:s antagningsstatistik, urval 2, höstterminerna {0}. Siffrorna ändras varje år: kolla alltid antagning.se innan du söker.', 'Source: UHR admission statistics, urval 2, autumn terms {0}. The figures change every year: always check antagning.se before you apply.'],
-    loading: ['Hämtar antagningssiffror…', 'Loading admission figures…'],
-    nodata: ['Antagningssiffrorna är inte inlagda än. De kommer från UHR:s statistik och läggs in här när de är hämtade.', 'The admission figures are not in yet. They come from UHR’s statistics and show up here once fetched.'],
+    loading: ['Hämtar antagningssiffror...', 'Loading admission figures...'],
+    nodata: ['Antagningssiffrorna är inte inlagda än. De kommer från UHR:s statistik och läggs in här när de är hämtade.', 'The admission figures are not in yet. They come from UHR\'s statistics and show up here once fetched.'],
     count: ['{0} program', '{0} programmes'], empty: ['Inget program matchar filtren.', 'No programme matches the filters.'], more: ['Visa {0} till', 'Show {0} more'],
     other: ['Övriga program', 'Other programmes'],
+    star: ['Stjärnmärkta', 'Starred'], pin: ['Stjärnmärk programmet', 'Star this programme'], pinned: ['Stjärnmärkt', 'Starred'],
     basar: ['Basår: ett extra år som ger dig behörigheten', 'Foundation year: one extra year that makes you eligible'],
     jT: ['Komma in', 'Getting in'], jNone: ['Inga högskoleprogram i antagningsstatistiken leder direkt hit. Vägen in går på annat sätt: se vägarna nedan.', 'No university programme in the admission statistics leads straight here. The way in is different: see the routes below.'],
     jN: ['{0} program på {1} orter leder hit. Förra hösten (urval 2):', '{0} programmes in {1} towns lead here. Last autumn (urval 2):'],
@@ -88,9 +91,9 @@
     const b = best(p), v = b.top, tr = trend(p);
     const pill = v ? '<span class="gst ' + v.st + '">' + s(v.st) + (v.st !== 'allIn' && v.st !== 'none' ? ' <small>' + s('via') + ' ' + (v.g === 'HP' ? 'HP' : 'BI') + '</small>' : '') + (v.st === 'under' ? ' <small>' + s('miss', fmt(v.gap, v.g === 'HP' ? 2 : 2)) + '</small>' : '') + '</span>' : '<span class="gst none">' + s('none') + '</span>';
     const fig = (g, d) => { const x = g === 'BI' ? b.a : b.b; if (!x) return ''; if (x.st === 'allIn') return '<span><b>' + g + '</b> ' + s('allIn') + '</span>'; return '<span><b>' + g + '</b> ' + fmt(x.last, d) + ' <small>(' + s('range3') + ' ' + fmt(x.lo, d) + '–' + fmt(x.hi, d) + ')</small></span>'; };
-    return '<li class="gp"><div class="gpn"><b>' + C.esc(p.n) + '</b>' + (/basår/i.test(p.n) ? '<span class="gtag">' + s('basar') + '</span>' : '') + '<small>' + C.esc(p.s) + (p.o ? ' · ' + C.esc(p.o) : '') + '</small></div><div class="gpf">' + fig('BI', 2) + fig('HP', 2) + '</div><div class="gpt">' + spark(p) + (tr ? '<small>' + s('trend') + ': ' + s(tr) + '</small>' : '') + '</div>' + pill + '</li>';
+    return '<li class="gp' + (pinned(p) ? ' pinned' : '') + '"><button type="button" class="pinb gpin" data-gpin="' + E(p.c) + '" aria-pressed="' + pinned(p) + '" title="' + s(pinned(p) ? 'pinned' : 'pin') + '">' + (pinned(p) ? '★' : '☆') + '</button><div class="gpn"><b>' + C.esc(p.n) + '</b>' + (/basår/i.test(p.n) ? '<span class="gtag">' + s('basar') + '</span>' : '') + '<small>' + C.esc(p.s) + (p.o ? ' · ' + C.esc(p.o) : '') + '</small></div><div class="gpf">' + fig('BI', 2) + fig('HP', 2) + '</div><div class="gpt">' + spark(p) + (tr ? '<small>' + s('trend') + ': ' + s(tr) + '</small>' : '') + '</div>' + pill + '</li>';
   }
-  // Map mode: every study town as a ring split by the same verdicts as the list (safe, on the edge, below …),
+  // Map mode: every study town as a ring split by the same verdicts as the list (safe, on the edge, below ...),
   // sized by how many programmes match the filters there. Click a town to list its programmes beside the map.
   const ST = ['safe', 'allIn', 'edge', 'under', 'none'];
   const E = x => C.esc(x);
@@ -121,7 +124,7 @@
   }
   function list() {
     const regs = F.reg || defaultRegions(), q = F.q.trim().toLowerCase();
-    let ps = DATA.p.filter(p => (!regs.length || regs.includes(regionOf(p))) && (!F.job || (p.j || []).includes(F.job)) &&
+    let ps = DATA.p.filter(p => (!F.star || pinned(p)) && (!regs.length || regs.includes(regionOf(p))) && (!F.job || (p.j || []).includes(F.job)) &&
       (!F.sec || (p.j || []).some(j => C.ALL[j] && C.ALL[j].sec === F.sec)) && (!q || (p.n + ' ' + p.s + ' ' + (p.o || '')).toLowerCase().includes(q)));
     let h = '<p class="gcount">' + s('count', ps.length) + '</p>';
     if (!ps.length) return h + '<p class="muted">' + s('empty') + '</p>';
@@ -144,6 +147,8 @@
     if (!DATA) { load(); return h + '<p class="muted gload">' + (FAIL ? s('nodata') : s('loading')) + '</p>'; }
     const regs = F.reg || defaultRegions();
     h += '<div class="gfil"><div><span class="lab">' + s('reg') + '</span><div class="chips"><button type="button" class="chip pk' + (!regs.length ? ' on' : '') + '" data-greg="">' + s('all') + '</button>' + (C.N.regions || []).map(r => '<button type="button" class="chip pk' + (regs.includes(r.id) ? ' on' : '') + '" data-greg="' + r.id + '">' + C.esc(C.tx(r.n)) + '</button>').join('') + '<button type="button" class="chip pk' + (regs.includes('dist') ? ' on' : '') + '" data-greg="dist">' + s('dist') + '</button></div></div>';
+    const nStar = DATA.p.filter(pinned).length;
+    h += '<div class="gstar"><button type="button" class="chip pk' + (F.star ? ' on' : '') + '" data-gstar>★ ' + s('star') + ' <small>' + nStar + '</small></button></div>';
     const jobsWith = Object.keys(C.ALL).filter(j => DATA.p.some(p => (p.j || []).includes(j)));
     h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-gf="sec"><option value="">–</option>' + Object.keys(C.N.sectors).map(k => '<option value="' + k + '"' + (F.sec === k ? ' selected' : '') + '>' + C.esc(C.tx(C.N.sectors[k].n)) + '</option>').join('') + '</select></label>' +
       '<label><span class="lab">' + s('job') + '</span><select data-gf="job"><option value="">' + s('anyJob') + '</option>' + jobsWith.map(j => '<option value="' + j + '"' + (F.job === j ? ' selected' : '') + '>' + C.esc(C.ALL[j].t) + '</option>').join('') + '</select></label>' +
@@ -206,6 +211,8 @@
     const r = e.target.closest('[data-greg]');
     if (r) { const id = r.dataset.greg; const cur = (F.reg || defaultRegions()).slice(); F.reg = !id ? [] : cur.includes(id) ? cur.filter(x => x !== id) : cur.concat(id); redraw(); return; }
     const so = e.target.closest('[data-gsort]'); if (so) { F.sort = so.dataset.gsort; redraw(); return; }
+    if (e.target.closest('[data-gstar]')) { F.star = !F.star; redraw(); return; }
+    const pn = e.target.closest('[data-gpin]'); if (pn) { const S = C.S; S.pinp = S.pinp || {}; const c = pn.dataset.gpin; if (S.pinp[c]) delete S.pinp[c]; else S.pinp[c] = 1; C.save(); redraw(); return; }
     const tw = e.target.closest('[data-gtown]'); if (tw) { F.town = F.town === tw.dataset.gtown ? '' : tw.dataset.gtown; redraw(true); }
   });
 })();

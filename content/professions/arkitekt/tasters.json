@@ -12,8 +12,8 @@
       1
     ],
     "conn": {
-      "sv": "…möblerar om ditt rum så att sängen inte hamnar under fönstret och du ändå når laddaren.",
-      "en": "…rearrange your room so the bed isn't under the window and you can still reach the charger."
+      "sv": "...möblerar om ditt rum så att sängen inte hamnar under fönstret och du ändå når laddaren.",
+      "en": "...rearrange your room so the bed isn't under the window and you can still reach the charger."
     },
     "how": {
       "sv": "En familj med ett barn ska bo här. Välj ett rum och tryck i planen där det ska ligga. Gatan är bullrig, gården är tyst och solig. Försök uppfylla alla önskemål.",
@@ -153,8 +153,8 @@
       }
     ],
     "pro": {
-      "sv": "En arkitekt pusslar med ljus, ljud och flöden: var man kommer in, var man lagar mat, var man sover. Det finns sällan en perfekt lösning, bara en där de viktigaste önskemålen vinner. Och sen kommer reglerna om tillgänglighet och brandskydd …",
-      "en": "An architect juggles light, noise and flow: where you come in, where you cook, where you sleep. There's rarely a perfect solution, just one where the most important wishes win. And then come the rules on accessibility and fire safety …"
+      "sv": "En arkitekt pusslar med ljus, ljud och flöden: var man kommer in, var man lagar mat, var man sover. Det finns sällan en perfekt lösning, bara en där de viktigaste önskemålen vinner. Och sen kommer reglerna om tillgänglighet och brandskydd ...",
+      "en": "An architect juggles light, noise and flow: where you come in, where you cook, where you sleep. There's rarely a perfect solution, just one where the most important wishes win. And then come the rules on accessibility and fire safety ..."
     }
   },
   "ar2": {
@@ -165,8 +165,8 @@
     },
     "paper": "plan",
     "conn": {
-      "sv": "…märker att skolans nya rullstolsramp leder rakt in i en trappa.",
-      "en": "…notice the school's new wheelchair ramp leads straight into a staircase."
+      "sv": "...märker att skolans nya rullstolsramp leder rakt in i en trappa.",
+      "en": "...notice the school's new wheelchair ramp leads straight into a staircase."
     },
     "how": {
       "sv": "Läs beskrivningen av lägenheten. Alla bostäder ska gå att använda för den som sitter i rullstol. Tryck på det som inte klarar reglerna.",
@@ -253,8 +253,8 @@
       "en": "The facade"
     },
     "conn": {
-      "sv": "…väljer jacka: snyggast, varmast, billigast eller den som håller i fem år?",
-      "en": "…pick a jacket: best-looking, warmest, cheapest, or the one that lasts five years?"
+      "sv": "...väljer jacka: snyggast, varmast, billigast eller den som håller i fem år?",
+      "en": "...pick a jacket: best-looking, warmest, cheapest, or the one that lasts five years?"
     },
     "how": {
       "sv": "Huset ska få en fasad. Ställ in vad som är viktigast för det här projektet, se vilket material som vinner, och välj.",

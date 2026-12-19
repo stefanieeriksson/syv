@@ -6,8 +6,8 @@
       "en": "Does the contract match?"
     },
     "conn": {
-      "sv": "…kollar att det som står i köpvillkoren är det säljaren lovade i chatten.",
-      "en": "…check that the terms of sale say what the seller promised in the chat."
+      "sv": "...kollar att det som står i köpvillkoren är det säljaren lovade i chatten.",
+      "en": "...check that the terms of sale say what the seller promised in the chat."
     },
     "how": {
       "sv": "Till vänster: det ni kom överens om i förhandlingen. Till höger: det som står i avtalet. Stämmer allt? Skriv på. Något fel? Stoppa, och tryck på raden.",
@@ -397,8 +397,8 @@
       "en": "Can we keep it?"
     },
     "conn": {
-      "sv": "…undrar varför en app vill ha tillgång till dina kontakter för att visa väder.",
-      "en": "…wonder why an app wants your contacts just to show the weather."
+      "sv": "...undrar varför en app vill ha tillgång till dina kontakter för att visa väder.",
+      "en": "...wonder why an app wants your contacts just to show the weather."
     },
     "how": {
       "sv": "Företaget sparar mängder av uppgifter om kunder och sökande. Dra varje sak dit den hör enligt dataskyddsreglerna (GDPR). (Förenklat.)",
@@ -521,8 +521,8 @@
       "en": "We're signing now!"
     },
     "conn": {
-      "sv": "…säger till en kompis att läsa villkoren innan hen köper en begagnad mobil av en främling.",
-      "en": "…tell a friend to read the terms before buying a used phone from a stranger."
+      "sv": "...säger till en kompis att läsa villkoren innan hen köper en begagnad mobil av en främling.",
+      "en": "...tell a friend to read the terms before buying a used phone from a stranger."
     },
     "how": {
       "sv": "Vd:n vill skriva på med en ny leverantör i Kina i dag. Avtalet säger inget om vad som händer om varorna är trasiga. Välj vad du säger. Mätaren visar om vd:n lyssnar.",
@@ -556,8 +556,8 @@
               "en": "\"Great price! I just need to add one thing about faulty goods.\""
             },
             "r": {
-              "sv": "”…Okej. Hur lång tid tar det?”",
-              "en": "\"…Okay. How long will it take?\""
+              "sv": "”...Okej. Hur lång tid tar det?”",
+              "en": "\"...Okay. How long will it take?\""
             },
             "d": 25
           },
@@ -578,8 +578,8 @@
               "en": "\"Do what you want, but it's not my fault later.\""
             },
             "r": {
-              "sv": "”Tack för hjälpen…”",
-              "en": "\"Thanks for the help…\""
+              "sv": "”Tack för hjälpen...”",
+              "en": "\"Thanks for the help...\""
             },
             "d": -20
           }

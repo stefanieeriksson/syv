@@ -83,7 +83,7 @@
           {"p": 1, "e": -3},
           "E",
           {
-            "sv": "Han gråter och samlingen blir kort. Inte fel – men det fanns smartare vägar.",
+            "sv": "Han gråter och samlingen blir kort. Inte fel, men det fanns smartare vägar.",
             "en": "He cries and circle time is cut short. Not wrong, but there were smarter ways."
           }
         ]
@@ -97,7 +97,7 @@
         "sv": "Ut i skogen bakom förskolan. Ett barn hittar en död fågel.",
         "en": "Out in the woods behind the preschool. A child finds a dead bird."
       },
-      "pet": {"sv": "…Kollega. Vila i frid.", "en": "…Colleague. Rest in peace."},
+      "pet": {"sv": "...Kollega. Vila i frid.", "en": "...Colleague. Rest in peace."},
       "c": [
         [
           {
@@ -156,7 +156,7 @@
           {"p": 1, "h": 1, "e": -1},
           "S",
           {
-            "sv": "Funkar. Alla barn behöver inte sova – men alla behöver vila.",
+            "sv": "Funkar. Alla barn behöver inte sova, men alla behöver vila.",
             "en": "Works. Not every child needs to sleep, but they all need to rest."
           }
         ],
@@ -199,7 +199,7 @@
           }
         ],
         [
-          {"sv": "Gå hem i tid – idag var tung", "en": "Go home on time: today was heavy"},
+          {"sv": "Gå hem i tid, idag var tung", "en": "Go home on time: today was heavy"},
           "home",
           {"e": 4},
           "C",
