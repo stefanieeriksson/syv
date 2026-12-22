@@ -108,11 +108,13 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
   det här" (`S.none.hob` / `S.none.learn`). In the situations you can step back (`SCQ`, the dots and "Föregående");
   changing an answer swaps its points in the interest mix, and starting over takes them back out.
 - **Utforska** tabs: Yrkesfamiljer and **Svep (Ja eller nej)** / Swipe (Yes or no).
-- **Yrkesfamiljer**: 0 1 2 3 4 by the title (`nh.famv`, default 2: the title and area graph stay at the top, area labels beside
+- **Yrkesfamiljer**: 0 1 2 3 4 5 by the title (`nh.famv`, default 2: the title and area graph stay at the top, area labels beside
   their clusters, educations below can be picked several at a time and light up their jobs, a job opens in a pop-up).
   1: the area graph with area buttons and single-pick filters. 3: 2 without the sticky part; no area labels in the graph,
   the areas are a legend on the right that lights up its jobs, and the jobs are spread so no names overlap. 4: 3 with the
   graph at three quarters of the width and the legend unfolding into the jobs, marked when the day is played; no groups below.
+  5: 4's foldable areas with a compact graph: names only where they fit, pointing lifts a job and its neighbours without
+  dimming the rest, one or two open areas zoom in. Its links need support from both jobs or from two sources (`fam5G`).
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
   0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
   headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
