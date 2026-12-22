@@ -11,7 +11,7 @@
     l: ['Yrkeshögskolan: utbildningar på ett till tre år som leder till ett bestämt yrke.', 'Yrkeshögskolan (higher vocational education): programmes of one to three years that lead to a specific job.'],
     f1: ['Inga antagningspoäng', 'No cut-off scores'], f1x: ['Du behöver vara behörig. Är ni fler än platserna väljer skolan själv: betyg, prov, tidigare utbildning eller jobb.', 'You need to be eligible. If there are more of you than places, the school chooses its own way: grades, a test, earlier studies or work.'],
     f2: ['Yrkesprogram räcker', 'A vocational diploma counts'], f2x: ['Med gymnasieexamen har du grundläggande behörighet, oavsett program. Många utbildningar vill dessutom ha vissa kurser.', 'Any upper secondary diploma gives you basic eligibility, whichever programme you took. Many programmes also want certain courses.'],
-    f3: ['Praktik ingår', 'Work placement included'], f3x: ['Den heter LIA, lärande i arbete, och är ofta vägen till första jobbet.', 'It is called LIA, learning at work, and is often the way to a first job.'],
+    f3: ['Praktik ingår oftast', 'Work placement usually included'], f3x: ['Den heter LIA, lärande i arbete, och är ofta vägen till första jobbet.', 'It is called LIA, learning at work, and is often the way to a first job.'],
     reg: ['Var', 'Where'], all: ['Hela Sverige', 'All of Sweden'], dist: ['Distans', 'Distance'], sec: ['Område', 'Area'], job: ['Yrke', 'Job'], anyJob: ['Alla yrken', 'All jobs'], q: ['Sök utbildning, skola eller ort', 'Search programme, school or town'],
     onlyB: ['Gymnasieexamen räcker', 'A diploma is enough'],
     sortJ: ['Per yrke', 'By job'], sortS: ['Närmast start', 'Starting soonest'],

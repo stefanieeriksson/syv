@@ -16,7 +16,8 @@
    curve     The difficulty curve: set how hard each level is so players stay in flow, playtest, adjust (game design)
    lens      One or two? Find the right lens by asking which is sharper, without giving too much (optician)
    source    Does the post hold up? Judge posts against a source text and tap the sentence that gives the twisted ones away (journalism)
-   ecg       Read an ECG: measure the gaps between beats, compare the shape with a normal one, say what you see (medicine) */
+   ecg       Read an ECG: measure the gaps between beats, compare the shape with a normal one, say what you see (medicine)
+   register  Dig in a messy list of reports: filter, sort, find the duplicate, count, compare with other tables (criminology) */
 (function(){
 var G = window.GAMES;
 var T = {
@@ -36,6 +37,7 @@ var T = {
  cvLvl:['Bana {0}','Level {0}'], cvTest:['Speltesta','Playtest'], cvAgain:['Justera och testa igen','Adjust and test again'], cvLeft:['{0} % av spelarna klarar sista banan','{0}% of players finish the last level'], cvGoal:['Mål: minst {0} % ska nå sista banan','Goal: at least {0}% should reach the last level'], cvFlow:['Lagom','Just right'], cvEasy:['Tråkigt','Boring'], cvHard:['För svårt','Too hard'], cvSkill:['Spelarnas skicklighet','Players\' skill'], cvDiff:['Svårighet','Difficulty'],
  lnNow:['Glaset nu: {0}','Lens now: {0}'], lnAsk:['Ettan eller tvåan?','One or two?'], lnGive:['Det här blir glasögonen','These are the glasses'], lnOne:['Ettan: {0}','One: {0}'], lnTwo:['Tvåan: {0}','Two: {0}'], lnCase:['Patient {0} av {1}','Patient {0} of {1}'], lnRows:['Ser {0} av 10 rader','Reads {0} of 10 rows'], lnPerfect:['Precis rätt.','Exactly right.'], lnOver:['För starkt: skarpt, men ögonen jobbar hela tiden. Huvudvärk.','Too strong: sharp, but the eyes strain all the time. Headaches.'], lnUnder:['För svagt: fortfarande suddigt.','Too weak: still blurry.'], lnWas:['Rätt styrka var {0}.','The right strength was {0}.'],
  soPost:['Inlägg {0} av {1}','Post {0} of {1}'], soOk:['Håller','Holds up'], soBad:['Vilseleder','Misleading'], soTap:['Vilken mening i källan avslöjar det? Tryck på den.','Which sentence in the source gives it away? Tap it.'], soSum:['{0} av {1} rätt bedömda','{0} of {1} judged correctly'], soSlip:['De här lurade dig:','These fooled you:'],
+ rgList:['Anmälningar','Reports'], rgNr:['Nr','No.'], rgP:['Plats','Place'], rgY:['Typ','Type'], rgA:['Senast sedd','Last seen'], rgB:['Upptäckt','Discovered'], rgF:['Ramnummer','Frame number'], rgSort:['Sortera','Sort by'], rgClear:['Rensa filter','Clear filters'], rgN:['{0} av {1} anmälningar visas','{0} of {1} reports shown'], rgNone:['Ingen anmälan matchar.','No report matches.'], rgHits:['Raderna som räknas','The rows that count'], rgHint:['Ledtråd','Hint'], rgSame:['Det här är samma cykel','These are the same bike'], rgDup:['dubblett','duplicate'],
  ekN:['Patient {0} av {1}','Patient {0} of {1}'], ekRef:['Så här ser ett normalt EKG ut','This is a normal ECG'], ekPat:['Patientens EKG','The patient\'s ECG'], ekTap:['Tryck mellan två taggar för att mäta (sekunder).','Tap between two spikes to measure (seconds).'], ekGap:['Mät mellan slag {0} och {1}','Measure between beats {0} and {1}'], ekSee:['Vad ser du?','What do you see?'], ekSum:['{0} av {1} hjärtan rätt lästa','{0} of {1} hearts read correctly'],
  q:['Fråga {0} av {1}','Question {0} of {1}'], answered:['{0} av {1} rätt','{0} of {1} right'],
  publish:['Publicera','Publish'], again:['Justera och publicera igen','Adjust and publish again'], reach:['Räckvidd','Reach'], eng:['Engagemang','Engagement'], click:['Klick','Clicks'], comments:['Kommentarer','Comments'], goalP:['Mål: {0}','Goal: {0}'], hitGoal:['Målet nått!','Goal reached!'], tries:['Försök {0} av {1}','Try {0} of {1}'], best:['Bästa försöket: {0}','Best try: {0}'], pickAll:['Välj en sak i varje rad.','Pick one thing in each row.']
@@ -168,6 +170,66 @@ G.ecg = function(el, c, X, done){
   };
   el.onkeydown = function(ev){ var g = ev.target.closest && ev.target.closest('[data-g]'); if(g && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); g.dispatchEvent(new MouseEvent('click', {bubbles:true})); } };
   draw(true);
+};
+
+/* ---------- register: dig in a messy list of reports ----------
+   rows: p place id, y type id, a last seen, b discovered, f frame number. qs: either pair (the two rows to tap) or o (answers);
+   rows = the ones that count, shown afterwards. The second row of the pair is crossed out once it is found or shown. */
+G.register = function(el, c, X, done){
+  var tab = 0, qi = 0, ans = null, score = 0, hint = false, fp = [], fy = [], sort = 'nr', sel = [], dup = null, top = 0;
+  var DAYS = X.lang === 'en' ? ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'] : ['sön','mån','tis','ons','tor','fre','lör'];
+  function when(s){ var d = new Date(s); return DAYS[d.getDay()] + ' ' + d.getDate() + ' ' + (X.lang === 'en' ? 'Oct' : 'okt') + ' <b>' + s.slice(11).replace(':', X.lang === 'en' ? ':' : '.') + '</b>'; }
+  function tog(a, v){ var i = a.indexOf(v); if(i < 0) a.push(v); else a.splice(i, 1); }
+  function chips(set, on, at){ return Object.keys(set).map(function(k){ var o = on.indexOf(k) >= 0; return '<button type="button" class="chip pk' + (o ? ' on' : '') + '" aria-pressed="' + o + '" data-' + at + '="' + k + '">' + e(X, set[k]) + '</button>'; }).join(''); }
+  function list(q){
+    var over = ans != null, hits = over ? (q.pair || q.rows) : null, tap = q.pair && !over, live = c.rows.length - (dup == null ? 0 : 1);
+    var ids = c.rows.map(function(_, i){ return i; }).filter(function(i){ var r = c.rows[i]; return hits ? hits.indexOf(i) >= 0 : (!fp.length || fp.indexOf(r.p) >= 0) && (!fy.length || fy.indexOf(r.y) >= 0); });
+    var key = {p:function(r){ return X.tx(c.places[r.p]); }, y:function(r){ return X.tx(c.types[r.y]); }, a:function(r){ return r.a; }, b:function(r){ return r.b; }, f:function(r){ return r.f; }}[sort];
+    if(key) ids.sort(function(i, j){ return key(c.rows[i]).localeCompare(key(c.rows[j]), 'sv') || i - j; });
+    var h = '';
+    if(over) h += '<p class="rgn">' + S(X, 'rgHits') + '</p>';
+    else {
+      h += '<div class="rgf"><div class="chips">' + chips(c.places, fp, 'p') + '</div><div class="chips">' + chips(c.types, fy, 'y') + '</div><div class="rgs"><label>' + S(X, 'rgSort') + ' <select data-sort>' + [['nr','rgNr'],['p','rgP'],['y','rgY'],['a','rgA'],['b','rgB'],['f','rgF']].map(function(o){ return '<option value="' + o[0] + '"' + (sort === o[0] ? ' selected' : '') + '>' + S(X, o[1]) + '</option>'; }).join('') + '</select></label>' + (fp.length || fy.length ? '<button type="button" class="btn sm" data-clear>' + S(X, 'rgClear') + '</button>' : '') + '</div></div>';
+      h += '<p class="rgn" aria-live="polite">' + S(X, 'rgN', [ids.filter(function(i){ return i !== dup; }).length, live]) + '</p>';
+    }
+    h += '<div class="rgl"><table class="rgt"><thead><tr>' + ['rgNr','rgP','rgY','rgA','rgB','rgF'].map(function(k){ return '<th>' + S(X, k) + '</th>'; }).join('') + '</tr></thead><tbody>' + ids.map(function(i){ var r = c.rows[i], on = sel.indexOf(i) >= 0;
+      return '<tr class="' + (tap ? 'tap' : '') + (on && tap ? ' on' : '') + (i === dup ? ' dup' : '') + '"' + (tap ? ' data-r="' + i + '" tabindex="0" role="button" aria-pressed="' + on + '"' : '') + '><td class="nr">' + (i + 1) + '</td><td class="rgpl">' + e(X, c.places[r.p]) + '</td><td class="ty">' + e(X, c.types[r.y]) + '</td><td class="t1" data-l="' + S(X, 'rgA') + '">' + when(r.a) + '</td><td class="t2" data-l="' + S(X, 'rgB') + '">' + when(r.b) + '</td><td class="fr">' + X.esc(r.f) + (i === dup ? ' <em>' + S(X, 'rgDup') + '</em>' : '') + '</td></tr>'; }).join('') + '</tbody></table>' + (ids.length ? '' : '<p class="muted">' + S(X, 'rgNone') + '</p>') + '</div>';
+    return h;
+  }
+  function other(t){ return '<p class="note">' + e(X, t.note) + '</p><table class="rgo"><thead><tr>' + t.head.map(function(x){ return '<th>' + e(X, x) + '</th>'; }).join('') + '</tr></thead><tbody>' + t.rows.map(function(r){ return '<tr>' + r.map(function(x, k){ return k ? '<td>' + fmtN(X, x) + '</td>' : '<th>' + e(X, x) + '</th>'; }).join('') + '</tr>'; }).join('') + '</tbody></table>'; }
+  function draw(){
+    var q = c.qs[qi], over = ans != null, old = el.querySelector('.rgl'); if(old) top = old.scrollTop;
+    var h = '<div class="rgg"><div class="rgq"><span class="ckh"><span>' + S(X, 'q', [qi + 1, c.qs.length]) + '</span></span>' + (q.claim ? '<blockquote class="dtclaim">' + e(X, q.claim) + '</blockquote>' : '') + '<p class="gh">' + e(X, q.q) + '</p>';
+    if(q.o) h += '<div class="opts2">' + q.o.map(function(o, k){ var cls = !over ? '' : o.ok ? ' ok' : ans === k ? ' df' : ' dim'; return '<button type="button" class="opt' + cls + '" data-a="' + k + '"' + (over ? ' disabled' : '') + '>' + e(X, o.t) + '</button>'; }).join('') + '</div>';
+    else if(!over) h += '<div class="gact"><button type="button" class="btn' + (sel.length === 2 ? ' pri' : '') + '" data-same' + (sel.length === 2 ? '' : ' disabled') + '>' + S(X, 'rgSame') + ' (' + sel.length + '/2)</button></div>';
+    if(!over) h += hint ? '<p class="rgh"><b>' + S(X, 'rgHint') + ':</b> ' + e(X, q.hint) + '</p>' : '<button type="button" class="btn sm" data-hint>' + S(X, 'rgHint') + '</button>';
+    else { var good = q.o ? q.o[ans].ok : ans; h += '<p class="fbk ' + (good ? 'good' : 'bad') + '">' + S(X, good ? 'good' : 'miss') + ' ' + e(X, q.why) + '</p><div class="gact"><button type="button" class="btn pri" data-n>' + S(X, qi + 1 < c.qs.length ? 'next' : 'fin') + '</button></div>'; }
+    h += '</div><div class="rgd"><h5>' + e(X, c.title) + '</h5><div class="seg dtt">' + [S(X, 'rgList')].concat(c.tables.map(function(t){ return e(X, t.n); })).map(function(n, k){ return '<button type="button" data-tab="' + k + '" aria-pressed="' + (k === tab) + '">' + n + '</button>'; }).join('') + '</div>' + (tab ? other(c.tables[tab - 1]) : list(q)) + '</div></div>';
+    el.innerHTML = h;
+    var l = el.querySelector('.rgl'); if(l) l.scrollTop = top;
+  }
+  function answer(a, ok){ ans = a; if(ok) score++; tab = 0; top = 0; var l = el.querySelector('.rgl'); if(l) l.scrollTop = 0; if(c.qs[qi].pair) dup = c.qs[qi].pair[1]; draw(); }
+  el.onclick = function(ev){
+    var t = ev.target, q = c.qs[qi], b;
+    if(b = t.closest('[data-tab]')){ tab = +b.dataset.tab; draw(); return; }
+    if(ans != null){
+      if(!t.closest('[data-n]')) return;
+      if(qi + 1 < c.qs.length){ qi++; ans = null; hint = false; fp = []; fy = []; sel = []; sort = 'nr'; tab = 0; draw(); return; }
+      if(score === c.qs.length) X.confetti(el);
+      el.innerHTML = '';
+      done('<p class="big2">' + score + ' / ' + c.qs.length + '</p><p>' + S(X, 'answered', [score, c.qs.length]) + '</p>'); return;
+    }
+    if(b = t.closest('[data-p]')){ tog(fp, b.dataset.p); draw(); return; }
+    if(b = t.closest('[data-y]')){ tog(fy, b.dataset.y); draw(); return; }
+    if(t.closest('[data-clear]')){ fp = []; fy = []; draw(); return; }
+    if(t.closest('[data-hint]')){ hint = true; draw(); return; }
+    if(b = t.closest('[data-r]')){ var i = +b.dataset.r; if(sel.indexOf(i) < 0 && sel.length === 2) sel.shift(); tog(sel, i); draw(); return; }
+    if(t.closest('[data-same]') && sel.length === 2){ var ok = q.pair.every(function(i){ return sel.indexOf(i) >= 0; }); answer(ok, ok); return; }
+    if((b = t.closest('[data-a]')) && q.o) answer(+b.dataset.a, q.o[+b.dataset.a].ok);
+  };
+  el.onchange = function(ev){ if(ev.target.matches('select[data-sort]')){ sort = ev.target.value; draw(); } };
+  el.onkeydown = function(ev){ var r = ev.target.closest && ev.target.closest('[data-r]'); if(r && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); r.click(); } };
+  draw();
 };
 
 /* ---------- body: pick tests, then tap where the problem starts ---------- */

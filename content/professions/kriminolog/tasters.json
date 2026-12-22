@@ -1,351 +1,199 @@
 {
   "kr1": {
-    "g": "data",
-    "n": {
-      "sv": "Mönstret",
-      "en": "The pattern"
-    },
-    "title": {
-      "sv": "Anmälda cykelstölder i Göteborg, i fjol",
-      "en": "Reported bike thefts in Gothenburg, last year"
-    },
+    "g": "register",
+    "n": {"sv": "Mönstret", "en": "The pattern"},
     "conn": {
       "sv": "...listar ut när din lillebror brukar sno chips ur skåpet: du letar efter mönstret, inte gissar.",
       "en": "...work out when your little brother raids the crisps: you look for the pattern instead of guessing."
     },
     "how": {
-      "sv": "Byt vy med knapparna och svara på frågorna. Titta noga på staplarna, och på vad de faktiskt visar.",
-      "en": "Switch view with the buttons and answer the questions. Look closely at the bars, and at what they actually show."
+      "sv": "Här är polisens lista över stulna cyklar i oktober, precis så rörig som den kom. Ingen har räknat åt dig. Filtrera, sortera och kolla alla tre flikarna, sen svarar du. Kör du fast finns en ledtråd.",
+      "en": "Here's the police list of stolen bikes in October, just as messy as it arrived. Nobody has done the counting for you. Filter, sort and check all three tabs, then answer. If you get stuck, there's a hint."
     },
-    "views": [
+    "title": {"sv": "Anmälda cykelstölder, oktober (påhittade siffror)", "en": "Reported bike thefts, October (made-up figures)"},
+    "places": {
+      "C": {"sv": "Centralen", "en": "Centralen"},
+      "S": {"sv": "Centralstationen", "en": "Centralstationen"},
+      "N": {"sv": "C-stn", "en": "C-stn"},
+      "H": {"sv": "Chalmers", "en": "Chalmers"},
+      "J": {"sv": "Johanneberg (Chalmers)", "en": "Johanneberg (Chalmers)"},
+      "G": {"sv": "Haga", "en": "Haga"},
+      "F": {"sv": "Frölunda torg", "en": "Frölunda torg"},
+      "M": {"sv": "Majorna", "en": "Majorna"}
+    },
+    "types": {
+      "v": {"sv": "Vanlig", "en": "Regular"},
+      "e": {"sv": "Elcykel", "en": "E-bike"},
+      "b": {"sv": "Barncykel", "en": "Child's bike"}
+    },
+    "rows": [
+      {"p": "C", "y": "v", "a": "2026-10-01T07:20", "b": "2026-10-01T17:35", "f": "SCO 81120"},
+      {"p": "H", "y": "e", "a": "2026-10-01T09:50", "b": "2026-10-01T16:10", "f": "ECO 2207 B"},
+      {"p": "S", "y": "v", "a": "2026-10-02T16:45", "b": "2026-10-05T07:15", "f": "MNK 55031"},
+      {"p": "G", "y": "v", "a": "2026-10-03T21:30", "b": "2026-10-04T07:40", "f": "KRE 9914"},
+      {"p": "M", "y": "b", "a": "2026-10-05T18:00", "b": "2026-10-06T07:30", "f": "PUK 1306"},
+      {"p": "H", "y": "v", "a": "2026-10-06T08:05", "b": "2026-10-06T17:20", "f": "BIA 70452"},
+      {"p": "N", "y": "v", "a": "2026-10-07T06:50", "b": "2026-10-07T17:45", "f": "SKE 3388"},
+      {"p": "G", "y": "e", "a": "2026-10-08T12:10", "b": "2026-10-08T13:25", "f": "WBK 4471 E"},
+      {"p": "J", "y": "v", "a": "2026-10-09T20:40", "b": "2026-10-10T02:15", "f": "CRE 61209"},
+      {"p": "F", "y": "v", "a": "2026-10-10T11:00", "b": "2026-10-10T12:40", "f": "NIS 4417"},
+      {"p": "C", "y": "e", "a": "2026-10-12T07:05", "b": "2026-10-12T18:10", "f": "ECO 8841 B"},
+      {"p": "C", "y": "v", "a": "2026-10-12T21:15", "b": "2026-10-14T06:50", "f": "MNK 20764"},
+      {"p": "H", "y": "e", "a": "2026-10-14T10:15", "b": "2026-10-14T15:05", "f": "GAZ 1174 E"},
+      {"p": "M", "y": "v", "a": "2026-10-15T22:00", "b": "2026-10-16T07:10", "f": "TRE 90358"},
+      {"p": "G", "y": "e", "a": "2026-10-08T12:00", "b": "2026-10-08T13:30", "f": "WBK4471E"},
+      {"p": "S", "y": "e", "a": "2026-10-17T20:10", "b": "2026-10-18T01:30", "f": "GAZ 6620 E"},
+      {"p": "F", "y": "e", "a": "2026-10-19T17:30", "b": "2026-10-19T19:00", "f": "WAL 5093"},
+      {"p": "G", "y": "e", "a": "2026-10-21T19:15", "b": "2026-10-22T07:45", "f": "ECO 3176 B"},
+      {"p": "N", "y": "v", "a": "2026-10-22T07:30", "b": "2026-10-22T17:10", "f": "SCO 14471"},
+      {"p": "H", "y": "v", "a": "2026-10-23T13:00", "b": "2026-10-26T08:20", "f": "KRE 2085"},
+      {"p": "C", "y": "v", "a": "2026-10-24T23:10", "b": "2026-10-25T06:30", "f": "BIA 38817"},
+      {"p": "J", "y": "v", "a": "2026-10-27T08:15", "b": "2026-10-27T16:55", "f": "NIS 7120"},
+      {"p": "F", "y": "b", "a": "2026-10-28T16:20", "b": "2026-10-28T17:05", "f": "PUK 4471"},
+      {"p": "S", "y": "v", "a": "2026-10-29T07:10", "b": "2026-10-30T07:00", "f": "TRE 11946"}
+    ],
+    "tables": [
       {
-        "n": {
-          "sv": "Per klockslag",
-          "en": "By time of day"
-        },
-        "bars": [
-          {
-            "l": {
-              "sv": "00–03",
-              "en": "00–03"
-            },
-            "v": 210
-          },
-          {
-            "l": {
-              "sv": "03–06",
-              "en": "03–06"
-            },
-            "v": 90
-          },
-          {
-            "l": {
-              "sv": "06–09",
-              "en": "06–09"
-            },
-            "v": 520
-          },
-          {
-            "l": {
-              "sv": "09–12",
-              "en": "09–12"
-            },
-            "v": 380
-          },
-          {
-            "l": {
-              "sv": "12–15",
-              "en": "12–15"
-            },
-            "v": 430
-          },
-          {
-            "l": {
-              "sv": "15–18",
-              "en": "15–18"
-            },
-            "v": 880
-          },
-          {
-            "l": {
-              "sv": "18–21",
-              "en": "18–21"
-            },
-            "v": 1040
-          },
-          {
-            "l": {
-              "sv": "21–24",
-              "en": "21–24"
-            },
-            "v": 610
-          }
-        ]
-      },
-      {
-        "n": {
-          "sv": "Per veckodag",
-          "en": "By weekday"
-        },
-        "bars": [
-          {
-            "l": {
-              "sv": "Mån",
-              "en": "Mon"
-            },
-            "v": 560
-          },
-          {
-            "l": {
-              "sv": "Tis",
-              "en": "Tue"
-            },
-            "v": 520
-          },
-          {
-            "l": {
-              "sv": "Ons",
-              "en": "Wed"
-            },
-            "v": 540
-          },
-          {
-            "l": {
-              "sv": "Tor",
-              "en": "Thu"
-            },
-            "v": 600
-          },
-          {
-            "l": {
-              "sv": "Fre",
-              "en": "Fri"
-            },
-            "v": 870
-          },
-          {
-            "l": {
-              "sv": "Lör",
-              "en": "Sat"
-            },
-            "v": 820
-          },
-          {
-            "l": {
-              "sv": "Sön",
-              "en": "Sun"
-            },
-            "v": 420
-          }
-        ]
-      },
-      {
-        "n": {
-          "sv": "Per plats",
-          "en": "By place"
-        },
-        "bars": [
-          {
-            "l": {
-              "sv": "Centralen",
-              "en": "Central station"
-            },
-            "v": 1460
-          },
-          {
-            "l": {
-              "sv": "Chalmers",
-              "en": "Chalmers"
-            },
-            "v": 950
-          },
-          {
-            "l": {
-              "sv": "Haga",
-              "en": "Haga"
-            },
-            "v": 410
-          },
-          {
-            "l": {
-              "sv": "Frölunda torg",
-              "en": "Frölunda torg"
-            },
-            "v": 380
-          },
-          {
-            "l": {
-              "sv": "Majorna",
-              "en": "Majorna"
-            },
-            "v": 330
-          }
-        ]
-      },
-      {
-        "n": {
-          "sv": "Haga per år",
-          "en": "Haga by year"
-        },
-        "bars": [
-          {
-            "l": {
-              "sv": "2023",
-              "en": "2023"
-            },
-            "v": 5
-          },
-          {
-            "l": {
-              "sv": "2024",
-              "en": "2024"
-            },
-            "v": 7
-          }
-        ],
+        "n": {"sv": "Cykelräkning", "en": "Bike count"},
         "note": {
-          "sv": "Bara stölder av elcyklar, Haga.",
-          "en": "Only e-bike thefts, Haga."
-        }
+          "sv": "Så många cyklar står parkerade en vanlig dag. Kommunens räkning.",
+          "en": "How many bikes are parked there on a normal day. The council's count."
+        },
+        "head": [{"sv": "Plats", "en": "Place"}, {"sv": "Parkerade cyklar", "en": "Parked bikes"}],
+        "rows": [
+          [{"sv": "Centralen", "en": "Centralen"}, 900],
+          [{"sv": "Chalmers", "en": "Chalmers"}, 300],
+          [{"sv": "Frölunda torg", "en": "Frölunda torg"}, 250],
+          [{"sv": "Haga", "en": "Haga"}, 200],
+          [{"sv": "Majorna", "en": "Majorna"}, 150]
+        ]
+      },
+      {
+        "n": {"sv": "September", "en": "September"},
+        "note": {
+          "sv": "Förra månadens stölder, redan rensade från dubbletter.",
+          "en": "Last month's thefts, with duplicates already removed."
+        },
+        "head": [
+          {"sv": "Plats", "en": "Place"},
+          {"sv": "Alla cyklar", "en": "All bikes"},
+          {"sv": "Varav elcyklar", "en": "Of which e-bikes"}
+        ],
+        "rows": [
+          [{"sv": "Centralen", "en": "Centralen"}, 8, 2],
+          [{"sv": "Chalmers", "en": "Chalmers"}, 7, 3],
+          [{"sv": "Frölunda torg", "en": "Frölunda torg"}, 4, 1],
+          [{"sv": "Haga", "en": "Haga"}, 4, 1],
+          [{"sv": "Majorna", "en": "Majorna"}, 2, 0]
+        ]
       }
     ],
     "qs": [
       {
-        "view": 0,
+        "pair": [7, 14],
         "q": {
-          "sv": "När stjäls flest cyklar?",
-          "en": "When are most bikes stolen?"
+          "sv": "En av cyklarna är anmäld två gånger. Tryck på de två raderna.",
+          "en": "One of the bikes has been reported twice. Tap the two rows."
         },
-        "o": [
-          {
-            "t": {
-              "sv": "Mitt i natten",
-              "en": "In the middle of the night"
-            }
-          },
-          {
-            "t": {
-              "sv": "Eftermiddag och kväll, 15–21",
-              "en": "Afternoon and evening, 15–21"
-            },
-            "ok": 1
-          },
-          {
-            "t": {
-              "sv": "På morgonen",
-              "en": "In the morning"
-            }
-          }
-        ],
+        "hint": {
+          "sv": "Två personer kan skriva samma sak lite olika. Vad på en cykel är unikt?",
+          "en": "Two people can write the same thing slightly differently. What on a bike is unique?"
+        },
         "why": {
-          "sv": "15–21, när folk lämnar cykeln vid stationen och går hem eller ut. Inte mitt i natten, som många tror.",
-          "en": "15–21, when people leave their bike at the station and head home or out. Not the middle of the night, as many think."
+          "sv": "Samma ramnummer, WBK 4471 E, men skrivet på två sätt. Någon i familjen anmälde också. Dubbletten är struken nu: 23 stölder kvar.",
+          "en": "Same frame number, WBK 4471 E, but written in two ways. Someone else in the family reported it too. The duplicate is crossed out now: 23 thefts left."
         }
       },
       {
-        "view": 2,
         "q": {
-          "sv": "Kommunen har råd med ett bevakat cykelgarage. Var ska det stå?",
-          "en": "The council can afford one guarded bike garage. Where should it go?"
+          "sv": "Hur många cyklar stals vid Centralen?",
+          "en": "How many bikes were stolen at the central station (Centralen)?"
         },
         "o": [
-          {
-            "t": {
-              "sv": "Vid Centralen",
-              "en": "At the central station"
-            },
-            "ok": 1
-          },
-          {
-            "t": {
-              "sv": "I Majorna, där det är lugnast",
-              "en": "In Majorna, where it's quietest"
-            }
-          },
-          {
-            "t": {
-              "sv": "Spelar ingen roll",
-              "en": "It doesn't matter"
-            }
-          }
+          {"t": {"sv": "4", "en": "4"}},
+          {"t": {"sv": "7", "en": "7"}},
+          {"t": {"sv": "9", "en": "9"}, "ok": 1},
+          {"t": {"sv": "10", "en": "10"}}
         ],
+        "rows": [0, 2, 6, 10, 11, 15, 18, 20, 23],
+        "hint": {
+          "sv": "Kolla alla platsnamn. Betyder några av dem samma ställe?",
+          "en": "Look at all the place names. Do some of them mean the same place?"
+        },
         "why": {
-          "sv": "Flest stölder, flest cyklar, störst effekt. Lägg resurserna där brotten faktiskt sker.",
-          "en": "Most thefts, most bikes, biggest effect. Put resources where crime actually happens."
+          "sv": "Nio. Poliser skriver platsen på olika sätt: Centralen, Centralstationen och C-stn. Den som bara räknar ”Centralen” missar mer än hälften.",
+          "en": "Nine. Officers write the place in different ways: Centralen, Centralstationen and C-stn. Count only \"Centralen\" and you miss more than half."
         }
       },
       {
-        "view": 3,
+        "q": {
+          "sv": "En student undrar: var är risken störst att just min cykel blir stulen?",
+          "en": "A student asks: where is my own bike most likely to be stolen?"
+        },
+        "o": [
+          {"t": {"sv": "Vid Centralen", "en": "At Centralen"}},
+          {"t": {"sv": "Vid Chalmers", "en": "At Chalmers"}, "ok": 1},
+          {"t": {"sv": "I Haga", "en": "In Haga"}},
+          {"t": {"sv": "I Majorna", "en": "In Majorna"}}
+        ],
+        "rows": [1, 5, 8, 12, 19, 21],
+        "hint": {
+          "sv": "Flest stölder är inte samma sak som störst risk. Hur många cyklar står det på varje plats?",
+          "en": "Most thefts is not the same as the highest risk. How many bikes are parked at each place?"
+        },
+        "why": {
+          "sv": "Vid Chalmers stals 6 av 300 cyklar, 2 %. Vid Centralen stals fler, 9, men där står 900 cyklar: 1 %. Haga hamnar på 1,5 %.",
+          "en": "At Chalmers 6 out of 300 bikes were stolen, 2%. More were stolen at Centralen, 9, but 900 bikes are parked there: 1%. Haga ends up at 1.5%."
+        }
+      },
+      {
+        "claim": {"sv": "”De flesta cyklar stjäls på natten.”", "en": "\"Most bikes are stolen at night.\""},
+        "q": {
+          "sv": "Hur många av de 23 cyklarna stals säkert på natten, mellan 20 och 08?",
+          "en": "How many of the 23 bikes were definitely stolen at night, between 20:00 and 08:00?"
+        },
+        "o": [
+          {"t": {"sv": "5", "en": "5"}, "ok": 1},
+          {"t": {"sv": "8", "en": "8"}},
+          {"t": {"sv": "11", "en": "11"}},
+          {"t": {"sv": "17", "en": "17"}}
+        ],
+        "rows": [3, 8, 13, 15, 20],
+        "hint": {
+          "sv": "Ingen såg stölden. Cykeln försvann någon gång mellan ”senast sedd” och ”upptäckt”. Hela den tiden måste ligga på natten, och kolla datumen.",
+          "en": "Nobody saw the theft. The bike vanished some time between \"last seen\" and \"discovered\". All of that time has to be at night, and check the dates."
+        },
+        "why": {
+          "sv": "Bara fem. Tolv försvann och upptäcktes samma dag. För de andra sex vet ingen: cykeln kan ha tagits på natten, men också innan eller efter.",
+          "en": "Only five. Twelve disappeared and were discovered on the same day. For the other six nobody knows: the bike may have been taken at night, but also before or after."
+        }
+      },
+      {
         "claim": {
-          "sv": "”Elcykelstölderna i Haga har ökat med 40 %!”",
-          "en": "\"E-bike thefts in Haga up 40%!\""
+          "sv": "”Elcykelstölderna i Haga har fördubblats på en månad!”",
+          "en": "\"E-bike thefts in Haga have doubled in a month!\""
         },
-        "q": {
-          "sv": "Stämmer rubriken?",
-          "en": "Is the headline right?"
-        },
+        "q": {"sv": "Stämmer rubriken?", "en": "Is the headline right?"},
         "o": [
-          {
-            "t": {
-              "sv": "Ja, en kraftig ökning",
-              "en": "Yes, a sharp rise"
-            }
-          },
-          {
-            "t": {
-              "sv": "Tekniskt sant, men det är från 5 till 7 stölder",
-              "en": "Technically true, but it's from 5 to 7 thefts"
-            },
-            "ok": 1
-          },
-          {
-            "t": {
-              "sv": "Nej, siffran är påhittad",
-              "en": "No, the figure is made up"
-            }
-          }
+          {"t": {"sv": "Ja, och ökningen är tydlig", "en": "Yes, and the rise is clear"}},
+          {"t": {"sv": "Nej, de har tredubblats", "en": "No, they have tripled"}},
+          {"t": {"sv": "Ja, men det är från 1 till 2 cyklar", "en": "Yes, but it's from 1 to 2 bikes"}, "ok": 1},
+          {"t": {"sv": "Nej, de är lika många som i september", "en": "No, the number is the same as in September"}}
         ],
-        "why": {
-          "sv": "Procent på små tal ser dramatiskt ut. Från 5 till 7 är +40 %, men kan lika gärna vara slump. Kolla alltid de riktiga antalen.",
-          "en": "Percentages on small numbers look dramatic. 5 to 7 is +40%, but could easily be chance. Always check the real counts."
-        }
-      },
-      {
-        "view": 1,
-        "q": {
-          "sv": "Fredag och lördag sticker ut. Vad är den bästa förklaringen?",
-          "en": "Friday and Saturday stand out. What's the best explanation?"
+        "rows": [7, 17],
+        "hint": {
+          "sv": "Räkna elcyklarna i Haga i oktober, och jämför med fliken September. Tänk på dubbletten.",
+          "en": "Count the e-bikes in Haga in October and compare with the September tab. Remember the duplicate."
         },
-        "o": [
-          {
-            "t": {
-              "sv": "Fler är ute på kvällen och cyklar står kvar över natten",
-              "en": "More people are out in the evening and bikes are left overnight"
-            },
-            "ok": 1
-          },
-          {
-            "t": {
-              "sv": "Tjuvar jobbar bara helger",
-              "en": "Thieves only work weekends"
-            }
-          },
-          {
-            "t": {
-              "sv": "Det är slumpen",
-              "en": "It's chance"
-            }
-          }
-        ],
         "why": {
-          "sv": "Brott följer hur folk rör sig. Fler tillfällen, fler brott. Det kallas rutinaktivitetsteorin.",
-          "en": "Crime follows how people move. More opportunities, more crime. It's called routine activity theory."
+          "sv": "Från 1 till 2 är +100 %, men en enda cykel till kan vara ren slump. Procent på små tal låter alltid dramatiskt.",
+          "en": "From 1 to 2 is +100%, but one single extra bike can be pure chance. Percentages on small numbers always sound dramatic."
         }
       }
     ],
     "pro": {
-      "sv": "En kriminolog börjar med frågan ”vad visar siffrorna egentligen?”. Antal anmälningar är inte antal brott, procent på små tal ljuger gärna, och brott följer nästan alltid hur vanligt folk rör sig.",
-      "en": "A criminologist starts with \"what do the numbers actually show?\". Reports aren't crimes, percentages on small numbers love to lie, and crime nearly always follows how ordinary people move around."
+      "sv": "Det mesta av jobbet händer innan diagrammet: rensa dubbletter, slå ihop stavningar och fråga vad siffrorna egentligen mäter. Antal anmälningar är inte antal brott, flest stölder är inte störst risk, och tiden i registret är ofta när någon upptäckte brottet, inte när det hände.",
+      "en": "Most of the job happens before the chart: remove duplicates, merge spellings and ask what the numbers actually measure. Reports aren't crimes, most thefts isn't the highest risk, and the time in the register is often when someone discovered the crime, not when it happened."
     }
   },
   "kr2": {

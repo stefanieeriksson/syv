@@ -162,7 +162,8 @@ A taster belongs to the profession whose day uses it. An entirely new kind of ga
 | weigh | `ik2` Tre offerter (inkop), `ut3` Rekommendationen (utredare), `tp3` Linnégatan (trafik), `ar3` Fasaden (arkitekt), `si1` Tre ansökningar (sida), `sr3` Vilken sorts företag? (skatt), `sd3` Hur ska spelet tjäna pengar? (speldes) |
 | haggle | `ik1` Förhandlingen (inkop) |
 | check | `rs2` MR-kollen (rontgen), `sk1` Läkemedelsrundan (sjukskot), `ap1` Receptkontrollen (apotekare), `op3` Rätt glas till rätt öga (optiker), `aj1` Stämmer avtalet? (affjur), `as2` Grunddatan (affsys) |
-| data | `ux3` A/B-testet (ux), `ut1` Vad hände? (utredare), `tp2` Räkningarna (trafik), `ds1` Varför sjönk det? (datasci), `kr1` Mönstret (kriminolog), `ko2` Vad funkade egentligen? (kommunikator), `si2` Funkade det? (sida), `bc1` Vad säger kassan? (butikschef) |
+| register | `kr1` Mönstret (kriminolog) |
+| data | `ux3` A/B-testet (ux), `ut1` Vad hände? (utredare), `tp2` Räkningarna (trafik), `ds1` Varför sjönk det? (datasci), `ko2` Vad funkade egentligen? (kommunikator), `si2` Funkade det? (sida), `bc1` Vad säger kassan? (butikschef) |
 | signal | `tp1` Korsningen vid Järntorget (trafik) |
 | threshold | `ds2` Fuskfiltret (datasci) |
 | teeth | `th1` Fickorna (tand), `tl1` Röntgenbilden (tandlak) |
