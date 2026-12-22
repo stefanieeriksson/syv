@@ -1,0 +1,5 @@
+/v3/api-docs 404 application/json 106
+/v3/api-docs/swagger-config 200 application/json 521
+/api-docs 404 application/json 103
+/emil3/v3/api-docs 404 application/json 112
+/swagger-ui/swagger-initializer.js 200 text/javascript 932
