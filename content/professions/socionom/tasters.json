@@ -151,6 +151,17 @@
             },
             "d": 5,
             "r": {"sv": "\"Så du gömmer dig bakom regler?\"", "en": "\"So you hide behind rules?\""}
+          },
+          {
+            "t": {
+              "sv": "\"Jag förstår precis hur du känner dig. Men vi är här för att hjälpa er, inget annat.\"",
+              "en": "\"I understand exactly how you feel. But we're here to help you, nothing else.\""
+            },
+            "r": {
+              "sv": "\"Du förstår ingenting. Har någon stått i din hall och pratat om dina barn?\"",
+              "en": "\"You understand nothing. Has anyone stood in your hallway talking about your children?\""
+            },
+            "d": 6
           }
         ]
       },
@@ -186,6 +197,14 @@
               "sv": "\"Vad skriver du? Vad skriver du om mig?\"",
               "en": "\"What are you writing? What are you writing about me?\""
             }
+          },
+          {
+            "t": {
+              "sv": "\"Jag vill höra din sida. Vi kan gå igenom det skolan har skrivit, punkt för punkt.\"",
+              "en": "\"I want to hear your side. We can go through what the school wrote, point by point.\""
+            },
+            "r": {"sv": "\"Okej. Men då ska du lyssna också, inte bara läsa.\"", "en": "\"Okay. But then you have to listen too, not just read.\""},
+            "d": -11
           }
         ]
       },
@@ -209,6 +228,14 @@
             "t": {"sv": "\"Det beror på vad vi hittar.\"", "en": "\"It depends on what we find.\""},
             "d": 5,
             "r": {"sv": "\"Låter som ett hot.\"", "en": "\"Sounds like a threat.\""}
+          },
+          {
+            "t": {
+              "sv": "\"Ni får ett brev med alla steg och datum, så att ni vet vad som händer och när.\"",
+              "en": "\"You'll get a letter with all the steps and dates, so you know what happens and when.\""
+            },
+            "r": {"sv": "\"Ett brev. Okej. Och vem ringer jag om jag inte fattar det?\"", "en": "\"A letter. Okay. And who do I call if I don't understand it?\""},
+            "d": -8
           }
         ]
       }

@@ -192,6 +192,14 @@
               "en": "He looks confused. You're being unclear."
             },
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Inte alls. Vi är mest oroliga för dig, du har sett så trött ut på sistone.”",
+              "en": "\"Not at all. We're mostly worried about you, you've looked so tired lately.\""
+            },
+            "r": {"sv": "”Trött? Jag mår bra.” Han drar igen jackan.", "en": "\"Tired? I'm fine.\" He zips up his jacket."},
+            "d": -8
           }
         ]
       },
@@ -224,6 +232,17 @@
             },
             "r": {"sv": "”Jag visste inte att man fick.”", "en": "\"I didn't know I could.\""},
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Vad tungt för dig. Ta det lugnt den här veckan, så hittar vi en lösning sen.”",
+              "en": "\"That sounds hard. Take it easy this week, and we'll find a solution later.\""
+            },
+            "r": {
+              "sv": "”Tack. Men vad gör jag i morgon bitti?”",
+              "en": "\"Thanks. But what do I do tomorrow morning?\""
+            },
+            "d": 14
           }
         ]
       },
@@ -253,6 +272,17 @@
             },
             "r": {"sv": "”...Okej.” Tydligt, men kallt.", "en": "\"...Okay.\" Clear, but cold."},
             "d": 0
+          },
+          {
+            "t": {
+              "sv": "”Jag pratar med din chef om dina tider och återkommer så fort jag kan.”",
+              "en": "\"I'll talk to your manager about your hours and get back to you as soon as I can.\""
+            },
+            "r": {
+              "sv": "”Okej. När då, ungefär?”",
+              "en": "\"Okay. When, roughly?\""
+            },
+            "d": 8
           }
         ]
       }

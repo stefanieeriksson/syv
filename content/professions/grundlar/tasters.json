@@ -280,6 +280,17 @@
               "sv": "”Du tar alltid hennes sida!”",
               "en": "\"You always take her side!\""
             }
+          },
+          {
+            "t": {
+              "sv": "”Jag ser att ni är arga båda två. Ta tre djupa andetag, sen berättar ni vad som hände.”",
+              "en": "\"I can see you're both angry. Take three deep breaths, then tell me what happened.\""
+            },
+            "r": {
+              "sv": "De andas. Sen pratar båda samtidigt. Igen.",
+              "en": "They breathe. Then they both talk at once. Again."
+            },
+            "d": 10
           }
         ]
       },
@@ -321,6 +332,17 @@
               "sv": "Det blir aldrig sen.",
               "en": "Later never comes."
             }
+          },
+          {
+            "t": {
+              "sv": "”Klart du ska få vara med, Omar! Elsa, från och med nu är han med i ert lag.”",
+              "en": "\"Of course you should be allowed to join, Omar! Elsa, from now on he's on your team.\""
+            },
+            "r": {
+              "sv": "Omar får vara med. Men ingen passar till honom.",
+              "en": "Omar gets to join. But nobody passes to him."
+            },
+            "d": -5
           }
         ]
       },
@@ -362,6 +384,17 @@
               "sv": "Rättvist, men ingen lärde sig något.",
               "en": "Fair, but nobody learned anything."
             }
+          },
+          {
+            "t": {
+              "sv": "”Vi gör ett schema tillsammans: Elsas lag på måndagar och Omars på tisdagar.”",
+              "en": "\"Let's make a schedule together: Elsa's team on Mondays and Omar's on Tuesdays.\""
+            },
+            "r": {
+              "sv": "Rättvist. Men det var din idé, så i morgon frågar de dig igen.",
+              "en": "Fair. But it was your idea, so tomorrow they'll ask you again."
+            },
+            "d": 14
           }
         ]
       }

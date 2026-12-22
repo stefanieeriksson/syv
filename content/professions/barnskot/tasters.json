@@ -125,6 +125,14 @@
               "en": "She stops. And learns that screaming gets ice cream. Oops."
             },
             "d": 10
+          },
+          {
+            "t": {
+              "sv": "Sätt dig bredvid henne: ”Jag ser att du är ledsen. Titta, alla andra äter så fint.”",
+              "en": "Sit down next to her: \"I can see you're sad. Look, everyone else is eating so nicely.\""
+            },
+            "r": {"sv": "Hon tittar på alla andra. Och skriker högre.", "en": "She looks at everyone else. And screams louder."},
+            "d": -5
           }
         ]
       },
@@ -157,6 +165,17 @@
               "en": "She considers it. It's a science experiment now."
             },
             "d": 20
+          },
+          {
+            "t": {
+              "sv": "”Vad jobbigt med en söm som kliar. Ska vi leta efter ett par andra strumpor?”",
+              "en": "\"How annoying with a seam that itches. Shall we look for another pair of socks?\""
+            },
+            "r": {
+              "sv": "Hon tvekar. Nya strumpor kan ju också vara dumma.",
+              "en": "She hesitates. New socks could be stupid too."
+            },
+            "d": 12
           }
         ]
       },
@@ -183,6 +202,14 @@
             "t": {"sv": "”Efter maten, okej?”", "en": "\"After lunch, okay?\""},
             "r": {"sv": "Hon nickar. Deal.", "en": "She nods. Deal."},
             "d": 12
+          },
+          {
+            "t": {
+              "sv": "”Du har varit så duktig nu. Visst kan du sitta själv, som en stor tjej?”",
+              "en": "\"You've been so good now. You can sit by yourself like a big girl, can't you?\""
+            },
+            "r": {"sv": "Hon sjunker ner på golvet igen.", "en": "She sinks back down on the floor."},
+            "d": -10
           }
         ]
       }

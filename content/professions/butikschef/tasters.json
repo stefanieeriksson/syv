@@ -392,6 +392,17 @@
               "en": "The assistant looks at you. The rule applies to everyone."
             },
             "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Ingen fara, jag tror att du är en bra tjej. Lägg bara strumporna här på disken, så löser vi det.”",
+              "en": "\"Don't worry, I think you're a good kid. Just put the socks here on the counter and we'll sort it out.\""
+            },
+            "r": {
+              "sv": "Kön vänder sig om. Hon blir illröd och backar mot dörren.",
+              "en": "The queue turns round. She goes bright red and backs towards the door."
+            },
+            "d": -10
           }
         ]
       },
@@ -433,6 +444,17 @@
               "en": "Kind in the moment, but you're breaking the rule you're meant to enforce."
             },
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Jag förstår att du är rädd. Vi ringer mamma först, och väntar med anmälan tills hon är här.”",
+              "en": "\"I understand that you're scared. We'll call your mum first, and wait with the report until she's here.\""
+            },
+            "r": {
+              "sv": "”Så ni ska anmäla ändå?” Hon gråter, men sitter kvar.",
+              "en": "\"So you're still going to report it?\" She cries, but stays in her seat."
+            },
+            "d": 12
           }
         ]
       },
@@ -474,6 +496,17 @@
               "en": "She nods."
             },
             "d": 15
+          },
+          {
+            "t": {
+              "sv": "”Såja. Det här händer hela tiden. Du är inte den första som sitter på den där stolen.”",
+              "en": "\"There, there. This happens all the time. You're not the first to sit in that chair.\""
+            },
+            "r": {
+              "sv": "”Så jag är bara en till som snattar?”",
+              "en": "\"So I'm just another shoplifter?\""
+            },
+            "d": -5
           }
         ]
       }

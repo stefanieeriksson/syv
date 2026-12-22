@@ -400,6 +400,17 @@
               "en": "\"Really. Everyone else has a finance department.\""
             },
             "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Jag hör att det är mycket. Du kan fylla i allt en gång i månaden i stället för varje vecka.”",
+              "en": "\"I hear that it's a lot. You can fill it all in once a month instead of every week.\""
+            },
+            "r": {
+              "sv": "”Då sitter jag väl en hel dag i månaden i stället.”",
+              "en": "\"Then I'll just spend a whole day a month on it instead.\""
+            },
+            "d": 10
           }
         ]
       },
@@ -441,6 +452,17 @@
               "en": "\"Great. Just great.\""
             },
             "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Jag håller med dig. Reglerna är gjorda för stora företag, inte för ett varv som ditt.”",
+              "en": "\"I agree with you. The rules are made for big companies, not for a boatyard like yours.\""
+            },
+            "r": {
+              "sv": "”Precis! Så varför är jag med?”",
+              "en": "\"Exactly! So why am I in this?\""
+            },
+            "d": -10
           }
         ]
       },
@@ -482,6 +504,17 @@
               "en": "\"That would help. But it takes your time too.\""
             },
             "d": 15
+          },
+          {
+            "t": {
+              "sv": "”Skicka det du har till mig på fredag, så går jag igenom allt och säger vad som saknas.”",
+              "en": "\"Send me what you have on Friday, and I'll go through it all and tell you what's missing.\""
+            },
+            "r": {
+              "sv": "”Okej. Men det är fortfarande jag som ska fylla i allt.”",
+              "en": "\"Okay. But I'm still the one filling it all in.\""
+            },
+            "d": 12
           }
         ]
       }

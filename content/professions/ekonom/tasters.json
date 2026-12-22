@@ -125,6 +125,14 @@
             "t": {"sv": "\"Vad kostar det om vi beställer 200?\"", "en": "\"What if we order 200?\""},
             "d": -25,
             "r": {"sv": "\"För 200 kan vi göra 324 kr.\"", "en": "\"For 200 we can do 324 kr.\""}
+          },
+          {
+            "t": {
+              "sv": "\"Vi är en stor skola. Får vi ett bra pris nu beställer vi säkert nästa år också.\"",
+              "en": "\"We're a big school. Give us a good price now and we'll surely order next year too.\""
+            },
+            "r": {"sv": "\"Nästa år är nästa år. Men visst, 344 kr.\"", "en": "\"Next year is next year. But fine, 344 kr.\""},
+            "d": -5
           }
         ]
       },
@@ -157,6 +165,14 @@
             "t": {"sv": "\"Då går vi någon annanstans.\"", "en": "\"Then we'll go elsewhere.\""},
             "d": -10,
             "r": {"sv": "\"...Vänta. Vi kan mötas lite.\"", "en": "\"...Wait. We can meet you a bit.\""}
+          },
+          {
+            "t": {
+              "sv": "\"Kan vi få lägre pris om alla tröjor har samma färg och samma tryck?\"",
+              "en": "\"Can we get a lower price if all the hoodies have the same colour and print?\""
+            },
+            "r": {"sv": "\"Det spar tid för oss. Lite går det att göra.\"", "en": "\"That saves us time. We can do a little.\""},
+            "d": -20
           }
         ]
       },
@@ -181,6 +197,28 @@
             },
             "d": -10,
             "r": {"sv": "\"...Okej. Deal.\"", "en": "\"...Fine. Deal.\""}
+          },
+          {
+            "t": {
+              "sv": "\"Nästan. Ta bort fraktkostnaden, så skriver vi på i dag.\"",
+              "en": "\"Almost. Drop the delivery cost and we'll sign today.\""
+            },
+            "r": {
+              "sv": "\"Då går vi ner några kronor till. Deal.\"",
+              "en": "\"Then we'll come down a few more kronor. Deal.\""
+            },
+            "d": -6
+          },
+          {
+            "t": {
+              "sv": "\"Deal, om vi får ändra antal och storlekar fram till veckan innan.\"",
+              "en": "\"Deal, if we can change numbers and sizes until the week before.\""
+            },
+            "r": {
+              "sv": "\"Då måste vi ha marginal. Åtta kronor till, så är det klart.\"",
+              "en": "\"Then we need a margin. Eight kronor more and it's done.\""
+            },
+            "d": 8
           }
         ]
       }

@@ -318,6 +318,17 @@
               "en": "They glance at the door."
             },
             "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Jag förstår att du är rädd. Men tänk på ungdomarna. De behöver att någon vågar berätta det här.”",
+              "en": "\"I understand that you're scared. But think of the young people. They need someone brave enough to tell this.\""
+            },
+            "r": {
+              "sv": "”Så det är mitt fel om det inte kommer ut?”",
+              "en": "\"So it's my fault if it doesn't come out?\""
+            },
+            "d": -10
           }
         ]
       },
@@ -359,6 +370,17 @@
               "en": "\"That doesn't help with what I said.\""
             },
             "d": 0
+          },
+          {
+            "t": {
+              "sv": "”Jag skriver om allt du säger med mina egna ord, så att ingen kan höra att det är du.”",
+              "en": "\"I'll rewrite everything you say in my own words, so nobody can tell it's you.\""
+            },
+            "r": {
+              "sv": "”Okej... men då vill jag se vad du skriver.”",
+              "en": "\"Okay... but then I want to see what you write.\""
+            },
+            "d": 14
           }
         ]
       },
@@ -400,6 +422,17 @@
               "en": "\"No. I know.\""
             },
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Du kan läsa det jag har skrivit förut. Jag har granskat kommunen i sex år, och det mesta har lett till något.”",
+              "en": "\"You can read what I've written before. I've investigated the council for six years, and most of it led to something.\""
+            },
+            "r": {
+              "sv": "”Jag har läst dig. Men vad händer med dem som pratar?”",
+              "en": "\"I've read you. But what happens to the people who talk?\""
+            },
+            "d": 12
           }
         ]
       }

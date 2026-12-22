@@ -226,6 +226,14 @@
               "en": "\"I was barbecuing and watching the match.\""
             },
             "d": 5
+          },
+          {
+            "t": {
+              "sv": "Kan du beskriva personen du såg så noga som möjligt?",
+              "en": "Can you describe the person you saw in as much detail as possible?"
+            },
+            "r": {"sv": "”Mörk jacka, hjälm. Ungefär lika lång som Leo.” Det kan vara många.", "en": "\"Dark jacket, helmet. About as tall as Leo.\" That could be many people."},
+            "d": 9
           }
         ]
       },
@@ -255,6 +263,14 @@
               "en": "\"Because he'd stolen it!\" That didn't help you."
             },
             "d": -12
+          },
+          {
+            "t": {
+              "sv": "Kan det ha varit så att han bara hade bråttom hem den kvällen?",
+              "en": "Could it be that he was just in a hurry to get home that evening?"
+            },
+            "r": {"sv": "”Nej, han såg ut som någon som gjort något.” Nu har rätten hört det två gånger.", "en": "\"No, he looked like someone who'd done something.\" Now the court has heard it twice."},
+            "d": -6
           }
         ]
       },
@@ -288,6 +304,14 @@
             "r": {"sv": "Du sätter dig. Lite tidigt kanske.", "en": "You sit down. A bit early, maybe."},
             "d": 0,
             "end": 1
+          },
+          {
+            "t": {
+              "sv": "Så du vet alltså inte säkert om Leo hade fått lov att låna den?",
+              "en": "So you don't actually know whether Leo had permission to borrow it?"
+            },
+            "r": {"sv": "”Jo. Grannen var ju jättearg efteråt.” Det var inte svaret du ville ha.", "en": "\"I do. The neighbour was furious afterwards.\" Not the answer you wanted."},
+            "d": -8
           }
         ]
       }

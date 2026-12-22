@@ -224,6 +224,17 @@
               "en": "He grips the armrests hard."
             },
             "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Jag förstår. Men det var tjugo år sen, och bedövningen är mycket bättre i dag.”",
+              "en": "\"I understand. But that was twenty years ago, and the anaesthetic is much better today.\""
+            },
+            "r": {
+              "sv": "”Det var inte det. Det var att jag inte kunde göra något.”",
+              "en": "\"It wasn't that. It was that I couldn't do anything.\""
+            },
+            "d": -6
           }
         ]
       },
@@ -265,6 +276,17 @@
               "en": "\"That's exactly the problem.\""
             },
             "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Jag tar en röntgenbild, och sen förklarar jag exakt vad som behöver göras och varför.”",
+              "en": "\"I'll take an X-ray, and then explain exactly what needs to be done and why.\""
+            },
+            "r": {
+              "sv": "”Okej. Och sen börjar du direkt?”",
+              "en": "\"Okay. And then you start straight away?\""
+            },
+            "d": 14
           }
         ]
       },
@@ -306,6 +328,17 @@
               "en": "He gets halfway out of the chair."
             },
             "d": -25
+          },
+          {
+            "t": {
+              "sv": "”Då får du mer bedövning, och jag väntar tills den har tagit. Vi har gott om tid i dag.”",
+              "en": "\"Then you'll get more anaesthetic, and I'll wait until it works. We have plenty of time today.\""
+            },
+            "r": {
+              "sv": "”Bra. Men hur säger jag till när jag har munnen full?”",
+              "en": "\"Good. But how do I tell you with my mouth full?\""
+            },
+            "d": 16
           }
         ]
       }

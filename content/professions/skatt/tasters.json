@@ -202,6 +202,17 @@
               "en": "\"Great, let's do it then.\""
             },
             "d": -25
+          },
+          {
+            "t": {
+              "sv": "”Jag förstår att det är tufft att driva café. Men det här kan kosta dig hela företaget.”",
+              "en": "\"I understand that running a café is tough. But this could cost you the whole business.\""
+            },
+            "r": {
+              "sv": "”Hela? För några tusen?” Hon lyssnar i alla fall.",
+              "en": "\"The whole thing? For a few thousand?\" She's listening, at least."
+            },
+            "d": 13
           }
         ]
       },
@@ -243,6 +254,17 @@
               "en": "\"Exactly. My risk.\""
             },
             "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Jag vet, och det är orättvist mot dig. Men du är bättre än så, Sanna. Det vet du också.”",
+              "en": "\"I know, and it's unfair to you. But you're better than that, Sanna. You know that too.\""
+            },
+            "r": {
+              "sv": "”Det betalar inte mina räkningar.”",
+              "en": "\"That doesn't pay my bills.\""
+            },
+            "d": -8
           }
         ]
       },
@@ -284,6 +306,17 @@
               "en": "\"Thanks. Really.\""
             },
             "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Börja med att prata med hyresvärden. Ibland går det att få lägre hyra under en period.”",
+              "en": "\"Start by talking to your landlord. Sometimes you can get a lower rent for a while.\""
+            },
+            "r": {
+              "sv": "”Jag kan försöka. Och om han säger nej?”",
+              "en": "\"I can try. And if he says no?\""
+            },
+            "d": 14
           }
         ]
       }

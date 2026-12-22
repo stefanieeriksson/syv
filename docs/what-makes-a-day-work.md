@@ -30,6 +30,8 @@ ward, a diagnosis from three checks, reading an ECG, calming an angry dad. Not a
 - `conn`: the bridge to teen life ("…you already do this when you calm down the group chat");
 - `how`: one or two lines of instructions;
 - `pro`: how a professional thinks about it, shown after the game. This is where the student learns something true.
+In a conversation game (`dialog`) every round has four choices, and at least one other choice sounds as warm and is as
+long as the best one: a kind-sounding trap, or an answer that is nearly as good. The game mixes the order itself.
 If no engine fits the skill, build a new engine rather than forcing the skill into one that doesn't fit.
 
 ## 4. The gull

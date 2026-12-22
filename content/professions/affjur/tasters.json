@@ -582,6 +582,17 @@
               "en": "\"Thanks for the help...\""
             },
             "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Jag förstår brådskan. Ge mig två veckor, så går jag igenom hela avtalet ordentligt.”",
+              "en": "\"I understand the hurry. Give me two weeks and I'll go through the whole contract properly.\""
+            },
+            "r": {
+              "sv": "”Två veckor? Då är de borta.”",
+              "en": "\"Two weeks? They'll be gone by then.\""
+            },
+            "d": -10
           }
         ]
       },
@@ -623,6 +634,17 @@
               "en": "\"It always can.\""
             },
             "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Kommer varorna trasiga har vi inget skriftligt att luta oss mot. Då kan det bli en lång tvist.”",
+              "en": "\"If the goods arrive broken we have nothing in writing to lean on. It could turn into a long dispute.\""
+            },
+            "r": {
+              "sv": "”Okej. Men vad kostar det?”",
+              "en": "\"Okay. But what does that cost?\""
+            },
+            "d": 15
           }
         ]
       },
@@ -664,6 +686,17 @@
               "en": "\"Maybe. What does it cost?\""
             },
             "d": 5
+          },
+          {
+            "t": {
+              "sv": "”Jag skriver till styrelsen i kväll, så får de väga riskerna mot priset.”",
+              "en": "\"I'll write to the board tonight, so they can weigh the risks against the price.\""
+            },
+            "r": {
+              "sv": "”Styrelsen? Det här är mitt beslut.”",
+              "en": "\"The board? This is my decision.\""
+            },
+            "d": -8
           }
         ]
       }

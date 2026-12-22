@@ -373,6 +373,17 @@
               "sv": "”Fem till? Jag gjorde ju inte ens de första.”",
               "en": "\"Five more? I didn't even do the first ones.\""
             }
+          },
+          {
+            "t": {
+              "sv": "”Det är svårt att komma igång, jag vet. Men tänk hur skönt det blir när du slipper ha ont!”",
+              "en": "\"It's hard to get started, I know. But think how good it'll feel when the pain is gone!\""
+            },
+            "r": {
+              "sv": "”Mm. Det sa du förra gången också.”",
+              "en": "\"Mm. You said that last time too.\""
+            },
+            "d": -8
           }
         ]
       },
@@ -414,6 +425,17 @@
               "sv": "”Okej... men hur vet jag då?”",
               "en": "\"Okay... but how do I know, then?\""
             }
+          },
+          {
+            "t": {
+              "sv": "”Jag kan filma när jag gör dem, så har du något att titta på hemma.”",
+              "en": "\"I can film myself doing them, so you have something to look at at home.\""
+            },
+            "r": {
+              "sv": "”Bra. Fast då vet jag ju fortfarande inte om jag gör rätt.”",
+              "en": "\"Good. But I still won't know if I'm doing it right.\""
+            },
+            "d": 12
           }
         ]
       },
@@ -455,6 +477,17 @@
               "sv": "Han suckar och tittar på klockan.",
               "en": "He sighs and looks at the clock."
             }
+          },
+          {
+            "t": {
+              "sv": "”Då kortar vi programmet till två övningar, så hinner du dem varannan kväll.”",
+              "en": "\"Then we'll cut the programme to two exercises, so you have time every other evening.\""
+            },
+            "r": {
+              "sv": "”Bättre. Om jag kommer ihåg vilken kväll det är.”",
+              "en": "\"Better. If I remember which evening it is.\""
+            },
+            "d": 14
           }
         ]
       }

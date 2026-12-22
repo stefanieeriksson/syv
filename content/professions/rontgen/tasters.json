@@ -432,6 +432,17 @@
               "en": "She breathes even faster."
             },
             "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Du är i trygga händer. Jag har gjort det här tusentals gånger, och det brukar gå jättebra.”",
+              "en": "\"You're in safe hands. I've done this thousands of times, and it usually goes really well.\""
+            },
+            "r": {
+              "sv": "”För dig, ja. Det är jag som ska ligga där.”",
+              "en": "\"For you, yes. I'm the one who has to lie in there.\""
+            },
+            "d": -8
           }
         ]
       },
@@ -473,6 +484,17 @@
               "en": "\"Like what?\""
             },
             "d": 0
+          },
+          {
+            "t": {
+              "sv": "”Jag sitter precis utanför och ser dig hela tiden genom rutan. Du är aldrig ensam.”",
+              "en": "\"I'm sitting right outside and can see you through the window the whole time. You're never alone.\""
+            },
+            "r": {
+              "sv": "”Okej. Men hur säger jag till om jag vill ut?”",
+              "en": "\"Okay. But how do I tell you if I want to get out?\""
+            },
+            "d": 14
           }
         ]
       },
@@ -514,6 +536,17 @@
               "en": "\"That helps a bit.\""
             },
             "d": 10
+          },
+          {
+            "t": {
+              "sv": "”Blunda och försök slappna av, så säger jag till så fort vi är helt klara.”",
+              "en": "\"Close your eyes and try to relax, and I'll tell you as soon as we're completely done.\""
+            },
+            "r": {
+              "sv": "”Och hur vet jag hur länge det är kvar?”",
+              "en": "\"And how will I know how long is left?\""
+            },
+            "d": -5
           }
         ]
       }

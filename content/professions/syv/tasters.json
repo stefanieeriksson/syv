@@ -274,6 +274,17 @@
               "en": "\"Not like me.\""
             },
             "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Du är smartare än du tror, Kevin. Jag är säker på att du klarar det här.”",
+              "en": "\"You're smarter than you think, Kevin. I'm sure you can do this.\""
+            },
+            "r": {
+              "sv": "”Du känner inte ens mig.”",
+              "en": "\"You don't even know me.\""
+            },
+            "d": -8
           }
         ]
       },
@@ -315,6 +326,17 @@
               "en": "\"Easy for you to say.\""
             },
             "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Det fattar jag. Ska vi kolla vilka jobb man kan få utan examen, och vad de betalar?”",
+              "en": "\"I get that. Shall we look at which jobs you can get without a diploma, and what they pay?\""
+            },
+            "r": {
+              "sv": "”Lager, typ?” Han låter inte jättesugen.",
+              "en": "\"Warehouse, like?\" He doesn't sound very keen."
+            },
+            "d": 12
           }
         ]
       },
@@ -356,6 +378,17 @@
               "en": "\"I've tried.\""
             },
             "d": -15
+          },
+          {
+            "t": {
+              "sv": "”Du kan läsa in ämnena på komvux längre fram, när du orkar. Ingen dörr är stängd för alltid.”",
+              "en": "\"You can take the subjects at komvux later on, when you have the energy. No door is closed for good.\""
+            },
+            "r": {
+              "sv": "”Okej. Och vad gör jag tills dess?”",
+              "en": "\"Okay. And what do I do until then?\""
+            },
+            "d": 15
           }
         ]
       }

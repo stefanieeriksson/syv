@@ -607,6 +607,17 @@
               "sv": "”Va? Det tar ju alla.”",
               "en": "\"What? Everyone takes them.\""
             }
+          },
+          {
+            "t": {
+              "sv": "”Fem dagar är länge när man har tenta. Ska vi hitta något som lindrar tills på fredag?”",
+              "en": "\"Five days is a long time when you have an exam. Shall we find something that helps until Friday?\""
+            },
+            "r": {
+              "sv": "”Jo... men antibiotika går väl snabbare?”",
+              "en": "\"Yeah... but aren't antibiotics faster?\""
+            },
+            "d": 12
           }
         ]
       },
@@ -648,6 +659,17 @@
               "sv": "Hon himlar med ögonen.",
               "en": "She rolls her eyes."
             }
+          },
+          {
+            "t": {
+              "sv": "”Hon kan ha haft något annat. Vill du vara helt säker kan du boka tid hos en läkare.”",
+              "en": "\"She may have had something else. If you want to be completely sure, you can book a doctor's appointment.\""
+            },
+            "r": {
+              "sv": "”Boka tid? Jag har ju tenta på fredag!”",
+              "en": "\"Book an appointment? My exam's on Friday!\""
+            },
+            "d": -5
           }
         ]
       },
@@ -689,6 +711,17 @@
               "sv": "”De kommer ju säga samma sak som du.”",
               "en": "\"They'll just say the same thing as you.\""
             }
+          },
+          {
+            "t": {
+              "sv": "”Vila så mycket du hinner och drick något varmt. En förkylning går nästan alltid över av sig själv, det tar bara lite tid.”",
+              "en": "\"Rest as much as you can and drink something warm. A cold almost always goes away by itself, it just takes a while.\""
+            },
+            "r": {
+              "sv": "”Okej. Men om den inte gör det?”",
+              "en": "\"Okay. But what if it doesn't?\""
+            },
+            "d": 14
           }
         ]
       }

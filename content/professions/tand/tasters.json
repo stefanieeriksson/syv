@@ -212,6 +212,17 @@
               "en": "Alex looks away and doesn't answer."
             },
             "d": -20
+          },
+          {
+            "t": {
+              "sv": "”Nej då, jag tjatar inte. Jag är bara orolig för hur dina tänder ser ut om tio år.”",
+              "en": "\"No, I won't nag. I'm just worried about what your teeth will look like in ten years.\""
+            },
+            "r": {
+              "sv": "”Så... du tjatar.”",
+              "en": "\"So... you're nagging.\""
+            },
+            "d": -8
           }
         ]
       },
@@ -253,6 +264,17 @@
               "en": "\"Easy for you to say.\""
             },
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Det måste vara svårt att vara den enda som låter bli. Har du funderat på det?”",
+              "en": "\"It must be hard to be the only one who doesn't. Have you thought about it?\""
+            },
+            "r": {
+              "sv": "”Ibland. Fast inte mitt i säsongen.”",
+              "en": "\"Sometimes. But not in the middle of the season.\""
+            },
+            "d": 11
           }
         ]
       },
@@ -294,6 +316,17 @@
               "en": "They put the note in their pocket. Maybe."
             },
             "d": 10
+          },
+          {
+            "t": {
+              "sv": "”Du kan trappa ner i din egen takt. Ta en prilla mindre om dagen, så ser vi hur det går om två månader.”",
+              "en": "\"You can cut down at your own pace. Take one pouch less a day, and we'll see how it goes in two months.\""
+            },
+            "r": {
+              "sv": "”Kanske. Det beror på hur många matcher vi har.”",
+              "en": "\"Maybe. Depends how many matches we have.\""
+            },
+            "d": 15
           }
         ]
       }

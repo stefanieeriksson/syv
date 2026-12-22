@@ -518,6 +518,17 @@
               "en": "\"And if I don't?\""
             },
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Du som har jobbat här längst kan visa vägen. De andra gör ju som du gör.”",
+              "en": "\"You've worked here the longest, so you can lead the way. The others do what you do.\""
+            },
+            "r": {
+              "sv": "”Så nu är det mitt ansvar också?”",
+              "en": "\"So now that's my responsibility too?\""
+            },
+            "d": -8
           }
         ]
       },
@@ -559,6 +570,17 @@
               "en": "\"Paper it is, then.\""
             },
             "d": -10
+          },
+          {
+            "t": {
+              "sv": "”Det säger fler. Jag skriver upp det och tar med det till nästa uppdatering.”",
+              "en": "\"Others say the same. I'll write it down and bring it up for the next update.\""
+            },
+            "r": {
+              "sv": "”Och när är den?”",
+              "en": "\"And when is that?\""
+            },
+            "d": 12
           }
         ]
       },
@@ -600,6 +622,17 @@
               "en": "\"Everyone says that.\""
             },
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Jag sätter upp mitt nummer på väggen. Ring, så är jag här på tio minuter.”",
+              "en": "\"I'll put my number up on the wall. Call and I'll be here in ten minutes.\""
+            },
+            "r": {
+              "sv": "”Tio minuter är länge när lastbilen väntar. Men okej.”",
+              "en": "\"Ten minutes is a long time when the lorry's waiting. But okay.\""
+            },
+            "d": 15
           }
         ]
       }

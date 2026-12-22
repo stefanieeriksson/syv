@@ -263,11 +263,13 @@ function faceSVG(v, price){
 }
 G.dialog = function(el, c, X, done){
   var r = 0, v = c.meter.start, log = [], fin = false, M = c.meter;
+  // a new order each time it is played, so the place in the list never gives the best answer away
+  var order = c.rounds.map(function(R){ return shuffle(R.o.map(function(_, i){ return i; }), 1 + Math.floor(Math.random() * 2147483645)); });
   var pct = function(){ return M.price ? (v - M.min) / (M.max - M.min) * 100 : v; };
   function draw(){
     var R = c.rounds[r], h = '<div class="dlg"><div class="dtop">' + faceSVG(v, M.price) + '<div class="dm"><span class="muted small">' + X.esc(X.tx(M.n)) + '</span><b class="mv">' + (M.price ? Math.round(v) + M.unit : Math.round(v) + ' %') + '</b><div class="mbar' + (M.price ? ' pr' : ' tp') + '"><i style="width:' + Math.max(3, Math.min(100, pct())) + '%"></i></div>' + (M.price ? '<span class="small muted">' + S(X, 'total', Math.round(v * 120).toLocaleString(X.lang === 'en' ? 'en-GB' : 'sv-SE')) + '</span>' : '<span class="small muted">' + X.esc(X.tx(M.lo)) + ' ↔ ' + X.esc(X.tx(M.hi)) + '</span>') + '</div></div>';
     h += '<div class="chat">' + log.map(function(x){ return '<p class="b ' + x[0] + '">' + X.esc(x[1]) + '</p>'; }).join('') + (!fin && R ? '<p class="b them">' + X.esc(X.tx(R.say)) + '</p>' : '') + '</div>';
-    if(!fin && R) h += '<div class="opts2">' + R.o.map(function(o, i){ return '<button type="button" class="opt" data-o="' + i + '">' + X.esc(X.tx(o.t)) + '</button>'; }).join('') + '</div>';
+    if(!fin && R) h += '<div class="opts2">' + order[r].map(function(i){ return '<button type="button" class="opt" data-o="' + i + '">' + X.esc(X.tx(R.o[i].t)) + '</button>'; }).join('') + '</div>';
     el.innerHTML = h + '</div>';
     var ch = el.querySelector('.chat'); if(ch) ch.scrollTop = ch.scrollHeight;
   }

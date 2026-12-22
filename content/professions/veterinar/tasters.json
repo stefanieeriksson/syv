@@ -305,6 +305,17 @@
               "en": "\"Thanks. We know that now.\""
             },
             "d": -25
+          },
+          {
+            "t": {
+              "sv": "”Vi kan dela upp betalningen på flera månader. Ska jag räkna på hur det skulle bli?”",
+              "en": "\"We can split the payment over several months. Shall I work out what that would look like?\""
+            },
+            "r": {
+              "sv": "”Kanske. Men det är fortfarande 25 000.”",
+              "en": "\"Maybe. But it's still 25,000.\""
+            },
+            "d": 12
           }
         ]
       },
@@ -346,6 +357,17 @@
               "en": "\"A loan. For the cat.\""
             },
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Det finns några stycken. Men om det var min katt skulle jag ändå välja operationen.”",
+              "en": "\"There are a few. But if it was my cat, I'd still choose the operation.\""
+            },
+            "r": {
+              "sv": "”Men det är inte din katt. Och inte dina pengar.”",
+              "en": "\"But it's not your cat. And not your money.\""
+            },
+            "d": -8
           }
         ]
       },
@@ -387,6 +409,17 @@
               "en": "She looks unsure."
             },
             "d": -5
+          },
+          {
+            "t": {
+              "sv": "”Han hittar säkert nya favoritplatser. Katter är jättebra på att anpassa sig.”",
+              "en": "\"I'm sure he'll find new favourite spots. Cats are really good at adapting.\""
+            },
+            "r": {
+              "sv": "”Men soffan är hans plats.” Hon ler lite i alla fall.",
+              "en": "\"But the sofa is his place.\" She smiles a little anyway."
+            },
+            "d": 10
           }
         ]
       }

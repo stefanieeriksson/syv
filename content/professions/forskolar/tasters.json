@@ -67,6 +67,17 @@
               "sv": "Pappan tar ett hårdare tag om Liam.",
               "en": "The dad holds Liam tighter."
             }
+          },
+          {
+            "t": {
+              "sv": "”Jag har jobbat med det här i femton år. Lita på mig, det går bra för alla till slut.”",
+              "en": "\"I've done this for fifteen years. Trust me, it works out for everyone in the end.\""
+            },
+            "r": {
+              "sv": "”Till slut? Hur länge är det?”",
+              "en": "\"In the end? How long is that?\""
+            },
+            "d": -8
           }
         ]
       },
@@ -108,6 +119,17 @@
               "sv": "Han ser ännu mer osäker ut.",
               "en": "He looks even less sure."
             }
+          },
+          {
+            "t": {
+              "sv": "”Ge honom en kram och gå ganska snabbt. Drar det ut på tiden märker han att du är orolig.”",
+              "en": "\"Give him a hug and leave fairly quickly. If it drags on he'll notice you're worried.\""
+            },
+            "r": {
+              "sv": "”Okej. Men han vet väl att jag kommer tillbaka?”",
+              "en": "\"Okay. But he does know I'm coming back?\""
+            },
+            "d": 12
           }
         ]
       },
@@ -149,6 +171,17 @@
               "sv": "Han vet inte om det räknas som viktigt.",
               "en": "He isn't sure whether it counts as important."
             }
+          },
+          {
+            "t": {
+              "sv": "”Vi hör av oss direkt om något är fel. Hör du inget kan du vara helt lugn.”",
+              "en": "\"We'll be in touch straight away if anything's wrong. If you hear nothing, you can relax.\""
+            },
+            "r": {
+              "sv": "Han kollar mobilen var tredje minut hela dagen.",
+              "en": "He checks his phone every three minutes all day."
+            },
+            "d": -5
           }
         ]
       }
