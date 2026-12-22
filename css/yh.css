@@ -1,0 +1,18 @@
+/* css/yh.css: the YH page (js/yh.js): the three facts, the programme rows and their details. Filters and lists reuse Vägen dit's classes in explore.css. */
+.yfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.yfacts b{font:700 17px/1.2 'Bricolage Grotesque',sans-serif}.yfacts p{margin:4px 0 0;font-size:14.5px;color:var(--mute)}
+.yp{border-radius:10px;background:var(--card);border:1.5px solid var(--line)}
+.yp summary{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.5fr) auto 14px;gap:12px;align-items:center;padding:10px 14px;cursor:pointer;list-style:none}
+.yp summary::-webkit-details-marker{display:none}
+.yp summary::after{content:'';width:8px;height:8px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .15s}
+.yp[open] summary::after{transform:rotate(-135deg)}
+.yp summary:hover b{text-decoration:underline}
+.ypn b{display:block;font-size:15.5px;line-height:1.25}.yp summary small{display:block;color:var(--mute);font-weight:600}
+.ypf{font-size:14px}
+.yst{padding:5px 11px;border-radius:9px;font-weight:800;font-size:13.5px;text-align:center;background:var(--card2);color:var(--mute)}
+.yst.basic{background:color-mix(in srgb,var(--mint) 18%,var(--card));color:#06613f}
+.yst.courses{background:color-mix(in srgb,var(--yel) 40%,var(--card));color:#6b4a00}
+.yst.work{background:color-mix(in srgb,var(--coral) 15%,var(--card));color:#a3231a}
+.ypx{padding:10px 14px 14px;border-top:1.5px solid var(--line);font-size:15px}.ypx p{margin:0 0 8px}.ypx ul{margin:0 0 8px;padding-left:20px}.ypx .cta{margin-top:10px}
+.ymore{margin-top:8px}
+@media(max-width:760px){.yfacts{grid-template-columns:1fr;gap:12px}.yp summary{grid-template-columns:minmax(0,1fr) 14px}.ypn,.ypf,.yst{grid-column:1}.yst{justify-self:start}.yp summary::after{grid-column:2;grid-row:1}}

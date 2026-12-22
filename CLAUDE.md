@@ -116,6 +116,8 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
   headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
 - **Vägen dit** (no versions): a star on every programme (`S.pinp`, {programme code: 1}) and a "Stjärnmärkta" filter.
   Figures keep two decimals, as UHR publishes them.
+- **YH** (route `#yh`, its own menu item next to Vägen dit; no versions): yrkeshögskola programmes from Susa-navet. No
+  cut-offs exist, so nothing is compared with grades. A first try on its own page; Vägen dit is untouched on purpose.
 - Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
   `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only

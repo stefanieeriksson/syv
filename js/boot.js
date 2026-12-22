@@ -10,6 +10,7 @@
     'games/games.js', // window.GAMES: taster engines
     'games/more.js', // more taster engines (check, body, rehab, floorplan, data, post), added to window.GAMES
     'gap.js', // window.gapView: Vägen dit (grades against real admission cut-offs); app.js draws it
+    'yh.js', // window.yhView: the YH page (yrkeshögskola programmes); app.js draws it
     'nu.js', // window.nuView: the Kompass page's display alternatives 1–4 (Wrapped, chat, wall, character); app.js draws 0
     'app.js' // the app itself; starts as soon as it runs
   ];

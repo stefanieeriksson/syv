@@ -12,7 +12,7 @@ order. Their top-level names are shared through `window`: the art file fills `wi
 
 ```
 index.html              The page shell: header (gull button, wordmark, tabs, profile), #view, #toast.
-                        Links the 13 style files in order and loads js/boot.js. No game code in here.
+                        Links the 14 style files in order and loads js/boot.js. No game code in here.
 css/                    Loaded in this order; later files win when two rules are equally specific.
   base.css              The design brief (voice, idea, picture) as a comment, colour tokens, base page styles.
   header.css            Top bar: gull, destination-sign wordmark, nav, profile menu.
@@ -25,6 +25,7 @@ css/                    Loaded in this order; later files win when two rules are
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
   explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1 and 2 with the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph and its group list.
+  yh.css                The YH page (js/yh.js).
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
   nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f. Before themes.css.
   themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
@@ -44,6 +45,9 @@ content/                The game's content, as files anyone can edit (see docs/a
                         cut-offs per programme, with city, region and matched jobs. Loaded by js/gap.js when needed.
     map.json            Made by tools/build_map.js: Sweden's outline (Natural Earth) and x,y for every study town
                         (GeoNames), for the map mode in Vägen dit.
+    match_yh.json       Which YH programmes lead to which professions (job id -> name patterns).
+    yh.json             Made by tools/build_yh.py from Skolverket's Susa-navet: every full yrkeshögskola programme with
+                        school, towns, regions, points, starts, entry requirements and matched jobs. Loaded by js/yh.js when needed.
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
@@ -69,6 +73,8 @@ js/
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
                         admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
                         verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.
+  yh.js                 window.yhView: the YH page (#yh, its own menu item): programmes grouped by job, filters (region,
+                        distance, area, job, search, "a diploma is enough"), requirements and links per programme.
   app.js                The app, one block: language and UI strings, saved state, interest profile (RIASEC fit),
                         XP/gear/badges/gull talk, the views (job, ways in, pivots, day player, swipe,
                         hobbies, scenarios, overview, gull page), header and profile menu, routing and boot.
@@ -84,6 +90,7 @@ tools/
   fetch_uhr.py          Fetches UHR's public admission statistics as CSV (runs on GitHub Actions, branch data/uhr only).
   build_map.js          Makes content/admissions/map.json (run again when new study towns appear).
   build_admissions.py   Turns those CSV files into content/admissions/programs.json and reports unmatched programmes.
+  build_yh.py           Turns the raw YH files from the data/yh branch into content/admissions/yh.json.
   serve.sh              Serve the folder locally (http://localhost:8000).
 tests/
   smoke.py              Opens every page and plays every day in headless Chromium; runs check.js first.
@@ -121,7 +128,7 @@ order.
   everything by id: `S.days[dayId]`, `S.rate[dayId]`, `S.enj[tasterId]`, `S.sw[jobId]` (swipes), `S.seen`, `S.hob`,
   `S.sc`, `S.badges`, `S.gear`. Hence: never rename ids.
 - **Routing** (revamp, try/revamp): `#nu` (Kompass, was "Om mig": scenarios, hobbies and "and then what?" in `S.fut`), `#familjer`,
-  `#swipe` (the two Utforska tabs), `#overview` (Översikt / Overview, its own menu item), `#vagen` (Vägen dit). `#map…`, `#wp-…`, `#hobbies` and `#scenarios` now
+  `#swipe` (the two Utforska tabs), `#overview` (Översikt / Overview, its own menu item), `#vagen` (Vägen dit), `#yh` (YH). `#map…`, `#wp-…`, `#hobbies` and `#scenarios` now
   redirect (the map and the workplace pages were removed from the app in Dec 2026; their data stays in content/). Before the revamp: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
   `#overview`, `#pet`, `#wp-<workplaceId>`, `#job-<jobId>`, `#day-<dayId>`. `route()` in app.js
   picks the view; each view is a function returning HTML (`vMap`, `vJob`, `vDay` …) plus a `bind…` for events.

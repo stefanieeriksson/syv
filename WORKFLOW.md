@@ -47,6 +47,14 @@ The cut-offs in Vägen dit come from UHR's public statistics, fetched by GitHub 
    and prints which large programmes match no profession. Matching rules: `content/admissions/match.json`.
 3. If new study towns appeared, run `tools/build_map.js` (see its header) to place them on the map.
 
+## Refreshing the YH programmes (a few times a year)
+
+The YH page lists programmes from Skolverket's open Susa-navet API, also fetched by GitHub:
+1. Push any commit to the `data/yh` branch: the `yh-data` workflow runs `tools/fetch_yh.py` (it lives on that branch) and
+   commits the raw files to `out/raw/`.
+2. Run `python3 tools/build_yh.py <that out/raw folder>`: it writes `content/admissions/yh.json` and prints which common
+   programmes match no profession. Matching rules: `content/admissions/match_yh.json`.
+
 ## What every change must keep true
 
 - No id is renamed or removed (see CLAUDE.md, rule 3).
