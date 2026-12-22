@@ -11,3 +11,10 @@ for p in ['/v3/api-docs', '/v3/api-docs/swagger-config', '/api-docs', '/emil3/v3
         if r.ok: open('out/' + p.strip('/').replace('/', '_') + '.txt', 'wb').write(r.content)
     except Exception as e: log.write('%s ERR %s\n' % (p, e))
     time.sleep(1)
+
+from urllib.parse import urljoin
+c = requests.get(B + '/v3/api-docs/swagger-config', headers=H, timeout=60).json()
+for i, u in enumerate([x['url'] for x in c.get('urls', [])] or [c.get('url')]):
+    r = requests.get(urljoin('https://api.skolverket.se/', u), headers=H, timeout=60)
+    log.write('%s %s %d\n' % (u, r.status_code, len(r.content)))
+    open('out/spec%d.json' % i, 'wb').write(r.content)
