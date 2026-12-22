@@ -1,4 +1,4 @@
-// js/games/more.js: the taster engines added with the new professions (Dec 2026): check, body, rehab, floorplan, data, post
+// js/games/more.js: the taster engines added with the new professions (Dec 2026): check, body, rehab, floorplan, data, post, source, ecg ...
 /* Same contract as js/games/games.js: GAMES[g](el, cfg, ctx, done), ctx = {lang, tx, esc, icon, gull, every, after, say,
    confetti}; done(summaryHTML) once. Strings for these engines live in T below (not in games.js's STR).
    check     Stop or OK: compare a card with what it should say and stop the wrong ones (medication round, prescriptions, claims)
@@ -14,7 +14,9 @@
    gel       Read a DNA gel: which lane matches the reference? (molecular biology)
    signal    Share the green time at a junction between trams, buses, bikes and cars (traffic planning)
    curve     The difficulty curve: set how hard each level is so players stay in flow, playtest, adjust (game design)
-   lens      One or two? Find the right lens by asking which is sharper, without giving too much (optician) */
+   lens      One or two? Find the right lens by asking which is sharper, without giving too much (optician)
+   source    Does the post hold up? Judge posts against a source text and tap the sentence that gives the twisted ones away (journalism)
+   ecg       Read an ECG: measure the gaps between beats, compare the shape with a normal one, say what you see (medicine) */
 (function(){
 var G = window.GAMES;
 var T = {
@@ -33,6 +35,8 @@ var T = {
  sgCycle:['Ett varv i korsningen: {0} sekunder','One cycle at the junction: {0} seconds'], sgRun:['Kör en timme','Run an hour'], sgLeft:['{0} s kvar att fördela','{0} s left to share'], sgOver:['{0} s för mycket','{0} s too many'], sgOk:['Hinner över','Gets through'], sgQueue:['Kön växer','Queue grows'], sgWait:['Snittväntan per person: {0} s','Average wait per person: {0} s'], sgGoal:['Mål: ingen kö som växer, och snittväntan under {0} s','Goal: no growing queue, and average wait under {0} s'],
  cvLvl:['Bana {0}','Level {0}'], cvTest:['Speltesta','Playtest'], cvAgain:['Justera och testa igen','Adjust and test again'], cvLeft:['{0} % av spelarna klarar sista banan','{0}% of players finish the last level'], cvGoal:['Mål: minst {0} % ska nå sista banan','Goal: at least {0}% should reach the last level'], cvFlow:['Lagom','Just right'], cvEasy:['Tråkigt','Boring'], cvHard:['För svårt','Too hard'], cvSkill:['Spelarnas skicklighet','Players\' skill'], cvDiff:['Svårighet','Difficulty'],
  lnNow:['Glaset nu: {0}','Lens now: {0}'], lnAsk:['Ettan eller tvåan?','One or two?'], lnGive:['Det här blir glasögonen','These are the glasses'], lnOne:['Ettan: {0}','One: {0}'], lnTwo:['Tvåan: {0}','Two: {0}'], lnCase:['Patient {0} av {1}','Patient {0} of {1}'], lnRows:['Ser {0} av 10 rader','Reads {0} of 10 rows'], lnPerfect:['Precis rätt.','Exactly right.'], lnOver:['För starkt: skarpt, men ögonen jobbar hela tiden. Huvudvärk.','Too strong: sharp, but the eyes strain all the time. Headaches.'], lnUnder:['För svagt: fortfarande suddigt.','Too weak: still blurry.'], lnWas:['Rätt styrka var {0}.','The right strength was {0}.'],
+ soPost:['Inlägg {0} av {1}','Post {0} of {1}'], soOk:['Håller','Holds up'], soBad:['Vilseleder','Misleading'], soTap:['Vilken mening i källan avslöjar det? Tryck på den.','Which sentence in the source gives it away? Tap it.'], soSum:['{0} av {1} rätt bedömda','{0} of {1} judged correctly'], soSlip:['De här lurade dig:','These fooled you:'],
+ ekN:['Patient {0} av {1}','Patient {0} of {1}'], ekRef:['Så här ser ett normalt EKG ut','This is a normal ECG'], ekPat:['Patientens EKG','The patient\'s ECG'], ekTap:['Tryck mellan två taggar för att mäta (sekunder).','Tap between two spikes to measure (seconds).'], ekGap:['Mät mellan slag {0} och {1}','Measure between beats {0} and {1}'], ekSee:['Vad ser du?','What do you see?'], ekSum:['{0} av {1} hjärtan rätt lästa','{0} of {1} hearts read correctly'],
  q:['Fråga {0} av {1}','Question {0} of {1}'], answered:['{0} av {1} rätt','{0} of {1} right'],
  publish:['Publicera','Publish'], again:['Justera och publicera igen','Adjust and publish again'], reach:['Räckvidd','Reach'], eng:['Engagemang','Engagement'], click:['Klick','Clicks'], comments:['Kommentarer','Comments'], goalP:['Mål: {0}','Goal: {0}'], hitGoal:['Målet nått!','Goal reached!'], tries:['Försök {0} av {1}','Try {0} of {1}'], best:['Bästa försöket: {0}','Best try: {0}'], pickAll:['Välj en sak i varje rad.','Pick one thing in each row.']
 };
@@ -73,6 +77,97 @@ G.check = function(el, c, X, done){
   };
   el.onkeydown = function(ev){ var r = ev.target.closest && ev.target.closest('[data-r]'); if(r && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); r.click(); } };
   draw();
+};
+
+/* ---------- source: judge posts against a source text, tap the sentence that gives the twisted ones away ---------- */
+G.source = function(el, c, X, done){
+  var i = 0, mode = 0, res = [], picked = null; // mode 0 decide, 1 tap the sentence, 2 feedback
+  function draw(){
+    var p = c.posts[i], h = '<div class="ckg"><div class="ckp two"><div class="ckc ref"><h5>' + e(X, c.srcN) + '</h5>';
+    h += c.src.map(function(s, k){ var cls = mode === 1 ? ' tap' : mode === 2 && p.bad === k ? ' hit' : mode === 2 && picked === k ? ' wrong' : '';
+      return '<p class="sos' + cls + '"' + (mode === 1 ? ' data-s="' + k + '" tabindex="0" role="button"' : '') + '>' + e(X, s) + '</p>'; }).join('') + '</div>';
+    h += '<div><div class="ckh"><span>' + S(X, 'soPost', [i + 1, c.posts.length]) + '</span></div><div class="ckc sop"><h5>' + e(X, p.by) + '</h5><p>' + e(X, p.t) + '</p></div>';
+    if(mode === 0) h += '<div class="gact two"><button type="button" class="btn" data-ok>' + X.icon('check') + S(X, 'soOk') + '</button><button type="button" class="btn danger" data-stop>' + X.icon('x') + S(X, 'soBad') + '</button></div>';
+    else if(mode === 1) h += '<p class="fbk">' + S(X, 'soTap') + '</p>';
+    else h += '<p class="fbk ' + (res[i] ? 'good' : 'bad') + '">' + (res[i] ? S(X, 'good') : S(X, 'miss')) + ' ' + e(X, p.why) + '</p><div class="gact"><button type="button" class="btn pri" data-n>' + (i + 1 < c.posts.length ? S(X, 'next') : S(X, 'fin')) + '</button></div>';
+    el.innerHTML = h + '</div></div></div>';
+  }
+  function judge(ok){ res[i] = ok; mode = 2; draw(); }
+  el.onclick = function(ev){
+    var bad = c.posts[i].bad != null;
+    if(mode === 0 && ev.target.closest('[data-ok]')){ judge(!bad); return; }
+    if(mode === 0 && ev.target.closest('[data-stop]')){ if(bad){ mode = 1; draw(); } else judge(false); return; }
+    var s = ev.target.closest('[data-s]'); if(mode === 1 && s){ picked = +s.dataset.s; judge(picked === c.posts[i].bad); return; }
+    if(mode === 2 && ev.target.closest('[data-n]')){
+      if(i + 1 < c.posts.length){ i++; mode = 0; picked = null; draw(); return; }
+      var n = c.posts.length, got = res.filter(Boolean).length, miss = c.posts.filter(function(p, j){ return !res[j]; });
+      if(got === n) X.confetti(el);
+      el.innerHTML = '';
+      done('<p class="big2">' + got + ' / ' + n + '</p><p>' + S(X, 'soSum', [got, n]) + '</p>' + (miss.length ? '<p><b>' + S(X, 'soSlip') + '</b></p><ul>' + miss.map(function(p){ return '<li>' + e(X, p.t) + '</li>'; }).join('') + '</ul>' : ''));
+    }
+  };
+  el.onkeydown = function(ev){ var s = ev.target.closest && ev.target.closest('[data-s]'); if(s && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); s.click(); } };
+  draw();
+};
+
+/* ---------- ecg: measure the gaps between beats, compare the shape, say what you see ----------
+   A case: gaps (seconds between beats), a (the right option's id), and what is unusual: st (raised line after the spike),
+   nop (no bump before the spike, wavy line), pp (bumps keep coming at this interval even when a beat is missing). */
+var ECG_T0 = 0.4, ECG_SEC = 6; // first beat, strip length in seconds; 100 units per second
+function ecgBeats(k){ var t = ECG_T0; return [t].concat(k.gaps.map(function(g){ return t += g; })); }
+function ecgPath(k){
+  var w = [], beats = ecgBeats(k), d = '', t, i, y; // w: waves as [centre, height, width]
+  if(k.pp) for(t = ECG_T0; t < ECG_SEC; t += k.pp) w.push([t - .16, 8, .026]);
+  beats.forEach(function(b){
+    if(!k.pp && !k.nop) w.push([b - .16, 8, .026]);
+    w.push([b - .034, -6, .01], [b, 60, .011]);
+    if(k.st) w.push([b + .12, 24, .05], [b + .25, 26, .06]); else w.push([b + .034, -13, .011], [b + .28, 13, .048]);
+  });
+  for(i = 0; i <= ECG_SEC * 200; i++){
+    t = i / 200; y = 92;
+    if(k.nop) y -= 2.2 * Math.sin(t * 38) + 1.6 * Math.sin(t * 49 + 1);
+    w.forEach(function(p){ var x = (t - p[0]) / p[2]; if(x > -4 && x < 4) y -= p[1] * Math.exp(-x * x / 2); });
+    d += (i ? 'L' : 'M') + (t * 100).toFixed(1) + ' ' + y.toFixed(1);
+  }
+  return d;
+}
+function ecgSVG(k, inner, fresh){
+  var g = '', x, W = ECG_SEC * 100;
+  for(x = 20; x < W; x += 20) g += 'M' + x + ' 0V120';
+  for(x = 20; x < 120; x += 20) g += 'M0 ' + x + 'H' + W;
+  return '<svg viewBox="0 0 ' + W + ' 120" class="ecgs"><rect width="' + W + '" height="120" fill="#fff6f4"/><path d="' + g + '" stroke="#f3c6c0" stroke-width="1" fill="none"/>' +
+    '<path d="' + ecgPath(k) + '" pathLength="1" class="' + (fresh ? 'ecgl' : '') + '" fill="none" stroke="#1d2b5a" stroke-width="2.5" stroke-linejoin="round"/>' + (inner || '') + '</svg>';
+}
+G.ecg = function(el, c, X, done){
+  var i = 0, seen = [], pick = null, got = 0, NORMAL = {gaps:[.8, .8, .8, .8, .8, .8]};
+  function gaps(k){
+    var b = ecgBeats(k);
+    return k.gaps.map(function(g, j){ var x1 = b[j] * 100, x2 = b[j + 1] * 100, on = seen.indexOf(j) >= 0;
+      return '<g class="ecgg' + (on ? ' on' : '') + '" data-g="' + j + '" tabindex="0" role="button" aria-label="' + S(X, 'ekGap', [j + 1, j + 2]) + '"><rect x="' + (x1 + 1) + '" y="0" width="' + (x2 - x1 - 2) + '" height="120"/>' +
+        (on ? '<path d="M' + (x1 + 4) + ' 30H' + (x2 - 4) + 'M' + (x1 + 4) + ' 25V35M' + (x2 - 4) + ' 25V35"/><text x="' + (x1 + x2) / 2 + '" y="21" text-anchor="middle">' + (X.lang === 'en' ? g.toFixed(2) : g.toFixed(2).replace('.', ',')) + '</text>' : '') + '</g>'; }).join('');
+  }
+  function draw(fresh){
+    var k = c.cases[i], fin = pick != null;
+    var h = '<div class="ecg"><h5>' + S(X, 'ekRef') + '</h5>' + ecgSVG(NORMAL) + '<div class="ckh"><span>' + S(X, 'ekN', [i + 1, c.cases.length]) + '</span></div><p class="bdst"><b>' + e(X, k.who) + '</b></p>';
+    h += '<h5>' + S(X, 'ekPat') + '</h5>' + ecgSVG(k, gaps(k), fresh) + '<p class="muted small">' + S(X, 'ekTap') + '</p><h4 class="gh">' + S(X, 'ekSee') + '</h4><div class="opts2 ecgo">';
+    h += c.opts.map(function(o){ var cls = !fin ? '' : o.id === k.a ? ' ok' : o.id === pick ? ' df' : ' dim';
+      return '<button type="button" class="opt' + cls + '" data-o="' + o.id + '"' + (fin ? ' disabled' : '') + '>' + e(X, o.n) + '</button>'; }).join('') + '</div>';
+    if(fin) h += '<p class="fbk ' + (pick === k.a ? 'good' : 'bad') + '">' + S(X, pick === k.a ? 'good' : 'miss') + ' ' + e(X, k.why) + '</p><div class="gact"><button type="button" class="btn pri" data-n>' + S(X, i + 1 < c.cases.length ? 'next' : 'fin') + '</button></div>';
+    el.innerHTML = h + '</div>';
+  }
+  el.onclick = function(ev){
+    var g = ev.target.closest('[data-g]'), o = ev.target.closest('[data-o]'), n = c.cases.length;
+    if(g){ var j = +g.dataset.g, at = seen.indexOf(j); if(at < 0) seen.push(j); else seen.splice(at, 1); draw(); return; }
+    if(o && pick == null){ pick = o.dataset.o; if(pick === c.cases[i].a) got++; draw(); return; }
+    if(pick != null && ev.target.closest('[data-n]')){
+      if(i + 1 < n){ i++; seen = []; pick = null; draw(true); return; }
+      if(got === n) X.confetti(el);
+      el.innerHTML = '';
+      done('<p class="big2">' + got + ' / ' + n + '</p><p>' + S(X, 'ekSum', [got, n]) + '</p>');
+    }
+  };
+  el.onkeydown = function(ev){ var g = ev.target.closest && ev.target.closest('[data-g]'); if(g && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); g.dispatchEvent(new MouseEvent('click', {bubbles:true})); } };
+  draw(true);
 };
 
 /* ---------- body: pick tests, then tap where the problem starts ---------- */

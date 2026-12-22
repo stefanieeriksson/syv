@@ -133,29 +133,35 @@
       "en": "...tell a friend what happened at the party, in the right order, without jumping around."
     },
     "how": {
-      "sv": "Anteckningarna är huller om buller. Tryck på dem i den ordning de hände. Leta efter tidsledtrådarna.",
-      "en": "Your notes are all over the place. Tap them in the order things happened. Look for the time clues."
+      "sv": "Anteckningarna är huller om buller. Tryck på dem i den ordning de hände. Vad måste ha hänt före vad?",
+      "en": "Your notes are all over the place. Tap them in the order things happened. What must have happened before what?"
     },
     "ev": [
+      {"sv": "Larm: en cykel är stulen i Brunnsparken", "en": "Call: a bike has been stolen in Brunnsparken"},
       {
-        "sv": "21:40 Larm: en cykel stulen i Brunnsparken",
-        "en": "21:40: call, a bike stolen in Brunnsparken"
-      },
-      {"sv": "Kvart i tio: ni pratar med cykelägaren", "en": "Quarter to ten: you talk to the bike owner"},
-      {"sv": "21:52 Ett vittne pekar mot Nordstan", "en": "21:52: a witness points towards Nordstan"},
-      {
-        "sv": "Fem i tio: ni ser en röd jacka vid Drottningtorget",
-        "en": "Five to ten: you see a red jacket at Drottningtorget"
+        "sv": "Ägaren beskriver cykeln och pekar ut en kvinna som såg allt",
+        "en": "The owner describes the bike and points out a woman who saw it all"
       },
       {
-        "sv": "22:05 Personen stoppas, cykeln hittas",
-        "en": "22:05: the person is stopped, the bike is found"
+        "sv": "Kvinnan berättar: röd jacka, cyklade mot Drottningtorget",
+        "en": "The woman tells you: red jacket, cycled towards Drottningtorget"
       },
-      {"sv": "Tio över tio: ni ringer ägaren", "en": "Ten past ten: you call the owner"}
+      {
+        "sv": "Ni ser en röd jacka på en cykel som stämmer med beskrivningen",
+        "en": "You see a red jacket on a bike that matches the description"
+      },
+      {
+        "sv": "Personen stoppas och ni läser av numret på ramen",
+        "en": "The person is stopped and you read the number on the frame"
+      },
+      {
+        "sv": "Ni ringer ägaren: numret stämmer, det är hans cykel",
+        "en": "You call the owner: the number matches, it's his bike"
+      }
     ],
     "pro": {
-      "sv": "En rapport i rätt ordning, med tider, är det åklagaren bygger hela fallet på. Poliser skriver mycket: ungefär en tredjedel av tiden.",
-      "en": "A report in the right order, with times, is what the prosecutor builds the whole case on. Police write a lot: roughly a third of their time."
+      "sv": "En rapport i rätt ordning är det åklagaren bygger hela fallet på. Poliser skriver mycket: ungefär en tredjedel av tiden.",
+      "en": "A report in the right order is what the prosecutor builds the whole case on. Police write a lot: roughly a third of their time."
     }
   }
 }

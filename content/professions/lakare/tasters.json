@@ -144,20 +144,90 @@
     }
   },
   "d3": {
-    "g": "stitch",
-    "n": {"sv": "Sy ihop såret", "en": "Stitch the cut"},
+    "g": "ecg",
+    "n": {"sv": "Läs hjärtat", "en": "Read the heart"},
     "conn": {
-      "sv": "...syr fast en knapp eller fixar en trasig hoodie: små, exakta rörelser.",
-      "en": "...sew on a button or fix a torn hoodie: small, precise movements."
+      "sv": "...hör direkt när någon klappar i otakt på en konsert.",
+      "en": "...hear straight away when someone claps off the beat at a concert."
     },
     "how": {
-      "sv": "Tryck på punkterna i ordning. Varje par blir ett stygn. Ta det lugnt: det här handlar om precision, inte fart.",
-      "en": "Tap the dots in order. Each pair becomes a stitch. Take it easy: this is about precision, not speed."
+      "sv": "Fem patienter, fem EKG. Överst ser du ett normalt. Tryck mellan två taggar för att mäta sekunderna mellan slagen, och jämför formen. Välj sen vad du ser. Samma svar kan komma flera gånger.",
+      "en": "Five patients, five ECGs. The top one is normal. Tap between two spikes to measure the seconds between beats, and compare the shape. Then choose what you see. The same answer can come up more than once."
     },
-    "cnt": 5,
+    "opts": [
+      {"id": "ok", "n": {"sv": "Ser normalt ut", "en": "Looks normal"}},
+      {"id": "af", "n": {"sv": "Rytmen är ojämn hela tiden", "en": "The rhythm is uneven all the time"}},
+      {"id": "block", "n": {"sv": "Jämn rytm, men slag saknas", "en": "Even rhythm, but beats are missing"}},
+      {"id": "st", "n": {"sv": "Linjen ligger för högt efter taggen", "en": "The line sits too high after the spike"}}
+    ],
+    "cases": [
+      {
+        "who": {
+          "sv": "Tjej, 19, elitsimmare. Kollas inför en operation. Vilopuls 50.",
+          "en": "Girl, 19, elite swimmer. Checked before surgery. Resting pulse 50."
+        },
+        "gaps": [1.2, 1.2, 1.2, 1.2],
+        "a": "ok",
+        "why": {
+          "sv": "Långsamt, men helt jämnt och med rätt form. Ett vältränat hjärta behöver inte slå så ofta.",
+          "en": "Slow, but perfectly even and the right shape. A very fit heart doesn't need to beat as often."
+        }
+      },
+      {
+        "who": {
+          "sv": "Fru Lindqvist, 82, från ronden. Svullna anklar, och det fladdrar i bröstet.",
+          "en": "Mrs Lindqvist, 82, from the ward round. Swollen ankles and a fluttering chest."
+        },
+        "gaps": [0.62, 0.95, 0.54, 1.12, 0.7, 0.88],
+        "nop": 1,
+        "a": "af",
+        "why": {
+          "sv": "Inget avstånd är det andra likt, och den lilla bulan före taggen är borta. Förmaksflimmer: vanligt hos äldre, och det ökar risken för stroke.",
+          "en": "No two gaps are alike, and the little bump before the spike is gone. Atrial fibrillation: common in older people, and it raises the risk of stroke."
+        }
+      },
+      {
+        "who": {
+          "sv": "Man, 58. Tryck över bröstet sen en halvtimme, kallsvettig.",
+          "en": "Man, 58. Pressure in his chest for half an hour, cold sweat."
+        },
+        "gaps": [0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7],
+        "st": 1,
+        "a": "st",
+        "why": {
+          "sv": "Rytmen är jämn, det är formen som är fel. Så kan en stor hjärtinfarkt se ut. Nu räknas minuterna.",
+          "en": "The rhythm is even, it's the shape that's wrong. A major heart attack can look like this. Now minutes count."
+        }
+      },
+      {
+        "who": {
+          "sv": "Kille, 26. Klockan varnade för hög puls på gymmet, och han är jätteorolig.",
+          "en": "Guy, 26. His watch warned about a high pulse at the gym, and he's really worried."
+        },
+        "gaps": [0.8, 0.8, 0.8, 0.8, 0.8, 0.8],
+        "a": "ok",
+        "why": {
+          "sv": "Jämnt och rätt form. Hög puls när man tränar är meningen. Att lugna någon är också läkarjobb.",
+          "en": "Even and the right shape. A high pulse when you work out is the whole point. Reassuring someone is a doctor's job too."
+        }
+      },
+      {
+        "who": {
+          "sv": "Man, 81. Svimmade i köket utan förvarning.",
+          "en": "Man, 81. Fainted in the kitchen without warning."
+        },
+        "gaps": [0.8, 0.8, 2.4, 0.8],
+        "pp": 0.8,
+        "a": "block",
+        "why": {
+          "sv": "De små bularna kommer i takt, men två gånger följer ingen tagg: signalen når inte fram. En pacemaker kan lösa det.",
+          "en": "The little bumps keep time, but twice no spike follows: the signal doesn't get through. A pacemaker can fix it."
+        }
+      }
+    ],
     "pro": {
-      "sv": "Läkare på akuten och vårdcentralen syr ofta enklare sår. Jämna avstånd, inte för hårt, och tvätta ordentligt först.",
-      "en": "Doctors in emergency rooms and health centres often stitch simple cuts. Even spacing, not too tight, and clean it properly first."
+      "sv": "Läkare läser EKG i samma ordning varje gång: takt, rytm, form. Då missar man mindre. Ett riktigt EKG visar hjärtat från tolv håll, och även när det ser normalt ut måste man lyssna på patienten.",
+      "en": "Doctors read an ECG in the same order every time: rate, rhythm, shape. That way you miss less. A real ECG shows the heart from twelve angles, and even when it looks normal you have to listen to the patient."
     }
   }
 }

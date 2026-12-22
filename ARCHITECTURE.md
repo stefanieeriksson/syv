@@ -59,8 +59,8 @@ js/
                         sky by clock time, scene backdrops (400x220), icons (24x24), forecast icons, the gull
                         (with gear). (The workplace buildings went with the map, Dec 2026.)
   games/
-    more.js             Fourteen more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal, curve, lens), added to window.GAMES (Dec 2026).
-    games.js            window.GAMES: the 32 original taster engines, their strings (STR) and helpers; GAMES._S is the string
+    more.js             Sixteen more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal, curve, lens, source, ecg), added to window.GAMES (Dec 2026).
+    games.js            window.GAMES: the original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
   nu.js                 window.nuView / nuAfter / nuSay: the Kompass page (#nu) drawn other ways (your wall: 3d polished,
                         3e step by step, 3f with the board as a profile). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons

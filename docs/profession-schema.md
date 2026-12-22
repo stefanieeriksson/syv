@@ -136,7 +136,8 @@ A taster belongs to the profession whose day uses it. An entirely new kind of ga
 | dialog | `s3` Samtalet (socionom), `k3` Förhandla om tröjorna (ekonom), `ju3` Förhöret (jurist), `bs2` Utbrottet (barnskot), `hr3` Det svåra samtalet (hr), `rs3` Trångt i tunneln (rontgen), `sy2` Jag vill hoppa av (syv), `ps1` Första samtalet (psykolog), `th2` Snuset (tand), `fy3` Varför blev det inte av? (fysio), `ap3` Antibiotikan (apotekare), `gl3` Bråket på rasten (grundlar), `fs1` Inskolningen (forskolar), `tl2` Tandvårdsrädd (tandlak), `vt3` Vi har inte råd (veterinar), `jn3` Källan (journalist), `eu3` Pappersarbetet (euhandl), `aj3` Vi skriver på nu! (affjur), `sr2` Lite kontanter vid sidan av (skatt), `as3` Handdatorn (affsys), `bc3` Strumporna (butikschef) |
 | lanes | `d1` Väntrummet på akuten (lakare), `p2` Radion går varm (polis), `pl2` Kaosmorgonen (projled), `rs1` Akutkön (rontgen), `sk2` Ringklockorna (sjukskot), `vt1` Akuten på djursjukhuset (veterinar), `jn1` Nyhetsdesken (journalist) |
 | clues | `d2` Vad är det för fel? (lakare), `gk3` Varför blev batchen fel? (ingenjor), `sj2` Varför skakar det? (sjoing), `ps3` Vad är det som pågår? (psykolog), `mb1` Bandet i kontrollen (molbio), `kr3` Varför ökar det? (kriminolog), `gl2` Vad är det som går fel? (grundlar), `vt2` Varför kliar Bamse? (veterinar) |
-| stitch | `d3` Sy ihop såret (lakare) |
+| ecg | `d3` Läs hjärtat (lakare) |
+| source | `jn2` Stämmer det? (journalist) |
 | line | `e1` Flaskhalsen (ingenjor) |
 | circuit | `e2` Koppla kameran (ingenjor) |
 | bike | `e3` Designa skolcykeln (ingenjor) |
@@ -160,7 +161,7 @@ A taster belongs to the profession whose day uses it. An entirely new kind of ga
 | breakers | `el2` Elcentralen (elektriker) |
 | weigh | `ik2` Tre offerter (inkop), `ut3` Rekommendationen (utredare), `tp3` Linnégatan (trafik), `ar3` Fasaden (arkitekt), `si1` Tre ansökningar (sida), `sr3` Vilken sorts företag? (skatt), `sd3` Hur ska spelet tjäna pengar? (speldes) |
 | haggle | `ik1` Förhandlingen (inkop) |
-| check | `rs2` MR-kollen (rontgen), `sk1` Läkemedelsrundan (sjukskot), `ap1` Receptkontrollen (apotekare), `op3` Rätt glas till rätt öga (optiker), `jn2` Stämmer det? (journalist), `aj1` Stämmer avtalet? (affjur), `as2` Grunddatan (affsys) |
+| check | `rs2` MR-kollen (rontgen), `sk1` Läkemedelsrundan (sjukskot), `ap1` Receptkontrollen (apotekare), `op3` Rätt glas till rätt öga (optiker), `aj1` Stämmer avtalet? (affjur), `as2` Grunddatan (affsys) |
 | data | `ux3` A/B-testet (ux), `ut1` Vad hände? (utredare), `tp2` Räkningarna (trafik), `ds1` Varför sjönk det? (datasci), `kr1` Mönstret (kriminolog), `ko2` Vad funkade egentligen? (kommunikator), `si2` Funkade det? (sida), `bc1` Vad säger kassan? (butikschef) |
 | signal | `tp1` Korsningen vid Järntorget (trafik) |
 | threshold | `ds2` Fuskfiltret (datasci) |

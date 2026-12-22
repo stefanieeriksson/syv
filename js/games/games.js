@@ -8,7 +8,6 @@ var STR = {
  compare:['Jämför med ett proffs','Compare with a pro'], same:['Samma som proffset','Same as a pro'], pro:['Proffset','A pro'],
  waiting:['Väntrummet','Waiting room'], radio:['Inkommande larm','Incoming calls'], nobody:['Ingen väntar just nu...','Nobody waiting right now...'], more:['Fler är på väg...','More on the way...'],
  tapFirst:['Tryck på ett kort först.','Tap a card first.'], picksLeft:['Undersökningar kvar: {0}','Checks left: {0}'], decide:['Jag vet vad det är','I know what it is'], whatIs:['Vad tror du att det är?','What do you think it is?'], dxPro:['De flesta läkare skulle landa i:','Most doctors would land on:'],
- stitch:['Stygn {0} av {1}','Stitch {0} of {1}'], tied:['Knuten och klar!','Tied off and done!'],
  board:['Tavlan','Board'], door:['Dörr','Door'], bench:['Utan plats','No seat yet'], allSeated:['Alla har en plats.','Everyone has a seat.'], done:['Klart!','Done!'], reset:['Börja om','Start over'], rulesOk:['{0} av {1} lappar uppfyllda','{0} of {1} notes satisfied'],
  focus:['Klassens fokus','Class focus'], lessonLeft:['Kvar av lektionen','Lesson left'], start:['Starta lektionen','Start the lesson'], avg:['Snittfokus under lektionen: {0} %','Average focus during the lesson: {0}%'], cd:['vänta','wait'],
  goodFit:['Ja, det här hjälper!','Yes, this helps!'], badFit:['Hmm... inte riktigt.','Hmm... not quite.'], pick:['Välj stöd','Pick support'],
@@ -96,27 +95,6 @@ G.clues = function(el, c, X, done){
     if(e.target.closest('[data-dx]')){ phase = 1; draw(); return; }
     b = e.target.closest('[data-d]');
     if(b && pick == null){ pick = +b.dataset.d; draw(); var ok = c.dx.filter(function(d){ return d.ok; })[0]; done('<p>' + (c.dxPro ? X.esc(X.tx(c.dxPro)) : S(X, 'dxPro')) + ' <b>' + X.esc(X.tx(ok.t)) + '</b></p>'); }
-  };
-  draw();
-};
-
-/* ---------- stitch: tap points in order across a cut ---------- */
-G.stitch = function(el, c, X, done){
-  var n = c.cnt || 5, pts = [], step = 0, i;
-  for(i = 0; i < n; i++){ var t = (i + .5) / n, x = 60 + t * 200, y = 150 - t * 100; pts.push([x - 22, y - 22], [x + 22, y + 22]); }
-  function draw(){
-    var s = '<svg viewBox="0 0 320 200" class="skin"><rect width="320" height="200" rx="18" fill="#ffd8bf"/><circle cx="40" cy="40" r="3" fill="#f0b896"/><circle cx="270" cy="160" r="3" fill="#f0b896"/><circle cx="250" cy="30" r="2" fill="#f0b896"/>';
-    s += '<path d="M52 164 Q120 120 160 100 T268 36" fill="none" stroke="#c2413a" stroke-width="7" stroke-linecap="round"/><path d="M52 164 Q120 120 160 100 T268 36" fill="none" stroke="#ff8a7f" stroke-width="2.5" stroke-linecap="round"/>';
-    for(i = 0; i + 1 < step; i += 2) s += '<path d="M' + pts[i][0] + ' ' + pts[i][1] + ' L' + pts[i + 1][0] + ' ' + pts[i + 1][1] + '" stroke="#1d2b5a" stroke-width="4" stroke-linecap="round" class="thr"/><circle cx="' + pts[i][0] + '" cy="' + pts[i][1] + '" r="3" fill="#1d2b5a"/><circle cx="' + pts[i + 1][0] + '" cy="' + pts[i + 1][1] + '" r="3" fill="#1d2b5a"/>';
-    if(step % 2 === 1) s += '<circle cx="' + pts[step - 1][0] + '" cy="' + pts[step - 1][1] + '" r="5" fill="#1d2b5a"/>';
-    if(step < pts.length){ var p = pts[step]; s += '<g class="tgt" data-s="1"><circle cx="' + p[0] + '" cy="' + p[1] + '" r="24" fill="transparent"/><circle cx="' + p[0] + '" cy="' + p[1] + '" r="11" fill="#ffd23f" stroke="#1d2b5a" stroke-width="3" class="pulse"/><text x="' + p[0] + '" y="' + (p[1] + 4) + '" text-anchor="middle" font-size="11" font-weight="800" font-family="Figtree,sans-serif" fill="#1d2b5a">' + (step + 1) + '</text></g>'; }
-    s += '</svg>';
-    el.innerHTML = '<div class="stitch">' + s + '<p class="gh">' + (step >= pts.length ? S(X, 'tied') : S(X, 'stitch', [Math.min(n, Math.floor(step / 2) + 1), n])) + '</p></div>';
-  }
-  el.onclick = function(e){
-    if(!e.target.closest('[data-s]') || step >= pts.length) return;
-    step++; draw();
-    if(step >= pts.length){ X.confetti(el); done('<p>' + S(X, 'tied') + '</p>'); }
   };
   draw();
 };

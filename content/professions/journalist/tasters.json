@@ -127,339 +127,127 @@
     }
   },
   "jn2": {
-    "g": "check",
+    "g": "source",
     "n": {
       "sv": "Stämmer det?",
       "en": "Is it true?"
     },
     "conn": {
-      "sv": "...kollar om ett citat som delas på nätet verkligen sades av den personen.",
-      "en": "...check whether a quote shared online was really said by that person."
+      "sv": "...märker att en skärmdump är sann, men att någon har klippt bort det som kom före.",
+      "en": "...notice that a screenshot is real, but someone has cropped out what came before."
     },
     "how": {
-      "sv": "Till vänster: vad källan faktiskt säger. Till höger: vad som sprids. Stämmer allt? Dela. Något fel? Stoppa, och tryck på raden.",
-      "en": "Left: what the source actually says. Right: what's being shared. All correct? Share. Something wrong? Stop it, and tap the line."
+      "sv": "Läs beslutet. Sen kommer fem inlägg som bygger på det. Siffrorna kan stämma och ändå lura dig. Håller inlägget? Om inte: tryck på meningen i beslutet som avslöjar det.",
+      "en": "Read the decision. Then come five posts based on it. The numbers can be right and still fool you. Does the post hold up? If not, tap the sentence in the decision that gives it away."
     },
-    "refN": {
-      "sv": "Källan",
-      "en": "The source"
+    "srcN": {
+      "sv": "Ur kommunens beslut",
+      "en": "From the council's decision"
     },
-    "cardN": {
-      "sv": "Det som sprids",
-      "en": "What's being shared"
-    },
-    "okN": {
-      "sv": "Stämmer",
-      "en": "It's true"
-    },
-    "stopN": {
-      "sv": "Stopp!",
-      "en": "Stop!"
-    },
-    "cards": [
+    "src": [
       {
-        "title": {
-          "sv": "TikTok om fritidsgårdarna",
-          "en": "TikTok about the youth centres"
+        "sv": "Kommunstyrelsen har beslutat att stänga tre av stadens tolv fritidsgårdar till sommaren.",
+        "en": "The council executive has decided to close three of the city's twelve youth centres by summer."
+      },
+      {
+        "sv": "Det beräknas spara 8 miljoner kronor om året.",
+        "en": "This is expected to save 8 million kronor a year."
+      },
+      {
+        "sv": "Besöken på de tre gårdarna har minskat med 20 procent på två år.",
+        "en": "Visits to the three centres have fallen by 20 per cent in two years."
+      },
+      {
+        "sv": "Under samma tid har deras öppettider halverats.",
+        "en": "Over the same period their opening hours have been halved."
+      },
+      {
+        "sv": "I en enkät bland ungdomarna som går dit vill 70 procent ha gårdarna kvar.",
+        "en": "In a survey of the young people who go there, 70 per cent want the centres to stay."
+      },
+      {
+        "sv": "En av lokalerna kan bli bostäder, men det är inte beslutat.",
+        "en": "One of the buildings may become housing, but that has not been decided."
+      }
+    ],
+    "posts": [
+      {
+        "by": {
+          "sv": "Delas på TikTok",
+          "en": "Shared on TikTok"
         },
-        "ref": [
-          {
-            "k": {
-              "sv": "Antal som stängs",
-              "en": "Number closing"
-            },
-            "v": {
-              "sv": "3 av 12",
-              "en": "3 of 12"
-            }
-          },
-          {
-            "k": {
-              "sv": "När",
-              "en": "When"
-            },
-            "v": {
-              "sv": "Till sommaren",
-              "en": "By summer"
-            }
-          },
-          {
-            "k": {
-              "sv": "Beslut av",
-              "en": "Decided by"
-            },
-            "v": {
-              "sv": "Kommunstyrelsen",
-              "en": "The council executive"
-            }
-          }
-        ],
-        "rows": [
-          {
-            "k": {
-              "sv": "Antal som stängs",
-              "en": "Number closing"
-            },
-            "v": {
-              "sv": "Alla",
-              "en": "All of them"
-            },
-            "bad": 1
-          },
-          {
-            "k": {
-              "sv": "När",
-              "en": "When"
-            },
-            "v": {
-              "sv": "Till sommaren",
-              "en": "By summer"
-            }
-          },
-          {
-            "k": {
-              "sv": "Beslut av",
-              "en": "Decided by"
-            },
-            "v": {
-              "sv": "Kommunstyrelsen",
-              "en": "The council executive"
-            }
-          }
-        ],
+        "t": {
+          "sv": "Var fjärde fritidsgård i stan stängs till sommaren!",
+          "en": "One in four youth centres in the city is closing by summer!"
+        },
         "why": {
-          "sv": "Tre av tolv, inte alla. En liten överdrift som skrämmer tusentals.",
-          "en": "Three out of twelve, not all. A small exaggeration that frightens thousands."
+          "sv": "Tre av tolv är en fjärdedel. Det låter dramatiskt, men det är sant.",
+          "en": "Three out of twelve is a quarter. It sounds dramatic, but it's true."
         }
       },
       {
-        "title": {
-          "sv": "Citat från kommunalrådet",
-          "en": "Quote from the council leader"
+        "by": {
+          "sv": "Inlägg från en politiker",
+          "en": "Post by a politician"
         },
-        "ref": [
-          {
-            "k": {
-              "sv": "Vem",
-              "en": "Who"
-            },
-            "v": {
-              "sv": "Kommunalrådet",
-              "en": "The council leader"
-            }
-          },
-          {
-            "k": {
-              "sv": "Citat",
-              "en": "Quote"
-            },
-            "v": {
-              "sv": "”Vi måste prioritera”",
-              "en": "\"We have to prioritise\""
-            }
-          },
-          {
-            "k": {
-              "sv": "Datum",
-              "en": "Date"
-            },
-            "v": {
-              "sv": "Tisdag",
-              "en": "Tuesday"
-            }
-          }
-        ],
-        "rows": [
-          {
-            "k": {
-              "sv": "Vem",
-              "en": "Who"
-            },
-            "v": {
-              "sv": "Kommunalrådet",
-              "en": "The council leader"
-            }
-          },
-          {
-            "k": {
-              "sv": "Citat",
-              "en": "Quote"
-            },
-            "v": {
-              "sv": "”Unga får klara sig själva”",
-              "en": "\"Young people can fend for themselves\""
-            },
-            "bad": 1
-          },
-          {
-            "k": {
-              "sv": "Datum",
-              "en": "Date"
-            },
-            "v": {
-              "sv": "Tisdag",
-              "en": "Tuesday"
-            }
-          }
-        ],
+        "t": {
+          "sv": "Ungdomarna har själva valt bort de här gårdarna: 20 procent färre besök på två år.",
+          "en": "Young people have turned their backs on these centres: 20 per cent fewer visits in two years."
+        },
+        "bad": 3,
         "why": {
-          "sv": "Hon sa aldrig så. Ett påhittat citat kan förstöra en människas rykte.",
-          "en": "She never said that. A made-up quote can ruin someone's reputation."
+          "sv": "Siffran stämmer, men det viktigaste saknas: gårdarna hade bara öppet hälften så mycket. Då säger minskningen något helt annat.",
+          "en": "The figure is right, but the key fact is missing: the centres were only open half as much. That gives the drop a very different meaning."
         }
       },
       {
-        "title": {
-          "sv": "Bild från en protest",
-          "en": "Photo from a protest"
+        "by": {
+          "sv": "Rubrik på en annan sajt",
+          "en": "Headline on another site"
         },
-        "ref": [
-          {
-            "k": {
-              "sv": "Plats",
-              "en": "Place"
-            },
-            "v": {
-              "sv": "Göteborg",
-              "en": "Gothenburg"
-            }
-          },
-          {
-            "k": {
-              "sv": "Tagen",
-              "en": "Taken"
-            },
-            "v": {
-              "sv": "I går",
-              "en": "Yesterday"
-            }
-          },
-          {
-            "k": {
-              "sv": "Fotograf",
-              "en": "Photographer"
-            },
-            "v": {
-              "sv": "Okänd",
-              "en": "Unknown"
-            }
-          }
-        ],
-        "rows": [
-          {
-            "k": {
-              "sv": "Plats",
-              "en": "Place"
-            },
-            "v": {
-              "sv": "Göteborg",
-              "en": "Gothenburg"
-            }
-          },
-          {
-            "k": {
-              "sv": "Tagen",
-              "en": "Taken"
-            },
-            "v": {
-              "sv": "2019 i Malmö",
-              "en": "2019 in Malmö"
-            },
-            "bad": 1
-          },
-          {
-            "k": {
-              "sv": "Fotograf",
-              "en": "Photographer"
-            },
-            "v": {
-              "sv": "Okänd",
-              "en": "Unknown"
-            }
-          }
-        ],
+        "t": {
+          "sv": "7 av 10 göteborgare vill rädda fritidsgårdarna",
+          "en": "7 in 10 people in Gothenburg want to save the youth centres"
+        },
+        "bad": 4,
         "why": {
-          "sv": "En omvänd bildsökning visar att bilden är gammal och från en annan stad. Vanligt knep.",
-          "en": "A reverse image search shows the photo is old and from another city. A common trick."
+          "sv": "Rätt siffra, fel personer. Enkäten gick till ungdomarna som redan går dit, inte till hela stan.",
+          "en": "Right number, wrong people. The survey asked young people who already go there, not the whole city."
         }
       },
       {
-        "title": {
-          "sv": "Kommunens pressmeddelande",
-          "en": "The council's press release"
+        "by": {
+          "sv": "Facebookgrupp för området",
+          "en": "Local Facebook group"
         },
-        "ref": [
-          {
-            "k": {
-              "sv": "Antal som stängs",
-              "en": "Number closing"
-            },
-            "v": {
-              "sv": "3 av 12",
-              "en": "3 of 12"
-            }
-          },
-          {
-            "k": {
-              "sv": "Sparar",
-              "en": "Saves"
-            },
-            "v": {
-              "sv": "8 miljoner",
-              "en": "8 million"
-            }
-          },
-          {
-            "k": {
-              "sv": "När",
-              "en": "When"
-            },
-            "v": {
-              "sv": "Till sommaren",
-              "en": "By summer"
-            }
-          }
-        ],
-        "rows": [
-          {
-            "k": {
-              "sv": "Antal som stängs",
-              "en": "Number closing"
-            },
-            "v": {
-              "sv": "3 av 12",
-              "en": "3 of 12"
-            }
-          },
-          {
-            "k": {
-              "sv": "Sparar",
-              "en": "Saves"
-            },
-            "v": {
-              "sv": "8 miljoner",
-              "en": "8 million"
-            }
-          },
-          {
-            "k": {
-              "sv": "När",
-              "en": "When"
-            },
-            "v": {
-              "sv": "Till sommaren",
-              "en": "By summer"
-            }
-          }
-        ],
+        "t": {
+          "sv": "Nio fritidsgårdar blir kvar när kommunen ska spara 8 miljoner om året.",
+          "en": "Nine youth centres will remain as the council aims to save 8 million a year."
+        },
         "why": {
-          "sv": "Allt stämmer.",
-          "en": "Everything checks out."
+          "sv": "Tolv minus tre är nio, och summan stämmer. Andra ord än källan, men samma sak.",
+          "en": "Twelve minus three is nine, and the sum is right. Different words from the source, same meaning."
+        }
+      },
+      {
+        "by": {
+          "sv": "Delas på Instagram",
+          "en": "Shared on Instagram"
+        },
+        "t": {
+          "sv": "Fritidsgården stängs för att bli bostäder. Så tänker kommunen.",
+          "en": "The youth centre is closing to become housing. That's how the council thinks."
+        },
+        "bad": 5,
+        "why": {
+          "sv": "”Kan bli” har blivit ”ska bli”, och plötsligt är det dessutom orsaken. Så föds ett rykte ur ett riktigt dokument.",
+          "en": "\"May become\" has turned into \"will become\", and suddenly it's the reason too. That's how a real document starts a rumour."
         }
       }
     ],
     "pro": {
-      "sv": "Journalister kollar uppgifter mot ursprungskällan: beslutet, personen själv, originalbilden. Det tar tid, men det är det som skiljer journalistik från rykten.",
-      "en": "Journalists check claims against the original source: the decision, the person themselves, the original photo. It takes time, but it's what separates journalism from rumour."
+      "sv": "Det mesta som lurar folk är inte påhittat. Det är sanna uppgifter där något har tagits bort eller bytts ut. Därför läser journalister hela dokumentet och frågar: jämfört med vad, vilka tillfrågades, och är det beslutat?",
+      "en": "Most of what fools people isn't made up. It's true facts with something removed or swapped. So journalists read the whole document and ask: compared with what, who was asked, and has it been decided?"
     }
   },
   "jn3": {

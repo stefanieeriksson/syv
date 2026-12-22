@@ -118,3 +118,16 @@ p.bad{color:#a3231a;font-weight:700}
 .lnside{display:grid;gap:8px}.lnval{font:800 22px Figtree,sans-serif;margin:0}.lnbtns{display:flex;flex-wrap:wrap;gap:6px}
 .lnsay{font-style:italic;font-weight:600;margin:0;padding:8px 12px;border-radius:10px;background:var(--card2)}
 @media(max-width:700px){.lncols{grid-template-columns:1fr}}
+/* source */
+.sos{margin:0;padding:7px 8px;border-radius:7px;font-size:15px;line-height:1.4}.sos+.sos{margin-top:2px}
+.sos.tap{cursor:pointer;border:1.5px dashed var(--line);margin-top:6px}.sos.tap:hover,.sos.tap:focus-visible{background:color-mix(in srgb,var(--yel) 25%,transparent)}
+.sos.hit{background:color-mix(in srgb,var(--mint) 22%,transparent);font-weight:700}.sos.wrong{background:color-mix(in srgb,var(--coral) 16%,transparent)}
+.sop p{margin:0;font:700 19px/1.35 Figtree,sans-serif}
+/* ecg */
+.ecg h5{margin:0 0 6px;font:700 13px Figtree,sans-serif;color:var(--mute)}.ecg .ckh{margin-top:14px}
+.ecgs{display:block;width:100%;border-radius:10px;border:1.5px solid var(--line);touch-action:manipulation}
+.ecgg{cursor:pointer;outline:none}.ecgg rect{fill:transparent}.ecgg:hover rect,.ecgg:focus-visible rect{fill:rgba(44,98,227,.1)}.ecgg.on rect{fill:rgba(255,210,63,.28)}
+.ecgg path{stroke:#a3231a;stroke-width:2;fill:none}.ecgg text{font:800 20px Figtree,sans-serif;fill:#a3231a}
+.ecgo{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.ecgl{stroke-dasharray:1;animation:ecgdraw 1.4s linear}@keyframes ecgdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.ecgl{animation:none}}

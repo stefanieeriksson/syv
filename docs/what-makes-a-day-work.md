@@ -26,7 +26,7 @@ what kind of day it was.
 ## 3. A taster is the job's core skill, playable in about a minute
 
 Each day has 2–3 tasters, and each one is the thing this job is really about, made playable: triage on the emergency
-ward, a diagnosis from three checks, stitching a wound, calming an angry dad. Not a re-skinned quiz. Every taster has:
+ward, a diagnosis from three checks, reading an ECG, calming an angry dad. Not a re-skinned quiz. Every taster has:
 - `conn`: the bridge to teen life ("…you already do this when you calm down the group chat");
 - `how`: one or two lines of instructions;
 - `pro`: how a professional thinks about it, shown after the game. This is where the student learns something true.
