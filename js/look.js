@@ -14,7 +14,7 @@
   // as a profile). Dropped versions keep their number free (1, 2, 3a, 3b, 3c, 4, 4a to 4d); a saved dropped one falls back.
   const NUVS = ['0', '3d', '3e', '3f'];
   const NUOLD = { '1': '0', '2': '0', '3': '3d', '3a': '3d', '3b': '3d', '3c': '3d', '4': '0', '4a': '0', '4b': '0', '4c': '0', '4d': '0' };
-  const FAMVS = ['0', '1', '2']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with filters, 2 sticky graph, education multi-select, job pop-up
+  const FAMVS = ['0', '1', '2', '3', '4']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with filters, 2 sticky graph, education multi-select, job pop-up, 3 spread graph with the areas as a legend, 4 big graph and foldable areas with played marks
   const TOPVS = ['0', '1']; // Översikt (was Topplistan): 0 the old list, 1 grouped, with area toggles and stars
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.
   const FONTS = {

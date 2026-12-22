@@ -24,7 +24,7 @@ css/                    Loaded in this order; later files win when two rules are
   pages.css             Swipe, hobbies, scenarios, overview and the gull page.
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
-  explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1 and 2 with the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph and its group list.
+  explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1 to 4 with the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph and its group list.
   yh.css                The YH page (js/yh.js).
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
   nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f. Before themes.css.

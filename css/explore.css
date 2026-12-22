@@ -221,6 +221,27 @@
 .f2st{display:flex;align-items:center;gap:8px;margin:0;font:700 16px var(--fd,'Bricolage Grotesque'),sans-serif}
 .f2st i{width:12px;height:12px;border-radius:50%;background:var(--sc)}
 @media(max-height:700px){.f2stick{position:static}}
+/* YRKESFAMILJER 3 and 4: the graph with the areas beside it, as a legend (3) that unfolds into jobs (4) */
+.f3grid{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:16px;align-items:start}
+.f3grid.v4{grid-template-columns:minmax(0,3fr) minmax(220px,1fr);align-items:stretch}
+.f3grid .fwrap{margin:0}
+.fdot circle{fill:var(--sc);stroke:var(--card);stroke-width:2}
+.f3side{display:flex;flex-direction:column;min-width:0}
+.f3leg{display:grid;gap:2px;align-content:start}
+.f3a button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:6px 10px;border:0;border-radius:10px;background:none;color:var(--ink);font:700 15px/1.2 var(--fb,'Figtree'),sans-serif;text-align:left;cursor:pointer}
+.f3a button i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--sc)}.f3a button b{flex:1;font-weight:700}.f3a button small{color:var(--mute);font-weight:700;font-size:13px}
+.f3a button:hover{background:var(--card2)}.f3a.on button{background:color-mix(in srgb,var(--sc) 16%,var(--card))}
+.f3a ul{list-style:none;margin:2px 0 8px 16px;padding:0 0 0 8px;border-left:3px solid var(--sc)}
+.f3a li a{display:flex;align-items:center;gap:8px;min-height:36px;padding:3px 6px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.2}
+.f3a li a:hover{background:var(--card2)}.f3a li a>span:not(.th){flex:1;min-width:0;overflow-wrap:anywhere}.f3a li .th.xs{flex:none;width:24px;height:24px;border-radius:50%}
+.f3side em{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;color:var(--mute);border:1.5px solid var(--line);font-style:normal}.f3side em .ic{width:11px;height:11px}
+.f3side em.dn{background:#0f8a5f;border-color:#0f8a5f;color:#fff}.f3side em.dn .ic{width:14px;height:14px}
+.f3side .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.f4all{align-self:start;margin:8px 0 6px 10px;padding:4px 0;border:0;background:none;color:var(--acc,#2c62e3);font:700 14px var(--fb,'Figtree'),sans-serif;text-decoration:underline;cursor:pointer}
+.f3key{display:flex;align-items:center;gap:9px;margin:4px 0 0 8px;font-size:13px;font-weight:600;color:var(--mute)}
+.f3key .fbig{flex:none;width:12px;height:12px;margin:3px;border-radius:50%;background:var(--mute);box-shadow:0 0 0 3px var(--yel)}
+@media(min-width:861px){.v4 .f3side{position:relative}.v4 .f3side{height:0;min-height:100%}.v4 .f3leg{flex:0 1 auto;min-height:0;overflow-y:auto}}
+@media(max-width:860px){.f3grid,.f3grid.v4{grid-template-columns:minmax(0,1fr)}.f3grid .fwrap{overflow-x:auto}.f3grid .fgraph{min-width:760px}}
 /* the job page as a pop-up */
 .modal.jobm{place-items:start center;overflow-y:auto;padding:24px 16px}
 .modal.jobm .box.jobbox{position:relative;display:block;max-width:980px;padding:22px clamp(14px,3vw,28px) 28px;background:var(--bg)}
