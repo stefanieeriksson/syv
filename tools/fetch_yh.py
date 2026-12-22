@@ -24,3 +24,20 @@ for kind in ['educationInfos', 'educationEvents', 'educationProviders']:
     if len(rows) != total: raise SystemExit('incomplete: ' + kind)
     with gzip.GzipFile('out/raw/%s.json.gz' % kind, 'wb', mtime=0) as f:
         f.write(json.dumps(rows, ensure_ascii=False, separators=(',', ':')).encode())
+# The official pages (yrkeshogskolan.se/program?s=<number>-<name>) need the exact address: read them from the site's sitemap.
+import re
+def grab(u):
+    r = requests.get(u, headers={**H, 'Accept': '*/*'}, timeout=120); say(u, r.status_code, r.headers.get('content-type'), len(r.content)); time.sleep(1.5)
+    return r.text if r.ok else ''
+rob = grab('https://www.yrkeshogskolan.se/robots.txt'); say(rob[:600].replace('\n', ' | '))
+todo = re.findall(r'(?i)sitemap:\s*(\S+)', rob) or ['https://www.yrkeshogskolan.se/sitemap.xml']
+seen, urls = set(), set()
+while todo and len(seen) < 30:
+    u = todo.pop(0)
+    if u in seen: continue
+    seen.add(u); x = grab(u); locs = [l.strip().replace('&amp;', '&') for l in re.findall(r'<loc>([^<]+)</loc>', x)]
+    if '<sitemapindex' in x: todo += locs
+    else: urls.update(l for l in locs if 'program?s=' in l)
+    if not locs: say(x[:300])
+say('official programme pages', len(urls), sorted(urls)[:3])
+open('out/raw/official.txt', 'w').write('\n'.join(sorted(urls)))
