@@ -26,7 +26,7 @@ var T = {
  caught:['{0} av {1} rätt','{0} of {1} right'], slipped:['Det här hade gått fel:','This would have gone wrong:'],
  tests:['Undersök','Examine'], left:['{0} kvar','{0} left'], where:['Var sitter felet? Tryck på kroppen.','Where does it come from? Tap the body.'], caseN:['Patient {0} av {1}','Patient {0} of {1}'], found:['Rätt ställe!','Right place!'], wasAt:['Det satt i: {0}','It came from: {0}'],
  week:['Vecka {0}','Week {0}'], run:['Kör veckan','Run the week'], pain:['Smärta','Pain'], strength:['Styrka','Strength'], goalR:['Mål: styrka {0} innan vecka {1}, smärtan under {2}','Goal: strength {0} by week {1}, pain under {2}'], reachedR:['Hon är tillbaka!','She is back!'], notYet:['Inte riktigt framme än.','Not quite there yet.'],
- rooms:['Rummen','The rooms'], rotate:['Vrid','Rotate'], remove:['Ta bort','Remove'], street:['Gatan (bullrigt, norr)','The street (noisy, north)'], yard:['Gården (tyst, söder, sol)','The courtyard (quiet, south, sun)'], door:['Entré','Entrance'], wishes:['Kundens önskemål','The client\'s wishes'], placeFirst:['Välj ett rum, tryck sen i planen.','Pick a room, then tap the plan.'], noFit:['Får inte plats där.','Doesn\'t fit there.'], met:['{0} av {1} önskemål uppfyllda','{0} of {1} wishes met'],
+ rooms:['Rummen','The rooms'], rotate:['Vrid','Rotate'], remove:['Ta bort','Remove'], street:['Gatan (bullrigt, norr)','The street (noisy, north)'], yard:['Gården (tyst, söder, sol)','The courtyard (quiet, south, sun)'], door:['Entré','Entrance'], wishes:['Kundens önskemål','The client\'s wishes'], placeFirst:['Dra in ett rum i planen, eller tryck på ett rum först.','Drag a room into the plan, or tap a room first.'], fpPut:['{0}: tryck i planen där det ska ligga.','{0}: tap the plan where it goes.'], fpMove:['{0}: dra det, eller tryck på en ledig ruta för att flytta det.','{0}: drag it, or tap a free square to move it.'], fpClash:['Krockar med: {0}. Flytta det rummet först.','In the way: {0}. Move that room first.'], fpNoTurn:['Det finns inte plats att vrida här.','There is no space to rotate here.'], fpNoFitTurn:['Får inte plats där. Prova att vrida rummet.','Doesn\'t fit there. Try rotating the room.'], fpAllIn:['Alla rum ligger i planen.','Every room is in the plan.'], fpCell:['Rad {0}, ruta {1}','Row {0}, square {1}'], noFit:['Får inte plats där.','Doesn\'t fit there.'], met:['{0} av {1} önskemål uppfyllda','{0} of {1} wishes met'],
  tStatement:['Uttalandet','The statement'], tSend:['Lägg fram förslaget','Put the draft on the table'], tAgain:['Ändra och lägg fram igen','Revise and table it again'], tSubst:['Säger något','Says something'], tNeed:['Alla måste ligga över {0}, och uttalandet måste säga något.','Everyone has to be above {0}, and the statement has to say something.'], tDeal:['Alla skriver under!','Everyone signs!'], tHollow:['Alla skriver under, men det säger ingenting.','Everyone signs, but it says nothing.'], tNoDeal:['Ingen överenskommelse den här gången.','No agreement this time.'], tPick:['Välj en formulering i varje mening.','Pick a wording for every sentence.'],
  bkPts:['Patienterna','The patients'], bkPick:['Välj en patient och tryck sen på en tid.','Pick a patient, then tap a time.'], bkTom:['Flytta till imorgon','Move to tomorrow'], bkTomBox:['Imorgon','Tomorrow'], bkRules:['Det här måste stämma','What has to work'], bkNoFit:['Krockar eller går över tiden.','Clashes or runs past closing.'], bkMet:['{0} av {1} uppfyllt','{0} of {1} met'], bkMin:['{0} min','{0} min'], bkUnplaced:['Inte bokad än','Not booked yet'],
  thTry:['Lås gränsen','Lock the threshold'], thLine:['Gräns: {0}','Threshold: {0}'], thTP:['Rätt fångade','Correctly caught'], thFP:['Oskyldiga som fastnar','Innocent people flagged'], thFN:['Missade','Missed'], thBad:['Fuskare','Cheaters'], thGood:['Ärliga','Honest'], thRound:['Läge {0} av {1}','Situation {0} of {1}'], thHit:['Det funkar!','That works!'], thMiss:['Inte riktigt. Kolla målet.','Not quite. Check the goal.'], thLow:['lägre poäng','lower score'], thHigh:['högre poäng','higher score'],
@@ -243,52 +243,136 @@ G.rehab = function(el, c, X, done){
   draw();
 };
 
-/* ---------- floorplan: place rooms on a grid to meet the wishes ---------- */
+/* ---------- floorplan: place rooms on a grid to meet the wishes ----------
+   Drag a room into the plan, around in it or out of it; or tap a room, then tap where it goes. A preview shows where it
+   lands. Dragging is done here (not el._dnd): the room has to show at its real size and snap to the squares. */
 G.floorplan = function(el, c, X, done){
-  var W = c.w, H = c.h, at = {}, rot = {}, sel = null, fin = false, msg = '';
+  var W = c.w, H = c.h, at = {}, rot = {}, sel = null, fin = false, msg = '', bad = false, D = null, swallow = false;
+  function R(id){ return c.rooms.filter(function(r){ return r.id === id; })[0]; }
   function dims(r){ return rot[r.id] ? [r.hh, r.ww] : [r.ww, r.hh]; }
   function cells(r, p){ var d = dims(r), out = []; for(var y = 0; y < d[1]; y++) for(var x = 0; x < d[0]; x++) out.push([p[0] + x, p[1] + y]); return out; }
-  function occ(skip){ var o = {}; c.rooms.forEach(function(r){ if(r.id === skip || !at[r.id]) return; cells(r, at[r.id]).forEach(function(q){ o[q[0] + ',' + q[1]] = r.id; }); }); return o; }
-  function fits(r, p){ var o = occ(r.id); return cells(r, p).every(function(q){ return q[0] >= 0 && q[1] >= 0 && q[0] < W && q[1] < H && !o[q[0] + ',' + q[1]]; }); }
-  function touches(r, edge){ if(!at[r.id]) return false; return cells(r, at[r.id]).some(function(q){ return (edge === 'top' && q[1] === 0) || (edge === 'bottom' && q[1] === H - 1) || (edge === 'left' && q[0] === 0) || (edge === 'right' && q[0] === W - 1); }); }
-  function adj(a, b){ if(!at[a.id] || !at[b.id]) return false; var B = {}; cells(b, at[b.id]).forEach(function(q){ B[q[0] + ',' + q[1]] = 1; });
-    return cells(a, at[a.id]).some(function(q){ return B[(q[0] + 1) + ',' + q[1]] || B[(q[0] - 1) + ',' + q[1]] || B[q[0] + ',' + (q[1] + 1)] || B[q[0] + ',' + (q[1] - 1)]; }); }
-  function R(id){ return c.rooms.filter(function(r){ return r.id === id; })[0]; }
-  function rule(u){
-    if(u.t === 'edge') return touches(R(u.a), u.e);
-    if(u.t === 'noedge') return !!at[u.a] && !touches(R(u.a), u.e);
-    if(u.t === 'adj') return adj(R(u.a), R(u.b));
-    if(u.t === 'apart') return !!at[u.a] && !!at[u.b] && !adj(R(u.a), R(u.b));
-    if(u.t === 'door') return !!at[u.a] && cells(R(u.a), at[u.a]).some(function(q){ return q[0] === c.door[0] && q[1] === c.door[1]; });
-    if(u.t === 'all') return c.rooms.every(function(r){ return at[r.id]; });
-    return false;
+  function roomAt(x, y, skip){ return c.rooms.filter(function(r){ return r.id !== skip && at[r.id] && cells(r, at[r.id]).some(function(q){ return q[0] === x && q[1] === y; }); })[0]; }
+  function inside(r, p){ var d = dims(r); return p[0] >= 0 && p[1] >= 0 && p[0] + d[0] <= W && p[1] + d[1] <= H; }
+  function clash(r, p){ var hit = null; cells(r, p).forEach(function(q){ hit = hit || roomAt(q[0], q[1], r.id); }); return hit; }
+  function fits(r, p){ return inside(r, p) && !clash(r, p); }
+  // The free spot nearest to a wanted top-left corner (which may be a fraction), no further away than max squares.
+  function near(r, fx, fy, max, need){
+    var best = null, bd = 1e9;
+    for(var y = 0; y < H; y++) for(var x = 0; x < W; x++){ var p = [x, y], dx = x - fx, dy = y - fy, d = dx * dx + dy * dy;
+      if(Math.abs(dx) <= max && Math.abs(dy) <= max && d < bd && fits(r, p) && (!need || cells(r, p).some(function(q){ return q[0] === need[0] && q[1] === need[1]; }))){ best = p; bd = d; } }
+    return best;
   }
+  // Tapping a square puts the room over that square, as centred on it as the free space allows.
+  function forTap(r, q){ var d = dims(r); return near(r, q[0] - (d[0] - 1) / 2, q[1] - (d[1] - 1) / 2, 9, q); }
+  function touches(r, edge){ return cells(r, at[r.id]).some(function(q){ return (edge === 'top' && q[1] === 0) || (edge === 'bottom' && q[1] === H - 1) || (edge === 'left' && q[0] === 0) || (edge === 'right' && q[0] === W - 1); }); }
+  function adj(a, b){ var B = {}; cells(b, at[b.id]).forEach(function(q){ B[q[0] + ',' + q[1]] = 1; });
+    return cells(a, at[a.id]).some(function(q){ return B[(q[0] + 1) + ',' + q[1]] || B[(q[0] - 1) + ',' + q[1]] || B[q[0] + ',' + (q[1] + 1)] || B[q[0] + ',' + (q[1] - 1)]; }); }
+  function open(u){ return u.t === 'all' ? !c.rooms.every(function(r){ return at[r.id]; }) : !at[u.a] || (u.b && !at[u.b]); } // its rooms aren't in the plan yet
+  function rule(u){
+    if(open(u)) return false;
+    if(u.t === 'edge') return touches(R(u.a), u.e);
+    if(u.t === 'noedge') return !touches(R(u.a), u.e);
+    if(u.t === 'adj') return adj(R(u.a), R(u.b));
+    if(u.t === 'apart') return !adj(R(u.a), R(u.b));
+    if(u.t === 'door') return cells(R(u.a), at[u.a]).some(function(q){ return q[0] === c.door[0] && q[1] === c.door[1]; });
+    return u.t === 'all';
+  }
+  function area(p, d){ return 'grid-column:' + (p[0] + 1) + ' / span ' + d[0] + ';grid-row:' + (p[1] + 1) + ' / span ' + d[1]; }
+  function say(k, a){ msg = S(X, k, a); bad = true; }
   function draw(){
-    var o = occ(null), cs = 46, h = '<div class="fpg"><div class="fplan"><div class="fpedge top">' + S(X, 'street') + '</div><div class="fpgrid" style="grid-template-columns:repeat(' + W + ',' + cs + 'px);grid-template-rows:repeat(' + H + ',' + cs + 'px)">';
-    for(var y = 0; y < H; y++) for(var x = 0; x < W; x++){ var id = o[x + ',' + y], isDoor = c.door[0] === x && c.door[1] === y;
-      h += '<button type="button" class="fpc' + (isDoor ? ' door' : '') + '" data-x="' + x + '" data-y="' + y + '" aria-label="' + x + ',' + y + '"' + (fin ? ' disabled' : '') + '>' + (isDoor && !id ? '<small>' + S(X, 'door') + '</small>' : '') + '</button>'; }
-    c.rooms.forEach(function(r){ if(!at[r.id]) return; var d = dims(r), p = at[r.id];
-      h += '<button type="button" class="fpr" data-room="' + r.id + '" style="grid-column:' + (p[0] + 1) + ' / span ' + d[0] + ';grid-row:' + (p[1] + 1) + ' / span ' + d[1] + ';--rc:' + r.c + '"' + (fin ? ' disabled' : '') + '>' + e(X, r.n) + '</button>'; });
-    h += '</div><div class="fpedge bottom">' + S(X, 'yard') + '</div></div><div class="fpr2"><h5>' + S(X, 'rooms') + '</h5><div class="fptray">' + c.rooms.map(function(r){ var d = dims(r);
-      return '<button type="button" class="fpchip' + (sel === r.id ? ' on' : '') + (at[r.id] ? ' placed' : '') + '" data-pick="' + r.id + '" style="--rc:' + r.c + '"' + (fin ? ' disabled' : '') + '><i style="width:' + d[0] * 10 + 'px;height:' + d[1] * 10 + 'px"></i>' + e(X, r.n) + '</button>'; }).join('') + '</div>';
-    if(sel && !fin) h += '<div class="gact"><button type="button" class="btn sm" data-rot>' + S(X, 'rotate') + '</button>' + (at[sel] ? '<button type="button" class="btn sm" data-rm>' + S(X, 'remove') + '</button>' : '') + '</div>';
+    var h = '<div class="fpg"><div class="fplan"><div class="fpedge street">' + S(X, 'street') + '</div><div class="fpgrid" style="grid-template-columns:repeat(' + W + ',minmax(0,1fr));grid-template-rows:repeat(' + H + ',minmax(0,1fr));aspect-ratio:' + W + '/' + H + '">';
+    // every square has its own fixed place: without it, the grid would push the squares aside when a room lands
+    for(var y = 0; y < H; y++) for(var x = 0; x < W; x++){ var isDoor = c.door[0] === x && c.door[1] === y;
+      h += '<button type="button" class="fpc" data-x="' + x + '" data-y="' + y + '" style="' + area([x, y], [1, 1]) + '" aria-label="' + S(X, 'fpCell', [y + 1, x + 1]) + '"' + (fin || roomAt(x, y) ? ' disabled' : '') + '>' + (isDoor ? '<small>' + S(X, 'door') + '</small>' : '') + '</button>'; }
+    c.rooms.forEach(function(r){ if(at[r.id]) h += '<button type="button" class="fpr' + (sel === r.id ? ' on' : '') + '" data-room="' + r.id + '" aria-pressed="' + (sel === r.id) + '" style="' + area(at[r.id], dims(r)) + ';--rc:' + r.c + '"' + (fin ? ' disabled' : '') + '>' + e(X, r.n) + '</button>'; });
+    h += '<i class="fpdoor" style="' + area(c.door, [1, 1]) + '"></i><i class="fpshow" hidden></i></div><div class="fpedge bottom">' + S(X, 'yard') + '</div>';
+    if(!fin){
+      var r0 = sel && R(sel);
+      h += '<p class="fphint' + (bad ? ' bad' : '') + '" aria-live="polite">' + (msg || (r0 ? S(X, at[sel] ? 'fpMove' : 'fpPut', e(X, r0.n)) : S(X, 'placeFirst'))) + '</p>';
+      h += '<div class="fpact"><button type="button" class="btn sm" data-rot' + (r0 && r0.ww !== r0.hh ? '' : ' disabled') + '>' + S(X, 'rotate') + '</button><button type="button" class="btn sm" data-rm' + (r0 && at[sel] ? '' : ' disabled') + '>' + S(X, 'remove') + '</button></div>';
+    }
+    h += '</div><div class="fpr2">';
+    if(!fin){
+      var left = c.rooms.filter(function(r){ return !at[r.id]; });
+      h += '<h5>' + S(X, 'rooms') + '</h5><div class="fptray">' + (left.length ? left.map(function(r){ var d = dims(r);
+        return '<button type="button" class="fpchip' + (sel === r.id ? ' on' : '') + '" data-room="' + r.id + '" aria-pressed="' + (sel === r.id) + '" style="--rc:' + r.c + '"><i style="width:' + d[0] * 12 + 'px;height:' + d[1] * 12 + 'px"></i>' + e(X, r.n) + '</button>'; }).join('') : '<span class="muted small">' + S(X, 'fpAllIn') + '</span>') + '</div>';
+    }
     var met = c.rules.filter(rule).length;
-    h += '<h5>' + S(X, 'wishes') + ' <small class="muted">' + S(X, 'met', [met, c.rules.length]) + '</small></h5><ul class="fpw">' + c.rules.map(function(u){ var ok = rule(u); return '<li class="' + (ok ? 'ok' : '') + '">' + X.icon(ok ? 'check' : 'x') + e(X, u.n) + '</li>'; }).join('') + '</ul>';
-    if(msg) h += '<p class="fbk">' + msg + '</p>';
+    h += '<h5>' + S(X, 'wishes') + ' <small class="muted">' + S(X, 'met', [met, c.rules.length]) + '</small></h5><ul class="fpw">' + c.rules.map(function(u){ var ok = rule(u), wait = !fin && open(u);
+      return '<li class="' + (ok ? 'ok' : wait ? 'wait' : '') + '">' + (wait ? '<i class="fpo"></i>' : X.icon(ok ? 'check' : 'x')) + e(X, u.n) + '</li>'; }).join('') + '</ul>';
     if(!fin) h += '<div class="gact"><button type="button" class="btn' + (met === c.rules.length ? ' pri' : '') + '" data-f>' + S(X, 'fin') + '</button></div>';
     el.innerHTML = h + '</div></div>';
+    msg = ''; bad = false;
+  }
+  // The preview: the squares the room would take, green if it fits, red if not.
+  function show(r, p, ok){ var g = el.querySelector('.fpshow'); if(!g) return; if(!p){ g.hidden = true; return; } g.hidden = false; g.className = 'fpshow' + (ok ? '' : ' no'); g.style.cssText = area(p, dims(r)); }
+  function put(r, p){ at[r.id] = p; sel = r.id; }
+  function turn(){
+    var r = R(sel), p = at[sel], d = dims(r); rot[sel] = !rot[sel];
+    if(!p) return;
+    var n = dims(r), q = near(r, p[0] + (d[0] - n[0]) / 2, p[1] + (d[1] - n[1]) / 2, 1.5);
+    if(q) at[sel] = q; else { rot[sel] = !rot[sel]; say('fpNoTurn'); }
   }
   function finish(){ fin = true; sel = null; var met = c.rules.filter(rule).length; if(met === c.rules.length) X.confetti(el); draw(); done('<p class="big2">' + met + ' / ' + c.rules.length + '</p><p>' + S(X, 'met', [met, c.rules.length]) + '</p>'); }
   el.onclick = function(ev){
-    if(fin) return; msg = '';
-    var p = ev.target.closest('[data-pick]'); if(p){ sel = sel === p.dataset.pick ? null : p.dataset.pick; draw(); return; }
-    var pr = ev.target.closest('[data-room]'); if(pr){ sel = pr.dataset.room; draw(); return; }
-    if(ev.target.closest('[data-rot]') && sel){ var r = R(sel); rot[sel] = !rot[sel]; if(at[sel] && !fits(r, at[sel])){ rot[sel] = !rot[sel]; msg = S(X, 'noFit'); } draw(); return; }
+    if(swallow){ swallow = false; return; }
+    if(fin) return;
+    var b = ev.target.closest('[data-room]'); if(b){ sel = sel === b.dataset.room ? null : b.dataset.room; draw(); return; }
+    if(ev.target.closest('[data-rot]') && sel){ turn(); draw(); return; }
     if(ev.target.closest('[data-rm]') && sel){ delete at[sel]; draw(); return; }
     if(ev.target.closest('[data-f]')){ finish(); return; }
-    var cl = ev.target.closest('[data-x]'); if(cl){ if(!sel){ msg = S(X, 'placeFirst'); draw(); return; } var r2 = R(sel), q = [+cl.dataset.x, +cl.dataset.y];
-      if(fits(r2, q)){ at[sel] = q; sel = null; } else msg = S(X, 'noFit'); draw(); }
+    var q = ev.target.closest('[data-x]'); if(!q) return;
+    if(!sel){ say('placeFirst'); draw(); return; }
+    var r = R(sel), p = forTap(r, [+q.dataset.x, +q.dataset.y]);
+    if(p) put(r, p); else say(r.ww === r.hh ? 'noFit' : 'fpNoFitTurn');
+    draw();
   };
+  // Where the dragged room would land: its top-left corner in squares, null when it is held outside the plan.
+  function aim(ev){
+    var g = el.querySelector('.fpgrid'), b = g.getBoundingClientRect(), cw = g.clientWidth / W, d = dims(D.r);
+    var fx = (ev.clientX - D.ox * cw - b.left - g.clientLeft) / cw, fy = (ev.clientY - D.oy * cw - b.top - g.clientTop) / cw, mx = fx + d[0] / 2, my = fy + d[1] / 2;
+    if(mx < 0 || my < 0 || mx > W || my > H) return null;
+    fx = Math.max(0, Math.min(W - d[0], fx)); fy = Math.max(0, Math.min(H - d[1], fy));
+    var p = near(D.r, fx, fy, .95);
+    return p ? {p:p, ok:true} : {p:[Math.round(fx), Math.round(fy)], ok:false};
+  }
+  function drop(){ if(D && D.g) D.g.remove(); D = null; document.body.classList.remove('dnd-on'); }
+  el.onpointerdown = function(ev){
+    swallow = false;
+    if(fin || D || ev.button > 0) return;
+    var b = ev.target.closest('.fpg [data-room]'); if(b) D = {r:R(b.dataset.room), b:b, id:ev.pointerId, x:ev.clientX, y:ev.clientY};
+  };
+  el.onpointermove = function(ev){
+    if(!D){ // a mouse over the plan with a room picked: show where a click would put it
+      if(!sel || fin || ev.pointerType !== 'mouse') return;
+      var q = ev.target.closest('.fpg [data-x]'), r = R(sel), p = q && forTap(r, [+q.dataset.x, +q.dataset.y]);
+      show(r, p, true); return; }
+    if(ev.pointerId !== D.id) return;
+    var g = el.querySelector('.fpgrid'); if(!g){ drop(); return; }
+    if(!D.g){
+      if(Math.abs(ev.clientX - D.x) + Math.abs(ev.clientY - D.y) < 6) return;
+      var cw = g.clientWidth / W, d = dims(D.r), b = D.b.getBoundingClientRect(), placed = D.b.classList.contains('fpr');
+      D.ox = placed ? (D.x - b.left) / cw : d[0] / 2; D.oy = placed ? (D.y - b.top) / cw : d[1] / 2; D.cw = cw;
+      D.g = document.createElement('div'); D.g.className = 'fpr fpdrag'; D.g.textContent = X.tx(D.r.n);
+      D.g.style.cssText = '--rc:' + D.r.c + ';width:' + d[0] * cw + 'px;height:' + d[1] * cw + 'px';
+      document.body.appendChild(D.g); D.b.classList.add('fpsrc'); document.body.classList.add('dnd-on');
+      try { el.setPointerCapture(D.id); } catch(err){}
+    }
+    ev.preventDefault();
+    D.g.style.transform = 'translate(' + (ev.clientX - D.ox * D.cw) + 'px,' + (ev.clientY - D.oy * D.cw) + 'px)';
+    var a = aim(ev); show(D.r, a && a.p, a && a.ok);
+  };
+  el.onpointerup = function(ev){
+    if(!D || ev.pointerId !== D.id) return;
+    if(!D.g){ D = null; return; } // a plain tap: onclick takes it
+    var a = aim(ev), r = D.r, hit; drop(); swallow = true;
+    if(!a) { if(at[r.id]) delete at[r.id]; sel = null; }
+    else if(a.ok) put(r, a.p);
+    else { sel = r.id; hit = clash(r, a.p); if(hit) say('fpClash', e(X, hit.n)); else say('noFit'); }
+    draw();
+  };
+  el.onpointercancel = function(ev){ if(D && ev.pointerId === D.id){ var g = D.g; drop(); if(g) draw(); } };
+  el.onpointerleave = function(){ if(!D && sel && !fin) show(null, null); };
   draw();
 };
 

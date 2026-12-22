@@ -25,16 +25,23 @@
 .rhsay{font-style:italic;font-weight:600;margin:8px 0}
 .rhl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.rhl button{display:grid;gap:2px;padding:6px 4px;min-height:56px}.rhl small{font-size:11.5px;font-weight:600;opacity:.8}
 /* floorplan */
-.fpg{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start}
+.fpg{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:22px;align-items:start;user-select:none;-webkit-user-select:none}
 .fplan{display:grid;gap:4px;justify-items:center}
 .fpedge{font-size:12px;font-weight:700;color:var(--mute);padding:2px 8px;border-radius:6px;background:var(--card2)}.fpedge.bottom{background:color-mix(in srgb,var(--yel) 30%,var(--card))}
-.fpgrid{display:grid;gap:0;border:3px solid var(--ink);border-radius:4px;background:var(--card);position:relative}
-.fpc{border:1px dashed var(--line);background:none;padding:0;min-height:0}.fpc.door{background:color-mix(in srgb,var(--acc,#2c62e3) 12%,transparent)}.fpc small{font-size:9.5px;font-weight:700;color:var(--mute)}
-.fpr{z-index:1;margin:2px;border:2px solid color-mix(in srgb,var(--rc) 70%,#000);border-radius:4px;background:color-mix(in srgb,var(--rc) 35%,var(--card));font:700 12.5px Figtree,sans-serif;color:var(--ink);padding:2px}
-.fptray{display:flex;flex-wrap:wrap;gap:6px}
-.fpchip{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:14px}
+.fpgrid{display:grid;gap:0;width:100%;box-sizing:content-box;max-width:calc(100% - 6px);border:3px solid var(--ink);border-radius:4px;background:var(--card);position:relative}
+.fpc{border:1px dashed var(--line);background:none;padding:0;min-width:0;min-height:0;cursor:pointer}.fpc small{font-size:10.5px;font-weight:700;color:var(--mute)}
+.fpdoor{z-index:3;justify-self:start;width:7px;margin:4px 0 4px -5px;border-radius:3px;background:var(--acc,#2c62e3);pointer-events:none}
+.fpr{z-index:1;min-width:0;min-height:0;margin:2px;border:2px solid color-mix(in srgb,var(--rc) 70%,#000);border-radius:4px;background:color-mix(in srgb,var(--rc) 35%,var(--card));font:700 13.5px/1.15 Figtree,sans-serif;color:var(--ink);padding:2px;cursor:grab;touch-action:none}
+.fpr.on{box-shadow:0 0 0 3px var(--yel)}.fpr[disabled]{cursor:default;opacity:1}
+.fpshow{z-index:2;margin:2px;border-radius:4px;pointer-events:none;border:3px solid var(--mint);background:color-mix(in srgb,var(--mint) 25%,transparent)}.fpshow.no{border-color:var(--coral);background:color-mix(in srgb,var(--coral) 25%,transparent)}.fpshow[hidden]{display:none}
+.fpdrag{position:fixed;left:0;top:0;z-index:1000;margin:0;box-sizing:border-box;display:grid;place-items:center;text-align:center;pointer-events:none;opacity:.88;box-shadow:0 8px 20px rgba(0,0,0,.25)}.fpsrc{opacity:.35}
+.fphint{min-height:2.7em;margin:6px 0 0;font-size:14.5px;line-height:1.35;font-weight:600;color:var(--mute);text-align:center}.fphint.bad{color:#a3231a}
+.fpact{display:flex;gap:8px}
+.fptray{display:flex;flex-wrap:wrap;gap:8px;min-height:44px;margin-bottom:12px}
+.fpchip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:14.5px;cursor:grab;touch-action:none}
 .fpchip i{display:inline-block;border-radius:2px;background:color-mix(in srgb,var(--rc) 45%,var(--card));border:1.5px solid color-mix(in srgb,var(--rc) 70%,#000)}
-.fpchip.on{border-color:var(--ink);box-shadow:0 0 0 2px var(--yel)}.fpchip.placed{opacity:.55}
+.fpchip.on{border-color:var(--ink);box-shadow:0 0 0 2px var(--yel)}
+.fpo{flex:none;width:12px;height:12px;margin:2px;border-radius:50%;border:2px solid var(--line)}
 .fpw{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:14.5px}.fpw li{display:flex;gap:6px;align-items:center;color:var(--mute)}.fpw li .ic{width:16px;height:16px;color:var(--coral)}.fpw li.ok{color:var(--ink);font-weight:700}.fpw li.ok .ic{color:var(--mint)}
 @media(max-width:760px){.fpg{grid-template-columns:1fr}}
 /* data */
