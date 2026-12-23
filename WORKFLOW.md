@@ -1,4 +1,4 @@
-# How we work on Vad passar mig?
+# How we work on Framtidskompassen
 
 The goal: as little process as possible, while nothing ever gets lost and anyone can see what changed and why.
 (Same way of working as Språkvind, Dec 2026.)
@@ -54,6 +54,13 @@ The YH page lists programmes from Skolverket's open Susa-navet API, also fetched
    commits the raw files to `out/raw/`.
 2. Run `python3 tools/build_yh.py <that out/raw folder>`: it writes `content/admissions/yh.json` and prints which common
    programmes match no profession. Matching rules: `content/admissions/match_yh.json`.
+
+## Refreshing the university entry requirements (once a year, after the new programmes are in)
+
+1. Push a commit to `data/yh` with `[uni]` in its message: the same workflow runs `tools/fetch_uni.py` instead (about 12
+   minutes) and commits the raw files to `out/uni/`.
+2. Run `python3 tools/build_req.py <that out/uni folder>` after `programs.json` is up to date: it writes
+   `content/admissions/req.json` and prints which programmes have no requirements.
 
 ## What every change must keep true
 

@@ -1,4 +1,4 @@
-# Vad passar mig?
+# Framtidskompassen
 
 A career-exploration game for Swedish 16–19-year-olds. Swedish first, English second.
 Start with your Kompass (how you think, your free time, later on), explore job families, swipe through the deck, keep a

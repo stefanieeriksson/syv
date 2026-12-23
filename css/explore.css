@@ -221,11 +221,10 @@
 .f2st{display:flex;align-items:center;gap:8px;margin:0;font:700 16px var(--fd,'Bricolage Grotesque'),sans-serif}
 .f2st i{width:12px;height:12px;border-radius:50%;background:var(--sc)}
 @media(max-height:700px){.f2stick{position:static}}
-/* YRKESFAMILJER 3 and 4: the graph with the areas beside it, as a legend (3) that unfolds into jobs (4) */
-.f3grid{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:16px;align-items:start}
+/* YRKESFAMILJER 5: the graph with the areas beside it, as a legend that unfolds into jobs */
+.f3grid{display:grid;gap:16px}
 .f3grid.v4{grid-template-columns:minmax(0,3fr) minmax(220px,1fr);align-items:stretch}
 .f3grid .fwrap{margin:0}
-.fdot circle{fill:var(--sc);stroke:var(--card);stroke-width:2}
 .f3side{display:flex;flex-direction:column;min-width:0}
 .f3leg{display:grid;gap:2px;align-content:start}
 .f3a button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:6px 10px;border:0;border-radius:10px;background:none;color:var(--ink);font:700 15px/1.2 var(--fb,'Figtree'),sans-serif;text-align:left;cursor:pointer}

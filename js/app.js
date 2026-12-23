@@ -22,7 +22,7 @@ const UI = {
  'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['A B C D byter utseende på allt, 1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','A B C D switch the look of everything, 1 2 3 ... switch a single page. Hidden keeps what you picked.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],
  'sk.original':['Original','Original'],'sk.tidtabell':['Tidtabell','Timetable'],'sk.nord':['Nord','Nord'],'sk.kvall':['Kväll','Evening'],
  'wv.steg':['Tre steg','Three steps'],'wv.fraga':['En fråga: kort','One question: cards'],'wv.fragb':['En fråga: med truten','One question: with the gull'],'wv.fragc':['En fråga: kortlek','One question: a hand of cards'],'wv.bro':['Bron','The bridge'],
- 'w.t':['Vad passar mig?','What suits me?'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
+ 'w.t':['Framtidskompassen','Framtidskompassen'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
  'w.now':['Kompass','Compass'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
  'w.exp':['Utforska','Explore'],'w.expT':['Yrken som hänger ihop, svep, och spela en dag på jobbet.','Jobs that hang together, swiping, and playing a day at work.'],
  'w.gap':['Vägen dit','The way there'],'w.gapT':['Dina betyg mot förra årets antagning. Var kommer du in, och vad saknas?','Your grades against last year\'s admissions. Where do you get in, and what is missing?'],
@@ -30,12 +30,12 @@ const UI = {
  'w.g1':['Hej! Jag är {0}, en trut. Jag har sett många jobb uppifrån.','Hi! I am {0}, a gull. I have seen a lot of jobs from above.'],'w.g2':['Ingen här kommer att säga åt dig vad du ska bli. Men vi kan ta reda på vad du verkar gilla, och hur du tar dig dit.','Nobody here will tell you what to become. But we can find out what you seem to like, and how to get there.'],'w.g3':['Börjar vi med dig?','Shall we start with you?'],'w.gGo':['Kör!','Let\'s go!'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
- 'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],'nav.yh':['YH','YH'],
+ 'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep (Ja eller nej)','Swipe (Yes or no)'],'x.match':['Min matchning','My match'],
  'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.3e':['Din vägg, steg för steg','Your wall, step by step'],'nv.3f':['Din vägg som profil','Your wall as a profile'],'fv.2':['Fast karta, flera utbildningar','Sticky map, several educations'],'f2.tap':['Välj en eller flera utbildningar så lyser deras yrken upp i kartan.','Pick one or more educations and their jobs light up in the map.'],'f2.close':['Stäng','Close'],
- 'fv.3':['Karta med områden till höger','Graph with the areas on the right'],'fv.4':['Stor karta, områden att fälla ut','Big graph, areas to unfold'],'fv.5':['Kompakt karta som zoomar in','Compact graph that zooms in'],'f5.tap':['Fäll ut ett eller två områden så zoomar kartan in.','Unfold one or two areas and the map zooms in.'],'f3.tap':['Tryck på ett område eller en utbildning så lyser yrkena upp i kartan.','Tap an area or an education and its jobs light up in the map.'],'f4.tap':['Fäll ut ett område så lyser dess yrken upp i kartan.','Unfold an area and its jobs light up in the map.'],
+ 'fv.5':['Kompakt karta som zoomar in','Compact graph that zooms in'],'f5.tap':['Fäll ut ett eller två områden så zoomar kartan in.','Unfold one or two areas and the map zooms in.'],
  'f4.done':['Dagen är spelad','Day played'],'f4.todo':['Dag att spela','Day to play'],'f4.count':['{0} av {1} dagar spelade','{0} of {1} days played'],'f4.open':['Fäll ut alla','Unfold all'],'f4.fold':['Fäll ihop alla','Fold all'],
- 'set.fam':['Yrkesfamiljer','Job families'],'fv.0':['Som förut','As before'],'fv.1':['Område + utbildningar','Area + educations'],'set.top':['Översikt','Overview'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
+ 'set.fam':['Yrkesfamiljer','Job families'],'fv.0':['Som förut','As before'],'fv.1':['Område + utbildningar','Area + educations'],'set.way':['Vägen dit','The way there'],'yv.0':['Bara högskolan','University only'],'yv.1':['Två flikar','Two tabs'],'yv.2':['En gemensam lista','One combined list'],'yv.3':['Gemensam lista med behörighet','Combined list with entry requirements'],'set.top':['Översikt','Overview'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
  'nav.top':['Översikt','Overview'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
  'f1.flt':['Visar','Showing'],'f1.clear':['Visa alla','Show all'],'f1.areas':['Område','Area'],'f1.list':['Grupper','Groups'],'f1.byA':['Område','Area'],'f1.byE':['Utbildning','Education'],'f1.tapA':['Tryck på ett område för att lysa upp det i kartan.','Tap an area to light it up in the map.'],'f1.tapE':['Tryck på en utbildning för att se vilka yrken den leder till.','Tap an education to see which jobs it leads to.'],'f1.more':['och {0} dörrar till utanför kartan','and {0} more doors outside the map'],
  't1.st':['Stjärnmärkta','Starred'],'t1.sort':['Sortera','Sort'],'t1.sFit':['Intresse','Interest'],'t1.sArea':['Område','Area'],'t1.sEdu':['Utbildning','Education'],'t1.areas':['Områden','Areas'],'t1.allA':['Alla','All'],'t1.other':['Andra vägar in','Other ways in'],'t1.pinT':['Dina stjärnor','Your stars'],'t1.pinN':['Tryck på stjärnan vid ett yrke för att spara det här uppe.','Tap the star by a job to keep it up here.'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
@@ -208,6 +208,7 @@ function route(){
   { const tt = $('#toast'); if(tt) tt.classList.remove('on'); }
   const h = (location.hash || '#nu').slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
+  if(v === 'yh'){ if(window.wayTab) window.wayTab('yh'); location.replace('#vagen'); return; } // the YH page became a tab in Vägen dit
   V = v;
   document.querySelectorAll('[data-v]').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'utforska' && ['familjer', 'swipe', 'job', 'day'].includes(v)); if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const view = $('#view');
@@ -219,7 +220,6 @@ function route(){
   else if(v === 'nu') view.innerHTML = vNu();
   else if(v === 'familjer') view.innerHTML = xtabs('familjer') + vFam();
   else if(v === 'vagen') view.innerHTML = vGap();
-  else if(v === 'yh') view.innerHTML = vYh();
   else if(v === 'overview') view.innerHTML = vOver();
   else if(v === 'pet') view.innerHTML = sideHTML(true);
   else if(v === 'job' && ALL[arg]){ S.seen[arg] = 1; save(); view.innerHTML = vJob(arg); }
@@ -804,7 +804,7 @@ function vFam2(){
   top += '<div class="panel fwrap">' + famSVG(G, lab) + '</div>';
   return '<div class="f2stick">' + top + '</div>' + fam2Groups(eg);
 }
-function fam2Groups(eg){ // the groups below the graph, by area or education (versions 2 and 3)
+function fam2Groups(eg){ // the groups below the graph, by area or education
   const order = Object.keys(N.sectors);
   let h = '<section class="sec f1list"><div class="f1head"><h2 class="h2">' + t('f1.list') + '</h2><div class="seg">' + [['a', 'f1.byA'], ['e', 'f1.byE']].map(x => '<button type="button" data-f1l="' + x[0] + '" aria-pressed="' + (FL === x[0]) + '">' + t(x[1]) + '</button>').join('') + '</div></div>';
   if(FL === 'a'){
@@ -825,62 +825,15 @@ function famFilter2(){
   svg.querySelectorAll('[data-n]').forEach(g => g.classList.toggle('in', inN[+g.dataset.n]));
   svg.querySelectorAll('[data-e]').forEach(l => l.classList.toggle('in', inN[+l.dataset.a] && inN[+l.dataset.b]));
 }
-// Versions 3 and 4: the graph without area labels (each area keeps a small dot where its lines meet) and with the jobs
-// spread so no names overlap; the areas are a legend on the right that lights up its jobs (FA, several at a time).
-// 3: legend + the same groups below as in 2, nothing sticky. 4: the graph takes three quarters of the width and the
-// legend unfolds into the area's jobs, marked when their day is played; no groups below.
+// Version 5: the areas are a legend beside the graph that unfolds into the area's jobs, marked when their day is played (FA: the open ones).
 let FA = [];
-const FSIZE = {3:{W:1000, H:900, r:[21, 15], fs:[13, 11.5]}, 4:{W:920, H:940, r:[20, 14], fs:[12.5, 11.5]}}; // about the size on a laptop, so the names stay readable
 // A long name goes on two lines, split at the space or hyphen nearest the middle.
 function famLines(s){
   if(s.length < 17) return [s];
   let at = -1; for(let i = 3; i < s.length - 3; i++) if((s[i] === ' ' || s[i] === '-') && (at < 0 || Math.abs(i - s.length / 2) < Math.abs(at - s.length / 2))) at = i;
   return at < 0 ? [s] : [s.slice(0, s[at] === '-' ? at + 1 : at), s.slice(at + 1)];
 }
-function famSpread(G0, z){
-  const ns = G0.nodes.map(n => { const o = Object.assign({}, n, {x:n.x / 1200 * z.W, y:n.y / 660 * z.H}), p = n.play ? 0 : 1;
-    if(n.k === 'hub'){ o.w = 9; o.up = o.dn = 9; return o; }
-    o.r = z.r[p]; o.fs = z.fs[p]; o.ln = famLines(ALL[n.id].t);
-    o.w = Math.max(o.r + 3, Math.max(...o.ln.map(l => l.length)) * o.fs * .305 + 4); o.up = o.r + 3; o.dn = o.r + 8 + o.ln.length * o.fs * 1.12; return o; }); // w: half the width, up and dn: from the middle
-  const clamp = n => { n.x = Math.max(n.w + 4, Math.min(z.W - n.w - 4, n.x)); n.y = Math.max(n.up + 4, Math.min(z.H - n.dn - 4, n.y)); };
-  const jobs = ns.filter(n => n.k === 'job'), areas = {}; jobs.forEach(n => (areas[n.sec] = areas[n.sec] || []).push(n));
-  const mid = (m, k) => m.reduce((a, n) => a + n[k], 0) / m.length;
-  let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647; // the same picture every time
-  for(let it = 0; it < 6000; it++){
-    const pull = Math.max(.12, 1 - it / 500) * (it < 3000 ? 1 : 0); // areas and linked jobs keep together while there is room to find
-    if(pull){
-      Object.keys(areas).forEach(k => { const m = areas[k], x = mid(m, 'x'), y = mid(m, 'y'); m.forEach(n => { n.x += (x - n.x) * .02 * pull; n.y += (y - n.y) * .02 * pull; }); });
-      G0.edges.forEach(e => { const a = ns[e.a], b = ns[e.b]; if(e.w === 'x' || a.k === 'hub' || b.k === 'hub') return; const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, f = Math.max(0, d - 80) / d * .02 * pull; a.x += dx * f; a.y += dy * f; b.x -= dx * f; b.y -= dy * f; });
-    }
-    let hit = 0;
-    for(let i = 0; i < jobs.length; i++) for(let k = i + 1; k < jobs.length; k++){
-      const a = jobs[i], b = jobs[k], gap = a.sec === b.sec ? 4 : pull ? 14 : 4, dx = b.x - a.x, dy = (b.y + (b.dn - b.up) / 2) - (a.y + (a.dn - a.up) / 2);
-      const ox = a.w + b.w + gap - Math.abs(dx), oy = (a.up + a.dn + b.up + b.dn) / 2 + gap - Math.abs(dy);
-      if(ox <= 0 || oy <= 0) continue; if(ox > .5 && oy > .5) hit++;
-      if((ox < oy) !== (!pull && rnd() < .06)){ const s = (dx < 0 ? -1 : 1) * ox * .3; a.x -= s; b.x += s; } else { const s = (dy < 0 ? -1 : 1) * oy * .3; a.y -= s; b.y += s; } // now and then the other way, so nothing gets stuck
-    }
-    jobs.forEach(clamp); if(!hit && !pull) break;
-  }
-  // the area's dot: the free spot nearest the middle of the jobs it is linked to
-  ns.forEach((n, i) => { if(n.k !== 'hub') return; const m = G0.edges.filter(e => e.a === i || e.b === i).map(e => ns[e.a === i ? e.b : e.a]); if(!m.length) return;
-    const x = mid(m, 'x'), y = mid(m, 'y'); let best = 1e9;
-    for(let px = 14; px < z.W - 14; px += 6) for(let py = 14; py < z.H - 14; py += 6){ const d = Math.hypot(px - x, py - y); if(d < best && jobs.every(o => Math.abs(px - o.x) > o.w + 9 || py < o.y - o.up - 9 || py > o.y + o.dn + 9)){ best = d; n.x = px; n.y = py; } } });
-  return Object.assign({}, G0, {nodes:ns, z});
-}
-function famG(){
-  const key = famKey(), G = FCACHE[key] || (FCACHE[key] = famLayout(famData(LK.famv === '0' ? FM : 'area', FP))), z = FSIZE[LK.famv];
-  return z ? FCACHE[key + '/' + LK.famv] || (FCACHE[key + '/' + LK.famv] = famSpread(G, z)) : G;
-}
-function famSVG3(G){
-  const f = x => x.toFixed(1), sc = n => '--sc:' + N.sectors[n.sec].c + ';--sd:' + N.sectors[n.sec].d;
-  let h = '<svg class="fgraph" viewBox="0 0 ' + G.z.W + ' ' + G.z.H + '" role="img" aria-label="' + esc(t('fam.t')) + '"><g class="fe">' + G.edges.map((e, i) => { const a = G.nodes[e.a], b = G.nodes[e.b]; return '<line data-e="' + i + '" data-a="' + e.a + '" data-b="' + e.b + '" class="w' + e.w + '" x1="' + f(a.x) + '" y1="' + f(a.y) + '" x2="' + f(b.x) + '" y2="' + f(b.y) + '"/>'; }).join('') + '</g><g class="fnodes">';
-  h += G.nodes.map((n, i) => n.k === 'hub' ? '<g class="fh fdot" data-n="' + i + '" transform="translate(' + f(n.x) + ',' + f(n.y) + ')" style="' + sc(n) + '"><title>' + esc(n.label) + '</title><circle r="7"/></g>' : '').join('');
-  h += G.nodes.map((n, i) => { if(n.k !== 'job') return ''; const j = ALL[n.id], r = n.r;
-    return '<a href="#job-' + n.id + '" class="fn' + (n.play ? ' pl' : '') + '" data-n="' + i + '" data-job="' + n.id + '" aria-label="' + esc(j.t) + '" transform="translate(' + f(n.x) + ',' + f(n.y) + ')" style="' + sc(n) + '"><circle r="' + r + '"/>' + A.job(j.art, j.sec).replace('<svg ', '<svg x="' + (-r * .8) + '" y="' + (-r * .8) + '" width="' + (r * 1.6) + '" height="' + (r * 1.6) + '" ') +
-      '<text style="font-size:' + n.fs + 'px">' + n.ln.map((l, k) => '<tspan x="0" y="' + f(r + 3 + n.fs * (.9 + k * 1.12)) + '">' + esc(l) + '</tspan>').join('') + '</text></a>'; }).join('');
-  return h + '</g></svg>';
-}
-// Version 5: compact like 2, with 4's foldable areas. Names show only where there is room; pointing at a job lifts it, its
+// Its graph is compact like 2's. Names show only where there is room; pointing at a job lifts it, its
 // links and its neighbours' names without dimming the rest; one or two open areas zoom the graph in, so more names fit.
 // Links: how well two jobs belong together, from everything the professions say about each other (fam5G).
 const F5W = 1000, F5H = 700;
@@ -953,34 +906,24 @@ function bindFam5(svg){
   const leg = $('.f3leg'); leg.addEventListener('mouseover', e => { const a = e.target.closest('[data-fj]'); light(a && svg.querySelector('[data-job="' + a.dataset.fj + '"]')); }); leg.addEventListener('mouseleave', clear);
 }
 const areaJobs = sc => Object.keys(ALL).filter(id => ALL[id].sec === sc && (!FP || N.jobs[id]));
-function vFam34(){
-  const five = LK.famv === '5', four = five || LK.famv === '4', eg = eduGroups(), order = Object.keys(N.sectors).filter(sc => areaJobs(sc).length);
-  FA = FA.filter(sc => order.includes(sc)); F2 = F2.filter(i => eg[i]);
-  const now = FA.map(sc => tx(N.sectors[sc].n)).concat(four ? [] : F2.map(i => eg[i].label));
+function vFam5(){
+  const order = Object.keys(N.sectors).filter(sc => areaJobs(sc).length);
+  FA = FA.filter(sc => order.includes(sc));
+  const now = FA.map(sc => tx(N.sectors[sc].n));
   let h = ptitle(t('fam.t'), t('fam.l'), altDots('fam', 'nudots'));
-  h += '<div class="f2bar"><span class="f2now">' + (now.length ? t('f1.flt') + ': <b>' + now.map(esc).join(', ') + '</b>' : '<span class="muted">' + t(five ? 'f5.tap' : four ? 'f4.tap' : 'f3.tap') + '</span>') + '</span>' + (now.length ? '<button type="button" class="btn sm" data-f3x>' + t('f1.clear') + ' ×</button>' : '') + '<label class="fpl"><input type="checkbox" data-fp' + (FP ? ' checked' : '') + '> ' + t('fam.play') + '</label></div>';
-  h += '<div class="f3grid' + (four ? ' v4' : '') + '"><div class="panel fwrap">' + (five ? fam5SVG(fam5G()) : famSVG3(famG())) + '</div><aside class="f3side"><div class="f3leg" aria-label="' + esc(t('f1.areas')) + '">';
+  h += '<div class="f2bar"><span class="f2now">' + (now.length ? t('f1.flt') + ': <b>' + now.map(esc).join(', ') + '</b>' : '<span class="muted">' + t('f5.tap') + '</span>') + '</span>' + (now.length ? '<button type="button" class="btn sm" data-f3x>' + t('f1.clear') + ' ×</button>' : '') + '<label class="fpl"><input type="checkbox" data-fp' + (FP ? ' checked' : '') + '> ' + t('fam.play') + '</label></div>';
+  h += '<div class="f3grid v4"><div class="panel fwrap">' + fam5SVG(fam5G()) + '</div><aside class="f3side"><div class="f3leg" aria-label="' + esc(t('f1.areas')) + '">';
   h += order.map(sc => { const s = N.sectors[sc], on = FA.includes(sc), jobs = areaJobs(sc), pl = jobs.filter(id => N.jobs[id]), dn = pl.filter(doneOf).length;
-    let r = '<div class="f3a' + (on ? ' on' : '') + '" style="--sc:' + s.c + '"><button type="button" data-f3a="' + sc + '" ' + (four ? 'aria-expanded' : 'aria-pressed') + '="' + on + '"><i></i><b>' + esc(tx(s.n)) + '</b>' + (four && pl.length ? '<small title="' + esc(t('f4.count', [dn, pl.length])) + '">' + dn + '/' + pl.length + '</small>' : '') + '</button>';
-    if(four && on) r += '<ul>' + jobs.map(id => { const p = N.jobs[id], d = p && doneOf(id); return '<li><a href="#job-' + id + '" data-fj="' + id + '">' + thumb(id, 'xs') + '<span>' + esc(ALL[id].t) + '</span>' + (p ? '<em class="' + (d ? 'dn' : '') + '" title="' + esc(t(d ? 'f4.done' : 'f4.todo')) + '">' + ic(d ? 'check' : 'play') + '<span class="sr">' + t(d ? 'f4.done' : 'f4.todo') + '</span></em>' : '') + '</a></li>'; }).join('') + '</ul>';
+    let r = '<div class="f3a' + (on ? ' on' : '') + '" style="--sc:' + s.c + '"><button type="button" data-f3a="' + sc + '" aria-expanded="' + on + '"><i></i><b>' + esc(tx(s.n)) + '</b>' + (pl.length ? '<small title="' + esc(t('f4.count', [dn, pl.length])) + '">' + dn + '/' + pl.length + '</small>' : '') + '</button>';
+    if(on) r += '<ul>' + jobs.map(id => { const p = N.jobs[id], d = p && doneOf(id); return '<li><a href="#job-' + id + '" data-fj="' + id + '">' + thumb(id, 'xs') + '<span>' + esc(ALL[id].t) + '</span>' + (p ? '<em class="' + (d ? 'dn' : '') + '" title="' + esc(t(d ? 'f4.done' : 'f4.todo')) + '">' + ic(d ? 'check' : 'play') + '<span class="sr">' + t(d ? 'f4.done' : 'f4.todo') + '</span></em>' : '') + '</a></li>'; }).join('') + '</ul>';
     return r + '</div>'; }).join('');
-  h += '</div>' + (four ? '<button type="button" class="f4all" data-f4all>' + t(FA.length === order.length ? 'f4.fold' : 'f4.open') + '</button><p class="f3key"><em class="dn">' + ic('check') + '</em>' + t('f4.done') + '</p><p class="f3key"><em>' + ic('play') + '</em>' + t('f4.todo') + '</p>' : '') + '<p class="f3key"><i class="fbig"></i>' + t('fam.big') + '</p></aside></div>';
-  return four ? h : h + fam2Groups(eg);
-}
-function famFilter3(){
-  const svg = $('.fgraph'); if(!svg) return;
-  const eg = eduGroups(), G = famG(), on = new Set(); if(LK.famv === '3') F2.forEach(i => eg[i] && eg[i].jobs.forEach(id => on.add(id)));
-  FA.forEach(sc => areaJobs(sc).forEach(id => on.add(id)));
-  const jobs = G.nodes.filter(n => n.k === 'job'); svg.classList.toggle('flt', on.size > 0 && jobs.some(n => !on.has(n.id)));
-  const inN = G.nodes.map(n => n.k === 'job' ? on.has(n.id) : FA.includes(n.sec));
-  svg.querySelectorAll('[data-n]').forEach(g => g.classList.toggle('in', inN[+g.dataset.n]));
-  svg.querySelectorAll('[data-e]').forEach(l => l.classList.toggle('in', inN[+l.dataset.a] && inN[+l.dataset.b]));
+  return h + '</div><button type="button" class="f4all" data-f4all>' + t(FA.length === order.length ? 'f4.fold' : 'f4.open') + '</button><p class="f3key"><em class="dn">' + ic('check') + '</em>' + t('f4.done') + '</p><p class="f3key"><em>' + ic('play') + '</em>' + t('f4.todo') + '</p><p class="f3key"><i class="fbig"></i>' + t('fam.big') + '</p></aside></div>';
 }
 document.addEventListener('click', e => {
-  if(V !== 'familjer' || !['3', '4', '5'].includes(LK.famv)) return;
+  if(V !== 'familjer' || LK.famv !== '5') return;
   const a = e.target.closest('[data-f3a]'), side = $('.f3leg'), top = side ? side.scrollTop : 0;
   if(a){ const sc = a.dataset.f3a; FA = FA.includes(sc) ? FA.filter(x => x !== sc) : FA.concat(sc); }
-  else if(e.target.closest('[data-f3x]')){ FA = []; F2 = []; }
+  else if(e.target.closest('[data-f3x]'))FA = [];
   else if(e.target.closest('[data-f4all]')){ const all = Object.keys(N.sectors).filter(sc => areaJobs(sc).length); FA = FA.length === all.length ? [] : all; }
   else return;
   reFam(); if($('.f3leg')) $('.f3leg').scrollTop = top;
@@ -999,7 +942,7 @@ function closeJobModal(){ document.querySelectorAll('.modal.jobm').forEach(m => 
 document.addEventListener('click', e => {
   const jm = document.querySelector('.modal.jobm');
   if(jm && (e.target === jm || e.target.closest('[data-jobx]'))){ closeJobModal(); return; }
-  if(V !== 'familjer' || !['2', '3', '4', '5'].includes(LK.famv)) return;
+  if(V !== 'familjer' || !['2', '5'].includes(LK.famv)) return;
   const a = e.target.closest('a[href^="#job-"]'); if(a && !e.ctrlKey && !e.metaKey){ e.preventDefault(); jobModal(a.getAttribute('href').slice(5)); return; }
   const ed = e.target.closest('[data-f2e]'); if(ed){ const i = +ed.dataset.f2e; F2 = F2.includes(i) ? F2.filter(x => x !== i) : F2.concat(i); reFam(); return; }
   if(e.target.closest('[data-f2x]')){ F2 = []; reFam(); return; }
@@ -1007,7 +950,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => { if(e.key === 'Escape' && document.querySelector('.modal.jobm')) closeJobModal(); });
 function vFam(){
-  if(['3', '4', '5'].includes(LK.famv)) return vFam34();
+  if(LK.famv === '5') return vFam5();
   if(LK.famv === '2') return vFam2();
   if(LK.famv === '1') return vFam1();
   const key = famKey();
@@ -1025,8 +968,7 @@ function reFam(){ const y = window.scrollY; $('#view').innerHTML = xtabs('familj
 function bindFam(){
   const svg = $('.fgraph'); if(!svg) return;
   if(LK.famv === '5'){ bindFam5(svg); return; }
-  const G = famG();
-  if(FSIZE[LK.famv]) famFilter3();
+  const G = FCACHE[famKey()];
   if(LK.famv === '1') famFilter();
   if(LK.famv === '2') famFilter2();
   const clear = () => { svg.classList.remove('hl'); svg.querySelectorAll('.on').forEach(x => x.classList.remove('on')); };
@@ -1046,8 +988,12 @@ document.addEventListener('click', e => {
 document.addEventListener('change', e => { if(V === 'familjer' && e.target.matches('[data-fp]')){ FP = e.target.checked; reFam(); } });
 
 /* ---------- VÄGEN DIT: grades against real admission cut-offs (js/gap.js fills this in, step 3) ---------- */
-function vYh(){ return window.yhView ? window.yhView({S, tx, esc, thumb, ALL, N, LANG, fit}) : ptitle('YH', ''); }
-function vGap(){ return window.gapView ? window.gapView({S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : ptitle(t('gap.t'), t('gap.l')); }
+// Vägen dit: 0 University only (js/gap.js), 1 University and YH as two tabs, 2 both in one list, 3 one list with entry requirements (js/way.js).
+function vGap(){
+  const v = LK.wayv, dots = altDots('way', 'nudots'), ctx = {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit, dots:v === '0' ? dots : ''};
+  if(!window.gapView || !window.wayView) return ptitle(t('gap.t'), t('gap.l'));
+  return v === '0' ? window.gapView(ctx) : window.wayView(ctx, v, dots);
+}
 
 /* ---------- ÖVERSIKT / Overview (route #overview; was "Min matchning" under Utforska, then Topplistan) ---------- */
 // Stars: S.pin {jobId: 1}, set on this page (version 1) and on the job page.
@@ -1153,7 +1099,7 @@ function renderMini(){
 /* ---------- header, profile, language ---------- */
 function renderChrome(){
   document.documentElement.lang = LANG;
-  const nav = [['nu', 'user', 'nav.nu'], ['utforska', 'map', 'nav.exp'], ['overview', 'grid', 'nav.top'], ['vagen', 'pin', 'nav.gap'], ['yh', 'tool', 'nav.yh']];
+  const nav = [['nu', 'user', 'nav.nu'], ['utforska', 'map', 'nav.exp'], ['overview', 'grid', 'nav.top'], ['vagen', 'pin', 'nav.gap']];
   const links = nav.map(n => '<a href="#' + n[0] + '" data-v="' + n[0] + '">' + ic(n[1]) + '<span>' + t(n[2]) + '</span></a>').join('');
   $('#tabs').innerHTML = links;
   $('#profbtn').innerHTML = GEAR;
@@ -1166,7 +1112,7 @@ const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentCol
 const LK = window.LOOK || {skins:['original'], welcomes:['steg'], jobvs:['a'], alts:false, skin:'original', welcome:'steg', jobv:'a', setAlts(){}, setSkin(){}, setWelcome(){}, setJobv(){}, shownWelcome(){ return 'steg'; }, shownJobv(){ return 'a'; }};
 /* ---------- display alternatives: small round pickers, A B C D for the look (global), 1 2 3 ... for one page (local).
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
-const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], jv:['jobvs', 'jobv', 'jv.', 'set.jobv'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], fam:['famvs', 'famv', 'fv.', 'set.fam'], top:['topvs', 'topv', 'tv.', 'set.top']};
+const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], jv:['jobvs', 'jobv', 'jv.', 'set.jobv'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], fam:['famvs', 'famv', 'fv.', 'set.fam'], top:['topvs', 'topv', 'tv.', 'set.top'], way:['wayvs', 'wayv', 'yv.', 'set.way']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
   return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'skin' ? 'ABCDEFGH'[i] : kind === 'wel' && LK.welLab ? LK.welLab[k] : list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
@@ -1198,6 +1144,7 @@ document.addEventListener('click', e => {
     else if(kind === 'nu'){ LK.setNuv(k); reNu(); }
     else if(kind === 'fam'){ LK.setFamv(k); reFam(); }
     else if(kind === 'top'){ LK.setTopv(k); reOver(); }
+    else if(kind === 'way'){ LK.setWayv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }
     return;
   }
   const sg = e.target.closest('.top .sign'); if(sg){ e.preventDefault(); profMenu(false); welcome(); return; }

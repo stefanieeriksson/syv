@@ -1,5 +1,5 @@
 // js/art/art.js: drawings: scene backdrops, icons, the gull, and A.job (the job stickers, read from content/ into window.STICKERS)
-/* Vad passar mig?: drawings. Scene backdrops (400x220), icons (24x24) and the gull. (The workplace buildings were removed with the map, Dec 2026.) Job stickers (100x100) are SVG files in content/professions/. */
+/* Framtidskompassen: drawings. Scene backdrops (400x220), icons (24x24) and the gull. (The workplace buildings were removed with the map, Dec 2026.) Job stickers (100x100) are SVG files in content/professions/. */
 (function(){
 var A = window.ART = {};
 function star(cx, cy, r, n){

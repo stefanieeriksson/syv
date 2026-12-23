@@ -3,7 +3,7 @@
 // tools/build_admissions.py from UHR's statistics; loaded the first time the page opens.
 // app.js calls window.gapView(ctx) to draw the page and window.bindGap() after it is on the page.
 (function () {
-  let DATA = null, MAP = null, LOADING = false, FAIL = '';
+  let DATA = null, MAP = null, LOADING = false, FAIL = '', WAIT = []; // WAIT: who else wants the data (js/way.js)
   const F = { reg: null, sec: '', job: '', q: '', sort: 'job', town: '', star: false }; // filters; reg null = from the player's answers in Kompass; star = only starred programmes
   // Starred programmes are saved in S.pinp ({programme code: 1})
   const pinned = p => !!(C.S.pinp && C.S.pinp[p.c]);
@@ -41,12 +41,13 @@
   const fmt = (v, d) => v == null ? '–' : (C.LANG === 'sv' ? v.toFixed(d).replace('.', ',') : v.toFixed(d));
   const ALLIN = v => v === 'AA' || v === '*';
 
-  function load() {
+  function load(then) {
+    if (then && !DATA) WAIT.push(then);
     if (DATA || LOADING) return;
     LOADING = true;
     const get = f => fetch('content/admissions/' + f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
     Promise.all([get('programs.json'), get('map.json')])
-      .then(d => { DATA = d[0]; MAP = d[1]; }).catch(e => { FAIL = String(e); }).finally(() => { LOADING = false; if (window.location.hash === '#vagen') redraw(); const g = document.getElementById('gjsum'); if (g && DATA) g.innerHTML = jobBox(g.dataset.job); });
+      .then(d => { DATA = d[0]; MAP = d[1]; }).catch(e => { FAIL = String(e); }).finally(() => { LOADING = false; const w = WAIT; WAIT = []; w.forEach(f => f()); if (here()) redraw(); const g = document.getElementById('gjsum'); if (g && DATA) g.innerHTML = jobBox(g.dataset.job); });
   }
   // One group's verdict (BI with the meritvärde, HP with the högskoleprov result) for one programme.
   function verdict(p, g, mine) {
@@ -71,7 +72,7 @@
     const d = xs[xs.length - 1] - xs[0];
     return Math.abs(d) < 0.5 ? 'same' : d > 0 ? 'harder' : 'easier';
   }
-  function spark(p) {
+  function spark(p) { // the last autumns as a small line
     const ys = DATA.terms.map(tm => p.k[tm] && num(p.k[tm].BI));
     const pts = ys.map((v, i) => v == null ? null : [i, v]).filter(Boolean);
     if (pts.length < 2) return '';
@@ -141,7 +142,7 @@
     const S = C.S;
     if (S.mv == null) S.mv = 17.5;
     if (S.hp == null) S.hp = 0;
-    let h = '<header class="ptitle"><h2 class="h2">' + s('t') + '</h2><p>' + s('l') + '</p></header>';
+    let h = '<header class="ptitle"><h2 class="h2">' + s('t') + '</h2><p>' + s('l') + '</p>' + (C.dots || '') + '</header>';
     h += '<div class="gin panel"><div><label class="lab" for="gmv">' + s('mv') + '</label><div class="gbig"><output id="gmvv">' + fmt(S.mv, 1) + '</output></div><input type="range" id="gmv" min="10" max="22.5" step="0.1" value="' + S.mv + '"><p class="note">' + s('mvN') + '</p></div>' +
       '<div><label class="lab" for="ghp">' + s('hp') + '</label><div class="gbig"><output id="ghpv">' + fmt(S.hp, 2) + '</output></div><input type="range" id="ghp" min="0" max="2" step="0.05" value="' + S.hp + '"><p class="note">' + s('hpN') + '</p></div></div>';
     if (!DATA) { load(); return h + '<p class="muted gload">' + (FAIL ? s('nodata') : s('loading')) + '</p>'; }
@@ -158,8 +159,11 @@
     h += '<p class="note">' + s('src', DATA.terms[0].slice(2) + '–' + DATA.latest.slice(2)) + '</p>';
     return h;
   }
+  // The page is on screen: on its own (version 0) or in the University tab (version 1, js/way.js draws the box around it).
+  const box = () => document.getElementById('gapbox') || (document.getElementById('gmv') || document.querySelector('.gload') ? document.getElementById('view') : null);
+  const here = () => window.location.hash === '#vagen' && !!box() && !(window.LOOK && window.LOOK.wayv > '1') && !document.getElementById('yhbox');
   function redraw(keepList) {
-    const v = document.getElementById('view'); if (!v || !C) return;
+    const v = box(); if (!v || !C) return;
     if (keepList && DATA) { const g = document.getElementById('glist'); if (g) { g.innerHTML = list(); return; } }
     const y = window.scrollY; v.innerHTML = view(); window.scrollTo(0, y);
   }
@@ -188,26 +192,27 @@
     return h + '<a class="btn sm" href="#vagen" data-gapjob="' + id + '">' + s('jSee') + '</a>';
   }
   window.gapJob = (id, ctx) => { C = ctx; if (DATA) return '<section class="sec gjsum panel">' + jobBox(id) + '</section>'; load(); return '<section class="sec gjsum panel" id="gjsum" data-job="' + id + '"><p class="muted">' + s('loading') + '</p></section>'; };
+  window.gapApi = { data: () => DATA, fail: () => FAIL, load, best, spark, ctx: c => { C = c; } };
   window.gapView = ctx => { C = ctx; return view(); };
   window.bindGap = () => {};
   document.addEventListener('input', e => {
-    if (!C || location.hash !== '#vagen') return;
+    if (!C || !here()) return;
     if (e.target.id === 'gmv') { C.S.mv = +e.target.value; document.getElementById('gmvv').textContent = fmt(C.S.mv, 1); C.save(); redraw(true); }
     if (e.target.id === 'ghp') { C.S.hp = +e.target.value; document.getElementById('ghpv').textContent = fmt(C.S.hp, 2); C.save(); redraw(true); }
     if (e.target.matches('[data-gf=q]')) { F.q = e.target.value; redraw(true); }
   });
   document.addEventListener('keydown', e => {
-    if (!C || location.hash !== '#vagen' || (e.key !== 'Enter' && e.key !== ' ')) return;
+    if (!C || !here() || (e.key !== 'Enter' && e.key !== ' ')) return;
     const tw = e.target.closest && e.target.closest('g[data-gtown]'); if (tw) { e.preventDefault(); F.town = F.town === tw.dataset.gtown ? '' : tw.dataset.gtown; redraw(true); }
   });
   document.addEventListener('change', e => {
-    if (!C || location.hash !== '#vagen' || !e.target.matches('select[data-gf]')) return;
+    if (!C || !here() || !e.target.matches('select[data-gf]')) return;
     F[e.target.dataset.gf] = e.target.value; redraw(true);
   });
   // A job page's "see every programme" link opens The way there filtered to that job.
   document.addEventListener('click', e => { const j = e.target.closest('[data-gapjob]'); if (j) { F.job = j.dataset.gapjob; F.sec = ''; F.q = ''; F.reg = []; F.sort = 'close'; } }, true);
   document.addEventListener('click', e => {
-    if (!C || location.hash !== '#vagen') return;
+    if (!C || !here()) return;
     const r = e.target.closest('[data-greg]');
     if (r) { const id = r.dataset.greg; const cur = (F.reg || defaultRegions()).slice(); F.reg = !id ? [] : cur.includes(id) ? cur.filter(x => x !== id) : cur.concat(id); redraw(); return; }
     const so = e.target.closest('[data-gsort]'); if (so) { F.sort = so.dataset.gsort; redraw(); return; }

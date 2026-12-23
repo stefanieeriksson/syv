@@ -15,7 +15,7 @@
     try {
       window.gtag('event', 'page_view', {
         page_location: location.origin + path,
-        page_title: 'Vad passar mig? – ' + (NAME[v] || v) + (id ? ': ' + id : ''),
+        page_title: 'Framtidskompassen – ' + (NAME[v] || v) + (id ? ': ' + id : ''),
         language: (function () { try { return localStorage.getItem('nh.lang') === 'en' ? 'en' : 'sv'; } catch (e) { return 'sv'; } })()
       });
     } catch (e) {}

@@ -1,9 +1,9 @@
-// js/yh.js: the YH page (#yh): yrkeshögskola programmes, what each one asks for, where, how long and when it starts.
+// js/yh.js: the YH tab in Vägen dit, version 1 (js/way.js draws the box around it): yrkeshögskola programmes, what each one asks for, where, how long and when it starts.
 // YH has no national cut-offs, so nothing is compared with grades here (that is Vägen dit, js/gap.js). Data:
 // content/admissions/yh.json, made by tools/build_yh.py from Skolverket's Susa-navet; loaded the first time the page opens.
-// app.js calls window.yhView(ctx) to draw the page.
+// js/way.js calls window.yhView(ctx) to draw it, and reads the programmes through window.yhApi.
 (function () {
-  let DATA = null, LOADING = false, FAIL = false, C = null; // C: the context from app.js
+  let DATA = null, LOADING = false, FAIL = false, WAIT = [], C = null; // C: the context from app.js
   const F = { reg: null, sec: '', job: '', q: '', basic: false, sort: 'job', more: {} }; // filters; reg null = from the player's answers in Kompass; more = groups shown in full
   const CAP = 12, CAPS = 60; // programmes shown per group, and in the by-start list, before "show all"
   const STR = {
@@ -38,11 +38,12 @@
   const today = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); };
   const ahead = p => p.t.filter(x => x >= today().slice(0, 7)); // starts that are not over yet
 
-  function load() {
+  function load(then) {
+    if (then && !DATA) WAIT.push(then);
     if (DATA || LOADING) return;
     LOADING = true;
     fetch('content/admissions/yh.json').then(r => { if (!r.ok) throw new Error('yh.json ' + r.status); return r.json(); })
-      .then(d => { DATA = d; }).catch(e => { FAIL = true; console.error(e); }).finally(() => { LOADING = false; if (location.hash === '#yh') redraw(); });
+      .then(d => { DATA = d; }).catch(e => { FAIL = true; console.error(e); }).finally(() => { LOADING = false; const w = WAIT; WAIT = []; w.forEach(f => f()); if (here()) redraw(); });
   }
   function regions() {
     if (F.reg) return F.reg;
@@ -108,10 +109,11 @@
   function redraw(onlyList) {
     const g = onlyList && DATA && document.getElementById('ylist');
     if (g) { g.innerHTML = list(); return; }
-    const v = document.getElementById('view'); if (!v || !C) return;
+    const v = document.getElementById('yhbox'); if (!v || !C) return;
     const y = window.scrollY; v.innerHTML = view(); window.scrollTo(0, y);
   }
-  const here = () => C && location.hash === '#yh';
+  const here = () => C && !!document.getElementById('yhbox');
+  window.yhApi = { data: () => DATA, fail: () => FAIL, load, ahead, today, month, day, length: p => length(p).replace(/, $/, ''), ctx: c => { C = c; } };
   window.yhView = ctx => { C = ctx; return view(); };
   document.addEventListener('input', e => { if (here() && e.target.matches('input[data-yf=q]')) { F.q = e.target.value; redraw(true); } });
   document.addEventListener('change', e => { if (here() && e.target.matches('select[data-yf]')) { F[e.target.dataset.yf] = e.target.value; redraw(true); } });

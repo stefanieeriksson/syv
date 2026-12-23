@@ -14,15 +14,15 @@
   Show the push output.
 - She works in English on the preview, but the game is for Swedish students: Swedish stays first in every text.
 
-# Notes for Claude working on Vad passar mig?
+# Notes for Claude working on Framtidskompassen
 
 Read `WORKFLOW.md` first: how changes go from here to the live site.
 Read `ARCHITECTURE.md` next: the map of every file, the data model and recipes.
 
 ## What this is
 
-The game is called **Vad passar mig?** ("What suits me?"; the same name in both languages). It used to be called
-*Nästa Hållplats*: the localStorage keys (`nh.v2`, `nh.lang`) keep the old name's initials on purpose, and the
+The game is called **Framtidskompassen** (the same name in both languages; new on 23 Dec 2026). Before that it was
+*Vad passar mig?* (the Netlify address keeps that name) and, first of all, *Nästa Hållplats*: the localStorage keys (`nh.v2`, `nh.lang`) keep the old name's initials on purpose, and the
 window names `NH_CONTENT`, `NH_COVERAGE` too. Never rename the keys. "Nästa hållplats" inside the tram mini-game and in the gull's
 lines means "next stop" and is not the app's name.
 
@@ -94,7 +94,7 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - The **welcome page**: 1 3a 3b 3c 4 at the bottom right of the popup (`nh.wel`: steg, fraga, fragb, fragc, bro; the labels
   are `WELLAB` in look.js; 2, the gull talking, was dropped). 3a/3b/3c: the one question as cards (plain, with the gull,
   a fanned hand). It shows on a first visit and when you
-  click the "Vad passar mig?" wordmark (which no longer goes to Om mig).
+  click the "Framtidskompassen" wordmark (which no longer goes to Om mig).
 - The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
 - The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
   original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
@@ -108,20 +108,20 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
   det här" (`S.none.hob` / `S.none.learn`). In the situations you can step back (`SCQ`, the dots and "Föregående");
   changing an answer swaps its points in the interest mix, and starting over takes them back out.
 - **Utforska** tabs: Yrkesfamiljer and **Svep (Ja eller nej)** / Swipe (Yes or no).
-- **Yrkesfamiljer**: 0 1 2 3 4 5 by the title (`nh.famv`, default 2: the title and area graph stay at the top, area labels beside
-  their clusters, educations below can be picked several at a time and light up their jobs, a job opens in a pop-up).
-  1: the area graph with area buttons and single-pick filters. 3: 2 without the sticky part; no area labels in the graph,
-  the areas are a legend on the right that lights up its jobs, and the jobs are spread so no names overlap. 4: 3 with the
-  graph at three quarters of the width and the legend unfolding into the jobs, marked when the day is played; no groups below.
-  5: 4's foldable areas with a compact graph: names only where they fit, pointing lifts a job and its neighbours without
-  dimming the rest, one or two open areas zoom in. Its links need support from both jobs or from two sources (`fam5G`).
+- **Yrkesfamiljer**: 0 1 2 5 by the title (`nh.famv`, default 5; 3 and 4 were dropped). 1: the area graph with area buttons
+  and single-pick filters. 2: the title and area graph stay at the top, area labels beside their clusters, educations below
+  can be picked several at a time and light up their jobs, a job opens in a pop-up. 5: a compact graph without area labels;
+  the areas on the right unfold into their jobs, marked when the day is played, and one or two open areas zoom the graph in.
+  Names show only where they fit; pointing lifts a job and its neighbours without dimming the rest. Its links need support
+  from both jobs or from two sources (`fam5G`).
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
   0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
   headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
-- **Vägen dit** (no versions): a star on every programme (`S.pinp`, {programme code: 1}) and a "Stjärnmärkta" filter.
-  Figures keep two decimals, as UHR publishes them.
-- **YH** (route `#yh`, its own menu item next to Vägen dit; no versions): yrkeshögskola programmes from Susa-navet. No
-  cut-offs exist, so nothing is compared with grades. A first try on its own page; Vägen dit is untouched on purpose.
+- **Vägen dit**: 0 1 2 3 by the title (`nh.wayv`, default 1). 0: university only, as before (`js/gap.js`). 1: two tabs, University
+  (0 as it is) and YH (`js/yh.js`). 2: both in one list per job with shared filters. 3: 2 with each programme's entry requirements
+  (behörighet) in the row; 2 and 3 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab. YH has no cut-offs, so
+  only university programmes are compared with grades. Stars are `S.pinp` ({programme code: 1}, YH as `yh-<id>`). Figures keep
+  two decimals, as UHR publishes them.
 - Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
   `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only

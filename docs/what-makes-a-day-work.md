@@ -1,6 +1,6 @@
 # What makes a day work
 
-The "day in the life" is the heart of Vad passar mig?. Students love it because it lets them *be* someone in a job for
+The "day in the life" is the heart of Framtidskompassen. Students love it because it lets them *be* someone in a job for
 five minutes. This page is the bar every new day must meet. Read it before writing or changing a day, and check a new
 day against it before it ships: a new day must never feel weaker than the ones already in the game.
 
