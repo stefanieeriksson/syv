@@ -17,6 +17,9 @@ jobs:
           python-version: '3.12'
       - run: pip install requests
       - run: python3 tools/fetch_yh.py
+        if: ${{ !contains(github.event.head_commit.message, '[uni]') }}
+      - run: python3 tools/fetch_uni.py
+        if: ${{ contains(github.event.head_commit.message, '[uni]') }}
       - name: Commit the raw files to data/yh
         if: always()
         run: |
