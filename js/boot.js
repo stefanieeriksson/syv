@@ -12,6 +12,7 @@
     'gap.js', // window.gapView: Vägen dit (grades against real admission cut-offs); app.js draws it
     'yh.js', // window.yhView: the YH programmes, a tab in Vägen dit (version 1)
     'way.js', // window.wayView: Vägen dit versions 1 to 3 (tabs, one list, entry requirements); app.js draws it
+    'merit.js', // window.meritView: the Meritvärde page (Gy25 subject grades); app.js draws it
     'nu.js', // window.nuView: the Kompass page's display alternatives 1–4 (Wrapped, chat, wall, character); app.js draws 0
     'app.js' // the app itself; starts as soon as it runs
   ];

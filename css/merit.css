@@ -1,0 +1,20 @@
+/* css/merit.css: the Meritvärde page (#merit), js/merit.js */
+.mold{margin:-4px 0 16px}.mpick{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:18px}.mpick label{flex:0 1 340px;min-width:0}
+.mpick select,.mreq select,.mrow select,.madd input,.madd select{width:100%;min-height:42px;padding:6px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;font-weight:600}
+.mstart{padding:22px;font-weight:600}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}.mgrid aside{display:grid;gap:14px}
+.mlist{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) 92px auto 112px 32px;gap:10px;align-items:center;padding:7px 8px 7px 14px;border-radius:10px;background:var(--card);border:1.5px solid var(--line)}
+.mrow b.mrn{overflow-wrap:anywhere;line-height:1.25}.mrow select{min-height:38px;padding:4px 6px;font-size:14.5px}
+.mrg{display:flex;gap:4px}.mrg button{width:36px;height:38px;border:1.5px solid var(--line);border-radius:8px;background:var(--card2);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.mrg button:hover{border-color:var(--acc,#2c62e3)}.mrg button[aria-pressed=true]{background:var(--acc,#2c62e3);border-color:var(--acc,#2c62e3);color:#fff}
+.mru{color:var(--mute);font-weight:600;font-size:13px}.mrx{width:32px;height:32px;border:0;border-radius:8px;background:none;color:var(--mute);font-size:20px;line-height:1;cursor:pointer}.mrx:hover{background:var(--card2);color:var(--ink)}
+.madd{padding:14px 16px;margin-top:14px}.madd .note{margin:2px 0 10px}.madd div{display:grid;grid-template-columns:minmax(0,1fr) 96px auto;gap:8px}
+.mres{padding:16px 18px;position:sticky;top:74px;z-index:2}.mbig{display:block;font:800 52px/1.05 'Bricolage Grotesque',sans-serif;color:var(--acc,#2c62e3)}
+.mres dl{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:8px 0 12px;font-weight:600}.mres dd{margin:0;font-weight:800}
+.mbar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:6px}.mbar i{display:block;height:100%;background:var(--mint)}.mres small{color:var(--mute);font-weight:600}.mdone{margin:10px 0 0;font-weight:700}
+.mreq,.mlift{padding:14px 18px}.mreq label{display:block;margin-top:8px}.mreq .note,.mlift .note{margin:4px 0 6px}
+.mlift ul{list-style:none;margin:0;padding:0}.mlift li{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;border-top:1px solid var(--line);font-weight:600;font-size:14.5px}.mlift .btn{white-space:nowrap;min-height:34px;padding:4px 12px}.mlift li{padding:5px 0}.mlift li b{color:var(--mute);font-size:13.5px}.mlift li b.ok{color:#06613f}
+.mhow{margin:22px 0 8px;max-width:75ch}.mhow summary{cursor:pointer}
+@media(max-width:1000px){.mgrid{grid-template-columns:minmax(0,1fr)}.mgrid aside{display:contents}.mres{order:-1;position:static}}
+@media(max-width:700px){.mrow{grid-template-columns:minmax(0,1fr) 86px 32px;gap:6px 8px;padding:9px 8px 9px 12px}.mrow .mrx{grid-area:1/3}.mrg{grid-column:1/-1}.mrg button{flex:1;max-width:52px}.mru{grid-column:1/-1}.mru:empty{display:none}.mbig{font-size:38px}}
