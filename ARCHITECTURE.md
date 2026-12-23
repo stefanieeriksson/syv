@@ -49,7 +49,7 @@ content/                The game's content, as files anyone can edit (see docs/a
     yh.json             Made by tools/build_yh.py from Skolverket's Susa-navet: every full yrkeshögskola programme with
                         school, towns, regions, points, starts, entry requirements and matched jobs. Loaded by js/yh.js when needed.
     req.json            Made by tools/build_req.py from Skolverket's Susa-navet: entry requirements and school page per university
-                        programme code (js/way.js, version 3).
+                        programme code (js/way.js, versions 3 and 4).
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
@@ -76,8 +76,9 @@ js/
                         admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
                         verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.
   yh.js                 window.yhView: the YH programmes, a tab in Vägen dit version 1: grouped by job, filters, requirements and links.
-  way.js                window.wayView: Vägen dit versions 1 to 3 (nh.wayv): 1 University (gap.js) and YH (yh.js) as two tabs, 2 both in
-                        one list per job with shared filters, 3 the same with each programme's entry requirements in the row.
+  way.js                window.wayView: Vägen dit versions 1 to 4 (nh.wayv): 1 University (gap.js) and YH (yh.js) as two tabs, 2 both in
+                        one list per job with shared filters, 3 the same with each programme's entry requirements in the row, 4 with sorts
+                        for grades and SweSAT and YH on its own by what it asks for.
   app.js                The app, one block: language and UI strings, saved state, interest profile (RIASEC fit),
                         XP/gear/badges/gull talk, the views (job, ways in, pivots, day player, swipe,
                         hobbies, scenarios, overview, gull page), header and profile menu, routing and boot.

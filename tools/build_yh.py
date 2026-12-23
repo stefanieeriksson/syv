@@ -44,6 +44,7 @@ def requirements(t):
             c = re.sub(r'^Svenska (\d) (?:eller|alt\.?) Svenska som andra ?språk \1$', r'Svenska \1 eller Svenska som andraspråk \1', c)
             if c not in courses: courses.append(c)
         else: other.append(l)
+    other = [l for l in other if not re.fullmatch(r'Grundläggande \+ Examen från gymnasieskolan \([^)]*\)', l)]  # says no more than the basics (chimney sweeps)
     kind = 'work' if any(WORK.search(l) for l in other) else 'other' if other else 'courses' if courses else 'basic'
     return kind, courses, other
 byedu = collections.defaultdict(list)

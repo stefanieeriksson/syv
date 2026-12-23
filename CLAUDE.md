@@ -117,9 +117,10 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
   0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
   headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
-- **Vägen dit**: 0 1 2 3 by the title (`nh.wayv`, default 1). 0: university only, as before (`js/gap.js`). 1: two tabs, University
+- **Vägen dit**: 0 1 2 3 4 by the title (`nh.wayv`, default 1). 0: university only, as before (`js/gap.js`). 1: two tabs, University
   (0 as it is) and YH (`js/yh.js`). 2: both in one list per job with shared filters. 3: 2 with each programme's entry requirements
-  (behörighet) in the row; 2 and 3 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab. YH has no cut-offs, so
+  (behörighet) in the row. 4: 3 with a sort for grades and one for the SweSAT instead of "easiest", YH in its own section by what
+  it asks for (five groups, `need4`) and a YH filter on those; 2 to 4 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab. YH has no cut-offs, so
   only university programmes are compared with grades. Stars are `S.pinp` ({programme code: 1}, YH as `yh-<id>`). Figures keep
   two decimals, as UHR publishes them.
 - Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
