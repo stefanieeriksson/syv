@@ -52,7 +52,7 @@ content/                The game's content, as files anyone can edit (see docs/a
     req.json            Made by tools/build_req.py from Skolverket's Susa-navet: entry requirements and school page per university
                         programme code (js/way.js, versions 3 to 5).
     gy25.json           The upper secondary programmes (Gy25): compulsory subjects and points per programme and orientation (js/merit.js).
-    gy11.json           The same for Gy11 courses (orientations for EK and NA only).
+    gy11.json           The same for Gy11 courses (some programmes still missing, see CLAUDE.md).
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/

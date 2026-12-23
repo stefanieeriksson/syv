@@ -127,7 +127,7 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
   two decimals, as UHR publishes them.
 - **Meritvärde** (route `#merit`, its own menu item, no versions; `js/merit.js`, `css/merit.css`): merit rating from Gy25 subject grades
   or Gy11 course grades. Rules from högskoleförordningen bilaga 3 and UHR (`calc` and `calc11` in merit.js), subjects per programme in
-  `content/admissions/gy25.json` (all 18 with orientations) and `gy11.json` (orientations only for EK and NA so far). Saved in `S.gy` / `S.gy11`; "Använd i Vägen dit" sets `S.mv`. antagning.se has
+  `content/admissions/gy25.json` (all 18 with orientations) and `gy11.json` (still missing orientations: SA, TE; missing altogether: BF, EE, FT, FS, IN, NB, RL). Saved in `S.gy` / `S.gy11`; "Använd i Vägen dit" sets `S.mv`. antagning.se has
   official calculators too, without merit points: the page links to them. To become its own site and repo (Dec 2026).
 - Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is

@@ -53,7 +53,7 @@
     "Engelska 5": 100,
     "Engelska 6": 100,
     "Historia 1b": 100,
-    "Historia 2b": 100,
+    "Historia 2b – kultur": 100,
     "Idrott och hälsa 1": 100,
     "Matematik 1b": 100,
     "Naturkunskap 1b": 100,
@@ -65,7 +65,52 @@
     "Estetisk kommunikation 1": 100,
     "Konstarterna och samhället": 50
    },
-   "part": 1
+   "inr": [
+    {
+     "n": "Bild och formgivning",
+     "s": {
+      "Bild och form 1b": 100,
+      "Bild": 100,
+      "Form": 100,
+      "Bildteori": 100
+     }
+    },
+    {
+     "n": "Dans",
+     "s": {
+      "Dansgestaltning 1": 100,
+      "Dansteknik 1": 100,
+      "Dansteknik 2": 100,
+      "Dansteori": 100
+     }
+    },
+    {
+     "n": "Estetik och media",
+     "s": {
+      "Digitalt skapande 1": 100,
+      "Medieproduktion 1": 100,
+      "Medieproduktion 2": 100,
+      "Medier, samhälle och kommunikation 1": 100
+     }
+    },
+    {
+     "n": "Musik",
+     "s": {
+      "Ensemble med körsång": 200,
+      "Instrument eller sång 1": 100,
+      "Gehörs- och musiklära 1": 100
+     }
+    },
+    {
+     "n": "Teater",
+     "s": {
+      "Scenisk gestaltning 1": 100,
+      "Scenisk gestaltning 2": 100,
+      "Scenisk gestaltning 3": 100,
+      "Teaterteori": 100
+     }
+    }
+   ]
   },
   {
    "id": "HU",
@@ -75,7 +120,7 @@
     "Engelska 5": 100,
     "Engelska 6": 100,
     "Historia 1b": 100,
-    "Historia 2b": 100,
+    "Historia 2b – kultur": 100,
     "Idrott och hälsa 1": 100,
     "Matematik 1b": 100,
     "Naturkunskap 1b": 100,
@@ -89,7 +134,25 @@
     "Moderna språk 4": 100,
     "Människans språk 1": 100
    },
-   "part": 1
+   "inr": [
+    {
+     "n": "Kultur",
+     "s": {
+      "Filosofi 2": 50,
+      "Kultur- och idéhistoria": 100,
+      "Samtida kulturuttryck": 100,
+      "Psykologi 1": 50,
+      "Litteratur": 100
+     }
+    },
+    {
+     "n": "Språk",
+     "s": {
+      "Latin – språk och kultur 1": 100,
+      "Språk (kurserna du valt)": 300
+     }
+    }
+   ]
   },
   {
    "id": "NA",
@@ -181,8 +244,296 @@
    "part": 1
   },
   {
+   "id": "BA",
+   "n": "Bygg- och anläggningsprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska 5": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1a": 100,
+    "Naturkunskap 1a1": 50,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1a1": 50,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Engelska 6": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Bygg och anläggning 1": 200,
+    "Bygg och anläggning 2": 200
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Anläggningsfordon",
+     "s": {
+      "Anläggningsförare 1": 200,
+      "Anläggningsförare 2": 200,
+      "Anläggningsförare 3": 200,
+      "Anläggningsförare 4": 200,
+      "Anläggningsförare – process": 100
+     }
+    },
+    {
+     "n": "Husbyggnad",
+     "s": {
+      "Husbyggnadsprocessen": 200,
+      "Husbyggnad 1": 100,
+      "Husbyggnad 2": 200,
+      "Husbyggnad 3 – ombyggnad": 200
+     }
+    },
+    {
+     "n": "Mark och anläggning",
+     "s": {
+      "Anläggningsprocessen": 200,
+      "Anläggning 1": 100,
+      "Anläggning 2": 200
+     }
+    },
+    {
+     "n": "Måleri",
+     "s": {
+      "Måleriprocessen": 200,
+      "Måleri 1": 200
+     }
+    },
+    {
+     "n": "Plåtslageri",
+     "s": {
+      "Plåtslageriprocessen": 200,
+      "Plåtslageri – grunder": 100,
+      "Ventilationsplåtslageri 1": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "HA",
+   "n": "Handels- och administrationsprogrammet",
+   "total": 2400,
+   "s": {
+    "Engelska 5": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1a": 100,
+    "Naturkunskap 1a1": 50,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1a1": 50,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Entreprenörskap": 100,
+    "Försäljning och kundservice": 100,
+    "Handel": 100,
+    "Information och kommunikation 1": 100
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Administrativ service",
+     "s": {
+      "Administration 1": 100,
+      "Affärskommunikation": 100,
+      "Information och kommunikation 2": 100,
+      "Intern och extern kommunikation": 100,
+      "Ledarskap och organisation": 100
+     }
+    },
+    {
+     "n": "Handel och service",
+     "s": {
+      "Personlig försäljning 1": 100,
+      "Praktisk marknadsföring 1": 100,
+      "Affärsutveckling och ledarskap": 100,
+      "Inköp 1": 100,
+      "Näthandel 1": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "HV",
+   "n": "Hantverksprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska 5": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1a": 100,
+    "Naturkunskap 1a1": 50,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1a1": 50,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Engelska 6": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Entreprenörskap": 100,
+    "Hantverk – introduktion": 200,
+    "Tradition och utveckling": 100
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Finsnickeri",
+     "s": {
+      "Finsnickeri 1": 200,
+      "Finsnickeri 2": 200,
+      "Material och miljö": 100
+     }
+    },
+    {
+     "n": "Florist",
+     "s": {
+      "Florist 1": 200,
+      "Florist 2": 200,
+      "Material och miljö": 100
+     }
+    },
+    {
+     "n": "Frisör, barberare, hår- och makeupstylist",
+     "s": {
+      "Frisör 1": 200,
+      "Material och miljö": 100
+     }
+    },
+    {
+     "n": "Textil design",
+     "s": {
+      "Textil design 1": 200,
+      "Textil design 2": 200,
+      "Material och miljö": 100
+     }
+    },
+    {
+     "n": "Övriga hantverk",
+     "s": {
+      "Hantverksteknik 1": 200,
+      "Hantverksteknik 2": 200,
+      "Material och miljö": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "HT",
+   "n": "Hotell- och turismprogrammet",
+   "total": 2600,
+   "s": {
+    "Engelska 5": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1a": 100,
+    "Naturkunskap 1a1": 50,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1a1": 50,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Engelska 6": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Besöksnäringen": 100,
+    "Entreprenörskap": 100,
+    "Konferens och evenemang": 100,
+    "Logi": 100,
+    "Hållbar turism": 100,
+    "Resmål och resvägar": 100,
+    "Service och bemötande 1": 100
+   },
+   "voc": 1
+  },
+  {
+   "id": "VF",
+   "n": "VVS- och fastighetsprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska 5": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1a": 100,
+    "Naturkunskap 1a1": 50,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1a1": 50,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Engelska 6": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Elkraftteknik": 100,
+    "Systemuppbyggnad": 100,
+    "Värmelära": 100,
+    "Verktygs- och materialhantering": 100
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Fastighet",
+     "s": {
+      "Praktisk ellära": 100,
+      "Fastighetsförvaltning": 100,
+      "Fastighetsservice – byggnader": 100
+     }
+    },
+    {
+     "n": "Kyl- och värmepumpsteknik",
+     "s": {
+      "Praktisk ellära": 100,
+      "Kyl- och värmepumpsteknik – grund": 100,
+      "Kyl- och värmepumpsteknik – miljö och säkerhet": 100
+     }
+    },
+    {
+     "n": "VVS",
+     "s": {
+      "Entreprenadteknik": 100,
+      "Sanitetsteknik 1": 100,
+      "Värmeteknik 1": 100
+     }
+    },
+    {
+     "n": "Ventilation",
+     "s": {
+      "Ventilationsisolering": 100,
+      "Ventilationsmontering 1": 100,
+      "Ventilationsmontering 2": 200,
+      "Ventilationsservice": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "VO",
+   "n": "Vård- och omsorgsprogrammet",
+   "total": 2600,
+   "s": {
+    "Engelska 5": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1a": 100,
+    "Naturkunskap 1a1": 50,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1a1": 50,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Engelska 6": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Anatomi och fysiologi 1": 50,
+    "Anatomi och fysiologi 2": 50,
+    "Funktionsförmåga och funktionsnedsättning 1": 100,
+    "Funktionsförmåga och funktionsnedsättning 2": 100,
+    "Gerontologi och geriatrik": 100,
+    "Hälso- och sjukvård 1": 100,
+    "Hälso- och sjukvård 2": 100,
+    "Omvårdnad 1": 100,
+    "Omvårdnad 2": 100,
+    "Psykiatri 1": 100,
+    "Psykiatri 2": 100,
+    "Psykologi 1": 50,
+    "Samhällskunskap 1a2": 50,
+    "Social omsorg 1": 100,
+    "Social omsorg 2": 100
+   },
+   "voc": 1
+  },
+  {
    "id": "Y23",
-   "n": "Yrkesprogram, började 2023 eller 2024",
+   "n": "Annat yrkesprogram, började 2023 eller 2024",
    "total": 2700,
    "s": {
     "Engelska 5": 100,
@@ -202,7 +553,7 @@
   },
   {
    "id": "Y11",
-   "n": "Yrkesprogram, började 2022 eller tidigare",
+   "n": "Annat yrkesprogram, började 2022 eller tidigare",
    "total": 2400,
    "s": {
     "Engelska 5": 100,
