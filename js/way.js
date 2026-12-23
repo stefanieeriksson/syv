@@ -1,11 +1,11 @@
-// js/way.js: Vägen dit, versions 1 to 4 (nh.wayv). 1: two tabs, University (js/gap.js) and YH (js/yh.js) as they are.
+// js/way.js: Vägen dit, versions 1 to 5 (nh.wayv). 1: two tabs, University (js/gap.js) and YH (js/yh.js) as they are.
 // 2: both in one list per job, with the same filters. 3: 2 with what each programme asks for (behörighet) in every row;
 // the university requirements are content/admissions/req.json, made by tools/build_req.py.
-// 4: 3 with one sort for grades and one for the SweSAT, YH in its own section by what it asks for, and a filter on that.
+// 4: 3 with one sort for grades and one for the SweSAT, YH in its own section by what it asks for, and a filter on that. 5: 4 with that filter folded.
 // app.js calls window.wayView(ctx, version, dots) to draw the page. Version 0 is js/gap.js on its own.
 (function () {
   let C = null, VER = '1', DOTS = '', TAB = 'uni', REQ = null, REQF = false, REQL = false;
-  const F = { kind: '', reg: null, sec: '', job: '', q: '', star: false, basic: false, req: [], sort: 'job', more: {} }; // reg null = from the player's answers in Kompass
+  const F = { kind: '', reg: null, sec: '', job: '', q: '', star: false, basic: false, req: [], reqOpen: false, sort: 'job', more: {} }; // reg null = from the player's answers in Kompass
   const CAP = 6, CAPS = 15; // rows shown per job, and per step when sorted by chance, before "show all"
   const STR = {
     t: ['Vägen dit', 'The way there'], l: ['Högskola och yrkeshögskola på samma ställe: vad leder till jobbet, och vad krävs?', 'University and higher vocational education in one place: what leads to the job, and what does it take?'],
@@ -30,7 +30,7 @@
     sortB: ['Betyg', 'Grades'], sortH: ['Högskoleprovet', 'SweSAT'], sortM: ['Minst krav', 'Fewest requirements'],
     r0: ['Alla behöriga kom in förra hösten', 'All eligible got in last autumn'], r1: ['Här skulle du ha kommit in', 'You would have got in here'], r2: ['På gränsen', 'On the edge'], r3: ['Under gränsen', 'Below the cut-off'], r4: ['Inga siffror från förra hösten', 'No figures from last autumn'],
     n0: ['Gymnasieexamen räcker', 'A diploma is enough'], n1: ['Kurser i svenska, matte eller engelska', 'Swedish, maths or English courses'], n2: ['Ämneskurser, till exempel el, teknik eller IT', 'Subject courses, such as electricity, technology or IT'], n3: ['Arbetslivserfarenhet', 'Work experience'], n4: ['Annat: körkort, hälsokrav, prov', 'Other: driving licence, health checks, tests'],
-    onlyU: ['Högskola där gymnasieexamen räcker', 'University where a diploma is enough'], left: ['{0} kvar', '{0} to go'], reqL: ['Vad krävs på YH?', 'What does YH ask for?'], toYh: ['Hoppa till YH ({0})', 'Jump to YH ({0})'],
+    onlyU: ['Högskola där gymnasieexamen räcker', 'University where a diploma is enough'], left: ['{0} kvar', '{0} to go'], reqL: ['Vad krävs på YH?', 'What does YH ask for?'], reqN: ['{0} valda', '{0} picked'], toYh: ['Hoppa till YH ({0})', 'Jump to YH ({0})'],
     hpFirst: ['Dra i reglaget för högskoleprovet först, så sorteras programmen efter ditt resultat. Inte skrivit det? Sortera på betyg.', 'Set your SweSAT score with the slider first, and the programmes are sorted by it. Haven\'t taken it? Sort by grades.'],
     yhT: ['YH: här finns inga antagningspoäng', 'YH: no cut-off scores here'], yhP: ['Skolan väljer själv bland dem som är behöriga. Därför är YH sorterat efter vad som krävs, inte efter hur lätt det är att komma in.', 'The school chooses among those who are eligible. So YH is sorted by what it asks for, not by how easy it is to get in.'],
     help4: ['Siffran visar hur långt du är från förra höstens gräns.', 'The number shows how far you are from last autumn\'s cut-off.'],
@@ -156,7 +156,10 @@
     if (F.kind !== 'yh') h += '<div class="gin panel wyin"><div><label class="lab" for="wmv">' + s('mv') + ' <output id="wmvv">' + fmt(S.mv, 1) + '</output></label><input type="range" id="wmv" min="10" max="22.5" step="0.1" value="' + S.mv + '"></div><div><label class="lab" for="whp">' + s('hp') + ' <output id="whpv">' + fmt(S.hp, 2) + '</output></label><input type="range" id="whp" min="0" max="2" step="0.05" value="' + S.hp + '"></div><p class="note">' + s('inN') + '</p></div>';
     h += '<div class="gfil"><div><span class="lab">' + s('reg') + '</span><div class="chips">' + chip(!regs.length, 'data-wreg=""', s('all')) + (C.N.regions || []).map(r => chip(regs.includes(r.id), 'data-wreg="' + r.id + '"', E(C.tx(r.n)))).join('') + chip(regs.includes('dist'), 'data-wreg="dist"', s('dist')) + '</div></div>';
     h += '<div class="chips">' + chip(F.star, 'data-wstar', '★ ' + s('star')) + (VER === '3' ? chip(F.basic, 'data-wbasic', s('onlyB')) : VER >= '4' && F.kind !== 'yh' ? chip(F.basic, 'data-wbasic', s('onlyU')) : '') + '</div>';
-    if (VER >= '4' && F.kind !== 'uni') h += '<div><span class="lab">' + s('reqL') + '</span><div class="chips">' + [0, 1, 2, 3, 4].map(k => chip(F.req.includes(k), 'data-wreq="' + k + '"', s('n' + k))).join('') + '</div></div>';
+    if (VER >= '4' && F.kind !== 'uni') {
+      const chips = '<div class="chips">' + [0, 1, 2, 3, 4].map(k => chip(F.req.includes(k), 'data-wreq="' + k + '"', s('n' + k))).join('') + '</div>';
+      h += VER === '4' ? '<div><span class="lab">' + s('reqL') + '</span>' + chips + '</div>' : '<details class="wyfold"' + (F.reqOpen ? ' open' : '') + '><summary><span class="lab">' + s('reqL') + '</span>' + (F.req.length ? '<small>' + s('reqN', F.req.length) + '</small>' : '') + '</summary>' + chips + '</details>';
+    }
     const has = new Set(); G().data().p.concat(Y().data().p).forEach(p => p.j.forEach(j => has.add(j)));
     h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-wf="sec">' + opt('', F.sec, '–') + Object.keys(C.N.sectors).map(k => opt(k, F.sec, E(C.tx(C.N.sectors[k].n)))).join('') + '</select></label><label><span class="lab">' + s('job') + '</span><select data-wf="job">' + opt('', F.job, s('anyJob')) + Object.keys(C.ALL).filter(j => has.has(j)).map(j => opt(j, F.job, E(C.ALL[j].t))).join('') + '</select></label>' +
       '<label class="gq"><span class="lab">' + s('q') + '</span><input type="search" data-wf="q" value="' + E(F.q) + '"></label>' + seg('wsort', sortNow(), [['job', 'sortJ']].concat(VER < '4' ? [['chance', 'sortC']] : F.kind === 'yh' ? [['min', 'sortM']] : [['bi', 'sortB'], ['hp', 'sortH']])) + '</div></div>';
@@ -179,6 +182,7 @@
     if (x.matches('input[data-wf=q]')) { F.q = x.value; redraw(true); }
   });
   document.addEventListener('change', e => { if (here() && e.target.matches('select[data-wf]')) { F[e.target.dataset.wf] = e.target.value; redraw(true); } });
+  document.addEventListener('toggle', e => { if (e.target.matches && e.target.matches('.wyfold')) F.reqOpen = e.target.open; }, true);
   // A job page's "see every programme" opens the page on that job, in every version.
   document.addEventListener('click', e => { const j = e.target.closest('[data-gapjob]'); if (j) { TAB = 'uni'; Object.assign(F, { kind: '', job: j.dataset.gapjob, sec: '', q: '', reg: [], star: false, basic: false, req: [], sort: 'job' }); } }, true);
   document.addEventListener('click', e => {
