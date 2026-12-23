@@ -7,7 +7,7 @@
   "r": "IRC",
   "s": ["things", "ideas", "desk"],
   "gear": "hardhat",
-  "fc": "sun",
+  "yb": ["Civilingenjörsyrken inom maskinteknik", "Civilingenjörsyrken inom elektroteknik"],
   "does": {
     "sv": "Konstruera, testa och förbättra saker: från bilmjukvara till kullager och elnät. Mest problemlösning i team, ibland ute i fabriken.",
     "en": "Design, test and improve things, from car software to bearings to power grids. Mostly problem-solving in a team, some time on the factory floor."

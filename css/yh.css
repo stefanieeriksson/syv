@@ -36,6 +36,7 @@
 .wyf{font-size:14px;font-weight:700}.wyr .gst{justify-self:stretch;text-align:center}
 .gst.y-basic{background:color-mix(in srgb,var(--mint) 18%,var(--card));color:#06613f}.gst.y-courses{background:color-mix(in srgb,var(--yel) 40%,var(--card));color:#6b4a00}.gst.y-work,.gst.y-other{background:var(--card2);color:var(--mute)}
 .wyr .ypx{margin-left:6px}.wyr .gsp{width:120px;height:auto}
+.wymv{margin:8px 0 0;font-weight:700}.wymv small{display:block;font-weight:500;color:var(--mute)}
 .wyfold summary{display:inline-flex;align-items:center;gap:10px;padding:6px 0;cursor:pointer;list-style:none}.wyfold summary::-webkit-details-marker{display:none}.wyfold summary .lab{margin:0}.wyfold summary small{font-weight:700;color:var(--acc,#2c62e3)}
 .wyfold summary::after{content:'';width:8px;height:8px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg)}.wyfold[open] summary::after{transform:rotate(-135deg)}.wyfold .chips{margin-top:6px}
 .wyyh{margin:34px 0 14px;padding-top:20px;border-top:3px solid var(--line);scroll-margin-top:76px}.wyyh p{margin:4px 0 0;max-width:70ch}.wyhp{padding:14px 18px;font-weight:600}.wyjump{margin:4px 0 10px}

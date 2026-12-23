@@ -5,7 +5,7 @@
   "p": "ekonom",
   "r": "C",
   "s": ["data", "desk"],
-  "fc": "sun",
+  "yb": ["Löne- och personaladministratörer"],
   "sub": {"sv": "Lön den 25:e", "en": "Payroll specialist"},
   "does": {
     "sv": "Se till att 5 000 personer får rätt lön den 25:e.",

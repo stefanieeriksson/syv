@@ -12,7 +12,7 @@
     "desk",
     "people"
   ],
-  "fc": "cloud",
+  "yb": ["Planerare och utredare"],
   "does": {
     "sv": "Ta reda på om något fungerar, åt politiker eller en myndighet: samla siffror, prata med de berörda, och skriva en rapport som håller även när svaret inte är det någon hoppades på.",
     "en": "Find out whether something works, for politicians or an agency: gather numbers, talk to the people affected, and write a report that holds up even when the answer isn't what anyone hoped for."

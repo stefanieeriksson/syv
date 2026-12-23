@@ -23,8 +23,8 @@ const rel = f => path.relative(ROOT, f);
 
 // Fields every profession.json must have (beyond "playable" and "workplaces"), by kind.
 const NEED = {
-  playable: ['t', 'sec', 'sub', 'r', 's', 'gear', 'fc', 'does', 'pay', 'hours', 'req', 'routes', 'nb', 'cut', 'piv'],
-  neighbour: ['t', 'sec', 'sub', 'r', 's', 'fc', 'does', 'route']
+  playable: ['t', 'sec', 'sub', 'r', 's', 'gear', 'does', 'pay', 'hours', 'req', 'routes', 'nb', 'cut', 'piv'],
+  neighbour: ['t', 'sec', 'sub', 'r', 's', 'does', 'route']
 };
 
 // ---------- part 1: the files ----------
@@ -151,7 +151,6 @@ function linkChecks(N, A, G) {
   const hobbyGroups = new Set(keys(N.hobbyGroups));
   const scenes = new Set(keys(A._S));
   const stickers = new Set(keys(A._J));
-  const fc = new Set(keys(A.fc));
   const engines = new Set(Object.keys(G).filter(k => k[0] !== '_'));
   // A.icon falls back to the star for unknown names, so an icon exists if it draws something else (or is 'star').
   const STAR = A.icon('star');
@@ -169,7 +168,8 @@ function linkChecks(N, A, G) {
     if (!sectors.has(j.sec)) err(`${w}: unknown sector "${j.sec}" (see content/world/sectors.json)`);
     riasecOk(w, j.r);
     (j.s || []).forEach(s => styles.has(s) || err(`${w}: unknown work style "${s}" (see content/world/styleNames.json)`));
-    if (j.fc != null && !fc.has(j.fc)) err(`${w}: unknown forecast "${j.fc}" (one of ${[...fc].join(', ')})`);
+    if (j.outlook && !(['stora', 'medelstora', 'små'].includes(j.outlook.o) && ['öka', 'vara oförändrad', 'minska'].includes(j.outlook.f))) err(`content/world/outlook.json: unknown outlook for "${id}"`);
+    if (j.outlook && !(j.yb || []).length) err(`${w}: has an outlook but no "yb" (run tools/build_outlook.py)`);
     for (const f of ['at', 'emp']) if (f in j) err(`${w}: has "${f}", but jobs are no longer linked to tram stops (list workplaces instead)`);
     if (!stickers.has(j.art || id)) warn(`no sticker yet: ${id} (it shows a placeholder; add a sticker.svg and name it in "sticker")`);
   };

@@ -7,7 +7,7 @@
   "r": "ECI",
   "s": ["people", "data", "desk"],
   "gear": "calc",
-  "fc": "cloud",
+  "yb": ["Inköpare och upphandlare"],
   "does": {
     "sv": "Köpa in det en organisation behöver, från stål till skolmat, till rätt pris, kvalitet och miljökrav. I kommuner och regioner heter det upphandling och har egna lagar.",
     "en": "Buy what an organisation needs, from steel to school lunches, at the right price, quality and environmental standard. In councils and regions it is called procurement and has its own laws."

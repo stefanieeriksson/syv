@@ -7,7 +7,7 @@
   "r": "ISR",
   "s": ["people", "ideas", "moving"],
   "gear": "stetho",
-  "fc": "sun",
+  "yb": ["Läkare (exklusive AT-, ST- och specialistläkare)"],
   "does": {
     "sv": "Undersöka patienter, lista ut vad som är fel, bestämma behandling och förklara så att folk fattar. Sen dokumentera allt.",
     "en": "Examine patients, work out what is wrong, decide on treatment, and explain it so people understand. Then document everything."

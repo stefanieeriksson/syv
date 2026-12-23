@@ -5,7 +5,7 @@
   "p": "socionom",
   "r": "SC",
   "s": ["people", "desk"],
-  "fc": "sun",
+  "yb": ["Biståndsbedömare"],
   "sub": {"sv": "Hjälp hemma för äldre", "en": "Care needs assessor"},
   "does": {
     "sv": "Bestäm vilken hjälp en äldre person får hemma, enligt lag och genom att lyssna.",

@@ -5,7 +5,7 @@
   "p": "larare",
   "r": "SR",
   "s": ["people", "things", "moving"],
-  "fc": "sun",
+  "yb": ["Lärare i yrkesämnen"],
   "sub": {"sv": "Lär ut ditt hantverk", "en": "Vocational teacher"},
   "does": {
     "sv": "Lär blivande elektriker, kockar eller mekaniker yrket du själv jobbat i.",

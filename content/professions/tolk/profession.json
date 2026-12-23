@@ -4,7 +4,7 @@
   "sec": "kultur",
   "r": "SA",
   "s": ["people"],
-  "fc": "sun",
+  "yb": ["Tolkar"],
   "gem": 1,
   "sub": {"sv": "Rösten mellan två språk", "en": "Interpreter"},
   "does": {

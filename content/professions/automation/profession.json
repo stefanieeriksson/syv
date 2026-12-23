@@ -5,7 +5,7 @@
   "p": "ingenjor",
   "r": "RIC",
   "s": ["things", "moving"],
-  "fc": "sun",
+  "yb": ["Tekniker inom maskinteknik"],
   "sub": {"sv": "Robotarnas bästa vän", "en": "Automation technician"},
   "does": {
     "sv": "Programmera och laga robotarna som bygger bilar. När linan stannar tittar alla på dig.",

@@ -4,7 +4,7 @@
   "sec": "kultur",
   "r": "EA",
   "s": ["people", "moving"],
-  "fc": "crowded",
+  "yb": ["Evenemangs- och reseproducenter"],
   "gem": 1,
   "sub": {"sv": "Får 20 000 personer att hitta rätt", "en": "Event coordinator"},
   "does": {

@@ -12,7 +12,7 @@
     "ideas",
     "data"
   ],
-  "fc": "cloud",
+  "yb": ["UX-designers"],
   "sticker": "sticker.svg",
   "does": {
     "sv": "Ta reda på hur människor faktiskt använder appar och tjänster: titta på när de fastnar, intervjua dem, läsa data, och få designers och utvecklare att bygga något som fungerar för riktiga människor, inte bara för dem själva.",

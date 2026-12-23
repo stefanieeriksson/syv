@@ -5,7 +5,7 @@
   "p": "ingenjor",
   "r": "RAI",
   "s": ["things", "desk", "ideas"],
-  "fc": "cloud",
+  "yb": ["Ingenjörsyrken inom maskinteknik"],
   "sub": {"sv": "Ritar i 3D", "en": "CAD designer"},
   "does": {
     "sv": "Rita delar i 3D på skärmen och se dem bli verkliga.",

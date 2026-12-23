@@ -62,6 +62,12 @@ The YH page lists programmes from Skolverket's open Susa-navet API, also fetched
 2. Run `python3 tools/build_req.py <that out/uni folder>` after `programs.json` is up to date: it writes
    `content/admissions/req.json` and prints which programmes have no requirements.
 
+## Refreshing the job outlooks (June and December)
+
+1. Push a commit to `data/yh` with `[yb]` in its message: the workflow runs `tools/fetch_yb.py` and commits `out/yb/`.
+2. Run `python3 tools/build_outlook.py <that out/yb folder>`: it writes `content/world/outlook.json` and lists the jobs without
+   a rating. It stops if an occupation was renamed, or if a job's occupations are no longer rated the same: fix `yb` then.
+
 ## What every change must keep true
 
 - No id is renamed or removed (see CLAUDE.md, rule 3).

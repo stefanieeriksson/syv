@@ -5,7 +5,7 @@
   "p": "polis",
   "r": "RCE",
   "s": ["people", "things", "outdoor"],
-  "fc": "cloud",
+  "yb": ["Tull- och kustbevakningstjänstemän"],
   "sub": {"sv": "Koll i hamnen", "en": "Customs officer"},
   "does": {
     "sv": "Kontrollera varor och resenärer i hamnen. Hundar, scanners och näsa för historier som inte går ihop.",

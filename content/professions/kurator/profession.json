@@ -5,7 +5,7 @@
   "p": "socionom",
   "r": "S",
   "s": ["people"],
-  "fc": "cloud",
+  "yb": ["Kuratorer"],
   "sub": {"sv": "Den man pratar med", "en": "School or hospital counsellor"},
   "does": {
     "sv": "Personen elever och patienter pratar med när det känns tungt.",

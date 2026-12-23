@@ -4,7 +4,7 @@
   "sec": "kultur",
   "r": "RA",
   "s": ["things", "moving", "people"],
-  "fc": "sun",
+  "yb": ["Kockar"],
   "gem": 1,
   "sub": {"sv": "Fredagsrusch i köket", "en": "Chef"},
   "does": {

@@ -5,7 +5,7 @@
   "p": "polis",
   "r": "SE",
   "s": ["people", "moving"],
-  "fc": "sun",
+  "yb": ["Kriminalvårdare"],
   "sub": {"sv": "Häkte och frivård", "en": "Prison and probation officer"},
   "does": {
     "sv": "Håll en anstalt trygg och hjälp de som sitter där att bli redo för livet utanför.",

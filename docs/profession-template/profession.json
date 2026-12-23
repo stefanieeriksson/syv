@@ -5,7 +5,7 @@
   "p": "lakare",
   "r": "SIC",
   "s": ["people", "desk"],
-  "fc": "sun",
+  "yb": [],
   "sub": {"sv": "Kort underrubrik", "en": "Short subtitle"},
   "does": {
     "sv": "Vad man faktiskt gör, i en eller två meningar.",

@@ -4,7 +4,7 @@
   "sec": "hav",
   "r": "RS",
   "s": ["things", "moving"],
-  "fc": "crowded",
+  "yb": ["Djurvårdare"],
   "gem": 1,
   "sub": {"sv": "Hajar mitt i stan", "en": "Animal keeper"},
   "does": {

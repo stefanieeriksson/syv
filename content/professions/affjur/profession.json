@@ -12,7 +12,7 @@
     "data",
     "people"
   ],
-  "fc": "cloud",
+  "yb": ["Jurister"],
   "does": {
     "sv": "Läsa och skriva avtal, kolla att reklam, kundvillkor och kunddata följer lagen, och säga ”vänta lite” när någon vill skriva på för fort. Nära affärerna, inte i rättssalen.",
     "en": "Read and write contracts, check that ads, customer terms and customer data follow the law, and say \"hold on\" when someone wants to sign too fast. Close to the business, not in the courtroom."

@@ -12,7 +12,7 @@
     "data",
     "desk"
   ],
-  "fc": "sun",
+  "yb": ["Apotekare"],
   "does": {
     "sv": "Kontrollera varje recept innan det lämnas ut, ge råd om egenvård, och veta när någon ska till läkaren istället. Eller jobba med att ta fram och kontrollera läkemedel i industrin.",
     "en": "Check every prescription before it's handed out, give self-care advice, and know when someone needs a doctor instead. Or work on developing and testing medicines in industry."

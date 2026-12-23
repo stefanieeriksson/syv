@@ -7,7 +7,7 @@
   "r": "CEI",
   "s": ["data", "desk", "people"],
   "gear": "tie",
-  "fc": "cloud",
+  "yb": ["Controllrar", "Redovisningsekonomer"],
   "does": {
     "sv": "Hålla koll på pengarna i ett företag eller en myndighet: budgetar, prognoser, rapporter och mötena där besluten fattas.",
     "en": "Follow the money in a company or agency: budgets, forecasts, reports and the meetings where decisions get made."

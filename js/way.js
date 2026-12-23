@@ -1,7 +1,7 @@
 // js/way.js: Vägen dit, versions 1 to 5 (nh.wayv). 1: two tabs, University (js/gap.js) and YH (js/yh.js) as they are.
 // 2: both in one list per job, with the same filters. 3: 2 with what each programme asks for (behörighet) in every row;
 // the university requirements are content/admissions/req.json, made by tools/build_req.py.
-// 4: 3 with one sort for grades and one for the SweSAT, YH in its own section by what it asks for, and a filter on that. 5: 4 with that filter folded.
+// 4: 3 with one sort for grades and one for the SweSAT, YH in its own section by what it asks for, and a filter on that. 5: 4 with that filter folded and a link to work out your merit rating.
 // app.js calls window.wayView(ctx, version, dots) to draw the page. Version 0 is js/gap.js on its own.
 (function () {
   let C = null, VER = '1', DOTS = '', TAB = 'uni', REQ = null, REQF = false, REQL = false;
@@ -34,6 +34,7 @@
     hpFirst: ['Dra i reglaget för högskoleprovet först, så sorteras programmen efter ditt resultat. Inte skrivit det? Sortera på betyg.', 'Set your SweSAT score with the slider first, and the programmes are sorted by it. Haven\'t taken it? Sort by grades.'],
     yhT: ['YH: här finns inga antagningspoäng', 'YH: no cut-off scores here'], yhP: ['Skolan väljer själv bland dem som är behöriga. Därför är YH sorterat efter vad som krävs, inte efter hur lätt det är att komma in.', 'The school chooses among those who are eligible. So YH is sorted by what it asks for, not by how easy it is to get in.'],
     help4: ['Siffran visar hur långt du är från förra höstens gräns.', 'The number shows how far you are from last autumn\'s cut-off.'],
+    mvL: ['Räkna ut ditt meritvärde', 'Work out your merit rating'], mvN: ['Hos antagning.se. Gäller dig med betyg i kurser (Gy11), inte ämnesbetyg (Gy25).', 'At antagning.se, in Swedish. For course grades (Gy11), not subject grades (Gy25).'],
     helpY: ['<b>Kurser på YH:</b> oftast räcker det med godkänt (E). Började du gymnasiet 2025 eller senare heter kurserna nivåer: Svenska 2 är Svenska nivå 2, och Engelska 6 är Engelska nivå 2.', '<b>Courses for YH:</b> a pass (E) is usually enough. If you started gymnasiet in 2025 or later, courses are called levels: Svenska 2 is Svenska nivå 2, and Engelska 6 is Engelska nivå 2.'],
     loading: ['Hämtar utbildningar...', 'Loading programmes...'], nodata: ['Utbildningarna gick inte att hämta. Ladda om sidan.', 'The programmes could not be loaded. Reload the page.']
   };
@@ -153,7 +154,7 @@
     if (!ready()) { const bad = G().fail() || Y().fail(); if (!bad) load(); return h + '<p class="muted gload">' + s(bad ? 'nodata' : 'loading') + '</p>'; }
     const regs = regions(), chip = (on, attr, label) => '<button type="button" class="chip pk' + (on ? ' on' : '') + '" aria-pressed="' + !!on + '" ' + attr + '>' + label + '</button>', opt = (v, cur, label) => '<option value="' + v + '"' + (cur === v ? ' selected' : '') + '>' + label + '</option>';
     h += '<div class="wytop"><span class="lab">' + s('kind') + '</span>' + seg('wkind', F.kind, [['', 'kAll'], ['uni', 'uni'], ['yh', 'yh']]) + '</div>';
-    if (F.kind !== 'yh') h += '<div class="gin panel wyin"><div><label class="lab" for="wmv">' + s('mv') + ' <output id="wmvv">' + fmt(S.mv, 1) + '</output></label><input type="range" id="wmv" min="10" max="22.5" step="0.1" value="' + S.mv + '"></div><div><label class="lab" for="whp">' + s('hp') + ' <output id="whpv">' + fmt(S.hp, 2) + '</output></label><input type="range" id="whp" min="0" max="2" step="0.05" value="' + S.hp + '"></div><p class="note">' + s('inN') + '</p></div>';
+    if (F.kind !== 'yh') h += '<div class="gin panel wyin"><div><label class="lab" for="wmv">' + s('mv') + ' <output id="wmvv">' + fmt(S.mv, 1) + '</output></label><input type="range" id="wmv" min="10" max="22.5" step="0.1" value="' + S.mv + '">' + (VER === '5' ? '<p class="wymv"><a href="https://www.antagning.se/sv/betyg-och-behorighet/gymnasieskolan/gymnasieexamen-2014-och-framat/rakna-ut-ditt-meritvarde/" target="_blank" rel="noopener">' + s('mvL') + '</a> <small>' + s('mvN') + '</small></p>' : '') + '</div><div><label class="lab" for="whp">' + s('hp') + ' <output id="whpv">' + fmt(S.hp, 2) + '</output></label><input type="range" id="whp" min="0" max="2" step="0.05" value="' + S.hp + '"></div><p class="note">' + s('inN') + '</p></div>';
     h += '<div class="gfil"><div><span class="lab">' + s('reg') + '</span><div class="chips">' + chip(!regs.length, 'data-wreg=""', s('all')) + (C.N.regions || []).map(r => chip(regs.includes(r.id), 'data-wreg="' + r.id + '"', E(C.tx(r.n)))).join('') + chip(regs.includes('dist'), 'data-wreg="dist"', s('dist')) + '</div></div>';
     h += '<div class="chips">' + chip(F.star, 'data-wstar', '★ ' + s('star')) + (VER === '3' ? chip(F.basic, 'data-wbasic', s('onlyB')) : VER >= '4' && F.kind !== 'yh' ? chip(F.basic, 'data-wbasic', s('onlyU')) : '') + '</div>';
     if (VER >= '4' && F.kind !== 'uni') {
@@ -174,7 +175,7 @@
     const v = document.getElementById('view'); if (!v || !C) return; const y = window.scrollY; v.innerHTML = view(); window.scrollTo(0, y);
   }
   window.wayView = (ctx, ver, dots) => { C = ctx; VER = ver; DOTS = dots; G().ctx(ctx); Y().ctx(ctx); return view(); };
-  window.wayTab = t => { TAB = t; };
+  window.wayTab = t => { TAB = t; F.kind = t === 'yh' ? 'yh' : ''; }; // #yh: the YH tab, or only YH in the combined versions
   document.addEventListener('input', e => {
     if (!here() || VER < '2') return; const x = e.target, S = C.S;
     if (x.id === 'wmv') { S.mv = +x.value; document.getElementById('wmvv').textContent = fmt(S.mv, 1); C.save(); redraw(true); }

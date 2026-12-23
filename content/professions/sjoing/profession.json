@@ -7,7 +7,7 @@
   "r": "RIC",
   "s": ["things", "moving"],
   "gear": "earmuffs",
-  "fc": "sun",
+  "yb": ["Maskinbefäl"],
   "gem": 1,
   "does": {
     "sv": "Sköt maskinrummet på ett fartyg: motorer, el, pumpar och larm. Två veckor ombord, två veckor ledigt.",

@@ -7,7 +7,7 @@
   "r": "EIC",
   "s": ["people", "desk", "ideas"],
   "gear": "gavel",
-  "fc": "cloud",
+  "yb": ["Jurister"],
   "does": {
     "sv": "Läsa, tolka och använda lagen: i rätten, på en byrå eller på en myndighet. Mycket text och mycket argumenterande, och ibland ett fall som avgör någons framtid.",
     "en": "Read, interpret and use the law: in court, at a firm or at an agency. Lots of text, lots of arguing, and sometimes a case that decides someone's future."

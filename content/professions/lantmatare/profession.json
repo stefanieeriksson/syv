@@ -12,7 +12,7 @@
     "data",
     "things"
   ],
-  "fc": "sun",
+  "yb": ["Lantmätare"],
   "does": {
     "sv": "Mäta upp marken med GPS och drönare, rita kartor och avgöra var tomtgränser går. Hälften ute i terrängen, hälften vid skärmen med juridik och kartor.",
     "en": "Measure land with GPS and drones, draw maps and decide where property lines go. Half out in the field, half at a screen with law and maps."

@@ -5,7 +5,7 @@
   "p": "ingenjor",
   "r": "ICR",
   "s": ["things", "data"],
-  "fc": "cloud",
+  "yb": ["Ingenjörsyrken inom maskinteknik"],
   "sub": {"sv": "Varför gick den sönder?", "en": "Quality technician"},
   "does": {
     "sv": "Ta reda på varför en del gick sönder, och se till att det aldrig händer igen.",

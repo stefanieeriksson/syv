@@ -33,7 +33,7 @@ points at it.
 - **Where the job is found:** the `workplaces` list (optional). The first one is the main example. The ids come from
   `content/world/workplaces.json`. (Not shown in the app since Dec 2026: the map and the workplace links were removed. The data is kept and still checked.)
 - **Which hobbies lead to it:** the `hobbies` list (ids from `content/world/hobbies.json`).
-- **Pay, outlook, admission cut-off:** these are placeholders for now. A rough figure is fine.
+- **Pay, admission cut-off:** these are placeholders for now. A rough figure is fine.
 
 ## 3. Adding a neighbour job
 
@@ -41,7 +41,7 @@ points at it.
    `content/professions/index.json`). For example `farmaceut`. It can never change later.
 2. **Make the folder** `content/professions/farmaceut/` and copy `docs/profession-template/profession.json` into it.
 3. **Fill it in**: the title `t` (Swedish), `sub`, `does`, `route`, the sector `sec`, the parent job `p` (the
-   playable job it sits next to), RIASEC `r`, work styles `s` and outlook `fc`.
+   playable job it sits next to), RIASEC `r`, work styles `s` and, if you know it, the occupation `yb`.
    [profession-schema.md](profession-schema.md) lists the allowed values.
 4. **List the id** in `content/professions/index.json`, at the end of the list (inside the brackets, with a comma
    after the previous id).

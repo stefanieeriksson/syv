@@ -17,7 +17,7 @@ content/professions/<id>/
 `{"sv": "Svensk text", "en": "English text"}`. Both are required (`node tools/check.js` says which one is missing).
 Titles (`t`) are the exception: they are plain Swedish and shown in both languages.
 
-**Placeholders.** Pay (`pay`) and the outlook (`fc`) are rough example values for now. `cut` (an example cut-off) is no
+**Placeholders.** Pay (`pay`) is a rough example value for now. `cut` (an example cut-off) is no
 longer shown: job pages and Vägen dit use the real UHR cut-offs in `content/admissions/` (set `"cut": null` on new
 professions). Write something reasonable; don't spend time making them precise.
 
@@ -39,7 +39,7 @@ uses the engine to see its settings.
 | `sec` | The sector, which decides the colours. One of `vard`, `teknik`, `social`, `trygg`, `pengar`, `skola`, `forsk`, `hav`, `kultur` (`content/world/sectors.json`). | `"vard"` |
 | `r` | RIASEC code: 1–3 letters from R I A S E C, strongest first. Used to match the job to a player's interests. | `"IRC"` |
 | `s` | Work styles, from `people`, `things`, `data`, `ideas`, `outdoor`, `moving`, `desk`. | `["things", "data", "desk"]` |
-| `fc` | Job outlook (placeholder): `sun` many jobs, `cloud` some competition, `crowded` crowded. | `"sun"` |
+| `yb` | The occupation(s) in Arbetsförmedlingens Yrkesbarometer, spelled exactly as there; the job outlook comes from it (`tools/build_outlook.py`). Several only when they are rated the same. Leave it out when nothing fits. | `["Gymnasielärare"]` |
 | `does` | What you actually do, 1–2 sentences. | `{"sv": "…", "en": "…"}` |
 | `workplaces` | **Where the job is** (optional): ids from `content/world/workplaces.json`. (Not shown in the app since Dec 2026: the map and the workplace links were removed. The data is kept and still checked.)  The first one is the main example; the job page and the swipe card show them in this order, and each workplace's page lists the jobs that name it. | `["sahlgrenska", "molndalsjh", "azn"]` |
 | `hobbies` | Hobbies that point at this job, ids from `content/world/hobbies.json` (the hobbies page lists the jobs that name it). May be empty. | `["gaming", "code"]` |

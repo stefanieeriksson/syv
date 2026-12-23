@@ -14,7 +14,7 @@
     "people"
   ],
   "gear": "headset",
-  "fc": "sun",
+  "yb": ["Systemanalytiker och IT-arkitekter"],
   "does": {
     "sv": "Ta reda på vad en verksamhet behöver och se till att IT-systemen faktiskt gör det. Krav, tester, workshops, och lite kod.",
     "en": "Work out what an organisation needs and make sure the IT systems actually do it. Requirements, testing, workshops, and a bit of code."

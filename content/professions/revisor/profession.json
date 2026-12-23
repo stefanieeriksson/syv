@@ -5,7 +5,7 @@
   "p": "ekonom",
   "r": "CI",
   "s": ["data", "desk"],
-  "fc": "cloud",
+  "yb": ["Revisorer"],
   "sub": {"sv": "Detektiv med Excel", "en": "Auditor"},
   "does": {
     "sv": "Kolla att ett företags siffror stämmer. Typ detektiv, fast med kalkylark.",

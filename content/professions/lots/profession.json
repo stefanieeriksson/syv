@@ -7,7 +7,7 @@
     "outdoor",
     "moving"
   ],
-  "fc": "sun",
+  "yb": ["Fartygsbefäl"],
   "gem": 1,
   "sub": {
     "sv": "Styr in jättefartyg",

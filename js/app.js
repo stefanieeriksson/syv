@@ -68,9 +68,9 @@ const UI = {
  'j.grades':['Betygskoll (demo)','Grades check (demo)'],'j.mv':['Ditt meritvärde','Your merit value'],'j.mvN':['Max är 22,5 (20 från betygen plus upp till 2,5 meritpoäng). Gränserna är påhittade exempel, inte riktiga siffror. Riktiga finns på antagning.se.','Max is 22.5 (20 from grades plus up to 2.5 merit points). The cut-offs are made-up examples, not real figures. Real ones are on antagning.se.'],
  'j.in':['In','In'],'j.polCut':['Polis: antagningen avgörs av tester och intervjuer, inte bara betyg.','Police: admission is decided by tests and interviews, not only grades.'],'j.below':['Under strecket? Kolla de gula andra-chans-hållplatserna: komvux, basår, högskoleprovet eller en annan linje in.','Below the line? Look at the yellow second-chance stops: komvux, a foundation year, the aptitude test or another line in.'],
  'j.nb':['Grannar till {0}','Next door to {0}'],'j.nbL':['Samma sorts jobb, fast färre har hört talas om dem.','Same kind of work, but fewer people have heard of them.'],
- 'j.fcN':['Jobbutsikterna är demovärden i prototypen. En riktig version skulle använda Arbetsförmedlingens Yrkesbarometer, som är öppen data.','Job outlooks are demo values in this prototype. A real version would use Arbetsförmedlingen\'s Yrkesbarometer, which is open data.'],
+ 'j.fcN':['Jobbutsikter för hela Sverige från Arbetsförmedlingens Yrkesbarometer, {0}. Saknas utsikten har de ingen bedömning för yrket.','Job outlooks for all of Sweden from Arbetsförmedlingen\'s Yrkesbarometer, {0}. Where there is none, they have no rating for the job.'],'j.out':['Jobbutsikter','Job outlook'],'j.outS':['Källa: Arbetsförmedlingens Yrkesbarometer, {0}, hela Sverige. Yrkesgrupp: {1}.','Source: Arbetsförmedlingen\'s Yrkesbarometer, {0}, all of Sweden. Occupation: {1}.'],'j.outNo':['Arbetsförmedlingen har ingen bedömning för det här yrket.','Arbetsförmedlingen has no rating for this job.'],'j.f.öka':['Om fem år: fler väntas behövas.','In five years: more are expected to be needed.'],'j.f.vara oförändrad':['Om fem år: ungefär lika många väntas behövas.','In five years: about as many are expected to be needed.'],'j.f.minska':['Om fem år: färre väntas behövas.','In five years: fewer are expected to be needed.'],'m.1':['juni','June'],'m.2':['december','December'],
  'j.payN':['Avrundad lön per månad före skatt, ungefär. Riktiga siffror finns hos SCB.','Rounded monthly pay before tax, approximate. Real figures are at Statistics Sweden (SCB).'],
- 'fc.sun':['Många jobb','Many jobs'],'fc.cloud':['Viss konkurrens','Some competition'],'fc.crowded':['Trångt','Crowded'],
+ 'fc.stora':['Stora möjligheter till jobb','Good job prospects'],'fc.medelstora':['Medelstora möjligheter till jobb','Fair job prospects'],'fc.små':['Små möjligheter till jobb','Poor job prospects'],
  'd.as':['En dag som {0}','A day as {0}'],'d.p':['Människor','People'],'d.h':['Händer','Hands'],'d.s':['Skärm','Screen'],'d.e':['Energi','Energy'],'d.next':['Vidare','Next'],'d.end':['Avsluta dagen','End the day'],
  'd.try':['Testa jobbet','Try the job'],'d.drag':['Du kan också dra och släppa.','You can also drag and drop.'],'d.youDo':['Du gör redan det här när du','You already do this when you'],'d.go':['Kör!','Let\'s go!'],'d.pro':['Så tänker ett proffs','How a pro thinks'],'d.feel':['Hur kändes det?','How did that feel?'],'d.f0':['Inte min grej','Not my thing'],'d.f1':['Helt okej','It was okay'],'d.f2':['Det här var kul','That was fun'],'d.noScore':['Inga poäng. Det här är bara för dig.','No score. This is just for you.'],
  'd.rateQ':['Skulle du vilja jobba som {0}?','Would you want to work as {0}?'],'d.r1':['Nej tack','No thanks'],'d.r2':['Tveksamt','Doubtful'],'d.r3':['Kanske','Maybe'],'d.r4':['Gärna','Sure'],'d.r5':['Ja, direkt!','Yes, right now!'],'d.over':['Dagen är slut!','That\'s the day!'],
@@ -193,11 +193,15 @@ function confetti(host){
 const ic = (k, c) => A.icon(k, c);
 const sec = j => N.sectors[j.sec];
 const thumb = (id, cls) => { const j = ALL[id] || DJ(id), s = sec(j); return '<span class="th' + (cls ? ' ' + cls : '') + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + A.job(j.art, j.sec) + '</span>'; };
-const fcChip = k => '<span class="chip fc" title="' + esc(t('j.fcN')) + '">' + A.fc[k] + t('fc.' + k) + '</span>';
+// The job outlook (content/world/outlook.json): a chip, and a fact box on the job page. No rating = no chip.
+const OUTIC = {stora:'sun', medelstora:'cloud', 'små':'crowded'};
+const outWhen = () => { const r = N.outlook.round.split('-'); return t('m.' + r[1]) + ' ' + r[0]; };
+const fcChip = j => j.outlook ? '<span class="chip fc" title="' + esc(t('j.fcN', outWhen())) + '">' + A.fc[OUTIC[j.outlook.o]] + t('fc.' + j.outlook.o) + '</span>' : '';
+const outFact = j => '<div class="fact f4">' + ic('chart') + '<b>' + t('j.out') + '</b>' + (j.outlook ? t('fc.' + j.outlook.o) + '<small>' + t('j.f.' + j.outlook.f) + '</small><small>' + t('j.outS', [outWhen(), esc(j.yb.join(', '))]) + '</small>' : '<small>' + t('j.outNo') + '</small>') + '</div>';
 const gemChip = () => '<span class="chip gem">' + ic('star') + t('j.gem') + '</span>';
 function jcard(id){
   const j = ALL[id], anchor = !!N.jobs[id];
-  return '<a class="jc" href="#job-' + id + '" style="--sc:' + sec(j).c + '">' + thumb(id) + '<span class="jct"><b>' + esc(j.t) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="jcd">' + esc(tx(j.does)) + '</span><span class="meta">' + fcChip(j.fc) + (anchor ? '<span class="chip play">' + ic('play') + t('j.play') + '</span>' : '') + (j.gem ? gemChip() : '') + '</span></span></a>';
+  return '<a class="jc" href="#job-' + id + '" style="--sc:' + sec(j).c + '">' + thumb(id) + '<span class="jct"><b>' + esc(j.t) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="jcd">' + esc(tx(j.does)) + '</span><span class="meta">' + fcChip(j) + (anchor ? '<span class="chip play">' + ic('play') + t('j.play') + '</span>' : '') + (j.gem ? gemChip() : '') + '</span></span></a>';
 }
 
 /* ---------- views ---------- */
@@ -241,7 +245,7 @@ function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
   // The page is built in parts, so we can try other orders and layouts (LK.shownJobv(): a original, b compact, c story; the 1 2 3 in the hero).
   let back = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>', hero = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
-  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + altDots('jv', 'jvdots') + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
+  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + altDots('jv', 'jvdots') + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
     else { const d = S.days[id]; hero += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(j.t))) + '</a></div>'; } }
@@ -249,15 +253,15 @@ function vJob(id){
   facts += '<div class="facts">';
   if(anchor) facts += '<div class="fact f1">' + ic('chart') + '<b>' + t('j.pay') + '</b>' + esc(tx(j.pay)) + '<small>' + t('j.payN') + '</small></div><div class="fact f2">' + ic('clock') + '<b>' + t('j.hours') + '</b>' + esc(tx(j.hours)) + '</div><div class="fact f3">' + ic('doc') + '<b>' + t('j.need') + '</b>' + esc(tx(j.req)) + '</div>';
   else { facts += '<div class="fact f1">' + ic('next') + '<b>' + t('j.way') + '</b>' + esc(tx(j.route)) + '</div>'; if(j.p) facts += '<div class="fact f2">' + ic('play') + '<b>' + t('j.close') + '</b><a href="#job-' + j.p + '">' + esc(N.jobs[j.p].t) + '</a>, ' + t('j.closeP') + '</div>'; }
-  facts += '</div>';
+  facts += outFact(j) + '</div>';
   if(anchor){
     if(j.perk) extra += perkHTML(j.perk);
     if(id === 'ingenjor') extra += branchHTML();
     if(j.grow) extra += growHTML(j.grow);
     routes = routesHTML(j);
     if(j.piv) piv = pivHTML(j);
-    nbs = '<section class="sec"><h2 class="h2">' + t('j.nb', esc(j.t)) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN') + '</p></section>';
-  } else note = '<p class="note">' + t('j.fcN') + '</p>';
+    nbs = '<section class="sec"><h2 class="h2">' + t('j.nb', esc(j.t)) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN', outWhen()) + '</p></section>';
+  }
   const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
   const v = LK.shownJobv ? LK.shownJobv() : 'a';
   if(v === 'b') return back + hero + '<div class="jcols"><div class="jmain">' + extra + routes + piv + nbs + note + '</div><aside class="jside">' + facts + getin + '</aside></div>';
@@ -448,7 +452,7 @@ function ticket(id){
   h += '<div class="rline"><span>' + t('d.eLeft') + '</span><span>' + Math.round(D.e) + '%</span></div>';
   ts.forEach(x => h += '<div class="rline"><span>' + t('d.tst', esc(tx(x[0]))) + '</span><span>' + (x[1] != null ? F[x[1]] : '–') + '</span></div>');
   h += '<div class="rline"><span>' + t('j.pay') + '</span><span>' + esc(tx(j.pay)) + '</span></div><div class="rline"><span>' + t('j.hours') + '</span><span>' + esc(tx(j.hours)) + '</span></div>';
-  h += '<div class="rline"><span>' + t('d.lines') + '</span><span>' + [...new Set(j.routes.map(r => tx(N.routeTypes[r.k].n)))].join(', ') + '</span></div><div class="rline"><span>' + t('d.out') + '</span><span>' + t('fc.' + j.fc) + '</span></div><div class="rline"><span>' + t('d.gear') + '</span><span>' + esc(tx(N.gear[j.gear].n)) + '</span></div>';
+  h += '<div class="rline"><span>' + t('d.lines') + '</span><span>' + [...new Set(j.routes.map(r => tx(N.routeTypes[r.k].n)))].join(', ') + '</span></div>' + (j.outlook ? '<div class="rline"><span>' + t('d.out') + '</span><span>' + t('fc.' + j.outlook.o) + '</span></div>' : '') + '<div class="rline"><span>' + t('d.gear') + '</span><span>' + esc(tx(N.gear[j.gear].n)) + '</span></div>';
   h += '<div class="rline big"><span>' + t('d.rating') + '</span><span>' + (S.rate[id] ? S.rate[id] + '/5 · ' + t('d.r' + S.rate[id]) : '–') + '</span></div>';
   h += '<p class="tkmsg">' + t(liked >= 2 ? 'd.l2' : liked === 1 ? 'd.l1' : 'd.l0') + '</p>' + (j.grow ? '<p class="tkmsg grow">' + ic('next') + esc(tx(j.grow.rx)) + '</p>' : '') + '<div class="barcode"></div><span class="stamp"><b>' + t('d.stamp') + '</b><small>' + ds + '</small></span></div></div>';
   h += '<div class="cta center"><a class="btn pri" href="#job-' + dayBase(id) + '">' + t('d.seeLines') + '</a><a class="btn" href="#familjer">' + ic('grid') + t('back.map') + '</a><button type="button" class="btn" id="again">' + ic('undo') + t('d.again') + '</button></div>';
@@ -461,7 +465,7 @@ const DECK = (() => { const r = Object.keys(ALL); let s = 2026; for(let i = r.le
 const nextCard = () => DECK.find(id => S.sw[id] == null);
 function cardHTML(id, under){
   const j = ALL[id], s = sec(j);
-  return '<div class="card' + (under ? ' under' : '') + '" data-id="' + id + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + (under ? '' : '<span class="stamp2 y">' + t('sw.y') + '</span><span class="stamp2 n">' + t('sw.n') + '</span>') + '<div class="cart"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (j.gem ? '<span class="gemst">' + ic('star') + t('j.gem') + '</span>' : '') + A.job(j.art, j.sec) + '</div><div class="cbody"><h3>' + esc(j.t) + '</h3><div class="sub">' + esc(tx(j.sub)) + '</div><p>' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j.fc) + '</div></div></div>';
+  return '<div class="card' + (under ? ' under' : '') + '" data-id="' + id + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + (under ? '' : '<span class="stamp2 y">' + t('sw.y') + '</span><span class="stamp2 n">' + t('sw.n') + '</span>') + '<div class="cart"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (j.gem ? '<span class="gemst">' + ic('star') + t('j.gem') + '</span>' : '') + A.job(j.art, j.sec) + '</div><div class="cbody"><h3>' + esc(j.t) + '</h3><div class="sub">' + esc(tx(j.sub)) + '</div><p>' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + '</div></div></div>';
 }
 function pattern(){
   const n = Object.keys(S.sw).length; if(n < 12) return null;

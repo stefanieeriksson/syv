@@ -12,7 +12,7 @@
     "moving",
     "outdoor"
   ],
-  "fc": "sun",
+  "yb": ["Förskollärare"],
   "does": {
     "sv": "Ansvara för att barnen 1–5 år lär sig saker enligt läroplanen, genom lek, sång, ute och inne. Planera, se vad varje barn lär sig, skriva ner det, och vara trygg för både barn och föräldrar.",
     "en": "Make sure children aged 1–5 learn things from the curriculum, through play, songs, outdoors and in. Plan, notice what each child is learning, write it down, and be someone both children and parents feel safe with."

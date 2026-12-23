@@ -5,7 +5,7 @@
   "p": "ingenjor",
   "r": "RC",
   "s": ["things", "moving"],
-  "fc": "sun",
+  "yb": ["Fastighetstekniker", "Drifttekniker vid värme- och vattenverk"],
   "sub": {"sv": "Värme, el och ventilation", "en": "Operations technician"},
   "does": {
     "sv": "Håller värme, el och ventilation igång i stora byggnader och anläggningar.",

@@ -7,7 +7,6 @@
   "r": "ECS",
   "s": ["people", "desk", "ideas"],
   "gear": "clipboard",
-  "fc": "cloud",
   "does": {
     "sv": "Hålla ihop ett projekt från idé till klart: planera, fördela, jaga deadlines och lösa problemen ingen såg komma. Ett nytt sjukhus, en app eller en festival.",
     "en": "Hold a project together from idea to done: plan, share out the work, chase deadlines and solve the problems no one saw coming. A new hospital, an app or a festival."

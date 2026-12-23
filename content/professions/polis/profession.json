@@ -7,7 +7,7 @@
   "r": "SRE",
   "s": ["people", "moving", "outdoor"],
   "gear": "cap",
-  "fc": "sun",
+  "yb": ["Poliser"],
   "does": {
     "sv": "Åka på larm, lugna ner lägen, utreda brott och skriva rapporter. Mycket mer prat och pappersjobb än på film.",
     "en": "Respond to calls, calm situations down, investigate crimes and write reports. Much more talking and paperwork than in films."

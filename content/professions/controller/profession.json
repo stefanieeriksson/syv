@@ -5,7 +5,7 @@
   "p": "ekonom",
   "r": "CE",
   "s": ["data", "people", "desk"],
-  "fc": "sun",
+  "yb": ["Controllrar"],
   "sub": {"sv": "Förklarar siffrorna", "en": "Business controller"},
   "does": {
     "sv": "Berätta för chefer vad siffrorna betyder innan de fattar ett dåligt beslut.",

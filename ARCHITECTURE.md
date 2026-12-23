@@ -78,7 +78,7 @@ js/
   yh.js                 window.yhView: the YH programmes, a tab in Vägen dit version 1: grouped by job, filters, requirements and links.
   way.js                window.wayView: Vägen dit versions 1 to 5 (nh.wayv): 1 University (gap.js) and YH (yh.js) as two tabs, 2 both in
                         one list per job with shared filters, 3 the same with each programme's entry requirements in the row, 4 with sorts
-                        for grades and SweSAT and YH on its own by what it asks for, 5 the same with the YH filter folded.
+                        for grades and SweSAT and YH on its own by what it asks for, 5 (default) the same with the YH filter folded and a merit rating link.
   app.js                The app, one block: language and UI strings, saved state, interest profile (RIASEC fit),
                         XP/gear/badges/gull talk, the views (job, ways in, pivots, day player, swipe,
                         hobbies, scenarios, overview, gull page), header and profile menu, routing and boot.
@@ -96,6 +96,7 @@ tools/
   build_admissions.py   Turns those CSV files into content/admissions/programs.json and reports unmatched programmes.
   build_yh.py           Turns the raw YH files from the data/yh branch into content/admissions/yh.json.
   build_req.py          Turns the raw university files from the data/yh branch into content/admissions/req.json.
+  build_outlook.py      Turns Arbetsförmedlingens Yrkesbarometer from the data/yh branch into content/world/outlook.json (job outlooks).
   serve.sh              Serve the folder locally (http://localhost:8000).
 tests/
   smoke.py              Opens every page and plays every day in headless Chromium; runs check.js first.
@@ -175,7 +176,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 
 **A playable job** (`NS.jobs[id]`, from `content/professions/<id>/profession.json` with `"playable": true`): `t` title (Swedish, used in both languages), `sub` subtitle, `sec` sector,
 `art` sticker id (defaults to the job id), `r` RIASEC code (e.g. "SAE"), `s` work styles, `gear` the gull's gear for
-this job, `fc` outlook (sun/cloud/crowded, placeholder), `does`, `pay`, `hours`, `req` (placeholders), `routes` study routes `[{k: route type, stops: [{y: year, l, gate, sc}], endB}]`,
+this job, `yb` its occupation(s) in the Yrkesbarometer (the outlook itself is added as `outlook` from `content/world/outlook.json`), `does`, `pay`, `hours`, `req` (placeholders), `routes` study routes `[{k: route type, stops: [{y: year, l, gate, sc}], endB}]`,
 `nb` neighbour job ids, `cut` an example admission cut-off `{n, v}` (placeholder) for the calculator, `nocalc` hide
 the calculator, `piv` "same training, other doors" `{edu, p: [{to: job id, t: title if not a job, e: 0 nothing
 extra / 1 a course or two / 2 a longer top-up, x}]}`, and optional `grow`, `perk`, `branchNote`. Both kinds also have

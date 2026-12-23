@@ -12,7 +12,7 @@
     "data",
     "people"
   ],
-  "fc": "sun",
+  "yb": ["Medicinska sekreterare/vårdadministratörer"],
   "does": {
     "sv": "Skriva journaler från läkarnas diktat, boka patienter så att det går ihop, svara i telefon och veta exakt vad som får sägas till vem. Utan dig hittar ingen något i journalen.",
     "en": "Write up patient records from the doctors' dictation, book patients so the day adds up, answer the phone and know exactly what can be said to whom. Without you, nobody finds anything in the records."

@@ -4,7 +4,7 @@
   "sec": "trygg",
   "r": "RS",
   "s": ["moving", "outdoor", "people"],
-  "fc": "crowded",
+  "yb": ["Brandmän"],
   "gem": 1,
   "sub": {"sv": "Mest räddning, lite eld", "en": "Firefighter"},
   "does": {

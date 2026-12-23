@@ -67,7 +67,9 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
 4. Content is Swedish first, English second: every player-visible text is `{"sv": …, "en": …}`.
    Both languages, always (`check.js` fails otherwise). UI strings in `app.js` are `'key':[sv, en]` in `UI`;
    game strings are `key:[sv, en]` in `STR` in games.js (one table for all engines: pick a key that isn't taken).
-5. Pay figures (`pay`) and job outlooks (`fc`) are **placeholders** for now: don't present them as facts. The old example
+5. Pay figures (`pay`) are **placeholders** for now: don't present them as facts. Job outlooks are **real**: Arbetsförmedlingens
+   Yrkesbarometer in `content/world/outlook.json`, via the occupation each profession names in `yb`; no rating = no outlook,
+   never a guess (how to refresh: WORKFLOW.md). The old example
    cut-off (`cut`) on job pages is no longer shown (revamp): Vägen dit uses **real** cut-offs from UHR
    (`content/admissions/programs.json`, built by `tools/build_admissions.py`; how to refresh: WORKFLOW.md).
 6. Write for 16–19-year-olds: short, concrete, a bit funny, never preachy. Swedish that sounds like a person.
@@ -117,10 +119,10 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
   0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
   headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
-- **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 1). 0: university only, as before (`js/gap.js`). 1: two tabs, University
+- **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 5). 0: university only, as before (`js/gap.js`). 1: two tabs, University
   (0 as it is) and YH (`js/yh.js`). 2: both in one list per job with shared filters. 3: 2 with each programme's entry requirements
   (behörighet) in the row. 4: 3 with a sort for grades and one for the SweSAT instead of "easiest", YH in its own section by what
-  it asks for (five groups, `need4`) and a YH filter on those. 5: 4 with that filter folded; 2 to 5 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab. YH has no cut-offs, so
+  it asks for (five groups, `need4`) and a YH filter on those. 5: 4 with that filter folded and a link to antagning.se's merit rating calculator (Gy11 only); 2 to 5 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab, or only YH in 2 to 5. YH has no cut-offs, so
   only university programmes are compared with grades. Stars are `S.pinp` ({programme code: 1}, YH as `yh-<id>`). Figures keep
   two decimals, as UHR publishes them.
 - Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker

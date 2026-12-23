@@ -11,7 +11,7 @@
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}
 .fact{position:relative;padding:14px 16px 14px 52px;border-radius:12px;background:var(--card);border:2px solid var(--line);box-shadow:0 2px 0 var(--shade);font-weight:600}
 .fact>.ic{position:absolute;left:14px;top:14px;width:26px;height:26px;padding:4px;border-radius:7px;color:#fff;box-sizing:content-box;margin:-4px}
-.fact.f1>.ic{background:var(--mint)}.fact.f2>.ic{background:var(--grape)}.fact.f3>.ic{background:var(--coral)}
+.fact.f1>.ic{background:var(--mint)}.fact.f2>.ic{background:var(--grape)}.fact.f3>.ic{background:var(--coral)}.fact.f4>.ic{background:var(--acc,#2c62e3)}
 .fact b{display:block;font:700 15px 'Bricolage Grotesque',sans-serif;color:var(--mute);margin-bottom:2px}.fact small{display:block;font-size:13px;color:var(--mute);margin-top:6px;font-weight:500}
 /* labels in the ways-in journey planner */
 .rl{display:block}
