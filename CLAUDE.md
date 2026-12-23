@@ -94,7 +94,7 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - The **welcome page**: 1 3a 3b 3c 4 at the bottom right of the popup (`nh.wel`: steg, fraga, fragb, fragc, bro; the labels
   are `WELLAB` in look.js; 2, the gull talking, was dropped). 3a/3b/3c: the one question as cards (plain, with the gull,
   a fanned hand). It shows on a first visit and when you
-  click the "Framtidskompassen" wordmark (which no longer goes to Om mig).
+  click the "Truten.nu" wordmark (which no longer goes to Om mig).
 - The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
 - The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
   original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
