@@ -1,5 +1,5 @@
 /* css/merit.css: the Meritvärde page (#merit), js/merit.js */
-.mold{margin:-4px 0 16px}.mpick{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:18px}.mpick label{flex:0 1 340px;min-width:0}
+.mwhen{margin:0 0 18px}.mwhen .seg{display:inline-flex;max-width:100%;flex-wrap:wrap}.mwhen .note{margin:8px 0 0}.mpick{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:18px}.mpick label{flex:0 1 340px;min-width:0}
 .mpick select,.mreq select,.mrow select,.madd input,.madd select{width:100%;min-height:42px;padding:6px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;font-weight:600}
 .mstart{padding:22px;font-weight:600}
 .mgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}.mgrid aside{display:grid;gap:14px}

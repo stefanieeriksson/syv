@@ -52,6 +52,7 @@ content/                The game's content, as files anyone can edit (see docs/a
     req.json            Made by tools/build_req.py from Skolverket's Susa-navet: entry requirements and school page per university
                         programme code (js/way.js, versions 3 to 5).
     gy25.json           The upper secondary programmes (Gy25): compulsory subjects and points per programme and orientation (js/merit.js).
+    gy11.json           The same for Gy11 courses (orientations for EK and NA only).
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
@@ -81,7 +82,7 @@ js/
   way.js                window.wayView: Vägen dit versions 1 to 5 (nh.wayv): 1 University (gap.js) and YH (yh.js) as two tabs, 2 both in
                         one list per job with shared filters, 3 the same with each programme's entry requirements in the row, 4 with sorts
                         for grades and SweSAT and YH on its own by what it asks for, 5 (default) the same with the YH filter folded and a merit rating link.
-  merit.js              window.meritView: the Meritvärde page (#merit): merit rating from Gy25 subject grades, saved in S.gy. window.meritCalc: the rules.
+  merit.js              window.meritView: the Meritvärde page (#merit): merit rating from Gy25 subject grades or Gy11 course grades, saved in S.gy / S.gy11. window.meritCalc: the rules.
   app.js                The app, one block: language and UI strings, saved state, interest profile (RIASEC fit),
                         XP/gear/badges/gull talk, the views (job, ways in, pivots, day player, swipe,
                         hobbies, scenarios, overview, gull page), header and profile menu, routing and boot.

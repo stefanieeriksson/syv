@@ -122,13 +122,13 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 5). 0: university only, as before (`js/gap.js`). 1: two tabs, University
   (0 as it is) and YH (`js/yh.js`). 2: both in one list per job with shared filters. 3: 2 with each programme's entry requirements
   (behörighet) in the row. 4: 3 with a sort for grades and one for the SweSAT instead of "easiest", YH in its own section by what
-  it asks for (five groups, `need4`) and a YH filter on those. 5: 4 with that filter folded and links to work out your merit rating (Gy25: #merit; Gy11: antagning.se); 2 to 5 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab, or only YH in 2 to 5. YH has no cut-offs, so
+  it asks for (five groups, `need4`) and a YH filter on those. 5: 4 with that filter folded and a link to #merit; 2 to 5 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab, or only YH in 2 to 5. YH has no cut-offs, so
   only university programmes are compared with grades. Stars are `S.pinp` ({programme code: 1}, YH as `yh-<id>`). Figures keep
   two decimals, as UHR publishes them.
-- **Meritvärde** (route `#merit`, its own menu item, no versions; `js/merit.js`, `css/merit.css`): merit rating from Gy25 subject grades.
-  Rules from högskoleförordningen bilaga 3 (`calc` in merit.js), subjects per programme in `content/admissions/gy25.json` (most
-  vocational programmes only have the shared subjects). Saved in `S.gy`; "Använd i Vägen dit" sets `S.mv`. antagning.se has an
-  official Gy25 calculator too, without merit points: the page links to it.
+- **Meritvärde** (route `#merit`, its own menu item, no versions; `js/merit.js`, `css/merit.css`): merit rating from Gy25 subject grades
+  or Gy11 course grades. Rules from högskoleförordningen bilaga 3 and UHR (`calc` and `calc11` in merit.js), subjects per programme in
+  `content/admissions/gy25.json` (all 18 with orientations) and `gy11.json` (orientations only for EK and NA so far). Saved in `S.gy` / `S.gy11`; "Använd i Vägen dit" sets `S.mv`. antagning.se has
+  official calculators too, without merit points: the page links to them. To become its own site and repo (Dec 2026).
 - Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
   `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only

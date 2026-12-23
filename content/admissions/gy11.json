@@ -1,0 +1,269 @@
+{
+ "source": "Skolverket, programstrukturerna för Gy11; reglerna: UHR, faktablad gymnasieexamen Gy11",
+ "fetched": "2026-12-23",
+ "programs": [
+  {
+   "id": "EK",
+   "n": "Ekonomiprogrammet",
+   "total": 2400,
+   "s": {
+    "Engelska 5": 100,
+    "Engelska 6": 100,
+    "Historia 1b": 100,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1b": 100,
+    "Matematik 2b": 100,
+    "Naturkunskap 1b": 100,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1b": 100,
+    "Samhällskunskap 2": 100,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Företagsekonomi 1": 100,
+    "Privatjuridik": 100,
+    "Moderna språk 3": 100,
+    "Psykologi 1": 50
+   },
+   "inr": [
+    {
+     "n": "Ekonomi",
+     "s": {
+      "Företagsekonomi 2": 100,
+      "Entreprenörskap och företagande": 100,
+      "Matematik 3b": 100
+     }
+    },
+    {
+     "n": "Juridik",
+     "s": {
+      "Filosofi 1": 50,
+      "Affärsjuridik": 100,
+      "Rätten och samhället": 100,
+      "Psykologi 2a": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "ES",
+   "n": "Estetiska programmet",
+   "total": 2400,
+   "s": {
+    "Engelska 5": 100,
+    "Engelska 6": 100,
+    "Historia 1b": 100,
+    "Historia 2b": 100,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1b": 100,
+    "Naturkunskap 1b": 100,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1b": 100,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Estetisk kommunikation 1": 100,
+    "Konstarterna och samhället": 50
+   },
+   "part": 1
+  },
+  {
+   "id": "HU",
+   "n": "Humanistiska programmet",
+   "total": 2400,
+   "s": {
+    "Engelska 5": 100,
+    "Engelska 6": 100,
+    "Historia 1b": 100,
+    "Historia 2b": 100,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1b": 100,
+    "Naturkunskap 1b": 100,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1b": 100,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Filosofi 1": 50,
+    "Moderna språk 3": 100,
+    "Moderna språk 4": 100,
+    "Människans språk 1": 100
+   },
+   "part": 1
+  },
+  {
+   "id": "NA",
+   "n": "Naturvetenskapsprogrammet",
+   "total": 2400,
+   "s": {
+    "Engelska 5": 100,
+    "Engelska 6": 100,
+    "Historia 1b": 100,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1c": 100,
+    "Matematik 2c": 100,
+    "Matematik 3c": 100,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1b": 100,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Biologi 1": 100,
+    "Fysik 1a": 150,
+    "Kemi 1": 100,
+    "Moderna språk 3": 100
+   },
+   "inr": [
+    {
+     "n": "Naturvetenskap",
+     "s": {
+      "Biologi 2": 100,
+      "Fysik 2": 100,
+      "Kemi 2": 100,
+      "Matematik 4": 100
+     }
+    },
+    {
+     "n": "Naturvetenskap och samhälle",
+     "s": {
+      "Naturvetenskapligt ämne (det du valt)": 100,
+      "Geografi 1": 100,
+      "Samhällskunskap 2": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "SA",
+   "n": "Samhällsvetenskapsprogrammet",
+   "total": 2400,
+   "s": {
+    "Engelska 5": 100,
+    "Engelska 6": 100,
+    "Historia 1b": 100,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1b": 100,
+    "Matematik 2b": 100,
+    "Naturkunskap 1b": 100,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1b": 100,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Filosofi 1": 50,
+    "Moderna språk 3": 100,
+    "Moderna språk 4": 100,
+    "Psykologi 1": 50
+   },
+   "part": 1
+  },
+  {
+   "id": "TE",
+   "n": "Teknikprogrammet",
+   "total": 2400,
+   "s": {
+    "Engelska 5": 100,
+    "Engelska 6": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1c": 100,
+    "Matematik 2c": 100,
+    "Matematik 3c": 100,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1b": 100,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100,
+    "Fysik 1a": 150,
+    "Kemi 1": 100,
+    "Teknik 1": 150
+   },
+   "part": 1
+  },
+  {
+   "id": "Y23",
+   "n": "Yrkesprogram, började 2023 eller 2024",
+   "total": 2700,
+   "s": {
+    "Engelska 5": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1a": 100,
+    "Naturkunskap 1a1": 50,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1a1": 50,
+    "Svenska eller svenska som andraspråk 1": 100,
+    "Engelska 6": 100,
+    "Svenska eller svenska som andraspråk 2": 100,
+    "Svenska eller svenska som andraspråk 3": 100
+   },
+   "part": 1,
+   "voc": 1
+  },
+  {
+   "id": "Y11",
+   "n": "Yrkesprogram, började 2022 eller tidigare",
+   "total": 2400,
+   "s": {
+    "Engelska 5": 100,
+    "Historia 1a1": 50,
+    "Idrott och hälsa 1": 100,
+    "Matematik 1a": 100,
+    "Naturkunskap 1a1": 50,
+    "Religionskunskap 1": 50,
+    "Samhällskunskap 1a1": 50,
+    "Svenska eller svenska som andraspråk 1": 100
+   },
+   "part": 1,
+   "voc": 1
+  }
+ ],
+ "add": [
+  "Bild och form 1a1",
+  "Biologi 1",
+  "Biologi 2",
+  "Bioteknik",
+  "Cad 1",
+  "Engelska 7",
+  "Entreprenörskap",
+  "Filosofi 1",
+  "Filosofi 2",
+  "Fysik 2",
+  "Fysik 3",
+  "Företagsekonomi 2",
+  "Geografi 1",
+  "Geografi 2",
+  "Historia 2a",
+  "Historia 3",
+  "Idrott och hälsa 2",
+  "Internationell ekonomi",
+  "Internationella relationer",
+  "Kemi 2",
+  "Ledarskap och organisation",
+  "Marknadsföring",
+  "Matematik 2a",
+  "Matematik 2b",
+  "Matematik 2c",
+  "Matematik 3b",
+  "Matematik 3c",
+  "Matematik 4",
+  "Matematik 5",
+  "Matematik – specialisering",
+  "Naturkunskap 1a2",
+  "Naturkunskap 2",
+  "Programmering 1",
+  "Programmering 2",
+  "Psykologi 1",
+  "Psykologi 2a",
+  "Psykologi 2b",
+  "Redovisning 1",
+  "Religionskunskap 2",
+  "Retorik",
+  "Samhällskunskap 1a2",
+  "Samhällskunskap 2",
+  "Samhällskunskap 3",
+  "Sociologi",
+  "Teknik 2",
+  "Webbutveckling 1"
+ ]
+}

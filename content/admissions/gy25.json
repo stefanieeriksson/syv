@@ -303,7 +303,70 @@
     "Pedagogik": 200,
     "Specialpedagogik": 100
    },
-   "part": 1
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Fritid och hälsa",
+     "s": {
+      "Aktivitetsledarskap": 100,
+      "Fritid och friskvård": 200,
+      "Fritidskunskap": 100,
+      "Pedagogik": 100
+     }
+    },
+    {
+     "n": "Pedagogiskt och socialt arbete",
+     "s": {
+      "Pedagogik": 100,
+      "Pedagogiskt arbete": 200,
+      "Socialt arbete": 200
+     }
+    }
+   ]
+  },
+  {
+   "id": "BA",
+   "n": "Bygg- och anläggningsprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Bygg och anläggning": 400
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Byggnadsplåtslageri",
+     "s": {
+      "Byggnadsplåtslageri": 600
+     }
+    },
+    {
+     "n": "Husbyggnad",
+     "s": {
+      "Husbyggnad": 600
+     }
+    },
+    {
+     "n": "Mark och anläggning",
+     "s": {
+      "Anläggning": 300,
+      "Anläggningsförare": 300
+     }
+    },
+    {
+     "n": "Måleri",
+     "s": {
+      "Måleri": 600
+     }
+    }
+   ]
   },
   {
    "id": "EE",
@@ -323,7 +386,391 @@
     "Elteknik": 100,
     "Energiteknik": 100
    },
-   "part": 1
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Automationsteknik",
+     "s": {
+      "Automationsteknik": 400,
+      "Ellära": 100,
+      "Installationsteknik": 100
+     }
+    },
+    {
+     "n": "Dator- och kommunikationsteknik",
+     "s": {
+      "Dator- och kommunikationsteknik": 300,
+      "Nätverksadministration": 100,
+      "Nätverksteknologier": 100,
+      "Programmering": 100
+     }
+    },
+    {
+     "n": "Elteknik",
+     "s": {
+      "Ellära": 100,
+      "Installationsteknik": 200,
+      "Kommunikationsnät": 100,
+      "Säkerhetssystem": 100
+     }
+    },
+    {
+     "n": "Energiteknik",
+     "s": {
+      "Ellära": 100,
+      "Energiteknik": 200,
+      "Installationsteknik": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "FT",
+   "n": "Fordons- och transportprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Fordon och transport": 400
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Fordonsskadeteknik och lackering",
+     "s": {
+      "Fordonslackering": 200,
+      "Fordonsskadereparationer": 200
+     }
+    },
+    {
+     "n": "Lastbil och mobila maskiner",
+     "s": {
+      "Lastbilar och mobila maskiner – service och underhållsteknik": 400
+     }
+    },
+    {
+     "n": "Personbil",
+     "s": {
+      "Personbilar – service och underhållsteknik": 400
+     }
+    },
+    {
+     "n": "Transport",
+     "s": {
+      "Yrkestrafik": 400
+     }
+    }
+   ]
+  },
+  {
+   "id": "FR",
+   "n": "Frisör- och stylistprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Entreprenörskap": 100,
+    "Hårvård och salongskunskap": 300
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Barberare",
+     "s": {
+      "Barberare – fördjupning": 400,
+      "Barberare – teknik": 400
+     }
+    },
+    {
+     "n": "Frisör",
+     "s": {
+      "Frisör – behandling": 400,
+      "Frisör – teknik": 400
+     }
+    },
+    {
+     "n": "Hår- och makeupstylist",
+     "s": {
+      "Hår och makeup – fortsättning": 400,
+      "Hårstyling och makeupteknik": 400
+     }
+    }
+   ]
+  },
+  {
+   "id": "FS",
+   "n": "Försäljnings- och serviceprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Entreprenörskap": 100,
+    "Försäljning och kundservice": 300,
+    "Handel": 200,
+    "Handel och hållbar utveckling": 100,
+    "Information och kommunikation": 100,
+    "Praktisk marknadsföring": 200
+   },
+   "voc": 1
+  },
+  {
+   "id": "HT",
+   "n": "Hotell- och turismprogrammet",
+   "total": 2600,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Besöksnäringen": 100,
+    "Entreprenörskap": 100,
+    "Hållbar turism": 100,
+    "Logi och värdskap": 200,
+    "Möten och event": 200,
+    "Resor och destinationer": 200
+   },
+   "voc": 1
+  },
+  {
+   "id": "IN",
+   "n": "Industritekniska programmet",
+   "total": 2700,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Driftsäkerhet": 100,
+    "Industriell produktion": 100,
+    "Människan i industrin": 100,
+    "Produktionsutrustning": 100
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Driftsäkerhet och underhåll",
+     "s": {
+      "Driftsäkerhet": 100,
+      "Mekaniskt underhåll": 100,
+      "Underhåll – automation": 100,
+      "Underhåll – elteknik": 100
+     }
+    },
+    {
+     "n": "Processteknik",
+     "s": {
+      "Industriell produktion": 100,
+      "Industritekniska processer": 200,
+      "Produktionsutrustning": 100
+     }
+    },
+    {
+     "n": "Produkt och maskinteknik",
+     "s": {
+      "Datorstyrd produktion": 100,
+      "Produktionsutrustning": 100,
+      "Produktutveckling": 100
+     }
+    },
+    {
+     "n": "Svetsteknik",
+     "s": {
+      "Materialteknik": 100,
+      "Svetsteknik": 200,
+      "Tillverkningsunderlag": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "NB",
+   "n": "Naturbruksprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Biologi": 100,
+    "Entreprenörskap": 100,
+    "Naturbruk": 200
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Djurvård",
+     "s": {
+      "Djurhållning – sällskapsdjur": 100,
+      "Djurvård inom djurens hälso- och sjukvård": 100,
+      "Hundkunskap": 100,
+      "Sällskapsdjur": 200
+     }
+    },
+    {
+     "n": "Hästhållning",
+     "s": {
+      "Djurhållning – häst": 100,
+      "Hästkunskap": 300,
+      "Körning med häst": 100,
+      "Maskiner och teknisk utrustning inom naturbruk": 100,
+      "Ridning": 100
+     }
+    },
+    {
+     "n": "Lantbruk",
+     "s": {
+      "Byggnadsunderhåll inom naturbruk": 100,
+      "Djurhållning – lantbruksdjur": 100,
+      "Lantbruksdjur": 100,
+      "Maskiner och teknisk utrustning inom naturbruk": 200,
+      "Växtodling": 200
+     }
+    },
+    {
+     "n": "Naturturism",
+     "s": {
+      "Ekologi i naturbruksmiljöer": 100,
+      "Motor- och röjmotorsåg": 100,
+      "Naturturism": 300,
+      "Terrängtransporter": 100
+     }
+    },
+    {
+     "n": "Skogsbruk",
+     "s": {
+      "Motor- och röjmotorsåg": 100,
+      "Skogsmaskiner": 100,
+      "Skogsproduktion": 200,
+      "Skogsvård": 200,
+      "Terrängtransporter": 100
+     }
+    },
+    {
+     "n": "Trädgård",
+     "s": {
+      "Maskiner och teknisk utrustning inom naturbruk": 100,
+      "Skötsel av utemiljöer": 200,
+      "Trädgårdsanläggning": 100,
+      "Trädgårdsodling": 200,
+      "Växtkunskap": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "RL",
+   "n": "Restaurang- och livsmedelsprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Livsmedels- och näringskunskap": 100,
+    "Måltid och bransch": 300
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Bageri och konditori",
+     "s": {
+      "Bageri": 100,
+      "Choklad och konfektyr": 100,
+      "Konditori": 100
+     }
+    },
+    {
+     "n": "Kök och servering",
+     "s": {
+      "Matlagning": 100,
+      "Mat och dryck i kombination": 100,
+      "Servering": 100
+     }
+    }
+   ]
+  },
+  {
+   "id": "VF",
+   "n": "VVS- och fastighetsprogrammet",
+   "total": 2700,
+   "s": {
+    "Engelska": 200,
+    "Historia": 50,
+    "Idrott och hälsa": 100,
+    "Matematik": 100,
+    "Naturkunskap": 50,
+    "Religionskunskap": 50,
+    "Samhällskunskap": 50,
+    "Svenska eller svenska som andraspråk": 300,
+    "Installationsteknik": 100,
+    "VVS och fastighet": 300
+   },
+   "voc": 1,
+   "inr": [
+    {
+     "n": "Fastighet",
+     "s": {
+      "Ellära": 100,
+      "Fastighetsteknik": 200,
+      "Kyl- och värmepumpsteknik": 100,
+      "Ventilationsteknik": 100,
+      "VVS-teknik": 100
+     }
+    },
+    {
+     "n": "Kyl- och värmepumpsteknik",
+     "s": {
+      "Ellära": 100,
+      "Kyl- och värmepumpsteknik": 500
+     }
+    },
+    {
+     "n": "Ventilation",
+     "s": {
+      "Ventilation – installation": 500
+     }
+    },
+    {
+     "n": "VVS",
+     "s": {
+      "VVS-teknik": 300
+     }
+    }
+   ]
   },
   {
    "id": "VO",
@@ -347,47 +794,19 @@
     "Psykologi": 50,
     "Social omsorg": 200
    },
-   "part": 1
-  },
-  {
-   "id": "HT",
-   "n": "Hotell- och turismprogrammet",
-   "total": 2600,
-   "s": {
-    "Engelska": 200,
-    "Historia": 50,
-    "Idrott och hälsa": 100,
-    "Matematik": 100,
-    "Naturkunskap": 50,
-    "Religionskunskap": 50,
-    "Samhällskunskap": 50,
-    "Svenska eller svenska som andraspråk": 300
-   },
-   "part": 1
-  },
-  {
-   "id": "YR",
-   "n": "Annat yrkesprogram",
-   "total": 2700,
-   "s": {
-    "Engelska": 200,
-    "Historia": 50,
-    "Idrott och hälsa": 100,
-    "Matematik": 100,
-    "Naturkunskap": 50,
-    "Religionskunskap": 50,
-    "Samhällskunskap": 50,
-    "Svenska eller svenska som andraspråk": 300
-   },
-   "part": 1
+   "voc": 1
   }
  ],
  "add": [
   "Administration",
+  "Affärskommunikation",
+  "Aktiviteter och upplevelser",
+  "Akut omhändertagande",
   "Animation",
   "Arkitektur",
   "Artificiell intelligens",
   "Automatiserade processer",
+  "Barn- och ungdomsvård",
   "Bild",
   "Bild och visualisering",
   "Bildteori",
@@ -406,6 +825,7 @@
   "Entreprenörskap och företagande",
   "Estetisk kommunikation",
   "Eventteknik",
+  "Exponering",
   "Film- och tv-produktion",
   "Filosofi",
   "Fotografisk bild",
@@ -417,15 +837,18 @@
   "Grafisk illustration",
   "Grafisk kommunikation",
   "Gränssnittsdesign",
+  "Handledning i vård och omsorg",
   "Historia",
   "Humanistisk och samhällsvetenskaplig specialisering",
-  "Hållbart samhällsbyggande",
   "Hälsa och välbefinnande",
+  "Hållbart samhällsbyggande",
   "Idrott och hälsa",
   "Informationsteknik",
+  "Inköp",
   "Instrument eller sång",
   "Internationell ekonomi",
   "Internationella relationer",
+  "Internationellt arbete",
   "Journalistiskt skrivande",
   "Juridik",
   "Kemi",
@@ -433,21 +856,24 @@
   "Kost och hälsa",
   "Kreativt skrivande",
   "Kreativt skrivande på engelska",
+  "Lager och terminal",
   "Latin – språk och kultur",
   "Ledarskap och organisation",
   "Litteratur",
   "Ljudproduktion",
+  "Logistik",
   "Marknadsföring",
   "Medieproduktion",
   "Miljö- och energikunskap",
-  "Modersmål",
-  "Moderna språk – nybörjare",
   "Moderna språk – grund",
+  "Moderna språk – nybörjare",
+  "Modersmål",
   "Musik",
   "Musikproduktion",
   "Musikteori",
   "Människans språk",
   "Naturkunskap",
+  "Naturturism",
   "Naturvetenskaplig specialisering",
   "Nätverksteknologier",
   "Pedagogik",
@@ -462,6 +888,7 @@
   "Robotteknik",
   "Samhällskunskap",
   "Scenisk gestaltning",
+  "Servering",
   "Sociologi",
   "Teknik",
   "Teknik – specialisering",
@@ -469,6 +896,7 @@
   "Tillämpad psykologi",
   "Träningslära",
   "Tävlingsidrott",
+  "Vård och omsorg – specialisering",
   "Webbutveckling"
  ]
 }
