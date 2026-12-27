@@ -1,0 +1,245 @@
+{
+  "who": {
+    "sv": "Reporter på nyhetsredaktionen på en Göteborgstidning",
+    "en": "Reporter in the newsroom of a Gothenburg newspaper"
+  },
+  "steps": [
+    {
+      "tm": "07:00",
+      "sc": "office",
+      "x": {
+        "sv": "Morgonmöte. Nyhetschefen läser upp dagens tips. Tre minuter per tips, sen ska alla ha en uppgift.",
+        "en": "Morning meeting. The news editor reads out today's tips. Three minutes per tip, then everyone needs a task."
+      },
+      "pet": {
+        "sv": "Tips? Mitt tips: korv i Brunnsparken, klockan tolv.",
+        "en": "A tip? My tip: hot dogs in Brunnsparken, twelve o'clock."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta fritidsgårdarna som stängs, även om det tar hela dagen",
+            "en": "Take the youth centres closing, even if it takes all day"
+          },
+          "people",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Det berör tusentals unga i stan. Det blir din dag.",
+            "en": "It affects thousands of young people in the city. That's your day."
+          }
+        ],
+        [
+          {
+            "sv": "Ta branden, den går snabbt att skriva",
+            "en": "Take the fire, it's quick to write"
+          },
+          "clock",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Snabbt ute på sajten. Men en kollega får den större historien, och du kommer på dig själv att vara avundsjuk.",
+            "en": "Up on the site fast. But a colleague gets the bigger story, and you catch yourself feeling jealous."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "jn1"
+    },
+    {
+      "tm": "09:30",
+      "sc": "office",
+      "x": {
+        "sv": "Ett inlägg på TikTok har en miljon visningar: ”Kommunen stänger ALLA fritidsgårdar!” Alla delar det.",
+        "en": "A TikTok post has a million views: \"The council is closing ALL youth centres!\" Everyone's sharing it."
+      },
+      "pet": {
+        "sv": "En miljon visningar. Min bästa video har tre. Alla var jag.",
+        "en": "A million views. My best video has three. All of them were me."
+      },
+      "c": [
+        [
+          {
+            "sv": "Kolla kommunens beslut först",
+            "en": "Check the council's decision first"
+          },
+          "doc",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Det är tre av tolv som stängs, inte alla. Ni blir den källa som har rätt, och det märks.",
+            "en": "It's three out of twelve closing, not all. You become the source that gets it right, and people notice."
+          }
+        ],
+        [
+          {
+            "sv": "Skriv snabbt, innan någon annan gör det",
+            "en": "Write it fast, before someone else does"
+          },
+          "run",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Ni är först. Och ni har fel. Rättelsen läser ingen.",
+            "en": "You're first. And you're wrong. Nobody reads the correction."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "jn2"
+    },
+    {
+      "tm": "12:30",
+      "sc": "street",
+      "x": {
+        "sv": "Du står utanför en av fritidsgårdarna som ska stängas. Några tonåringar står och hänger vid ingången.",
+        "en": "You're outside one of the youth centres that's closing. Some teenagers are hanging out by the entrance."
+      },
+      "pet": {
+        "sv": "Tonåringar. De har chips. Jag intervjuar dem.",
+        "en": "Teenagers. They have crisps. I'll interview them."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå fram, presentera dig och fråga",
+            "en": "Walk up, introduce yourself and ask"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "En tjej berättar att fritidsgården är det enda stället hon kan vara efter skolan. Det blir artikelns början.",
+            "en": "A girl says the youth centre is the only place she can be after school. That becomes the start of the article."
+          }
+        ],
+        [
+          {
+            "sv": "Fotografera byggnaden och ring kommunen i stället",
+            "en": "Photograph the building and call the council instead"
+          },
+          "phone",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Kommunens pressavdelning ger dig ett citat. Det är korrekt, men ingen kommer att minnas det.",
+            "en": "The council's press office gives you a quote. It's accurate, but nobody will remember it."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "jn3"
+    },
+    {
+      "tm": "15:30",
+      "sc": "office",
+      "x": {
+        "sv": "Webbredaktören vill ha rubriken: ”Kommunen sviker stadens unga”. Din text är mer nyanserad än så.",
+        "en": "The web editor wants the headline: \"Council betrays the city's young people\". Your story is more nuanced than that."
+      },
+      "pet": {
+        "sv": "Rubriker. Min: ”Mås hittar pommes. Igen.”",
+        "en": "Headlines. Mine: \"Gull finds chips. Again.\""
+      },
+      "c": [
+        [
+          {
+            "sv": "Föreslå en rubrik som stämmer med texten",
+            "en": "Suggest a headline that matches the story"
+          },
+          "pen",
+          {
+            "p": 1,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "”Tre fritidsgårdar stänger, unga oroliga.” Färre klick, men ingen kan säga att ni överdriver.",
+            "en": "\"Three youth centres closing, young people worried.\" Fewer clicks, but nobody can say you're exaggerating."
+          }
+        ],
+        [
+          {
+            "sv": "Låt webbredaktören bestämma",
+            "en": "Let the web editor decide"
+          },
+          "check",
+          {
+            "e": 1
+          },
+          "E",
+          {
+            "sv": "Den får mycket klick. Och mycket arga mejl från kommunen, som har en poäng.",
+            "en": "It gets lots of clicks. And lots of angry emails from the council, who have a point."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "17:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. Din artikel har 300 kommentarer. Några är elaka mot dig personligen.",
+        "en": "The tram home. Your article has 300 comments. Some are nasty about you personally."
+      },
+      "pet": {
+        "sv": "Elaka kommentarer. Jag skriker tillbaka. Det funkar aldrig.",
+        "en": "Nasty comments. I scream back. Never works."
+      },
+      "c": [
+        [
+          {
+            "sv": "Läs dem inte i kväll",
+            "en": "Don't read them tonight"
+          },
+          "sleep",
+          {
+            "e": 3
+          },
+          "S",
+          {
+            "sv": "Klokt. Hat mot journalister är vanligt, och redaktionen har folk som hanterar hot. Du behöver inte bära det själv.",
+            "en": "Wise. Hate towards journalists is common, and the newsroom has people who handle threats. You don't have to carry it alone."
+          }
+        ],
+        [
+          {
+            "sv": "Läs, men svara bara på sakfrågorna",
+            "en": "Read them, but only answer the factual questions"
+          },
+          "mail",
+          {
+            "p": 1,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "Två läsare hade faktiskt bra frågor. Du svarar dem, och ignorerar resten.",
+            "en": "Two readers actually had good questions. You answer them and ignore the rest."
+          }
+        ]
+      ]
+    }
+  ]
+}

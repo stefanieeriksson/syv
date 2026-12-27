@@ -3,11 +3,11 @@
     "g": "wire",
     "n": {"sv": "Koppla uttaget", "en": "Wire the socket"},
     "conn": {
-      "sv": "…kopplar in en ny spelkonsol: rätt sladd i rätt uttag, annars händer inget.",
-      "en": "…plug in a new games console: right cable in the right port, or nothing happens."
+      "sv": "...kopplar in en ny spelkonsol: rätt sladd i rätt uttag, annars händer inget.",
+      "en": "...plug in a new games console: right cable in the right port, or nothing happens."
     },
     "how": {
-      "sv": "Ett nytt eluttag i vardagsrummet. Dra varje ledare till rätt plint. Strömmen är bruten – du har mätt två gånger. (Bara behöriga får göra det här på riktigt.)",
+      "sv": "Ett nytt eluttag i vardagsrummet. Dra varje ledare till rätt plint. Strömmen är bruten. Du har mätt två gånger. (Bara behöriga får göra det här på riktigt.)",
       "en": "A new socket in the living room. Drag each wire to the right terminal. The power is off and you've tested twice. (Only qualified electricians do this for real.)"
     },
     "theme": "el",
@@ -19,18 +19,18 @@
       {"id": "gg", "n": {"sv": "Gulgrön ledare", "en": "Green-yellow wire"}, "c": "#9acd32"}
     ],
     "right": [
-      {"id": "L", "n": {"sv": "L – fas", "en": "L – live"}},
-      {"id": "N", "n": {"sv": "N – neutral", "en": "N – neutral"}},
+      {"id": "L", "n": {"sv": "L: fas", "en": "L – live"}},
+      {"id": "N", "n": {"sv": "N: neutral", "en": "N: neutral"}},
       {"id": "PE", "n": {"sv": "⏚ Skyddsjord", "en": "⏚ Earth"}}
     ],
     "ans": {"brun": "L", "bla": "N", "gg": "PE"},
     "k": {
       "brun": {
-        "sv": "Brun är fasen – den som har spänning.",
+        "sv": "Brun är fasen, den som har spänning.",
         "en": "Brown is live: the one carrying voltage."
       },
       "bla": {
-        "sv": "Blå är neutral – strömmen går tillbaka här.",
+        "sv": "Blå är neutral. Strömmen går tillbaka här.",
         "en": "Blue is neutral: the current returns here."
       },
       "gg": {
@@ -39,7 +39,7 @@
       }
     },
     "pro": {
-      "sv": "Ledarna har fasta färger, och gulgrönt får aldrig användas till något annat än jord. Elektriker mäter alltid att det är spänningslöst innan de rör något – varje gång.",
+      "sv": "Ledarna har fasta färger, och gulgrönt får aldrig användas till något annat än jord. Elektriker mäter alltid att det är spänningslöst innan de rör något, varje gång.",
       "en": "Wires have fixed colours, and green-yellow may only ever be used for earth. Electricians always test that the circuit is dead before touching anything, every single time."
     }
   },
@@ -47,8 +47,8 @@
     "g": "pack",
     "n": {"sv": "Packa servicebilen", "en": "Load the van"},
     "conn": {
-      "sv": "…packar gympapåsen och vet exakt vad du kommer att behöva idag.",
-      "en": "…pack your PE bag knowing exactly what you'll need today."
+      "sv": "...packar gympapåsen och vet exakt vad du kommer att behöva idag.",
+      "en": "...pack your PE bag knowing exactly what you'll need today."
     },
     "how": {
       "sv": "I eftermiddag: en propp som går i Majorna och tre nya uttag i Frölunda. Bilen har plats för 18 enheter. Dra det du behöver.",
@@ -84,7 +84,7 @@
         "ic": "sun",
         "junk": 1,
         "k": {
-          "sv": "Elektriker svetsar inte – det är ett annat yrke.",
+          "sv": "Elektriker svetsar inte, det är ett annat yrke.",
           "en": "Electricians don't weld: that's a different trade."
         }
       },
@@ -97,7 +97,7 @@
       }
     ],
     "pro": {
-      "sv": "Planering sparar körtid. En elektriker som glömmer spänningsprovaren får åka tillbaka – utan att mäta får man inte jobba.",
+      "sv": "Planering sparar körtid. En elektriker som glömmer spänningsprovaren får åka tillbaka: utan att mäta får man inte jobba.",
       "en": "Planning saves driving time. An electrician who forgets the voltage tester has to go back: without testing, you can't work."
     }
   },
@@ -105,8 +105,8 @@
     "g": "breakers",
     "n": {"sv": "Elcentralen", "en": "The fuse box"},
     "conn": {
-      "sv": "…listar ut vilken fjärrkontroll som hör till vilken grej genom att testa en i taget.",
-      "en": "…work out which remote goes with which gadget by testing one at a time."
+      "sv": "...listar ut vilken fjärrkontroll som hör till vilken grej genom att testa en i taget.",
+      "en": "...work out which remote goes with which gadget by testing one at a time."
     },
     "how": {
       "sv": "Ingen säkring i kundens gamla elcentral är märkt. Slå av en säkring i taget och se vilket rum som blir mörkt. Dra sen rätt rum till varje säkring.",
@@ -125,7 +125,7 @@
       "en": "Tap a switch to turn it off or on. Then drag a room onto a fuse to label it."
     },
     "pro": {
-      "sv": "En märkt elcentral sparar tid och kan rädda liv – vid en brand måste man snabbt veta vad som ska stängas av. Elektriker märker alltid upp efter sig.",
+      "sv": "En märkt elcentral sparar tid och kan rädda liv: vid en brand måste man snabbt veta vad som ska stängas av. Elektriker märker alltid upp efter sig.",
       "en": "A labelled fuse box saves time and can save lives: in a fire you need to know fast what to switch off. Electricians always label up after themselves."
     }
   }

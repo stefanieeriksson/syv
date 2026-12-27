@@ -3,16 +3,30 @@
   "t": {"sv": "Barnmorska", "en": "Midwife"},
   "sec": "vard",
   "r": "SR",
-  "s": ["people", "moving"],
-  "fc": "sun",
+  "s": [
+    "people",
+    "moving"
+  ],
+  "yb": ["Barnmorskor"],
   "gem": 1,
   "sub": {"sv": "Med när livet börjar", "en": "There when life begins"},
   "does": {
     "sv": "Följ gravida genom graviditeten och var med när barnen föds. Nätter ingår.",
     "en": "Follow pregnant people through pregnancy and be there when babies are born. Nights included."
   },
-  "route": {"sv": "Sjuksköterska plus 1,5 år", "en": "Nurse plus 1.5 years"},
-  "workplaces": ["ostra", "molndalsjh", "ungdomsmott"],
-  "hobbies": ["siblings", "animals"],
-  "sticker": "sticker.svg"
+  "route": {
+    "sv": "Sjuksköterska plus 1,5 år",
+    "en": "Nurse plus 1.5 years"
+  },
+  "workplaces": [
+    "ostra",
+    "molndalsjh",
+    "ungdomsmott"
+  ],
+  "hobbies": [
+    "siblings",
+    "animals"
+  ],
+  "sticker": "sticker.svg",
+  "p": "sjukskot"
 }

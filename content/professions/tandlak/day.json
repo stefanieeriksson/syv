@@ -1,0 +1,198 @@
+{
+  "who": {
+    "sv": "Tandläkare på Folktandvården i Kortedala",
+    "en": "Dentist at the public dental clinic in Kortedala"
+  },
+  "steps": [
+    {
+      "tm": "07:45",
+      "sc": "dental",
+      "x": {
+        "sv": "Dagens schema: 14 patienter. Den första är Ahmed, 9 år. Man hör honom redan från väntrummet.",
+        "en": "Today's schedule: 14 patients. The first is Ahmed, 9. You can already hear him from the waiting room."
+      },
+      "pet": {
+        "sv": "Jag skriker också i väntrum. Mest för att det finns kex där.",
+        "en": "I scream in waiting rooms too. Mostly because there are biscuits."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå ut och hälsa på honom i väntrummet",
+            "en": "Go out and say hi to him in the waiting room"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Du sätter dig på huk och visar spegeln. ”Den här räknar tänder. Vill du hålla den?” Han går in själv.",
+            "en": "You crouch down and show him the mirror. \"This one counts teeth. Want to hold it?\" He walks in by himself."
+          }
+        ],
+        [
+          {
+            "sv": "Be tandsköterskan hämta in honom",
+            "en": "Ask the dental nurse to bring him in"
+          },
+          "talk",
+          {
+            "p": 1,
+            "e": 1
+          },
+          "C",
+          {
+            "sv": "Snabbare. Men han sitter stel i stolen och vägrar gapa i tio minuter. Tiden tog du igen nu, men inte förtroendet.",
+            "en": "Quicker. But he sits rigid in the chair and refuses to open his mouth for ten minutes. You saved time, but not trust."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "tl1"
+    },
+    {
+      "tm": "10:00",
+      "sc": "dental",
+      "x": {
+        "sv": "Lisa, 34, har inte varit hos tandläkaren på åtta år. ”Jag skäms så. Det är säkert jättedåligt.”",
+        "en": "Lisa, 34, hasn't been to the dentist in eight years. \"I'm so embarrassed. It's probably terrible.\""
+      },
+      "pet": {
+        "sv": "Åtta år? Jag har aldrig borstat. Jag har inga tänder. Lösning.",
+        "en": "Eight years? I've never brushed. I don't have teeth. Problem solved."
+      },
+      "c": [
+        [
+          {
+            "sv": "”Bra att du kom nu. Vi tar en sak i taget.”",
+            "en": "\"Good that you came now. We'll take it one step at a time.\""
+          },
+          "heart",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Hon slappnar av. Det är tre hål och lite tandsten. Mycket bättre än hon trodde. Skam får folk att stanna hemma, så den är din fiende, inte hålen.",
+            "en": "She relaxes. Three cavities and some tartar. Much better than she feared. Shame keeps people at home, so shame is your enemy, not the cavities."
+          }
+        ],
+        [
+          {
+            "sv": "Börja undersöka direkt, utan att säga så mycket",
+            "en": "Start the examination right away, without saying much"
+          },
+          "eye",
+          {
+            "h": 2,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Effektivt. Men hon ligger spänd hela tiden och frågar inget. Nästa gång kanske hon inte kommer.",
+            "en": "Efficient. But she's tense the whole time and asks nothing. Next time she might not come."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "tl2"
+    },
+    {
+      "tm": "12:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch i personalrummet. Receptionen säger att det är fullbokat till mars, men tre akuta har ringt.",
+        "en": "Lunch in the staff room. Reception says you're fully booked until March, but three emergency patients have called."
+      },
+      "pet": {
+        "sv": "Fullbokat. Precis som min mage efter en kebab.",
+        "en": "Fully booked. Like my stomach after a kebab."
+      },
+      "c": [
+        [
+          {
+            "sv": "Korta lunchen och ta en akut",
+            "en": "Cut lunch short and take one emergency"
+          },
+          "clock",
+          {
+            "p": 1,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "En man med en svullen kind får hjälp i dag i stället för i morgon. Du äter din macka stående.",
+            "en": "A man with a swollen cheek gets help today instead of tomorrow. You eat your sandwich standing up."
+          }
+        ],
+        [
+          {
+            "sv": "Ät klart. De akuta har egna tider i eftermiddag",
+            "en": "Finish lunch. Emergencies have their own slots this afternoon"
+          },
+          "food",
+          {
+            "e": 3
+          },
+          "C",
+          {
+            "sv": "Bra planering: kliniken har akuttider varje dag. Du orkar eftermiddagen, och det märks på händerna.",
+            "en": "Good planning: the clinic keeps emergency slots every day. You'll make it through the afternoon, and your hands will show it."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "tl3"
+    },
+    {
+      "tm": "16:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen från Kortedala. Ryggen värker lite. Det gör den ofta efter en dag lutad över en stol.",
+        "en": "The tram from Kortedala. Your back aches a bit. It often does after a day bent over a chair."
+      },
+      "pet": {
+        "sv": "Rygg? Jag har vingar. Ingen ryggvärk. Bara avund.",
+        "en": "Back? I have wings. No back pain. Just envy."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå av två hållplatser tidigare och gå",
+            "en": "Get off two stops early and walk"
+          },
+          "run",
+          {
+            "e": 3
+          },
+          "R",
+          {
+            "sv": "Rörelsen hjälper. Många tandläkare tränar för att orka jobbet i 40 år.",
+            "en": "Moving helps. Many dentists work out so they can manage the job for 40 years."
+          }
+        ],
+        [
+          {
+            "sv": "Tänk på Ahmed, som gick in själv",
+            "en": "Think about Ahmed, who walked in by himself"
+          },
+          "star",
+          {
+            "e": 2
+          },
+          "S",
+          {
+            "sv": "Om tjugo år går han till tandläkaren utan att vara rädd. Det började i dag.",
+            "en": "In twenty years he'll go to the dentist without being scared. It started today."
+          }
+        ]
+      ]
+    }
+  ]
+}

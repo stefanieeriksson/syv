@@ -1,0 +1,285 @@
+/* css/explore.css: the revamp's pages: Nu (about me), the Utforska tabs, the job-family graph and its group list */
+/* NU: three steps, one open at a time, with a side column that sums up the answers so far */
+.nusteps{list-style:none;margin:4px 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid var(--line)}
+.nusteps button{display:flex;align-items:center;gap:12px;width:100%;padding:12px 4px 14px;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;text-align:left;color:var(--mute)}
+.nusteps button:hover{color:var(--ink)}
+.nusteps button[aria-current=step]{color:var(--ink);border-bottom-color:var(--acc,#2c62e3)}
+.nusteps .nn{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid currentColor;font-weight:800;font-size:14px}
+.nusteps .nn .ic{width:16px;height:16px}
+.nusteps button.done .nn{background:var(--mint);border-color:var(--mint);color:#fff}
+.nusteps button[aria-current=step] .nn{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.nusteps .nt{display:grid;gap:1px}.nusteps b{font-size:16px}.nusteps small{font-weight:600;font-size:13px}
+.nugrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.numain{padding:22px 24px}
+.nul{color:var(--mute);margin:0 0 14px;font-weight:600}
+.nunav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.nuside{position:sticky;top:76px}
+.nuside .h4{margin:0 0 10px}
+.numix{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.numix li{display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:10px;align-items:center;font-weight:700;font-size:14px}
+.numix .tr{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.numix .tr i{display:block;height:100%;border-radius:4px}
+.nuh{font-size:13px;color:var(--mute);margin:0 0 6px;font-weight:700}
+.nujobs{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:4px}
+.nujobs a{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;padding:5px 6px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14.5px}
+.nujobs a:hover{background:var(--card2)}.nujobs small{color:var(--mute);font-weight:700}.nujobs .th.xs{width:28px;height:28px}
+/* the scenario question inside the step: quiet, no tilt */
+.numain .prog{display:none}
+.numain .scq{margin:0 0 14px;padding:0;border:0;box-shadow:none;background:none}
+.numain .scq .scic{display:none}
+.numain .scq .sx{font-size:clamp(20px,2.2vw,26px);line-height:1.25;font-weight:700;max-width:40ch}
+.numain .choices{--tilt:0deg!important;gap:10px}
+.numain .choices .ch{transform:none!important}
+/* free time: groups as columns of quiet toggles */
+.nuhob{columns:3 220px;column-gap:28px}
+.nuhob .hg{break-inside:avoid;margin:0 0 18px}
+.nuhob .hg .h4{margin:0 0 6px;font-size:15px;color:var(--mute)}
+.nuhob .hchips{display:grid;gap:2px}
+.nuhob .hchip{display:flex;align-items:center;gap:9px;width:100%;padding:6px 8px;border:0;border-radius:8px;background:none;box-shadow:none;text-align:left;font-weight:600;font-size:15px;color:var(--ink)}
+.nuhob .hchip:hover{background:var(--card2)}
+.nuhob .hchip .ic{width:18px;height:18px;padding:2px;border-radius:5px;border:1.5px solid var(--line);color:transparent}
+.nuhob .hchip[aria-pressed=true] .ic{background:var(--acc,#2c62e3);border-color:var(--acc,#2c62e3);color:#fff}
+.nuhob .hchip small{color:var(--mute);font-weight:500}
+/* later on: a form, question left and answers right */
+.nufut .futq{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:8px 20px;align-items:start;padding:14px 0;margin:0;border-top:1px solid var(--line)}
+.nufut .futq:first-child{border-top:0;padding-top:0}
+.nufut .futq .lab{margin:6px 0 0;font-size:15px}
+.chip.pk{cursor:pointer}
+.chip.pk.on{background:var(--acc,#2c62e3);border-color:var(--acc,#2c62e3);color:#fff}
+@media(max-width:1000px){.nugrid{grid-template-columns:1fr}.nuside{position:static}.nufut .futq{grid-template-columns:1fr}}
+@media(max-width:640px){.nusteps .nt small{display:none}.nusteps .nt b{font-size:14px}}
+/* UTFORSKA tabs */
+.xtabs{display:flex;gap:4px;margin:0 0 16px;border-bottom:2px solid var(--line)}
+.xtabs a{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;margin-bottom:-2px;border-bottom:3px solid transparent;color:var(--mute);text-decoration:none;font:700 16px/1 'Bricolage Grotesque',sans-serif}
+.xtabs a:hover{color:var(--ink)}
+.xtabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc,#2c62e3)}
+/* job families */
+.fctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:12px}.fctl .lab{margin:0}
+.fctl .seg button{padding:0 14px;font-size:15px}
+.fpl{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14.5px;cursor:pointer}
+.fwrap{padding:8px}
+.fgraph{display:block;width:100%;height:auto}
+.fgraph line{stroke:var(--mute);stroke-opacity:.45;stroke-width:1.6;transition:stroke-opacity .15s}
+.fgraph line.w1,.flg line.w1{stroke-dasharray:6 4}
+.fgraph line.w2,.flg line.w2{stroke-dasharray:2 4}
+.fgraph line.wx,.flg line.wx{stroke-dasharray:3 5;stroke:var(--grape)}
+.fgraph line.wx{stroke-opacity:.3}
+.fh rect{fill:color-mix(in srgb,var(--sc) 16%,var(--card));stroke:var(--sc);stroke-width:1.6}
+.fh text{text-anchor:middle;font:700 13px Figtree,sans-serif;fill:var(--sd)}
+.fn{cursor:pointer}
+.fn circle{fill:var(--sc);stroke:var(--card);stroke-width:2.5}
+.fn.pl circle{stroke:var(--yel);stroke-width:3.5}
+.fn text{text-anchor:middle;font:700 11.5px Figtree,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.fn.pl text{font-size:13.5px;font-weight:800}
+.fn:hover circle,.fn:focus-visible circle{stroke:var(--ink)}
+.fgraph g,.fgraph a{transition:opacity .15s}
+.fgraph.hl .fn:not(.on),.fgraph.hl .fh:not(.on){opacity:.16}
+.fgraph.hl line:not(.on){stroke-opacity:.07}
+.fgraph.hl line.on{stroke-opacity:.95;stroke:var(--ink);stroke-width:2.2}
+.flg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13.5px;font-weight:700;color:var(--mute)}
+.flg span{display:inline-flex;align-items:center;gap:6px}.flg svg{width:40px;height:10px}.flg line{stroke:var(--mute);stroke-width:2}
+.flg .fbig{width:14px;height:14px;border-radius:50%;background:var(--mute);box-shadow:0 0 0 3px var(--yel)}
+.fgroups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:10px;margin-top:10px}
+.fgr{padding:12px 14px;border-radius:12px;background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--sc)}
+.fgr>b{display:block;font:700 17px/1.2 'Bricolage Grotesque',sans-serif;margin-bottom:8px}
+.jl{display:flex;flex-wrap:wrap;gap:6px}
+.jl a{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 3px;border-radius:999px;background:var(--card2);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
+.jl a .th.xs{width:24px;height:24px;border-radius:50%}
+.jl .fx{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;border:1px dashed var(--line);color:var(--mute);font-weight:600;font-size:13.5px}
+.gapnote{display:flex;align-items:center;gap:8px;margin-top:22px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--acc,#2c62e3) 8%,var(--card));border:1.5px solid color-mix(in srgb,var(--acc,#2c62e3) 30%,var(--line));font-weight:600}
+.fctl .seg button{white-space:nowrap}
+.fctl .seg button{flex:none}
+/* VÄGEN DIT */
+.gin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.gbig output{font:800 clamp(40px,5vw,58px)/1 'Bricolage Grotesque',sans-serif;color:var(--acc,#2c62e3);font-variant-numeric:tabular-nums}
+.gin input[type=range]{accent-color:var(--acc,#2c62e3)}
+.gfil{display:grid;gap:10px;margin:16px 0 6px}
+.gfil .lab{margin:0 0 4px}
+.gsel{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 14px}
+.gsel select,.gsel input{min-height:40px;padding:6px 10px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Figtree,sans-serif}
+.gsel .gq{flex:1 1 220px}.gsel .gq input{width:100%}
+.ghelp{font-size:14px;color:var(--mute);margin:10px 0 6px;max-width:90ch}
+.gcount{font-weight:700;color:var(--mute);font-size:14px}
+.gjob{margin-top:18px}.gjob .h4{display:flex;align-items:center;gap:8px;margin:0 0 6px}.gjob .h4 a{color:var(--ink);text-decoration:none}
+.glist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.gp{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.7fr) 110px 170px;gap:12px;align-items:center;padding:10px 14px;border-radius:10px;background:var(--card);border:1.5px solid var(--line)}
+.gpn b{display:block;font-size:15.5px;line-height:1.25}.gpn small{color:var(--mute);font-weight:600}
+.gpf{display:grid;gap:2px;font-size:14px;font-variant-numeric:tabular-nums}.gpf small{color:var(--mute)}
+.gpt{display:grid;gap:2px;justify-items:start}.gpt small{color:var(--mute);font-weight:700;font-size:12px}
+.gsp{width:74px;height:26px}.gsp polyline{fill:none;stroke:var(--ink);stroke-width:1.6}.gsp circle{fill:var(--ink)}.gsp .me{stroke:var(--acc,#2c62e3);stroke-dasharray:3 3;stroke-width:1.2}
+.gst{justify-self:end;display:inline-grid;gap:1px;padding:5px 11px;border-radius:9px;font-weight:800;font-size:14px;text-align:right}
+.gst small{font-weight:600;font-size:11.5px;opacity:.85}
+.gst.safe,.gst.allIn{background:color-mix(in srgb,var(--mint) 18%,var(--card));color:#06613f}
+.gst.edge{background:color-mix(in srgb,var(--yel) 40%,var(--card));color:#6b4a00}
+.gst.under{background:color-mix(in srgb,var(--coral) 15%,var(--card));color:#a3231a}
+.gst.none{background:var(--card2);color:var(--mute)}
+@media(max-width:900px){.gin{grid-template-columns:1fr}.gp{grid-template-columns:minmax(0,1fr) auto}.gpf,.gpt{grid-column:1}.gst{grid-row:1;grid-column:2}}
+.numain .choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.numain .choices{grid-template-columns:1fr}}
+/* VÄGEN DIT: map mode (the same verdict colours as the labels) */
+.gmapw{display:grid;grid-template-columns:minmax(260px,380px) minmax(0,1fr);gap:24px;align-items:start;margin-top:8px}
+.gmapc{position:sticky;top:76px}
+.gmap{display:block;width:100%;max-height:calc(100vh - 140px)}
+.gmap .land{fill:var(--card);stroke:var(--line);stroke-width:1;stroke-linejoin:round}
+.gm{cursor:pointer;outline:none}
+.gm .hit{fill:var(--card);fill-opacity:.85}
+.gm .sg{fill:none;stroke-width:4.2}
+.gm text{font:700 8.5px Figtree,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:2.6px;stroke-linejoin:round}
+.gm:hover .hit,.gm:focus-visible .hit,.gm.on .hit{fill:var(--ink);fill-opacity:1}
+.gm.on text,.gm:hover text{font-size:10px}
+:root{--gv-safe:#14b37d;--gv-allIn:#7fd6b4;--gv-edge:#f0b429;--gv-under:#ef5f50;--gv-none:#b9bfcc}
+.sg.safe{stroke:var(--gv-safe)}.sg.allIn{stroke:var(--gv-allIn)}.sg.edge{stroke:var(--gv-edge)}.sg.under{stroke:var(--gv-under)}.sg.none{stroke:var(--gv-none)}
+.gleg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:13px;font-weight:700;color:var(--mute)}
+.gleg span{display:inline-flex;align-items:center;gap:5px}.gleg i,.gbar i{display:block;height:10px;border-radius:3px}
+.gleg i{width:12px}
+.gleg .safe,.gbar .safe{background:var(--gv-safe)}.gleg .allIn,.gbar .allIn{background:var(--gv-allIn)}.gleg .edge,.gbar .edge{background:var(--gv-edge)}.gleg .under,.gbar .under{background:var(--gv-under)}.gleg .none,.gbar .none{background:var(--gv-none)}
+.gside .h3{margin:10px 0 8px}
+.gtowns{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:2px}
+.gtowns button{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 40px;gap:12px;align-items:center;width:100%;padding:7px 8px;border:0;border-radius:8px;background:none;text-align:left;color:var(--ink)}
+.gtowns button:hover{background:var(--card)}
+.gtowns small{text-align:right;color:var(--mute);font-weight:700;font-variant-numeric:tabular-nums}
+.gbar{display:flex;gap:2px;height:10px;border-radius:3px;overflow:hidden}.gbar i{border-radius:0}
+.gside .gp{grid-template-columns:minmax(0,2fr) minmax(0,1.5fr) 150px}.gside .gpt{display:none}
+@media(max-width:900px){.gmapw{grid-template-columns:1fr}.gmapc{position:static}.gmap{max-height:70vh}}
+.gtag{display:inline-block;margin:2px 0;padding:1px 8px;border-radius:999px;background:var(--card2);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mute)}
+/* JOB PAGE: the "getting in" box with real cut-offs, and the alternative layouts (compact, story) */
+.gjsum .h2{margin-bottom:6px}
+.gjsc{position:relative;height:34px;margin:14px 8px 18px;border-radius:6px;background:var(--card2);border:1px solid var(--line)}
+.gjsc .band{position:absolute;top:6px;bottom:6px;border-radius:4px;background:color-mix(in srgb,var(--acc,#2c62e3) 30%,var(--card))}
+.gjsc .md{position:absolute;top:2px;bottom:2px;width:3px;margin-left:-1px;background:var(--acc,#2c62e3);border-radius:2px}
+.gjsc .me{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;padding:1px 7px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.gjsc .me::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:26px;margin-left:-1px;background:var(--ink)}
+.gjsc small{position:absolute;top:100%;transform:translateX(-50%);font-size:11px;font-weight:700;color:var(--mute);margin-top:2px}
+.gjl{margin:0 0 8px;padding-left:18px;font-size:15px}
+.jcols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start;margin-top:4px}
+.jside{position:sticky;top:76px;display:grid;gap:12px}.jside .facts{grid-template-columns:1fr;margin:0}.jside .gjsum{margin:0}
+@media(max-width:1000px){.jcols{grid-template-columns:1fr}.jside{position:static}}
+.jpeek{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
+.jpeek .jpt{font:800 22px/1 'Bricolage Grotesque',sans-serif;color:var(--acc,#2c62e3)}.jpeek p{margin:0;font-size:17px;font-weight:600}
+@media(max-width:700px){.jpeek{grid-template-columns:1fr}}
+.jfold{border-top:1px solid var(--line);padding-top:10px}.jfold>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}
+.jfold>summary::before{content:"+";display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);font-size:18px}
+.jfold[open]>summary::before{content:"–"}
+
+/* YRKESFAMILJER 1 (display alternative): area chips above the graph, a "showing" line, and the groups below as filters */
+.f1ctl{align-items:flex-start}
+.f1areas{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 400px}
+.f1areas button,.f1st,.t1areas button{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:4px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 14px var(--fb,'Figtree'),sans-serif;cursor:pointer}
+.f1areas button i,.f1st i,.t1areas button i{width:12px;height:12px;border-radius:50%;background:var(--sc)}
+.f1areas button[aria-pressed=true],.f1st[aria-pressed=true],.t1areas button[aria-pressed=true]{background:var(--sc,var(--ink));border-color:var(--sc,var(--ink));color:#fff}
+.f1areas button[aria-pressed=true] i,.f1st[aria-pressed=true] i,.t1areas button[aria-pressed=true] i{background:#fff}
+.f1now{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;min-height:40px;margin:2px 0 8px}
+.fgraph.flt .fn:not(.in){opacity:.12}
+.fgraph.flt .fh:not(.in){opacity:.22}
+.fgraph.flt line:not(.in){stroke-opacity:.04}
+.fgraph.flt line.in{stroke-opacity:.85;stroke-width:2}
+.f1head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.f1head .seg{flex:none}.f1head .seg button{padding:0 16px}
+.f1card.on{border-color:var(--sc);box-shadow:0 0 0 3px color-mix(in srgb,var(--sc) 30%,transparent)}
+.f1t{display:flex;align-items:baseline;gap:8px;width:100%;margin:0 0 8px;padding:0;border:0;background:none;color:var(--ink);text-align:left;cursor:pointer}
+.f1t b{font:700 17px/1.2 var(--fd,'Bricolage Grotesque'),sans-serif}.f1t small{color:var(--mute);font-weight:700}
+.f1t:hover b{text-decoration:underline}
+.f1sec{margin-top:18px}
+.f1edus{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;margin-top:10px}
+.f1edu{display:grid;gap:4px;align-content:start;padding:12px 14px;border:1.5px solid var(--line);border-left:6px solid var(--sc);border-radius:12px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer;transition:border-color .12s,box-shadow .12s}
+.f1edu b{font:700 16px/1.25 var(--fd,'Bricolage Grotesque'),sans-serif}
+.f1edu span{color:var(--mute);font-size:14px;line-height:1.4}
+.f1edu small{color:var(--mute);font-size:12.5px;font-style:italic}
+.f1edu:hover{border-color:var(--sc)}
+.f1edu[aria-pressed=true]{border-color:var(--sc);background:color-mix(in srgb,var(--sc) 10%,var(--card));box-shadow:0 0 0 3px color-mix(in srgb,var(--sc) 25%,transparent)}
+
+/* TOPPLISTAN 1 (display alternative): toggle rows, groups with a coloured edge, compact rows with a star */
+.t1bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:10px}
+.t1bar .lab{margin:0;min-width:70px}
+.t1bar .chips{display:flex;flex-wrap:wrap;gap:6px}
+.t1areas{display:flex;flex-wrap:wrap;gap:6px}
+.t1sort{flex:none}.t1sort button{padding:0 16px}
+.t1pinN{margin:16px 0 0;padding:10px 14px;border:1.5px dashed var(--line);border-radius:12px;color:var(--mute);font-weight:600}
+.t1grp{margin-top:20px;padding-left:12px;border-left:5px solid var(--sc,var(--line))}
+.t1grp.flat{padding-left:0;border-left:0}
+.t1grp.pins{--sc:#f5a300;padding:12px;border:2px solid #f5c542;border-radius:14px;background:color-mix(in srgb,#ffd24d 12%,var(--card))}
+.t1grp>.h4{display:flex;align-items:baseline;gap:8px;margin:0 0 8px}.t1grp>.h4 small{color:var(--mute);font-weight:700}
+.t1list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+@media(min-width:1000px){.t1list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.t1row{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px}
+.t1row .orow{grid-template-columns:auto minmax(0,1fr) 74px;gap:10px;padding:7px 12px 7px 8px}
+.t1row .orow .ot>small{display:none}
+.t1row .orow .chips{margin-top:3px}
+.t1row .orow .chip{font-size:12px;padding:1px 7px;min-height:0}
+.pinb{display:inline-grid;place-items:center;width:38px;height:38px;padding:0;border:1.5px solid var(--line);border-radius:50%;background:var(--card);color:var(--mute);font-size:20px;line-height:1;cursor:pointer;transition:transform .12s,color .12s,border-color .12s}
+.pinb:hover{color:#e0a100;border-color:#e0a100;transform:scale(1.08)}
+.pinb[aria-pressed=true]{color:#e0a100;border-color:#f5c542;background:#fff6d6}
+.pinb.lab{display:inline-flex;gap:6px;width:auto;height:34px;padding:0 12px;border-radius:999px;font-size:17px}
+.pinb.lab span{font:700 14px var(--fb,'Figtree'),sans-serif}
+
+/* YRKESFAMILJER 2: the title and the graph stay at the top while the groups scroll; the graph is sized to fit the screen */
+.f2stick{position:sticky;top:66px;z-index:6;margin:0 -6px;padding:6px 6px 10px;background:var(--bg)}
+.f2stick .ptitle{margin-bottom:6px}
+.f2stick .fwrap{padding:4px}
+.f2stick .fgraph{height:min(48vh,560px);width:100%}
+.f2bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;min-height:38px;margin-bottom:6px}
+.f2bar .f2now{flex:1 1 300px}
+.f2st{display:flex;align-items:center;gap:8px;margin:0;font:700 16px var(--fd,'Bricolage Grotesque'),sans-serif}
+.f2st i{width:12px;height:12px;border-radius:50%;background:var(--sc)}
+@media(max-height:700px){.f2stick{position:static}}
+/* YRKESFAMILJER 5: the graph with the areas beside it, as a legend that unfolds into jobs */
+.f3grid{display:grid;gap:16px}
+.f3grid.v4{grid-template-columns:minmax(0,3fr) minmax(220px,1fr);align-items:stretch}
+.f3grid .fwrap{margin:0}
+.f3side{display:flex;flex-direction:column;min-width:0}
+.f3leg{display:grid;gap:2px;align-content:start}
+.f3a button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:6px 10px;border:0;border-radius:10px;background:none;color:var(--ink);font:700 15px/1.2 var(--fb,'Figtree'),sans-serif;text-align:left;cursor:pointer}
+.f3a button i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--sc)}.f3a button b{flex:1;font-weight:700}.f3a button small{color:var(--mute);font-weight:700;font-size:13px}
+.f3a button:hover{background:var(--card2)}.f3a.on button{background:color-mix(in srgb,var(--sc) 16%,var(--card))}
+.f3a ul{list-style:none;margin:2px 0 8px 16px;padding:0 0 0 8px;border-left:3px solid var(--sc)}
+.f3a li a{display:flex;align-items:center;gap:8px;min-height:36px;padding:3px 6px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.2}
+.f3a li a:hover{background:var(--card2)}.f3a li a>span:not(.th){flex:1;min-width:0;overflow-wrap:anywhere}.f3a li .th.xs{flex:none;width:24px;height:24px;border-radius:50%}
+.f3side em{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;color:var(--mute);border:1.5px solid var(--line);font-style:normal}.f3side em .ic{width:11px;height:11px}
+.f3side em.dn{background:#0f8a5f;border-color:#0f8a5f;color:#fff}.f3side em.dn .ic{width:14px;height:14px}
+.f3side .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.f4all{align-self:start;margin:8px 0 6px 10px;padding:4px 0;border:0;background:none;color:var(--acc,#2c62e3);font:700 14px var(--fb,'Figtree'),sans-serif;text-decoration:underline;cursor:pointer}
+.f3key{display:flex;align-items:center;gap:9px;margin:4px 0 0 8px;font-size:13px;font-weight:600;color:var(--mute)}
+.f3key .fbig{flex:none;width:12px;height:12px;margin:3px;border-radius:50%;background:var(--mute);box-shadow:0 0 0 3px var(--yel)}
+@media(min-width:861px){.v4 .f3side{position:relative}.v4 .f3side{height:0;min-height:100%}.v4 .f3leg{flex:0 1 auto;min-height:0;overflow-y:auto}}
+@media(max-width:860px){.f3grid,.f3grid.v4{grid-template-columns:minmax(0,1fr)}.f3grid .fwrap{overflow-x:auto}.f3grid .fgraph{min-width:760px}}
+/* YRKESFAMILJER 5: names only where they fit; pointing lifts a job and its links without dimming the rest */
+.g5 .nolab text,.g5 .pill text{visibility:hidden}
+.g5 line{stroke-opacity:.38}.g5.flt line:not(.in){stroke-opacity:.1}.g5.flt line.in{stroke-opacity:.55;stroke-width:1.6}
+.g5.flt .fn:not(.in){opacity:.28}.g5.flt .fn.on,.g5.flt .fn.nb{opacity:1}
+.g5 line.on,.g5.flt line.on{stroke:var(--ink);stroke-opacity:1;stroke-width:2.6}
+.g5 .fn>circle{transition:stroke-width .12s}.g5 .fn.on>circle{stroke:var(--ink);stroke-width:5}.g5 .fn.nb>circle{stroke:var(--ink);stroke-width:3}
+.f5top{pointer-events:none}.f5top rect{fill:var(--card);stroke:var(--ink);stroke-width:1.4}.f5top text{text-anchor:middle;font-family:Figtree,sans-serif;font-weight:700;fill:var(--ink)}
+.f5top .main rect{fill:var(--ink)}.f5top .main text{fill:var(--card)}
+/* the job page as a pop-up */
+.modal.jobm{place-items:start center;overflow-y:auto;padding:24px 16px}
+.modal.jobm .box.jobbox{position:relative;display:block;max-width:980px;padding:22px clamp(14px,3vw,28px) 28px;background:var(--bg)}
+.jobbox .back{display:none}
+.jobx{position:sticky;top:0;float:right;z-index:3;width:40px;height:40px;margin:-8px -8px 0 8px;border:1.5px solid var(--line);border-radius:50%;background:var(--card);color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+.jobx:hover{border-color:var(--ink)}
+body.noscroll{overflow:hidden}
+
+/* VÄGEN DIT: a star in front of every programme (S.pinp) and a "starred" filter */
+.gp{grid-template-columns:auto minmax(0,2.2fr) minmax(0,1.7fr) 110px 170px}
+.gp .gpin{width:34px;height:34px;font-size:18px}
+.gp.pinned{border-color:#f5c542;background:color-mix(in srgb,#ffd24d 8%,var(--card))}
+.gstar{margin-top:8px}
+.gside .gp{grid-template-columns:auto minmax(0,2fr) minmax(0,1.5fr) 150px}
+@media(max-width:900px){.gp{grid-template-columns:auto minmax(0,1fr) auto}.gp .gpin{grid-row:1/span 3}.gpf,.gpt{grid-column:2}.gst{grid-row:1;grid-column:3}}
+
+/* KOMPASS, every version: the situation dots are buttons (go back to an answered one); the earlier answer is marked */
+.scdots{display:flex}
+.numain .scdots{display:flex}
+.scdots button{flex:1;height:10px;padding:0;border:0;border-radius:5px;background:var(--line);cursor:pointer;transition:background .3s}
+.scdots button.d{background:var(--acc,#2c62e3)}
+.scdots button.c{background:var(--yel);box-shadow:0 0 0 3px color-mix(in srgb,var(--yel) 35%,transparent)}
+.scdots button:hover{box-shadow:0 0 0 2px var(--acc,#2c62e3)}
+.scdots i{flex:1;height:10px;border-radius:5px;background:var(--line)}
+.scback{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ch.was .fr{outline:3px solid var(--acc,#2c62e3);outline-offset:-3px}
+
+/* YRKESFAMILJER, every version: "Bara de du kan spela" as a toggle switch instead of a checkbox */
+.fpl{display:inline-flex;align-items:center;gap:10px;cursor:pointer}
+.fpl input[type=checkbox]{appearance:none;-webkit-appearance:none;position:relative;flex:none;width:46px;height:26px;margin:0;border-radius:13px;background:var(--line);cursor:pointer;transition:background .15s}
+.fpl input[type=checkbox]::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+.fpl input[type=checkbox]:checked{background:var(--acc,#2c62e3)}
+.fpl input[type=checkbox]:checked::after{transform:translateX(20px)}
+.fpl input[type=checkbox]:focus-visible{outline:2px solid var(--acc,#2c62e3);outline-offset:2px}

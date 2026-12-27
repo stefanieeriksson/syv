@@ -5,7 +5,6 @@
   "p": "polis",
   "r": "IR",
   "s": ["things", "data"],
-  "fc": "crowded",
   "sub": {"sv": "Spåren på brottsplatsen", "en": "The traces at the crime scene"},
   "does": {
     "sv": "Säkra och analysera spår på brottsplatser. Långsamt, noggrant, viktigt.",

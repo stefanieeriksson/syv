@@ -3,11 +3,11 @@
     "g": "gantt",
     "n": {"sv": "Tidsplanen", "en": "The schedule"},
     "conn": {
-      "sv": "…planerar ett grupparbete baklänges från inlämningsdagen.",
-      "en": "…plan a group project backwards from the deadline."
+      "sv": "...planerar ett grupparbete baklänges från inlämningsdagen.",
+      "en": "...plan a group project backwards from the deadline."
     },
     "how": {
-      "sv": "Idrottshallen ska vara klar vecka 10. Dra varje uppgift till en startvecka – men vissa saker måste vara klara innan andra kan börja.",
+      "sv": "Idrottshallen ska vara klar vecka 10. Dra varje uppgift till en startvecka, men vissa saker måste vara klara innan andra kan börja.",
       "en": "The sports hall must be finished in week 10. Drag each task to a start week, but some things must be done before others can begin."
     },
     "weeks": 12,
@@ -45,7 +45,7 @@
       }
     ],
     "pro": {
-      "sv": "Det här kallas den kritiska linjen: uppgifterna som inte får bli sena utan att hela projektet blir sent. Elen kunde gå parallellt med taket – att hitta sådant är projektledarens superkraft.",
+      "sv": "Det här kallas den kritiska linjen: uppgifterna som inte får bli sena utan att hela projektet blir sent. Elen kunde gå parallellt med taket: att hitta sådant är projektledarens superkraft.",
       "en": "This is called the critical path: the tasks that can't slip without the whole project slipping. The wiring could run alongside the roof, and spotting that is the project manager's superpower."
     }
   },
@@ -55,11 +55,11 @@
     "qn": {"sv": "Inkommande problem", "en": "Incoming problems"},
     "theme": "pm",
     "conn": {
-      "sv": "…har tre läxor, en match och en kompis som behöver hjälp – samma kväll.",
-      "en": "…have three assignments, a match and a friend who needs help, all on the same evening."
+      "sv": "...har tre läxor, en match och en kompis som behöver hjälp, samma kväll.",
+      "en": "...have three assignments, a match and a friend who needs help, all on the same evening."
     },
     "how": {
-      "sv": "Problemen dyker upp ett i taget. Bestäm: fixar du det själv, delegerar du, tar du det till ledningen – eller kan det vänta? Tryck eller dra.",
+      "sv": "Problemen dyker upp ett i taget. Bestäm: fixar du det själv, delegerar du, tar du det till ledningen, eller kan det vänta? Tryck eller dra.",
       "en": "Problems pop up one at a time. Decide: fix it yourself, delegate, escalate to management, or can it wait? Tap or drag."
     },
     "every": 3000,
@@ -88,7 +88,7 @@
         },
         "a": "up",
         "k": {
-          "sv": "Påverkar budget och kontrakt – det beslutar beställaren och ledningen.",
+          "sv": "Påverkar budget och kontrakt. Det beslutar beställaren och ledningen.",
           "en": "It affects budget and contracts: the client and management decide."
         }
       },
@@ -109,7 +109,7 @@
         "t": {"sv": "Ett skyddsräcke har lossnat", "en": "A safety railing has come loose"},
         "a": "sj",
         "k": {
-          "sv": "Säkerhet går först – du ser till att arbetet där stoppas direkt.",
+          "sv": "Säkerhet går först: du ser till att arbetet där stoppas direkt.",
           "en": "Safety first: you make sure work there stops right away."
         }
       },
@@ -134,7 +134,7 @@
       }
     ],
     "pro": {
-      "sv": "Projektledare kan inte göra allt själva. De vet vad som måste upp till beställaren, vad laget klarar själva och vad som kan vänta – och tar det farliga först.",
+      "sv": "Projektledare kan inte göra allt själva. De vet vad som måste upp till beställaren, vad laget klarar själva och vad som kan vänta, och tar det farliga först.",
       "en": "Project managers can't do everything themselves. They know what goes up to the client, what the team can handle and what can wait, and they deal with danger first."
     }
   },
@@ -142,11 +142,11 @@
     "g": "bins",
     "n": {"sv": "Vem gör vad?", "en": "Who does what?"},
     "conn": {
-      "sv": "…delar upp ett grupparbete så att ingen gör allt och ingen gör inget.",
-      "en": "…split up a group project so nobody does everything and nobody does nothing."
+      "sv": "...delar upp ett grupparbete så att ingen gör allt och ingen gör inget.",
+      "en": "...split up a group project so nobody does everything and nobody does nothing."
     },
     "how": {
-      "sv": "Sex uppgifter, tre i teamet. Dra varje uppgift till den som passar bäst – men ingen får fler än två.",
+      "sv": "Sex uppgifter, tre i teamet. Dra varje uppgift till den som passar bäst, men ingen får fler än två.",
       "en": "Six tasks, three people. Drag each task to the best person, but nobody gets more than two."
     },
     "bins": [

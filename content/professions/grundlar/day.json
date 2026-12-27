@@ -1,0 +1,244 @@
+{
+  "who": {
+    "sv": "Grundlärare i årskurs 2 på en skola i Majorna",
+    "en": "Year 2 teacher at a school in Majorna"
+  },
+  "steps": [
+    {
+      "tm": "07:55",
+      "sc": "class",
+      "x": {
+        "sv": "24 elever på väg in. Alice gråter i hallen. Viktor springer förbi: ”Jag har en hamster i fickan!”",
+        "en": "24 pupils coming in. Alice is crying in the hall. Viktor runs past: \"I've got a hamster in my pocket!\""
+      },
+      "pet": {
+        "sv": "En hamster? Jag vill träffa den. Av vänliga skäl.",
+        "en": "A hamster? I want to meet it. For friendly reasons."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta hand om Alice först",
+            "en": "Look after Alice first"
+          },
+          "heart",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Hennes katt är sjuk. Hon får dela ut pennorna och blir lugnare. Hamstern hittas i en mössa.",
+            "en": "Her cat is ill. She gets to hand out the pencils and calms down. The hamster turns up in a hat."
+          }
+        ],
+        [
+          {
+            "sv": "Börja morgonsamlingen för alla",
+            "en": "Start morning circle for everyone"
+          },
+          "people",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Ordning för 23. Alice sitter tyst hela förmiddagen. Hamstern hittas vid lunch, i någon annans låda.",
+            "en": "Order for 23. Alice is silent all morning. The hamster turns up at lunch, in someone else's drawer."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "gl1"
+    },
+    {
+      "tm": "10:00",
+      "sc": "street",
+      "x": {
+        "sv": "Rastvakt i regnet. Fyra barn kommer springande: ”Omar fuskar!” ”Gör jag inte!”",
+        "en": "Break duty in the rain. Four kids come running: \"Omar's cheating!\" \"Am not!\""
+      },
+      "pet": {
+        "sv": "Fusk? Jag tar alltid den största brödbiten. Det är strategi.",
+        "en": "Cheating? I always take the biggest bit of bread. That's strategy."
+      },
+      "c": [
+        [
+          {
+            "sv": "Låt båda sidor berätta, en i taget",
+            "en": "Let both sides tell it, one at a time"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Det handlar egentligen om vem som får vara målvakt. Ni gör ett schema.",
+            "en": "It's really about who gets to be goalkeeper. You make a rota."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att de får lösa det själva",
+            "en": "Tell them to sort it out themselves"
+          },
+          "x",
+          {
+            "e": 1
+          },
+          "C",
+          {
+            "sv": "De försöker. Det slutar med att bollen hamnar på taket.",
+            "en": "They try. It ends with the ball on the roof."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "gl3"
+    },
+    {
+      "tm": "11:15",
+      "sc": "canteen",
+      "x": {
+        "sv": "Pedagogisk lunch: du äter med klassen. Viktor vägrar allt som är grönt.",
+        "en": "Lunch with the class. Viktor refuses anything green."
+      },
+      "pet": {
+        "sv": "Grönt är farligt. Det vet alla måsar.",
+        "en": "Green is dangerous. All gulls know that."
+      },
+      "c": [
+        [
+          {
+            "sv": "Smaka själv och berätta hur det smakar",
+            "en": "Taste it yourself and say what it tastes like"
+          },
+          "food",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "”Krispigt som chips?” Han tar en ärta. En. Det räknas.",
+            "en": "\"Crunchy like crisps?\" He takes one pea. One. It counts."
+          }
+        ],
+        [
+          {
+            "sv": "Låt honom vara, huvudsaken att han äter",
+            "en": "Leave him be, the main thing is he eats"
+          },
+          "check",
+          {
+            "e": 2
+          },
+          "C",
+          {
+            "sv": "Han äter potatis i tre veckor till. Ingen fara, men inga ärtor heller.",
+            "en": "He eats potatoes for three more weeks. No harm, but no peas either."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "gl2"
+    },
+    {
+      "tm": "14:30",
+      "sc": "office",
+      "x": {
+        "sv": "Ett mejl från Ellas mamma: ”Varför läser Ella så långsamt? Måste hon gå om?”",
+        "en": "An email from Ella's mum: \"Why does Ella read so slowly? Will she have to repeat a year?\""
+      },
+      "pet": {
+        "sv": "Läsa. Jag kan läsa ”MACKA” på långt håll.",
+        "en": "Reading. I can read \"SANDWICH\" from a long way off."
+      },
+      "c": [
+        [
+          {
+            "sv": "Boka ett möte och visa vad Ella kan och vad ni tränar på",
+            "en": "Book a meeting and show what Ella can do and what you're practising"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Mamman ser framstegen i Ellas läslogg och andas ut. Ni gör en plan för läsning hemma.",
+            "en": "Her mum sees the progress in Ella's reading log and relaxes. You make a plan for reading at home."
+          }
+        ],
+        [
+          {
+            "sv": "Svara kort att det är normalt i åk 2",
+            "en": "Reply briefly that it's normal in year 2"
+          },
+          "mail",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Det är sant, men mamman blir inte lugnare. Ett nytt mejl kommer klockan 22.",
+            "en": "It's true, but her mum doesn't feel any calmer. A new email arrives at 10 pm."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "16:20",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem med 24 teckningar av dig i väskan. På alla har du jättestort huvud.",
+        "en": "The tram home with 24 drawings of you in your bag. In all of them you have a giant head."
+      },
+      "pet": {
+        "sv": "Jättestort huvud. Äntligen ett rättvist porträtt av mig.",
+        "en": "A giant head. Finally a fair portrait of me."
+      },
+      "c": [
+        [
+          {
+            "sv": "Sätt upp dem på kylskåpet",
+            "en": "Put them up on the fridge"
+          },
+          "home",
+          {
+            "e": 5
+          },
+          "A",
+          {
+            "sv": "Fyra stycken får plats. Resten i en låda märkt ”2B, höst”.",
+            "en": "Four fit. The rest go in a box labelled \"2B, autumn\"."
+          }
+        ],
+        [
+          {
+            "sv": "Planera morgondagens matte på vägen",
+            "en": "Plan tomorrow's maths on the way"
+          },
+          "list",
+          {
+            "s": 1,
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Bra planering. Men du är lärare hela dygnet om du låter det. Lär dig stänga av.",
+            "en": "Good planning. But you're a teacher 24/7 if you let it. Learn to switch off."
+          }
+        ]
+      ]
+    }
+  ]
+}

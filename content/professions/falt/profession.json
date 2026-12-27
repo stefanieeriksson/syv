@@ -5,7 +5,7 @@
   "p": "socionom",
   "r": "SE",
   "s": ["people", "outdoor", "moving"],
-  "fc": "cloud",
+  "yb": ["Socialsekreterare"],
   "sub": {"sv": "Ute där unga är", "en": "Out where young people are"},
   "does": {
     "sv": "Var ute där unga är på kvällarna, innan små problem växer.",

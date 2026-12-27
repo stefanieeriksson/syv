@@ -14,7 +14,7 @@
       "pet": {"sv": "Fyrtio sidor. Jag läser inte ens menyer.", "en": "Forty pages. I don't even read menus."},
       "c": [
         [
-          {"sv": "Läs avtalet först – deadline idag", "en": "Read the contract first: deadline today"},
+          {"sv": "Läs avtalet först, deadline idag", "en": "Read the contract first: deadline today"},
           "doc",
           {"s": 2, "e": -4},
           "C",

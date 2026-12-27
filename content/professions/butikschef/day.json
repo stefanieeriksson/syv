@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "Butikschef på sportbutiken i Nordstan, dagen före Black Friday",
+    "en": "Manager of the sports shop in Nordstan, the day before Black Friday"
+  },
+  "steps": [
+    {
+      "tm": "07:30",
+      "sc": "street",
+      "x": {
+        "sv": "Black Friday i morgon. Leveransen med 400 par löparskor har inte kommit, och kampanjen är redan annonserad.",
+        "en": "Black Friday tomorrow. The delivery of 400 pairs of running shoes hasn't arrived, and the campaign has already been advertised."
+      },
+      "pet": {
+        "sv": "400 par skor. Jag har inga fötter. Bara klor. Ingen kund.",
+        "en": "400 pairs of shoes. I don't have feet. Just claws. Not a customer."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ring leverantören direkt",
+            "en": "Call the supplier right away"
+          },
+          "phone",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Lastbilen står i Borås. Den kommer klockan två. Du flyttar om hela dagen efter det.",
+            "en": "The lorry is in Borås. It'll arrive at two. You rearrange the whole day around that."
+          }
+        ],
+        [
+          {
+            "sv": "Ändra kampanjen till något som finns i lager",
+            "en": "Change the campaign to something in stock"
+          },
+          "flag",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Säkert. Men huvudkontoret har redan skickat ut annonsen, och kunderna kommer för skorna.",
+            "en": "Safe. But head office has already sent out the ad, and customers are coming for the shoes."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "bc1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "staff",
+      "x": {
+        "sv": "Två säljare har ringt in sjuka. Linnea, 17, extraanställd, frågar om hon kan få fler timmar i helgen.",
+        "en": "Two sales assistants have called in sick. Linnea, 17, who works part-time, asks if she can have more hours at the weekend."
+      },
+      "pet": {
+        "sv": "17 år och vill jobba mer. Jag ville bara äta i den åldern. Jag vill det fortfarande.",
+        "en": "17 and wants to work more. At that age I just wanted to eat. I still do."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ge henne passen och sätt henne bredvid en erfaren kollega",
+            "en": "Give her the shifts and pair her with an experienced colleague"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Hon växer av förtroendet. Många butikschefer började precis så.",
+            "en": "She grows with the trust. Many shop managers started exactly like that."
+          }
+        ],
+        [
+          {
+            "sv": "Ta passen själv",
+            "en": "Cover the shifts yourself"
+          },
+          "clock",
+          {
+            "e": -4
+          },
+          "C",
+          {
+            "sv": "Det funkar i helgen. Men en chef som gör allt själv blir trött, och teamet lär sig inget.",
+            "en": "It works this weekend. But a manager who does everything alone gets tired, and the team learns nothing."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "bc2"
+    },
+    {
+      "tm": "13:30",
+      "sc": "street",
+      "x": {
+        "sv": "Larmet piper vid utgången. En säljare har sett en tjej, kanske 15, stoppa två par strumpor i jackan.",
+        "en": "The alarm beeps at the exit. A sales assistant saw a girl, maybe 15, put two pairs of socks in her jacket."
+      },
+      "pet": {
+        "sv": "Strumpor. Jag fattar inte strumpor. Jag fattar inte skor heller.",
+        "en": "Socks. I don't get socks. I don't get shoes either."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå fram själv, lugnt",
+            "en": "Go over yourself, calmly"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Det är ditt ansvar, och du vill att det sköts lugnt. Vad du säger nu spelar roll.",
+            "en": "It's your responsibility, and you want it handled calmly. What you say now matters."
+          }
+        ],
+        [
+          {
+            "sv": "Låt säljaren sköta det",
+            "en": "Let the sales assistant handle it"
+          },
+          "people",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Säljaren höjer rösten, och folk börjar titta. Du får gå dit ändå.",
+            "en": "The assistant raises their voice, and people start staring. You have to go over anyway."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "bc3"
+    },
+    {
+      "tm": "19:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. Skorna kom, allt är prismärkt, och i morgon öppnar ni en timme tidigare.",
+        "en": "The tram home. The shoes came, everything's priced, and tomorrow you open an hour early."
+      },
+      "pet": {
+        "sv": "En timme tidigare. Jag vaknar klockan fyra. Varje dag. Ingen frågar.",
+        "en": "An hour earlier. I wake up at four. Every day. Nobody asks."
+      },
+      "c": [
+        [
+          {
+            "sv": "Skicka ett tack till teamet i gruppchatten",
+            "en": "Send a thank-you to the team in the group chat"
+          },
+          "phone",
+          {
+            "p": 2,
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "Linnea svarar med tre hjärtan. Det är sånt som gör att folk vill jobba kvar.",
+            "en": "Linnea replies with three hearts. That kind of thing makes people want to stay."
+          }
+        ],
+        [
+          {
+            "sv": "Kolla dagens försäljning en gång till",
+            "en": "Check today's sales one more time"
+          },
+          "chart",
+          {
+            "s": 1,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Siffrorna ändrar sig inte sen du kollade för tio minuter sedan. Sov.",
+            "en": "The numbers haven't changed since you checked ten minutes ago. Sleep."
+          }
+        ]
+      ]
+    }
+  ]
+}

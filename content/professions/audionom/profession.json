@@ -4,15 +4,26 @@
   "sec": "vard",
   "p": "lakare",
   "r": "SIR",
-  "s": ["people", "things"],
-  "fc": "sun",
+  "s": [
+    "people",
+    "things"
+  ],
+  "yb": ["Audionomer"],
   "sub": {"sv": "Hörselexpert", "en": "Hearing expert"},
   "does": {
     "sv": "Testa hörsel, ställa in hörapparater och hjälpa folk att höra sina barnbarn igen.",
     "en": "Test hearing, fit hearing aids and help people hear their grandkids again."
   },
-  "route": {"sv": "3 år på högskolan", "en": "3 years at university"},
-  "workplaces": ["sahlgrenska", "ostra"],
-  "hobbies": ["music"],
+  "route": {
+    "sv": "Audionomprogrammet, 3 år (t.ex. Göteborg, Lund, Umeå eller Huddinge)",
+    "en": "The audiology programme, 3 years (e.g. Gothenburg, Lund, Umeå or Huddinge)"
+  },
+  "workplaces": [
+    "sahlgrenska",
+    "ostra"
+  ],
+  "hobbies": [
+    "music"
+  ],
   "sticker": "sticker.svg"
 }

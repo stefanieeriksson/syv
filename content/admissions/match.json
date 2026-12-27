@@ -1,0 +1,405 @@
+{
+  "_about": "Which UHR programmes lead to which professions: profession id -> patterns matched against the programme name (case-insensitive regular expressions; \\b = word start, so 'inköp' doesn't hit 'Linköping'). A pattern starting with ! excludes: a programme that matches any ! pattern is not linked to that profession. Used by tools/build_admissions.py. A programme can lead to several professions.",
+  "larare": [
+    "ämneslärar",
+    "gymnasielärar",
+    "!årskurs 7",
+    "!7 ?- ?9"
+  ],
+  "yrkeslar": [
+    "yrkeslärar"
+  ],
+  "syv": [
+    "studie- och yrkesvägled"
+  ],
+  "fritids": [
+    "fritidshem"
+  ],
+  "socionom": [
+    "socionom"
+  ],
+  "kurator": [
+    "socionom"
+  ],
+  "falt": [
+    "socionom"
+  ],
+  "bistand": [
+    "socionom"
+  ],
+  "lakare": [
+    "(?<!tand)läkarprogram"
+  ],
+  "ingenjor": [
+    "civilingenjör",
+    "högskoleingenjör",
+    "tekni[a-z-]* ?(?:\\S+ )?basår",
+    "!hälsovetenskap"
+  ],
+  "medtek": [
+    "medicinsk teknik",
+    "medicinteknik"
+  ],
+  "ekonom": [
+    "ekonomprogram",
+    "civilekonom",
+    "företagsekonom",
+    "ekonomie kandidat",
+    "ekonomiprogram",
+    "business and economics",
+    "internationell ekonomi",
+    "international business",
+    "!arkivarie",
+    "!human resources",
+    "ekonomutbildning"
+  ],
+  "revisor": [
+    "ekonomprogram",
+    "civilekonom",
+    "redovisning",
+    "revision",
+    "ekonomiprogram",
+    "!turism",
+    "!nationalekonom",
+    "!fastighet"
+  ],
+  "controller": [
+    "ekonomprogram",
+    "civilekonom",
+    "controller",
+    "ekonomiprogram",
+    "!turism",
+    "!nationalekonom",
+    "!fastighet"
+  ],
+  "beteende": [
+    "beteendevetar",
+    "beteendevetensk",
+    "kandidatprogram i psykologi"
+  ],
+  "psykolog": [
+    "psykologprogram"
+  ],
+  "folkh": [
+    "folkhälso"
+  ],
+  "ux": [
+    "interaktionsdesign",
+    "kognitionsvetenskap",
+    "\\bux\\b",
+    "användarupplevelse",
+    "digital design",
+    "it, medier och design",
+    "informationsdesign"
+  ],
+  "jurist": [
+    "juristprogram",
+    "rättsvetenskap"
+  ],
+  "systemvet": [
+    "\\bsystemvet",
+    "\\binformatik",
+    "software engineering",
+    "webbutveckling",
+    "mjukvaru",
+    "!bioinformatik",
+    "webbprogramm",
+    "systemutveckl",
+    "programvaruteknik",
+    "ekonomi och it",
+    "it och ekonomi",
+    "management med it",
+    "digital tjänsteutveckling",
+    "digital informationsdesign"
+  ],
+  "datasci": [
+    "data science",
+    "datavetenskap",
+    "statistik",
+    "maskininlärning",
+    "artificiell intelligens",
+    "!spelutveckling"
+  ],
+  "itforens": [
+    "it-forensik",
+    "it-säkerhet",
+    "informationssäkerhet",
+    "cybersäkerhet"
+  ],
+  "kriminaltek": [
+    "kriminalteknik",
+    "kemi med inriktning mot forensik"
+  ],
+  "hr": [
+    "personalvetar",
+    "\\bhr\\b",
+    "human resource",
+    "personal- och arbetsliv",
+    "personal och arbetsliv",
+    "personal, arbete och organisation",
+    "personalutveckl",
+    "arbetsvetenskap"
+  ],
+  "handlagg": [
+    "samhällsvetar",
+    "offentlig förvaltning",
+    "förvaltar",
+    "politices kandidat",
+    "statsvetar",
+    "!ingång för samhällsvetare",
+    "förvaltningsprogram",
+    "sociolog",
+    "rättsvetar"
+  ],
+  "utredare": [
+    "samhällsvetar",
+    "statsvetenskap",
+    "politices kandidat",
+    "samhällsanalys",
+    "statsvetar",
+    "!arkivarie",
+    "!journalistik",
+    "!ingång för samhällsvetare",
+    "sociolog",
+    "freds",
+    "konfliktvetenskap",
+    "praktisk filosofi, politik och ekonomi",
+    "mänskliga rättigheter",
+    "krig, kultur och samhälle"
+  ],
+  "sjoing": [
+    "sjöingenjör"
+  ],
+  "lots": [
+    "sjökapten"
+  ],
+  "projled": [
+    "projektledning",
+    "projektledar"
+  ],
+  "inkop": [
+    "\\binköp",
+    "logistik",
+    "logistics",
+    "supply chain",
+    "!basår"
+  ],
+  "bma": [
+    "biomedicinsk analytiker",
+    "biomedicinska analytiker"
+  ],
+  "rontgen": [
+    "röntgensjuksköterska",
+    "röntgensjukskötersk"
+  ],
+  "audionom": [
+    "audionom"
+  ],
+  "ambulans": [
+    "sjuksköterske",
+    "!röntgen"
+  ],
+  "barnmorska": [
+    "sjuksköterske",
+    "!röntgen"
+  ],
+  "logoped": [
+    "logoped"
+  ],
+  "tand": [
+    "tandhygienist"
+  ],
+  "trafik": [
+    "samhällsplanering",
+    "fysisk planering",
+    "trafik",
+    "samhällsplaner"
+  ],
+  "landskap": [
+    "landskapsarkitekt"
+  ],
+  "molbio": [
+    "molekylärbiologi",
+    "bioteknik",
+    "biomedicin",
+    "!analytiker"
+  ],
+  "tolk": [
+    "tolk"
+  ],
+  "event": [
+    "event",
+    "evenemang",
+    "upplevelse"
+  ],
+  "spelljud": [
+    "ljudproduktion",
+    "ljuddesign",
+    "ljudteknik",
+    "utveckling - ljud"
+  ],
+  "kock": [
+    "gastronomi",
+    "kulinarisk",
+    "måltid"
+  ],
+  "djur": [
+    "djursjukskötar"
+  ],
+  "vind": [
+    "vindkraft"
+  ],
+  "drift": [
+    "\\bdrifttekni(?!.*\\bit)",
+    "!it-drift"
+  ],
+  "kvalitet": [
+    "kvalitet"
+  ],
+  "lon": [
+    "lönead"
+  ],
+  "sjukskot": [
+    "sjuksköterske",
+    "!röntgen"
+  ],
+  "kriminolog": [
+    "kriminolog"
+  ],
+  "fysio": [
+    "fysioterapeut"
+  ],
+  "arkitekt": [
+    "^arkitekt",
+    "arkitektur",
+    "!landskap"
+  ],
+  "kommunikator": [
+    "kommunikat",
+    "\\bpr\\b",
+    "informatör",
+    "marknadsför",
+    "!kommunikationsteknik",
+    "!datakommunikation",
+    "!datornätverk",
+    "!beteendevetensk",
+    "!landskap",
+    "!ingenjör",
+    "!musikvetenskap",
+    "!pedagogik"
+  ],
+  "apotekare": [
+    "apotekar"
+  ],
+  "receptarie": [
+    "receptarie"
+  ],
+  "grundlar": [
+    "grundlärar",
+    "!fritidshem"
+  ],
+  "forskolar": [
+    "förskollärar"
+  ],
+  "tandlak": [
+    "tandläkar"
+  ],
+  "arbter": [
+    "arbetsterapeut"
+  ],
+  "veterinar": [
+    "veterinär"
+  ],
+  "optiker": [
+    "optiker"
+  ],
+  "journalist": [
+    "journalist"
+  ],
+  "dietist": [
+    "dietist",
+    "kostvetar"
+  ],
+  "lantmatare": [
+    "lantmät"
+  ],
+  "produktdes": [
+    "produktdesign",
+    "industridesign",
+    "teknisk design",
+    "design och produktutveckling"
+  ],
+  "vardadm": [
+    "vårdadministrat",
+    "medicinsk sekreterare"
+  ],
+  "diplomat": [
+    "internationella relationer",
+    "freds- och konflikt",
+    "statsvetenskap",
+    "europaprogrammet",
+    "politices kandidat",
+    "!arkivarie",
+    "!journalistik",
+    "international relations"
+  ],
+  "sida": [
+    "globala studier",
+    "utvecklingsstudier",
+    "freds- och utveckling",
+    "globala utvecklings",
+    "internationella samhällsvetar",
+    "global utveckling",
+    "mänskliga rättigheter",
+    "human rights"
+  ],
+  "euhandl": [
+    "europaprogram",
+    "europastudier",
+    "europakunskap",
+    "statsvetenskap",
+    "!arkivarie",
+    "!journalistik"
+  ],
+  "affjur": [
+    "affärsjurid",
+    "juridik med inriktning mot affär",
+    "affärsrätt",
+    "handelsrätt",
+    "rättsvetar"
+  ],
+  "skatt": [
+    "redovisning",
+    "skatterätt",
+    "revision och skatt",
+    "ekonomprogram",
+    "civilekonom",
+    "!turism",
+    "!nationalekonom",
+    "!fastighet"
+  ],
+  "affsys": [
+    "ekonomi och it",
+    "it och ekonomi",
+    "affärssystem",
+    "management med it",
+    "digital tjänsteutveckling",
+    "ekonomi, teknik och design"
+  ],
+  "biblio": [
+    "bibliotek"
+  ],
+  "speldes": [
+    "spelutveckling",
+    "speldesign",
+    "datorspel",
+    "game design",
+    "spelgrafik"
+  ],
+  "butikschef": [
+    "retail",
+    "handelsekonom",
+    "handel och logistik",
+    "textilt management"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "who": {
-    "sv": "Elektriker på en elfirma – idag ett nybygge i Frölunda och en kund i Majorna",
+    "sv": "Elektriker på en elfirma: idag ett nybygge i Frölunda och en kund i Majorna",
     "en": "Electrician at an electrical firm: today a new build in Frölunda and a customer in Majorna"
   },
   "steps": [
@@ -8,7 +8,7 @@
       "tm": "06:45",
       "sc": "site",
       "x": {
-        "sv": "Bygget i Frölunda. Snickarna vill att du drar el i väggarna innan de sätter upp gipset – idag.",
+        "sv": "Bygget i Frölunda. Snickarna vill att du drar el i väggarna innan de sätter upp gipset, idag.",
         "en": "The Frölunda site. The carpenters want you to wire the walls before they put up plasterboard. Today."
       },
       "pet": {"sv": "Idag? Ingen sa något till mig heller.", "en": "Today? Nobody told me either."},
@@ -19,7 +19,7 @@
           {"s": 1, "h": 1, "e": -1},
           "C",
           {
-            "sv": "Ritningen är ändrad – ett uttag har flyttats. Nu borrar du rätt från början.",
+            "sv": "Ritningen är ändrad. Ett uttag har flyttats. Nu borrar du rätt från början.",
             "en": "The drawing has changed: an outlet moved. Now you drill in the right place first time."
           }
         ],

@@ -136,7 +136,7 @@
           {"s": 1, "e": -1},
           "C",
           {
-            "sv": "Rätt kanal – men ett vänligt ord på plats gör mycket.",
+            "sv": "Rätt kanal, men ett vänligt ord på plats gör mycket.",
             "en": "Right channel, but a kind word on the spot goes a long way."
           }
         ]
@@ -168,7 +168,7 @@
           {"s": 1, "e": 1},
           "S",
           {
-            "sv": "Ofta funkar det – det är därför man har två par ögon. Men du är det andra paret.",
+            "sv": "Ofta funkar det. Det är därför man har två par ögon. Men du är det andra paret.",
             "en": "It usually works: that's why there are two pairs of eyes. But you are the second pair."
           }
         ]

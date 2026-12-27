@@ -3,15 +3,15 @@
     "g": "cafe",
     "n": {"sv": "Bullförsäljningen", "en": "The bun sale"},
     "conn": {
-      "sv": "…och kompisarna säljer något för att samla in till klassresan.",
-      "en": "…and your friends sell something to raise money for the class trip."
+      "sv": "...och kompisarna säljer något för att samla in till klassresan.",
+      "en": "...and your friends sell something to raise money for the class trip."
     },
     "how": {
       "sv": "Klassen säljer kanelbullar på lunchen. Ingredienserna kostar 6 kr per bulle. Dra i reglagen och se vad som händer.",
       "en": "The class sells cinnamon buns at lunch. Ingredients cost 6 kr per bun. Move the sliders and watch what happens."
     },
     "pro": {
-      "sv": "Högt pris ger mer per bulle men färre köpare. Bakar ni för mycket blir det svinn. Ekonomer letar efter balansen – och kollar alltid kostnaderna, inte bara intäkterna.",
+      "sv": "Högt pris ger mer per bulle men färre köpare. Bakar ni för mycket blir det svinn. Ekonomer letar efter balansen, och kollar alltid kostnaderna, inte bara intäkterna.",
       "en": "A high price earns more per bun but fewer people buy. Bake too many and you waste. Economists look for the balance, and always check costs, not just income."
     }
   },
@@ -19,8 +19,8 @@
     "g": "receipts",
     "n": {"sv": "Kvittokollen", "en": "The receipt check"},
     "conn": {
-      "sv": "…delar notan efter middagen och någon \"glömt\" att de tog en extra drink.",
-      "en": "…split the bill after dinner and someone \"forgot\" they had an extra drink."
+      "sv": "...delar notan efter middagen och någon \"glömt\" att de tog en extra drink.",
+      "en": "...split the bill after dinner and someone \"forgot\" they had an extra drink."
     },
     "how": {
       "sv": "En chef har lämnat in kvitton. Godkänn eller ifrågasätt, ett i taget.",
@@ -85,8 +85,8 @@
     "g": "dialog",
     "n": {"sv": "Förhandla om tröjorna", "en": "Negotiate the hoodies"},
     "conn": {
-      "sv": "…prutar på Blocket eller kommer överens om vem som betalar vad.",
-      "en": "…haggle on a second-hand app, or agree on who pays for what."
+      "sv": "...prutar på Blocket eller kommer överens om vem som betalar vad.",
+      "en": "...haggle on a second-hand app, or agree on who pays for what."
     },
     "how": {
       "sv": "Avgångsklassen vill ha 120 studenttröjor. Leverantören börjar på 349 kr styck. Välj dina drag.",
@@ -125,6 +125,14 @@
             "t": {"sv": "\"Vad kostar det om vi beställer 200?\"", "en": "\"What if we order 200?\""},
             "d": -25,
             "r": {"sv": "\"För 200 kan vi göra 324 kr.\"", "en": "\"For 200 we can do 324 kr.\""}
+          },
+          {
+            "t": {
+              "sv": "\"Vi är en stor skola. Får vi ett bra pris nu beställer vi säkert nästa år också.\"",
+              "en": "\"We're a big school. Give us a good price now and we'll surely order next year too.\""
+            },
+            "r": {"sv": "\"Nästa år är nästa år. Men visst, 344 kr.\"", "en": "\"Next year is next year. But fine, 344 kr.\""},
+            "d": -5
           }
         ]
       },
@@ -157,6 +165,14 @@
             "t": {"sv": "\"Då går vi någon annanstans.\"", "en": "\"Then we'll go elsewhere.\""},
             "d": -10,
             "r": {"sv": "\"...Vänta. Vi kan mötas lite.\"", "en": "\"...Wait. We can meet you a bit.\""}
+          },
+          {
+            "t": {
+              "sv": "\"Kan vi få lägre pris om alla tröjor har samma färg och samma tryck?\"",
+              "en": "\"Can we get a lower price if all the hoodies have the same colour and print?\""
+            },
+            "r": {"sv": "\"Det spar tid för oss. Lite går det att göra.\"", "en": "\"That saves us time. We can do a little.\""},
+            "d": -20
           }
         ]
       },
@@ -181,6 +197,28 @@
             },
             "d": -10,
             "r": {"sv": "\"...Okej. Deal.\"", "en": "\"...Fine. Deal.\""}
+          },
+          {
+            "t": {
+              "sv": "\"Nästan. Ta bort fraktkostnaden, så skriver vi på i dag.\"",
+              "en": "\"Almost. Drop the delivery cost and we'll sign today.\""
+            },
+            "r": {
+              "sv": "\"Då går vi ner några kronor till. Deal.\"",
+              "en": "\"Then we'll come down a few more kronor. Deal.\""
+            },
+            "d": -6
+          },
+          {
+            "t": {
+              "sv": "\"Deal, om vi får ändra antal och storlekar fram till veckan innan.\"",
+              "en": "\"Deal, if we can change numbers and sizes until the week before.\""
+            },
+            "r": {
+              "sv": "\"Då måste vi ha marginal. Åtta kronor till, så är det klart.\"",
+              "en": "\"Then we need a margin. Eight kronor more and it's done.\""
+            },
+            "d": 8
           }
         ]
       }

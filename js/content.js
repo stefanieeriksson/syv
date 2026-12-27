@@ -1,6 +1,6 @@
 // js/content.js: reads content/ (JSON + SVG files) and builds window.NS and window.STICKERS, the shapes the rest of the app uses.
 /* The content lives in plain files so it can be edited without touching code:
-     content/world/<key>.json                     one file per NS key (sectors, stations, workplaces, hobbies …)
+     content/world/<key>.json                     one file per NS key (sectors, stations, workplaces, hobbies ...)
      content/professions/index.json               every profession id, in order (playable ones first, then neighbours)
      content/professions/<id>/profession.json     everything about one profession
      content/professions/<id>/day.json            playable only: the day in the life
@@ -14,15 +14,15 @@
 (function (root) {
   'use strict';
   // NS keys that come from content/world/<key>.json. Order is the order of window.NS.
-  var WORLD = ['sectors', 'stations', 'lines', 'routeTypes', 'styleNames', 'riasec', 'hobbyGroups', 'hobbies',
-    'scenarios', 'gear', 'levels', 'badges', 'petLines', 'workplaces'];
+  var WORLD = ['sectors', 'stations', 'lines', 'routeTypes', 'styleNames', 'riasec', 'hobbyGroups', 'hobbies', 'topics',
+    'scenarios', 'gear', 'levels', 'badges', 'petLines', 'workplaces', 'regions', 'outlook'];
   // Fields in profession.json that the loader reads itself and does not pass on to NS.jobs / NS.more.
   var OWN = ['playable', 'hobbies', 'sticker', 'branches', 'branchDays'];
 
-  // Takes the inner drawing out of a sticker file: everything between <svg …> and </svg>.
+  // Takes the inner drawing out of a sticker file: everything between <svg ...> and </svg>.
   function svgInner(text, where) {
     var m = /<svg\b[^>]*>([\s\S]*)<\/svg>\s*$/.exec(text);
-    if (!m) throw new Error(where + ': not an <svg>…</svg> file');
+    if (!m) throw new Error(where + ': not an <svg>...</svg> file');
     return m[1];
   }
 
@@ -57,6 +57,7 @@
     profs.forEach(function (x) {
       var p = x.p, entry = {};
       Object.keys(p).forEach(function (k) { if (OWN.indexOf(k) < 0) entry[k] = p[k]; });
+      if (W.outlook.jobs[x.id]) entry.outlook = W.outlook.jobs[x.id]; // the job outlook, from content/world/outlook.json
       (p.playable ? jobs : more)[x.id] = entry;
       (p.branches || []).forEach(function (b) {
         var c = {};
@@ -81,9 +82,9 @@
     var NS = {
       sectors: W.sectors, stations: W.stations, lines: W.lines, routeTypes: W.routeTypes,
       jobs: jobs, engBranches: engBranches, dayJob: dayJob, more: more,
-      styleNames: W.styleNames, riasec: W.riasec, hobbyGroups: W.hobbyGroups, hobbies: W.hobbies,
+      styleNames: W.styleNames, riasec: W.riasec, hobbyGroups: W.hobbyGroups, hobbies: W.hobbies, topics: W.topics,
       scenarios: W.scenarios, gear: W.gear, levels: W.levels, badges: W.badges, petLines: W.petLines,
-      workplaces: W.workplaces,
+      workplaces: W.workplaces, regions: W.regions, outlook: W.outlook,
       days: Object.assign(mainDays, branchDays), // every main day first, then the branch days (as before)
       tasters: tasters
     };

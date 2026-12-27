@@ -1,0 +1,199 @@
+{
+  "who": {
+    "sv": "Arkitekt på ett kontor vid Järntorget, projekt: ett nytt bostadshus i Kvillebäcken",
+    "en": "Architect at an office by Järntorget, project: a new block of flats in Kvillebäcken"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "drafting",
+      "x": {
+        "sv": "Mejl från byggherren: ”Kan vi få in 30 lägenheter istället för 24 i samma hus?”",
+        "en": "Email from the developer: \"Can we fit 30 flats instead of 24 in the same building?\""
+      },
+      "pet": {
+        "sv": "30 lägenheter. Jag har ett bo. Det räcker gott.",
+        "en": "30 flats. I have a nest. It's plenty."
+      },
+      "c": [
+        [
+          {
+            "sv": "Testa det i 3D-modellen och visa vad som händer",
+            "en": "Test it in the 3D model and show what happens"
+          },
+          "laptop",
+          {
+            "s": 3,
+            "e": -3
+          },
+          "I",
+          {
+            "sv": "Det går, men det blir mörka ettor utan balkong. Du visar bilderna, så får han välja med öppna ögon.",
+            "en": "It works, but you get dark studios with no balcony. You show the images, so he can choose with his eyes open."
+          }
+        ],
+        [
+          {
+            "sv": "Säg nej, det förstör huset",
+            "en": "Say no, it ruins the building"
+          },
+          "x",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "A",
+          {
+            "sv": "Han vill ha argument, inte ett nej. Arkitekter förhandlar hela tiden mellan dröm och budget.",
+            "en": "He wants arguments, not a no. Architects negotiate between dream and budget all the time."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ar1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med grannarna. De är arga: det nya huset kommer skugga deras gård.",
+        "en": "Meeting with the neighbours. They're angry: the new building will shade their courtyard."
+      },
+      "pet": {
+        "sv": "Skugga är bra. Där sover jag middag.",
+        "en": "Shade is good. That's where I nap."
+      },
+      "c": [
+        [
+          {
+            "sv": "Visa en solstudie: hur skuggan faktiskt faller över dagen",
+            "en": "Show a sun study: how the shadow actually falls through the day"
+          },
+          "sun",
+          {
+            "p": 2,
+            "s": 1,
+            "e": -3
+          },
+          "I",
+          {
+            "sv": "Skuggan når deras gård först efter sex på kvällen i mars. De lugnar sig lite. Fakta hjälper, men lyssna först.",
+            "en": "The shadow only reaches their courtyard after six in the evening in March. They calm down a bit. Facts help, but listen first."
+          }
+        ],
+        [
+          {
+            "sv": "Lova att ta bort en våning",
+            "en": "Promise to take off a floor"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Det får inte du lova, byggherren betalar. Nu har du två arga parter istället för en.",
+            "en": "You can't promise that, the developer is paying. Now you have two angry parties instead of one."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ar2"
+    },
+    {
+      "tm": "13:30",
+      "sc": "site",
+      "x": {
+        "sv": "Byggplatsen. Byggföretaget har bytt till billigare fönster med tjockare karmar. ”Ingen märker det.”",
+        "en": "The building site. The contractor has switched to cheaper windows with thicker frames. \"Nobody will notice.\""
+      },
+      "pet": {
+        "sv": "Jag märker allt. Speciellt smulor.",
+        "en": "I notice everything. Especially crumbs."
+      },
+      "c": [
+        [
+          {
+            "sv": "Stoppa det och kräv fönstren som är ritade",
+            "en": "Stop it and demand the windows in the drawings"
+          },
+          "flag",
+          {
+            "p": 2,
+            "e": -4
+          },
+          "C",
+          {
+            "sv": "Byggherren suckar, men fasaden blir som ni lovade kommunen. Det är ditt namn på ritningen.",
+            "en": "The developer sighs, but the facade will be what you promised the council. It's your name on the drawing."
+          }
+        ],
+        [
+          {
+            "sv": "Godkänn, det är en detalj",
+            "en": "Approve it, it's a detail"
+          },
+          "check",
+          {
+            "e": 1
+          },
+          "S",
+          {
+            "sv": "Du märker det. Och om tio år alla som går förbi. Små ändringar blir till slut ett annat hus.",
+            "en": "You notice. And in ten years so will everyone walking past. Small changes end up as a different building."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ar3"
+    },
+    {
+      "tm": "17:15",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem förbi ett hus du ritade för tre år sen. Det lyser i fönstren.",
+        "en": "The tram home past a building you designed three years ago. There are lights in the windows."
+      },
+      "pet": {
+        "sv": "Ett hus. Med tak. Jag godkänner.",
+        "en": "A building. With a roof. I approve."
+      },
+      "c": [
+        [
+          {
+            "sv": "Kliv av och titta en stund",
+            "en": "Get off and look for a while"
+          },
+          "eye",
+          {
+            "e": 5
+          },
+          "A",
+          {
+            "sv": "Någon lagar middag i köket du flyttade tre gånger. Det är därför du gör det här.",
+            "en": "Someone's cooking dinner in the kitchen you moved three times. That's why you do this."
+          }
+        ],
+        [
+          {
+            "sv": "Ta en bild till portfolion",
+            "en": "Take a photo for your portfolio"
+          },
+          "star",
+          {
+            "e": 2
+          },
+          "E",
+          {
+            "sv": "Bra bild. Bästa reklamen när ni ska vinna nästa uppdrag.",
+            "en": "Great shot. The best advert when you're bidding for the next job."
+          }
+        ]
+      ]
+    }
+  ]
+}

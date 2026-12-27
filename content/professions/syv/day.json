@@ -1,0 +1,246 @@
+{
+  "who": {
+    "sv": "Studie- och yrkesvägledare på ett gymnasium i Göteborg, i mars",
+    "en": "Careers counsellor at an upper secondary school in Gothenburg, in March"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "office",
+      "x": {
+        "sv": "47 mejl. Tolv handlar om samma sak: sista dagen att söka till hösten är 15 april, och ingen vet vad de ska välja.",
+        "en": "47 emails. Twelve are about the same thing: the deadline for autumn applications is 15 April, and nobody knows what to choose."
+      },
+      "pet": {
+        "sv": "Välja? Jag väljer alltid det som ligger närmast. Funkar varje gång.",
+        "en": "Choose? I always pick whatever's closest. Works every time."
+      },
+      "c": [
+        [
+          {
+            "sv": "Skicka en påminnelse till alla i trean",
+            "en": "Send a reminder to everyone in year three"
+          },
+          "mail",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Snabbt och når alla. Men de som verkligen behöver hjälp läser sällan massmejl.",
+            "en": "Quick and reaches everyone. But those who really need help rarely read group emails."
+          }
+        ],
+        [
+          {
+            "sv": "Lägg ut drop-in-tider varje lunch i veckan",
+            "en": "Set up drop-in sessions every lunchtime this week"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Tjugo elever kommer. Några som aldrig skulle ha mejlat sitter nu i din soffa.",
+            "en": "Twenty students turn up. Some who'd never have emailed are now sitting on your sofa."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sy1"
+    },
+    {
+      "tm": "10:00",
+      "sc": "class",
+      "x": {
+        "sv": "Du har en lektion med en trea om vägar efter gymnasiet. 28 elever, varav fem tittar på mobilen redan.",
+        "en": "You're giving a lesson to a year-three class about routes after school. 28 students, five already on their phones."
+      },
+      "pet": {
+        "sv": "28 elever. Jag har hört att de har matsäck. Jag är engagerad.",
+        "en": "28 students. I hear they have packed lunches. I'm engaged."
+      },
+      "c": [
+        [
+          {
+            "sv": "Låt dem gissa lönen för olika jobb först",
+            "en": "Let them guess the pay for different jobs first"
+          },
+          "game",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Alla vaknar. Ingen trodde att en elektriker kan tjäna lika mycket som en jurist i början. Nu lyssnar de.",
+            "en": "Everyone wakes up. Nobody thought an electrician can earn as much as a lawyer at first. Now they're listening."
+          }
+        ],
+        [
+          {
+            "sv": "Gå igenom alla vägar: högskola, YH, folkhögskola, jobb",
+            "en": "Go through all the routes: university, vocational, folk high school, work"
+          },
+          "list",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Grundligt, och viktigt att alla vägar nämns. Men efter halva lektionen tittar tio på mobilen.",
+            "en": "Thorough, and it's important that every route is mentioned. But halfway through, ten are on their phones."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sy2"
+    },
+    {
+      "tm": "12:30",
+      "sc": "staff",
+      "x": {
+        "sv": "En lärare i personalrummet: ”Säg åt Elin att hon ska läsa vidare. Hon är alldeles för smart för att bli frisör.”",
+        "en": "A teacher in the staff room: \"Tell Elin she should go to university. She's far too clever to be a hairdresser.\""
+      },
+      "pet": {
+        "sv": "Frisör. Jag har bara en frisyr. Vind.",
+        "en": "Hairdresser. I only have one hairstyle. Wind."
+      },
+      "c": [
+        [
+          {
+            "sv": "”Det är Elins val. Men jag ser till att hon vet om alla möjligheter.”",
+            "en": "\"It's Elin's choice. But I'll make sure she knows all her options.\""
+          },
+          "check",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Rätt. En vägledare ska aldrig styra, och smart har inget med yrke att göra. Elin kan läsa vidare senare om hon vill.",
+            "en": "Right. A counsellor should never steer, and being clever has nothing to do with the job you pick. Elin can study later if she wants."
+          }
+        ],
+        [
+          {
+            "sv": "”Jag kan prata med henne om det.”",
+            "en": "\"I can talk to her about it.\""
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Läraren blir glad. Men när du träffar Elin märker du att hon redan har bestämt sig, och att hon är bra på det.",
+            "en": "The teacher's pleased. But when you meet Elin you find she's already decided, and that she's good at it."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sy3"
+    },
+    {
+      "tm": "15:00",
+      "sc": "office",
+      "x": {
+        "sv": "En pappa ringer: ”Min son ska bli läkare. Hjälp honom att förstå det.” Sonen har sagt till dig att han vill bli kock.",
+        "en": "A dad calls: \"My son is going to be a doctor. Help him understand that.\" The son has told you he wants to be a chef."
+      },
+      "pet": {
+        "sv": "Kock. Bästa yrket. Rester varje dag.",
+        "en": "Chef. Best job. Leftovers every day."
+      },
+      "c": [
+        [
+          {
+            "sv": "Föreslå ett möte med både pappan och sonen",
+            "en": "Suggest a meeting with both the dad and the son"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Det blir ett känsligt samtal. Pappan vill sonens bästa, men det är sonens liv. Du ser till att båda får säga sin sak.",
+            "en": "It's a sensitive conversation. The dad wants the best for his son, but it's the son's life. You make sure both get to have their say."
+          }
+        ],
+        [
+          {
+            "sv": "Förklara att du inte kan styra elevers val",
+            "en": "Explain that you can't steer students' choices"
+          },
+          "doc",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Sant, men pappan lägger på arg. Problemet hemma finns kvar.",
+            "en": "True, but the dad hangs up angry. The problem at home is still there."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "16:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. En tidigare elev kliver på, i kockkläder. ”Jag fick jobbet på restaurangen!”",
+        "en": "The tram home. A former student gets on, in chef's whites. \"I got the job at the restaurant!\""
+      },
+      "pet": {
+        "sv": "En kock! På spårvagnen! Jag sätter mig bredvid.",
+        "en": "A chef! On the tram! I'm sitting next to him."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga hur det går",
+            "en": "Ask how it's going"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": 2
+          },
+          "S",
+          {
+            "sv": "Han berättar i tre hållplatser. Det är därför du gör det här jobbet.",
+            "en": "He talks for three stops. This is why you do this job."
+          }
+        ],
+        [
+          {
+            "sv": "Säg grattis och lyssna på musik",
+            "en": "Say congratulations and listen to music"
+          },
+          "phone",
+          {
+            "e": 3
+          },
+          "A",
+          {
+            "sv": "Du ler hela vägen hem.",
+            "en": "You smile all the way home."
+          }
+        ]
+      ]
+    }
+  ]
+}

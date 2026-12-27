@@ -1,16 +1,16 @@
 // js/games/games.js: taster mini-game engines, GAMES[g](el, cfg, ctx, done)
-/* Vad passar mig?: the taster mini-games. Each engine: GAMES[g](el, cfg, ctx, done).
+/* Framtidskompassen: the taster mini-games. Each engine: GAMES[g](el, cfg, ctx, done).
    ctx: {lang, tx, esc, icon, gull, every, after, say, confetti}. done(summaryHTML) ends the game. */
 (function(){
 var G = window.GAMES = {};
 var STR = {
+ tto:['till','to'],
  compare:['Jämför med ett proffs','Compare with a pro'], same:['Samma som proffset','Same as a pro'], pro:['Proffset','A pro'],
- waiting:['Väntrummet','Waiting room'], radio:['Inkommande larm','Incoming calls'], nobody:['Ingen väntar just nu…','Nobody waiting right now…'], more:['Fler är på väg…','More on the way…'],
+ waiting:['Väntrummet','Waiting room'], radio:['Inkommande larm','Incoming calls'], nobody:['Ingen väntar just nu...','Nobody waiting right now...'], more:['Fler är på väg...','More on the way...'],
  tapFirst:['Tryck på ett kort först.','Tap a card first.'], picksLeft:['Undersökningar kvar: {0}','Checks left: {0}'], decide:['Jag vet vad det är','I know what it is'], whatIs:['Vad tror du att det är?','What do you think it is?'], dxPro:['De flesta läkare skulle landa i:','Most doctors would land on:'],
- stitch:['Stygn {0} av {1}','Stitch {0} of {1}'], tied:['Knuten och klar!','Tied off and done!'],
  board:['Tavlan','Board'], door:['Dörr','Door'], bench:['Utan plats','No seat yet'], allSeated:['Alla har en plats.','Everyone has a seat.'], done:['Klart!','Done!'], reset:['Börja om','Start over'], rulesOk:['{0} av {1} lappar uppfyllda','{0} of {1} notes satisfied'],
  focus:['Klassens fokus','Class focus'], lessonLeft:['Kvar av lektionen','Lesson left'], start:['Starta lektionen','Start the lesson'], avg:['Snittfokus under lektionen: {0} %','Average focus during the lesson: {0}%'], cd:['vänta','wait'],
- goodFit:['Ja, det här hjälper!','Yes, this helps!'], badFit:['Hmm… inte riktigt.','Hmm… not quite.'], pick:['Välj stöd','Pick support'],
+ goodFit:['Ja, det här hjälper!','Yes, this helps!'], badFit:['Hmm... inte riktigt.','Hmm... not quite.'], pick:['Välj stöd','Pick support'],
  hours:['{0} av {1} timmar','{0} of {1} hours'], planned:['Dagen är planerad','Day planned'], noRoom:['Får inte plats!','Doesn\'t fit!'], leftOut:['Fick inte plats idag:','Didn\'t fit today:'], yourDay:['Din dag','Your day'], todo:['Att göra','To do'],
  onTram:['På vagnen','On the tram'], go:['Kör spårvagnen','Run the tram'], nextStop:['Nästa hållplats','Next stop'],
  temp:['Temperatur','Temperature'], total:['Totalt för 120 tröjor: {0} kr','Total for 120 hoodies: {0} kr'],
@@ -21,23 +21,23 @@ var STR = {
  undo:['Ångra','Undo'], timelineOk:['{0} av {1} på samma plats som proffset','{0} of {1} in the same place as a pro'],
  pricePer:['Pris per bulle','Price per bun'], baked:['Bullar ni bakar','Buns you bake'], posters:['Affischer (25 kr st)','Posters (25 kr each)'], visitors:['Besökare','Visitors'], sold:['Sålda','Sold'], waste:['I soporna','Wasted'], short:['Slut! {0} ville köpa men fick inget','Sold out! {0} wanted one but got nothing'], profit:['Vinst till klassresan','Profit for the class trip'], loss:['Förlust','Loss'], lock:['Lås budgeten','Lock it in'],
  approve:['Godkänn','Approve'], question:['Ifrågasätt','Question'], approvedSum:['Godkänt: {0} kr','Approved: {0} kr'], questionedSum:['Ifrågasatt: {0} kr','Questioned: {0} kr'], receiptN:['Kvitto {0} av {1}','Receipt {0} of {1}'],
- neutral:['Neutralitet','Neutrality'], isOk:['Den här är faktiskt okej – den frågar utan att leda.','This one is actually fine: it asks without leading.'], stillLeads:['Hmm, den där leder fortfarande. Testa en annan.','Hmm, that one still leads. Try another.'], fixed:['Fixad!','Fixed!'], whyBad:['Problemet:','The problem:'], pickBetter:['Välj en bättre fråga:','Pick a better question:'],
+ neutral:['Neutralitet','Neutrality'], isOk:['Den här är faktiskt okej: den frågar utan att leda.','This one is actually fine: it asks without leading.'], stillLeads:['Hmm, den där leder fortfarande. Testa en annan.','Hmm, that one still leads. Try another.'], fixed:['Fixad!','Fixed!'], whyBad:['Problemet:','The problem:'], pickBetter:['Välj en bättre fråga:','Pick a better question:'],
  veg:['Elever som tar grönsaker','Students who take vegetables'], place:['Tryck på maten, sen på en plats i kön.','Tap the food, then a spot in the line.'], signs:['Testa','Try'],
  notes:['Lappar kvar','Notes left'], biggest:['Största högen: {0}','Biggest pile: {0}'], researcher:['Så sorterade en forskare','How a researcher sorted them'],
- /* strings for the engines further down (bins … dose) */
+ /* strings for the engines further down (bins ... dose) */
  doneBtn:['Klar','Done'],
  pool:['Att sortera','To sort'], full:['Fullt där!','That one is full!'], left:['{0} kvar','{0} left'],
  found:['Hittade {0} av {1}','Found {0} of {1}'], okSeg:['Den där är faktiskt okej.','That one is actually fine.'], missed:['Du missade:','You missed:'], tapSus:['Tryck på det som verkar skumt.','Tap anything that looks dodgy.'],
  cap:['{0} av {1} {2}','{0} of {1} {2}'], bag:['Väskan','The bag'], packed:['Packa klart','Done packing'], tooMuch:['Får inte plats!','Doesn\'t fit!'], essentials:['Det viktiga: {0} av {1}','The essentials: {0} of {1}'], forgot:['Glömde:','Forgot:'], extra:['Onödigt:','Not needed:'], shelf:['Hyllan','The shelf'],
- any:['Alla','Any'], hits:['{0} träffar','{0} matches'], task:['Uppdrag','Task'], gotIt:['Exakt rätt urval!','Exactly the right list!'], close:['Nära – men inte riktigt.','Close, but not quite.'], rowsOf:['{0} av {1} rader','{0} of {1} rows'],
+ any:['Alla','Any'], hits:['{0} träffar','{0} matches'], task:['Uppdrag','Task'], gotIt:['Exakt rätt urval!','Exactly the right list!'], close:['Nära, men inte riktigt.','Close, but not quite.'], rowsOf:['{0} av {1} rader','{0} of {1} rows'],
  test:['Testa','Test it'], wired:['{0} av {1} kopplade rätt','{0} of {1} wired correctly'], wireHint:['Dra från en kontakt till vänster till rätt plats till höger.','Drag from a connector on the left to the right spot on the right.'],
- atDoor:['Vid dörren','At the door'], kids:['Barnen','The kids'], nobodyDoor:['Ingen vid dörren just nu…','Nobody at the door right now…'], notMine:['Det där är inte mitt barn!','That\'s not my child!'], tell:['Vad säger du till föräldern?','What do you tell the parent?'], handed:['{0} av {1} barn till rätt förälder','{0} of {1} children to the right parent'], msgs:['{0} av {1} viktiga besked lämnade','{0} of {1} important messages passed on'], bye:['Hejdå!','Bye!'],
+ atDoor:['Vid dörren','At the door'], kids:['Barnen','The kids'], nobodyDoor:['Ingen vid dörren just nu...','Nobody at the door right now...'], notMine:['Det där är inte mitt barn!','That\'s not my child!'], tell:['Vad säger du till föräldern?','What do you tell the parent?'], handed:['{0} av {1} barn till rätt förälder','{0} of {1} children to the right parent'], msgs:['{0} av {1} viktiga besked lämnade','{0} of {1} important messages passed on'], bye:['Hejdå!','Bye!'],
  rules:['Reglerna','The rules'], caseN:['Ärende {0} av {1}','Case {0} of {1}'], stampSum:['{0} av {1} som ett proffs','{0} of {1} like a pro'],
  inGreen:['I grönt {0} % av tiden','In the green {0}% of the time'], timeLeft:['Tid kvar','Time left'], startG:['Starta','Start'], alarm:['Larm!','Alarm!'],
  breakers:['Elcentralen','The fuse box'], rooms:['Rummen','The rooms'], labelIt:['Märk säkringarna','Label the fuses'], labelsOk:['{0} av {1} säkringar rätt märkta','{0} of {1} fuses labelled correctly'], on:['Till','On'], off:['Från','Off'],
  week:['v.{0}','wk {0}'], ends:['Projektet blir klart vecka {0}','The project finishes in week {0}'], deadline:['Deadline: vecka {0}','Deadline: week {0}'], late:['{0} veckor sent','{0} weeks late'], onTime:['I tid!','On time!'], conflict:['Börjar innan {0} är klar','Starts before {0} is done'], unplaced:['Inte inlagt än','Not scheduled yet'], tasks:['Uppgifter','Tasks'],
  their:['Deras bud','Their offer'], yours:['Ditt bud','Your offer'], bid:['Lägg bud','Make an offer'], accept:['Ta deras bud','Accept their offer'], mood:['Säljarens humör','Seller\'s mood'], deal:['Affär!','Deal!'], walked:['Säljaren reste sig och gick.','The seller got up and left.'], saved:['Du sparade {0} % mot första budet','You saved {0}% on their first offer'], round:['Runda {0} av {1}','Round {0} of {1}'],
- weights:['Hur viktigt är…','How important is…'], score:['Poäng','Score'], choose:['Välj {0}','Choose {0}'], picked:['Du valde: {0}','You picked: {0}'],
+ weights:['Hur viktigt är...','How important is...'], score:['Poäng','Score'], choose:['Välj {0}','Choose {0}'], picked:['Du valde: {0}','You picked: {0}'],
  conc:['Koncentration','Concentration'], vol:['Volym','Volume'], stockL:['Stamlösning ({0} %)','Stock solution ({0}%)'], waterL:['Vatten','Water'], sendLab:['Skicka till analys','Send for analysis'], target:['Mål: {0} % ± {1}, minst {2} ml','Target: {0}% ± {1}, at least {2} ml'], inSpec:['Inom spec!','In spec!'], outSpec:['Utanför spec','Out of spec']
 };
 function S(ctx, k, a){ var s = (STR[k] || [k, k])[ctx.lang === 'en' ? 1 : 0]; if(a != null) [].concat(a).forEach(function(v, i){ s = s.split('{' + i + '}').join(v); }); return s; }
@@ -95,27 +95,6 @@ G.clues = function(el, c, X, done){
     if(e.target.closest('[data-dx]')){ phase = 1; draw(); return; }
     b = e.target.closest('[data-d]');
     if(b && pick == null){ pick = +b.dataset.d; draw(); var ok = c.dx.filter(function(d){ return d.ok; })[0]; done('<p>' + (c.dxPro ? X.esc(X.tx(c.dxPro)) : S(X, 'dxPro')) + ' <b>' + X.esc(X.tx(ok.t)) + '</b></p>'); }
-  };
-  draw();
-};
-
-/* ---------- stitch: tap points in order across a cut ---------- */
-G.stitch = function(el, c, X, done){
-  var n = c.cnt || 5, pts = [], step = 0, i;
-  for(i = 0; i < n; i++){ var t = (i + .5) / n, x = 60 + t * 200, y = 150 - t * 100; pts.push([x - 22, y - 22], [x + 22, y + 22]); }
-  function draw(){
-    var s = '<svg viewBox="0 0 320 200" class="skin"><rect width="320" height="200" rx="18" fill="#ffd8bf"/><circle cx="40" cy="40" r="3" fill="#f0b896"/><circle cx="270" cy="160" r="3" fill="#f0b896"/><circle cx="250" cy="30" r="2" fill="#f0b896"/>';
-    s += '<path d="M52 164 Q120 120 160 100 T268 36" fill="none" stroke="#c2413a" stroke-width="7" stroke-linecap="round"/><path d="M52 164 Q120 120 160 100 T268 36" fill="none" stroke="#ff8a7f" stroke-width="2.5" stroke-linecap="round"/>';
-    for(i = 0; i + 1 < step; i += 2) s += '<path d="M' + pts[i][0] + ' ' + pts[i][1] + ' L' + pts[i + 1][0] + ' ' + pts[i + 1][1] + '" stroke="#1d2b5a" stroke-width="4" stroke-linecap="round" class="thr"/><circle cx="' + pts[i][0] + '" cy="' + pts[i][1] + '" r="3" fill="#1d2b5a"/><circle cx="' + pts[i + 1][0] + '" cy="' + pts[i + 1][1] + '" r="3" fill="#1d2b5a"/>';
-    if(step % 2 === 1) s += '<circle cx="' + pts[step - 1][0] + '" cy="' + pts[step - 1][1] + '" r="5" fill="#1d2b5a"/>';
-    if(step < pts.length){ var p = pts[step]; s += '<g class="tgt" data-s="1"><circle cx="' + p[0] + '" cy="' + p[1] + '" r="24" fill="transparent"/><circle cx="' + p[0] + '" cy="' + p[1] + '" r="11" fill="#ffd23f" stroke="#1d2b5a" stroke-width="3" class="pulse"/><text x="' + p[0] + '" y="' + (p[1] + 4) + '" text-anchor="middle" font-size="11" font-weight="800" font-family="Figtree,sans-serif" fill="#1d2b5a">' + (step + 1) + '</text></g>'; }
-    s += '</svg>';
-    el.innerHTML = '<div class="stitch">' + s + '<p class="gh">' + (step >= pts.length ? S(X, 'tied') : S(X, 'stitch', [Math.min(n, Math.floor(step / 2) + 1), n])) + '</p></div>';
-  }
-  el.onclick = function(e){
-    if(!e.target.closest('[data-s]') || step >= pts.length) return;
-    step++; draw();
-    if(step >= pts.length){ X.confetti(el); done('<p>' + S(X, 'tied') + '</p>'); }
   };
   draw();
 };
@@ -284,11 +263,13 @@ function faceSVG(v, price){
 }
 G.dialog = function(el, c, X, done){
   var r = 0, v = c.meter.start, log = [], fin = false, M = c.meter;
+  // a new order each time it is played, so the place in the list never gives the best answer away
+  var order = c.rounds.map(function(R){ return shuffle(R.o.map(function(_, i){ return i; }), 1 + Math.floor(Math.random() * 2147483645)); });
   var pct = function(){ return M.price ? (v - M.min) / (M.max - M.min) * 100 : v; };
   function draw(){
     var R = c.rounds[r], h = '<div class="dlg"><div class="dtop">' + faceSVG(v, M.price) + '<div class="dm"><span class="muted small">' + X.esc(X.tx(M.n)) + '</span><b class="mv">' + (M.price ? Math.round(v) + M.unit : Math.round(v) + ' %') + '</b><div class="mbar' + (M.price ? ' pr' : ' tp') + '"><i style="width:' + Math.max(3, Math.min(100, pct())) + '%"></i></div>' + (M.price ? '<span class="small muted">' + S(X, 'total', Math.round(v * 120).toLocaleString(X.lang === 'en' ? 'en-GB' : 'sv-SE')) + '</span>' : '<span class="small muted">' + X.esc(X.tx(M.lo)) + ' ↔ ' + X.esc(X.tx(M.hi)) + '</span>') + '</div></div>';
     h += '<div class="chat">' + log.map(function(x){ return '<p class="b ' + x[0] + '">' + X.esc(x[1]) + '</p>'; }).join('') + (!fin && R ? '<p class="b them">' + X.esc(X.tx(R.say)) + '</p>' : '') + '</div>';
-    if(!fin && R) h += '<div class="opts2">' + R.o.map(function(o, i){ return '<button type="button" class="opt" data-o="' + i + '">' + X.esc(X.tx(o.t)) + '</button>'; }).join('') + '</div>';
+    if(!fin && R) h += '<div class="opts2">' + order[r].map(function(i){ return '<button type="button" class="opt" data-o="' + i + '">' + X.esc(X.tx(R.o[i].t)) + '</button>'; }).join('') + '</div>';
     el.innerHTML = h + '</div>';
     var ch = el.querySelector('.chat'); if(ch) ch.scrollTop = ch.scrollHeight;
   }
@@ -437,7 +418,7 @@ G.observe = function(el, c, X, done){
 G.timeline = function(el, c, X, done){
   var order = shuffle(c.ev.map(function(_, i){ return i; }), 29), pick = [], fin = false;
   function draw(){
-    var h = '<div class="tl"><ol class="rep">' + pick.map(function(i, k){ return '<li class="' + (fin ? (i === k ? 'ok' : 'df') : '') + '"' + (fin ? '' : ' data-pk="' + k + '"') + '><span class="n">' + (k + 1) + '</span><span>' + X.esc(X.tx(c.ev[i])) + '</span></li>'; }).join('') + (pick.length < c.ev.length ? '<li class="ph"><span class="n">' + (pick.length + 1) + '</span>…</li>' : '') + '</ol><div class="tnotes">' + order.filter(function(i){ return pick.indexOf(i) < 0; }).map(function(i, k){
+    var h = '<div class="tl"><ol class="rep">' + pick.map(function(i, k){ return '<li class="' + (fin ? (i === k ? 'ok' : 'df') : '') + '"' + (fin ? '' : ' data-pk="' + k + '"') + '><span class="n">' + (k + 1) + '</span><span>' + X.esc(X.tx(c.ev[i])) + '</span></li>'; }).join('') + (pick.length < c.ev.length ? '<li class="ph"><span class="n">' + (pick.length + 1) + '</span>...</li>' : '') + '</ol><div class="tnotes">' + order.filter(function(i){ return pick.indexOf(i) < 0; }).map(function(i, k){
       return '<button type="button" class="tnote" data-e="' + i + '" style="--r:' + ((k % 3) - 1) * 2 + 'deg">' + X.esc(X.tx(c.ev[i])) + '</button>'; }).join('') + '</div>';
     if(fin) h += '<div class="pro2"><b>' + S(X, 'pro') + '</b><ol>' + c.ev.map(function(e){ return '<li>' + X.esc(X.tx(e)) + '</li>'; }).join('') + '</ol></div>';
     else h += '<div class="gact">' + (pick.length ? '<button type="button" class="btn" data-u>' + X.icon('undo') + S(X, 'undo') + '</button>' : '') + (pick.length === c.ev.length ? '<button type="button" class="btn pri" data-f>' + S(X, 'compare') + '</button>' : '') + '</div>';
@@ -550,7 +531,7 @@ G.nudge = function(el, c, X, done){
       if(sel){ if(cur) delete at[cur.id]; at[sel] = sid; sel = null; } else if(cur){ delete at[cur.id]; sel = cur.id; }
       draw(); return; }
     b = e.target.closest('[data-t]'); if(b){ on[b.dataset.t] = !on[b.dataset.t]; draw(); return; }
-    if(e.target.closest('[data-done]')){ fin = true; var v = draw(); if(v >= 55) X.confetti(el); done('<p class="big2">' + c.base + ' % → ' + v + ' %</p><p>' + S(X, 'veg') + '</p>'); }
+    if(e.target.closest('[data-done]')){ fin = true; var v = draw(); if(v >= 55) X.confetti(el); done('<p class="big2">' + c.base + ' % ' + S(X, 'tto') + ' ' + v + ' %</p><p>' + S(X, 'veg') + '</p>'); }
   };
   el._dnd = {src:'.food .chipb[data-f], .qslot.full', dst:'.qslot[data-s], .food', drop:function(s, d){ if(fin) return;
     var id = s.dataset.f, from = null;
@@ -641,7 +622,7 @@ G.pack = function(el, c, X, done){
     var h = '<div class="pkg"><div class="pkshelf"><div class="lqh">' + X.icon('grid') + S(X, 'shelf') + '</div><div class="pkc">' + c.items.map(function(_, i){ return inb[i] ? '' : chip(i); }).join('') + '</div></div>';
     h += '<div class="pkbag" data-bag><div class="lqh">' + X.icon('home') + X.esc(X.tx(c.bag || {sv:'Väskan', en:'The bag'})) + '</div><div class="pkmeter"><i style="width:' + pct + '%;background:' + (u > c.cap * .9 ? '#ef5f50' : '#14b37d') + '"></i><span>' + S(X, 'cap', [u, c.cap, X.tx(c.unit)]) + '</span></div><div class="pkc">' + c.items.map(function(_, i){ return inb[i] ? chip(i) : ''; }).join('') + '</div></div></div>';
     if(fin){ var miss = c.items.filter(function(it, i){ return it.need && !inb[i]; }), junk = c.items.filter(function(it, i){ return it.junk && inb[i]; });
-      h += '<div class="pro2">' + (miss.length ? '<p><b>' + S(X, 'forgot') + '</b> ' + miss.map(function(it){ return X.esc(X.tx(it.t)) + (it.k ? ' – ' + X.esc(X.tx(it.k)) : ''); }).join('; ') + '</p>' : '') + (junk.length ? '<p><b>' + S(X, 'extra') + '</b> ' + junk.map(function(it){ return X.esc(X.tx(it.t)) + (it.k ? ' – ' + X.esc(X.tx(it.k)) : ''); }).join('; ') + '</p>' : '') + '</div>'; }
+      h += '<div class="pro2">' + (miss.length ? '<p><b>' + S(X, 'forgot') + '</b> ' + miss.map(function(it){ return X.esc(X.tx(it.t)) + (it.k ? ': ' + X.esc(X.tx(it.k)) : ''); }).join('; ') + '</p>' : '') + (junk.length ? '<p><b>' + S(X, 'extra') + '</b> ' + junk.map(function(it){ return X.esc(X.tx(it.t)) + (it.k ? ': ' + X.esc(X.tx(it.k)) : ''); }).join('; ') + '</p>' : '') + '</div>'; }
     else h += '<div class="gact"><button type="button" class="btn pri" data-f>' + X.esc(X.tx(c.btn || {sv:'Packa klart', en:'Done packing'})) + '</button></div>';
     el.innerHTML = h;
   }
@@ -689,7 +670,7 @@ G.wire = function(el, c, X, done){
       return '<button type="button" class="wl' + (sel === L.id ? ' sel' : '') + (con[L.id] ? ' on' : '') + '" data-l="' + L.id + '" style="--wc:' + L.c + '"' + (fin ? ' disabled' : '') + '><span>' + X.esc(X.tx(L.n)) + '</span><i class="wd"></i></button>'; }).join('') + '</div><div class="wrmid">' + (c.mid ? X.esc(X.tx(c.mid)) : '') + '</div><div class="wrc">' + c.right.map(function(Rr){
       var used = Object.keys(con).filter(function(l){ return con[l] === Rr.id; })[0], ok = fin && used && c.ans[used] === Rr.id;
       return '<button type="button" class="wr' + (used ? ' on' : '') + (fin ? (ok ? ' ok' : used || Object.keys(c.ans).some(function(l){ return c.ans[l] === Rr.id; }) ? ' df' : '') : '') + '" data-r="' + Rr.id + '"' + (fin ? ' disabled' : '') + '><i class="wd"></i><span>' + X.esc(X.tx(Rr.n)) + '</span></button>'; }).join('') + '</div></div>';
-    if(fin && c.k) h += '<div class="pro2">' + c.left.map(function(L){ return '<p>' + (c.ans[L.id] === con[L.id] ? '✓ ' : '✗ ') + '<b>' + X.esc(X.tx(L.n)) + '</b> → ' + X.esc(X.tx(c.right.filter(function(r){ return r.id === c.ans[L.id]; })[0].n)) + (c.k[L.id] ? ': ' + X.esc(X.tx(c.k[L.id])) : '') + '</p>'; }).join('') + '</div>';
+    if(fin && c.k) h += '<div class="pro2">' + c.left.map(function(L){ return '<p>' + (c.ans[L.id] === con[L.id] ? '✓ ' : '✗ ') + '<b>' + X.esc(X.tx(L.n)) + '</b>: ' + X.esc(X.tx(c.right.filter(function(r){ return r.id === c.ans[L.id]; })[0].n)) + (c.k[L.id] ? ': ' + X.esc(X.tx(c.k[L.id])) : '') + '</p>'; }).join('') + '</div>';
     else if(!fin) h += '<p class="muted small center">' + S(X, 'wireHint') + '</p><div class="gact">' + (Object.keys(con).length ? '<button type="button" class="btn" data-u>' + X.icon('undo') + S(X, 'reset') + '</button>' : '') + (Object.keys(con).length === c.left.length ? '<button type="button" class="btn pri" data-t>' + X.icon('bolt') + X.esc(X.tx(c.btn || {sv:'Testa', en:'Test it'})) + '</button>' : '') + '</div>';
     el.innerHTML = h; requestAnimationFrame(lines);
   }
@@ -746,7 +727,7 @@ G.stamp = function(el, c, X, done){
       h += '<p class="small muted">' + S(X, 'caseN', [i + 1, c.cases.length]) + '</p><div class="stdoc' + (anim ? ' out' : '') + '"><h4>' + X.esc(X.tx(K.t)) + '</h4><ul>' + K.lines.map(function(l){ return '<li>' + X.esc(X.tx(l)) + '</li>'; }).join('') + '</ul>' + (anim ? '<span class="ststamp" style="--sc:' + anim.c + '">' + X.esc(X.tx(anim.n)) + '</span>' : '') + '</div>';
       h += '<div class="stbtns">' + c.btns.map(function(b){ return '<button type="button" class="stbtn" data-d="' + b.id + '" style="--sc:' + b.c + '"' + (anim ? ' disabled' : '') + '>' + X.esc(X.tx(b.n)) + '</button>'; }).join('') + '</div>'; }
     else h += '<div class="pro2">' + c.cases.map(function(K, k){ var b = c.btns.filter(function(x){ return x.id === K.a; })[0], mine = c.btns.filter(function(x){ return x.id === dec[k]; })[0];
-      return '<p>' + (dec[k] === K.a ? '✓ ' : '✗ ') + '<b>' + X.esc(X.tx(K.t)) + '</b>: ' + X.esc(X.tx(mine.n)) + (dec[k] === K.a ? '' : ' → ' + S(X, 'pro') + ': ' + X.esc(X.tx(b.n))) + '<br><small>' + X.esc(X.tx(K.k)) + '</small></p>'; }).join('') + '</div>';
+      return '<p>' + (dec[k] === K.a ? '✓ ' : '✗ ') + '<b>' + X.esc(X.tx(K.t)) + '</b>: ' + X.esc(X.tx(mine.n)) + (dec[k] === K.a ? '' : '. ' + S(X, 'pro') + ': ' + X.esc(X.tx(b.n))) + '<br><small>' + X.esc(X.tx(K.k)) + '</small></p>'; }).join('') + '</div>';
     el.innerHTML = h + '</div></div>';
   }
   function decide(d){ if(anim || i >= c.cases.length) return; dec[i] = d; anim = c.btns.filter(function(b){ return b.id === d; })[0]; draw();
@@ -795,7 +776,7 @@ G.breakers = function(el, c, X, done){
       return '<button type="button" class="bkroom' + (lit(r) ? ' lit' : '') + (sel === i ? ' sel' : '') + (used ? ' used' : '') + '" data-r="' + i + '"' + (fin ? ' disabled' : '') + '>' + X.icon(r.ic || 'sun') + '<span>' + X.esc(X.tx(r.n)) + '</span></button>'; }).join('') + '</div></div>';
     h += '<div class="bkbox"><div class="lqh">' + X.icon('bolt') + S(X, 'breakers') + '</div><div class="bkbs">' + on.map(function(o, b){
       var L = lab[b], ok = fin && L != null && c.rooms[L].b === b;
-      return '<div class="bkb' + (fin ? (ok ? ' ok' : ' df') : '') + '" data-b="' + b + '"><span class="bkn">' + (b + 1) + '</span><button type="button" class="bksw' + (o ? ' on' : '') + '" data-sw="' + b + '" aria-pressed="' + !!o + '"' + (fin ? ' disabled' : '') + '><i></i></button><span class="bkl">' + (L != null ? X.esc(X.tx(c.rooms[L].n)) : '…') + '</span></div>'; }).join('') + '</div></div></div>';
+      return '<div class="bkb' + (fin ? (ok ? ' ok' : ' df') : '') + '" data-b="' + b + '"><span class="bkn">' + (b + 1) + '</span><button type="button" class="bksw' + (o ? ' on' : '') + '" data-sw="' + b + '" aria-pressed="' + !!o + '"' + (fin ? ' disabled' : '') + '><i></i></button><span class="bkl">' + (L != null ? X.esc(X.tx(c.rooms[L].n)) : '...') + '</span></div>'; }).join('') + '</div></div></div>';
     if(!fin) h += '<p class="muted small center">' + X.esc(X.tx(c.hint)) + '</p><div class="gact">' + (Object.keys(lab).length === c.nb ? '<button type="button" class="btn pri" data-f>' + S(X, 'doneBtn') + '</button>' : '') + '</div>';
     el.innerHTML = h;
   }

@@ -3,7 +3,7 @@
 // content/professions/index.json (and the other way round), the fields each kind of profession needs, the files a
 // profession declares (day, tasters, sticker) exist, and every {sv, en} text has both languages.
 // Part 2 builds the game's content the way the page does (tools/load.js) and checks that every id one thing points to
-// exists: sectors, workplaces, hobbies, jobs, days, tasters, game engines, scenes, icons, gear …
+// exists: sectors, workplaces, hobbies, jobs, days, tasters, game engines, scenes, icons, gear ...
 // Prints "ok" (plus any warnings) and exits 0, or lists the errors and exits 1.
 // Errors break something a player sees. Warnings are allowed but worth fixing (e.g. a profession with no sticker yet).
 'use strict';
@@ -23,8 +23,8 @@ const rel = f => path.relative(ROOT, f);
 
 // Fields every profession.json must have (beyond "playable" and "workplaces"), by kind.
 const NEED = {
-  playable: ['t', 'sec', 'sub', 'r', 's', 'gear', 'fc', 'does', 'pay', 'hours', 'req', 'routes', 'nb', 'cut', 'piv'],
-  neighbour: ['t', 'sec', 'sub', 'r', 's', 'fc', 'does', 'route']
+  playable: ['t', 'sec', 'sub', 'r', 's', 'gear', 'does', 'pay', 'hours', 'req', 'routes', 'nb', 'cut', 'piv'],
+  neighbour: ['t', 'sec', 'sub', 'r', 's', 'does', 'route']
 };
 
 // ---------- part 1: the files ----------
@@ -58,7 +58,7 @@ for (const f of fs.readdirSync(path.join(CONTENT, 'world'))) {
 }
 
 const index = readJSON(path.join(PROF, 'index.json')) || [];
-if (!Array.isArray(index)) err('content/professions/index.json: must be a list of profession ids ["larare", …]');
+if (!Array.isArray(index)) err('content/professions/index.json: must be a list of profession ids ["larare", ...]');
 const ids = Array.isArray(index) ? index : [];
 ids.forEach((id, i) => {
   if (ids.indexOf(id) !== i) err(`content/professions/index.json: "${id}" is listed twice`);
@@ -82,7 +82,8 @@ for (const id of ids) {
   if (typeof p.playable !== 'boolean') err(`${at}: "playable" must be true (has a day) or false (a neighbour job)`);
   const kind = p.playable ? 'playable' : 'neighbour';
   NEED[kind].forEach(k => has(p, k) || err(`${at}: a ${kind} profession needs "${k}" (see docs/profession-schema.md)`));
-  if (!Array.isArray(p.workplaces) || !p.workplaces.length) err(`${at}: "workplaces" must list at least one workplace (the job page shows them)`);
+  // workplaces are kept in the data but no longer shown in the app (Dec 2026), so they are optional; if listed they must exist
+  if (p.workplaces != null && !Array.isArray(p.workplaces)) err(`${at}: "workplaces" must be a list`);
   (p.workplaces || []).forEach((w, i, a) => {
     if (!worldWP.has(w)) err(`${at}: workplace "${w}" does not exist in content/world/workplaces.json`);
     if (a.indexOf(w) !== i) err(`${at}: workplace "${w}" is listed twice`);
@@ -93,7 +94,7 @@ for (const id of ids) {
     if (a.indexOf(h) !== i) err(`${at}: hobby "${h}" is listed twice`);
   });
   // titles are texts too: plain text would show Swedish to English players
-  const title = (t, k) => (t && typeof t === 'object' && t.sv && t.en) || err(`${at}: ${k} must be {"sv": …, "en": …}`);
+  const title = (t, k) => (t && typeof t === 'object' && t.sv && t.en) || err(`${at}: ${k} must be {"sv": "...", "en": "..."}`);
   if (has(p, 't')) title(p.t, '"t"');
   Object.entries(p.branchDays || {}).forEach(([d, b]) => title(b.t, `branchDays.${d}.t`));
   walk(p, at);
@@ -153,9 +154,7 @@ function linkChecks(N, A, G) {
   const routeTypes = new Set(keys(N.routeTypes));
   const hobbyGroups = new Set(keys(N.hobbyGroups));
   const scenes = new Set(keys(A._S));
-  const buildings = new Set(keys(A._T));
   const stickers = new Set(keys(A._J));
-  const fc = new Set(keys(A.fc));
   const engines = new Set(Object.keys(G).filter(k => k[0] !== '_'));
   // A.icon falls back to the star for unknown names, so an icon exists if it draws something else (or is 'star').
   const STAR = A.icon('star');
@@ -173,7 +172,8 @@ function linkChecks(N, A, G) {
     if (!sectors.has(j.sec)) err(`${w}: unknown sector "${j.sec}" (see content/world/sectors.json)`);
     riasecOk(w, j.r);
     (j.s || []).forEach(s => styles.has(s) || err(`${w}: unknown work style "${s}" (see content/world/styleNames.json)`));
-    if (j.fc != null && !fc.has(j.fc)) err(`${w}: unknown forecast "${j.fc}" (one of ${[...fc].join(', ')})`);
+    if (j.outlook && !(['stora', 'medelstora', 'små'].includes(j.outlook.o) && ['öka', 'vara oförändrad', 'minska'].includes(j.outlook.f))) err(`content/world/outlook.json: unknown outlook for "${id}"`);
+    if (j.outlook && !(j.yb || []).length) err(`${w}: has an outlook but no "yb" (run tools/build_outlook.py)`);
     for (const f of ['at', 'emp']) if (f in j) err(`${w}: has "${f}", but jobs are no longer linked to tram stops (list workplaces instead)`);
     if (!stickers.has(j.art || id)) warn(`no sticker yet: ${id} (it shows a placeholder; add a sticker.svg and name it in "sticker")`);
   };
@@ -204,19 +204,24 @@ function linkChecks(N, A, G) {
     if (!b.job && !stickers.has(b.art || b.id)) warn(`no sticker yet: branch ${b.id}`);
   });
 
-  // map: stations, lines, workplaces
+  // map data (stations, lines, workplaces): kept in content/ but no longer drawn in the app (Dec 2026)
   (N.stations || []).forEach(s => 'emp' in s && err(`content/world/stations.json: ${s.id} has "emp", but stops are only drawn on the map now`));
   (N.lines || []).forEach((l, i) => (l.p || []).forEach(s => stations.has(s) || err(`content/world/lines.json: line ${l.n || i}: unknown station "${s}"`)));
   (N.workplaces || []).forEach(w => {
     const x = `content/world/workplaces.json: ${w.id}`;
-    if (!buildings.has(w.ty)) err(`${x}: no building drawing for type "${w.ty}" (one of ${[...buildings].join(', ')})`);
     if (w.sec && !sectors.has(w.sec)) err(`${x}: unknown sector "${w.sec}"`);
     if ('near' in w) err(`${x}: has "near", but tram stops are only drawn on the map now`);
-    if (!w.j.length) warn(`${x}: no profession lists this workplace, so it shows no jobs`);
   });
   const wpIds = keys(N.workplaces);
   wpIds.forEach((id, i) => wpIds.indexOf(id) !== i && err(`content/world/workplaces.json: id "${id}" is used twice`));
 
+  // Nyfiken på (topics): what the player likes learning about, a step in Kompass
+  (N.topics || []).forEach((tp, i, a) => {
+    const x = `content/world/topics.json: ${tp.id}`;
+    if (a.findIndex(o => o.id === tp.id) !== i) err(`${x}: id is used twice`);
+    riasecOk(x, tp.r);
+    (tp.sec || []).forEach(sc => sectors.has(sc) || err(`${x}: unknown sector "${sc}"`));
+  });
   // hobbies, scenarios
   (N.hobbies || []).forEach(h => {
     const x = `content/world/hobbies.json: ${h.id}`;

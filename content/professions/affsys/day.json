@@ -1,0 +1,201 @@
+{
+  "who": {
+    "sv": "Affärssystemkonsult på ett konsultbolag på Lindholmen, mitt i ett systembyte på en grossist på Hisingen",
+    "en": "Business systems consultant at a Lindholmen consultancy, in the middle of a system switch at a wholesaler on Hisingen"
+  },
+  "steps": [
+    {
+      "tm": "08:00",
+      "sc": "factory",
+      "x": {
+        "sv": "Två veckor kvar tills grossisten byter till det nya systemet. Lagret har plockat med papperslappar i 20 år. Alla är nervösa.",
+        "en": "Two weeks until the wholesaler switches to the new system. The warehouse has picked orders on paper slips for 20 years. Everyone's nervous."
+      },
+      "pet": {
+        "sv": "Papperslappar. Jag äter papperslappar. Bara säger det.",
+        "en": "Paper slips. I eat paper slips. Just saying."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå runt i lagret och fråga hur de jobbar i dag",
+            "en": "Walk round the warehouse and ask how they work now"
+          },
+          "people",
+          {
+            "p": 3,
+            "h": 1,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Du hittar tre saker som ingen skrev i kravlistan. En av dem hade stoppat alla leveranser första dagen.",
+            "en": "You find three things nobody put on the requirements list. One of them would have stopped all deliveries on day one."
+          }
+        ],
+        [
+          {
+            "sv": "Testa systemet med riktiga ordrar från förra veckan",
+            "en": "Test the system with real orders from last week"
+          },
+          "laptop",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Två av tio ordrar går fel: priset blir noll. Bra att hitta nu, inte på riktigt.",
+            "en": "Two out of ten orders go wrong: the price comes out as zero. Good to find now, not for real."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "as1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Workshop med ekonomichefen. ”Vi vill att det nya systemet ska funka exakt som vårt gamla Excel-ark.”",
+        "en": "Workshop with the head of finance. \"We want the new system to work exactly like our old spreadsheet.\""
+      },
+      "pet": {
+        "sv": "Exakt som förut. Som när jag vill ha exakt samma pommes som i går.",
+        "en": "Exactly like before. Like when I want exactly the same chips as yesterday."
+      },
+      "c": [
+        [
+          {
+            "sv": "Bygg om systemet så att det liknar Excel",
+            "en": "Customise the system to look like the spreadsheet"
+          },
+          "tool",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Kunden blir glad nu. Men varje ombyggnad gör nästa uppdatering dyrare och krångligare. Om tre år ångrar de sig.",
+            "en": "The client is happy now. But every customisation makes the next update pricier and harder. In three years they'll regret it."
+          }
+        ],
+        [
+          {
+            "sv": "Visa hur systemet gör det, och varför det är smart",
+            "en": "Show how the system does it, and why it's smart"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Det tar en timme att övertyga honom. Men standard är billigare att underhålla, och han förstår det till slut.",
+            "en": "It takes an hour to convince him. But standard is cheaper to maintain, and he gets it in the end."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "as2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch i grossistens fikarum. Lagerchefen Kjell: ”Det här nya systemet. Det kommer att bli kaos.”",
+        "en": "Lunch in the wholesaler's staff room. Kjell, the warehouse manager: \"This new system. It's going to be chaos.\""
+      },
+      "pet": {
+        "sv": "Kaos. Mitt favoritord. Jag är en mås.",
+        "en": "Chaos. My favourite word. I'm a gull."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga vad han är mest orolig för",
+            "en": "Ask what worries him most"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "”Att mina killar ser dumma ut när de inte kan.” Det handlar inte om tekniken. Det handlar om stolthet.",
+            "en": "\"That my guys look stupid when they can't do it.\" It's not about the tech. It's about pride."
+          }
+        ],
+        [
+          {
+            "sv": "Lova att det blir bra",
+            "en": "Promise it'll be fine"
+          },
+          "star",
+          {
+            "p": 1,
+            "e": 1
+          },
+          "E",
+          {
+            "sv": "Han tror inte på dig. Och om det blir strul första veckan minns han vad du lovade.",
+            "en": "He doesn't believe you. And if the first week is bumpy, he'll remember what you promised."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "as3"
+    },
+    {
+      "tm": "17:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen över Götaälvbron. I morgon ska ekonomiavdelningen testa fakturorna.",
+        "en": "The tram over the Göta älv bridge. Tomorrow the finance team tests the invoices."
+      },
+      "pet": {
+        "sv": "Fakturor. Jag skickar aldrig fakturor. Jag bara tar.",
+        "en": "Invoices. I never send invoices. I just take."
+      },
+      "c": [
+        [
+          {
+            "sv": "Skriv ner dagens tre viktigaste lärdomar",
+            "en": "Write down today's three key lessons"
+          },
+          "pen",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Om ett halvår gör du samma byte på ett annat företag. Då har du listan.",
+            "en": "In six months you'll do the same switch at another company. Then you'll have the list."
+          }
+        ],
+        [
+          {
+            "sv": "Lyssna på musik och tänk på annat",
+            "en": "Listen to music and think about something else"
+          },
+          "game",
+          {
+            "e": 4
+          },
+          "A",
+          {
+            "sv": "Bra. Inför ett systembyte är det lätt att jobba för mycket. Du behöver orka hela vägen.",
+            "en": "Good. Before a system switch it's easy to overwork. You need energy for the whole way."
+          }
+        ]
+      ]
+    }
+  ]
+}

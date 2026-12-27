@@ -1,0 +1,199 @@
+{
+  "who": {
+    "sv": "Utredare på stadsledningskontoret, Göteborgs Stad",
+    "en": "Policy analyst at the City of Gothenburg's central office"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "office",
+      "x": {
+        "sv": "Politikerna vill ha svar om sex veckor: förra sommaren fick alla 13–18-åringar gratis busskort på sommarlovet. Ska det bli varje år? Det kostar 40 miljoner.",
+        "en": "The politicians want an answer in six weeks: last summer all 13–18-year-olds got a free bus pass for the summer holidays. Should it happen every year? It costs 40 million."
+      },
+      "pet": {
+        "sv": "Gratis buss. Jag åker gratis. Jag sitter på taket.",
+        "en": "Free buses. I ride for free. I sit on the roof."
+      },
+      "c": [
+        [
+          {
+            "sv": "Börja med Västtrafiks resedata",
+            "en": "Start with the public transport travel data"
+          },
+          "chart",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "Siffrorna är snabba att få. Men de säger hur mycket folk åkte, inte varför.",
+            "en": "The numbers are quick to get. But they say how much people travelled, not why."
+          }
+        ],
+        [
+          {
+            "sv": "Börja med att prata med unga",
+            "en": "Start by talking to young people"
+          },
+          "people",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Du får höra saker som inga siffror visar. Men tio röster är inte hela stan, så du behöver siffrorna också.",
+            "en": "You hear things no numbers show. But ten voices aren't the whole city, so you need the numbers too."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ut1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Fokusgrupp på en fritidsgård i Angered. Tio tonåringar, pizza, och din fråga: ”Vad betydde busskortet för er?”",
+        "en": "Focus group at a youth centre in Angered. Ten teenagers, pizza, and your question: \"What did the bus pass mean to you?\""
+      },
+      "pet": {
+        "sv": "Pizza. Jag är med i fokusgruppen. Fokus: pizzan.",
+        "en": "Pizza. I'm in the focus group. Focus: the pizza."
+      },
+      "c": [
+        [
+          {
+            "sv": "Låt dem prata fritt och lyssna mest",
+            "en": "Let them talk freely and mostly listen"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Det tar en stund. Sen berättar en tjej att hon kunde ta sommarjobbet i Mölndal tack vare kortet. Det hade du aldrig frågat om.",
+            "en": "It takes a while. Then a girl says she could take her summer job in Mölndal thanks to the pass. You'd never have asked about that."
+          }
+        ],
+        [
+          {
+            "sv": "Gå igenom dina frågor en i taget",
+            "en": "Go through your questions one by one"
+          },
+          "list",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Du får svar på allt du ville. Men de svarar kort, och du får inget du inte redan tänkt på.",
+            "en": "You get answers to everything you wanted. But they answer briefly, and you hear nothing you hadn't already thought of."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ut2"
+    },
+    {
+      "tm": "13:30",
+      "sc": "office",
+      "x": {
+        "sv": "En politisk sekreterare ringer: ”Det är valår. Kan du skriva att busskortet var en succé?”",
+        "en": "A political adviser calls: \"It's an election year. Could you write that the bus pass was a success?\""
+      },
+      "pet": {
+        "sv": "Succé. Jag skriver succé om varje pommes. Ingen frågar mig.",
+        "en": "Success. I call every chip a success. Nobody asks me."
+      },
+      "c": [
+        [
+          {
+            "sv": "Säg vänligt att rapporten skriver vad underlaget visar",
+            "en": "Say kindly that the report says what the evidence shows"
+          },
+          "check",
+          {
+            "p": 1,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Det är tyst i luren. Men en tjänsteman ska vara saklig och opartisk, det står till och med i grundlagen. Och en rapport som bara säger det politikerna vill höra är värdelös.",
+            "en": "Silence on the line. But a public official must be objective and impartial, it's even in the constitution. And a report that only says what politicians want to hear is worthless."
+          }
+        ],
+        [
+          {
+            "sv": "Lova att lyfta fram det positiva",
+            "en": "Promise to highlight the positives"
+          },
+          "star",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Det låter oskyldigt. Men nu har du lovat något innan du vet svaret. Det är så en rapport börjar luta.",
+            "en": "It sounds innocent. But now you've promised something before you know the answer. That's how a report starts to lean."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "ut3"
+    },
+    {
+      "tm": "16:45",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. Tre tonåringar på vagnen pratar om sommarlovet.",
+        "en": "The tram home. Three teenagers on the tram are talking about the summer holidays."
+      },
+      "pet": {
+        "sv": "Tjuvlyssna? Det kallas datainsamling.",
+        "en": "Eavesdropping? It's called data collection."
+      },
+      "c": [
+        [
+          {
+            "sv": "Lyssna lite, av gammal vana",
+            "en": "Listen in a bit, out of habit"
+          },
+          "eye",
+          {
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "”Förra sommaren åkte vi till havet varje vecka.” Du ler. Det hamnar inte i rapporten, men du minns det.",
+            "en": "\"Last summer we went to the sea every week.\" You smile. It won't go in the report, but you'll remember it."
+          }
+        ],
+        [
+          {
+            "sv": "Sätt i hörlurarna",
+            "en": "Put your headphones in"
+          },
+          "phone",
+          {
+            "e": 3
+          },
+          "A",
+          {
+            "sv": "Rapporten kan vänta till i morgon. Det gör den alltid.",
+            "en": "The report can wait until tomorrow. It always can."
+          }
+        ]
+      ]
+    }
+  ]
+}

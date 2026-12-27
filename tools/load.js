@@ -24,7 +24,7 @@ async function load(root) {
   global.document = { addEventListener: noop, removeEventListener: noop, createElement: () => ({ style: {} }) };
   global.NS = NS;
   global.STICKERS = stickers;
-  for (const f of ['art/art.js', 'games/games.js']) (0, eval)(fs.readFileSync(path.join(root, 'js', f), 'utf8'));
+  for (const f of ['art/art.js', 'games/games.js', 'games/more.js']) (0, eval)(fs.readFileSync(path.join(root, 'js', f), 'utf8'));
   return { NS, STICKERS: stickers, ART: global.ART, GAMES: global.GAMES, read };
 }
 module.exports = { load };

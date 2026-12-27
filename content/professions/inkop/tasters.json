@@ -3,11 +3,11 @@
     "g": "weigh",
     "n": {"sv": "Tre offerter", "en": "Three quotes"},
     "conn": {
-      "sv": "…jämför tre mobilabonnemang – det billigaste är inte alltid bäst.",
-      "en": "…compare three phone plans: the cheapest isn't always best."
+      "sv": "...jämför tre mobilabonnemang: det billigaste är inte alltid bäst.",
+      "en": "...compare three phone plans: the cheapest isn't always best."
     },
     "how": {
-      "sv": "Fabriken behöver nya arbetshandskar till 300 personer. Ställ in vad som är viktigast, se vilken offert som vinner – och välj.",
+      "sv": "Fabriken behöver nya arbetshandskar till 300 personer. Ställ in vad som är viktigast, se vilken offert som vinner, och välj.",
       "en": "The factory needs new work gloves for 300 people. Set what matters most, see which quote wins, and choose."
     },
     "crit": [
@@ -20,7 +20,7 @@
       {
         "n": {"sv": "HandyPro", "en": "HandyPro"},
         "v": {"pris": 5, "kval": 2, "lev": 4, "milj": 1},
-        "tag": {"sv": "Billigast – okänt var de tillverkas", "en": "Cheapest: unknown where they're made"},
+        "tag": {"sv": "Billigast, okänt var de tillverkas", "en": "Cheapest: unknown where they're made"},
         "fail": 1,
         "after": {
           "sv": "Oj: de kan inte visa var handskarna görs, och ni har lovat kunderna spårbarhet. Ett proffs sållar bort sådana först.",
@@ -41,13 +41,13 @@
         "v": {"pris": 1, "kval": 5, "lev": 2, "milj": 5},
         "tag": {"sv": "Dyrast, bäst på allt utom pris", "en": "Most expensive, best at everything but price"},
         "after": {
-          "sv": "Toppkvalitet – men budgeten spricker. Behöver alla 300 verkligen premium?",
+          "sv": "Toppkvalitet, men budgeten spricker. Behöver alla 300 verkligen premium?",
           "en": "Top quality, but the budget bursts. Do all 300 really need premium?"
         }
       }
     ],
     "pro": {
-      "sv": "Inköpare väger pris mot kvalitet, leverans och hållbarhet. I offentlig upphandling bestäms kraven innan anbuden öppnas – och den som inte klarar ett ska-krav åker ut, hur billig den än är.",
+      "sv": "Inköpare väger pris mot kvalitet, leverans och hållbarhet. I offentlig upphandling bestäms kraven innan anbuden öppnas, och den som inte klarar ett ska-krav åker ut, hur billig den än är.",
       "en": "Buyers weigh price against quality, delivery and sustainability. In public procurement the requirements are set before bids are opened, and anyone who fails a must-have is out, however cheap."
     }
   },
@@ -55,8 +55,8 @@
     "g": "haggle",
     "n": {"sv": "Förhandlingen", "en": "The negotiation"},
     "conn": {
-      "sv": "…prutar på en begagnad cykel på Blocket – utan att säljaren blir sur.",
-      "en": "…haggle over a second-hand bike online without annoying the seller."
+      "sv": "...prutar på en begagnad cykel på Blocket, utan att säljaren blir sur.",
+      "en": "...haggle over a second-hand bike online without annoying the seller."
     },
     "how": {
       "sv": "Du ska köpa 10 000 lagerlådor. Säljaren har lagt sitt första bud. Lägg motbud på pris, leveranstid och garanti. Pressar du för hårt går säljaren.",
@@ -117,7 +117,7 @@
       "en": "Seller: \"No, that's enough. We'll find other customers.\""
     },
     "pro": {
-      "sv": "Bra inköpare förhandlar om mer än priset – leveranstid och garanti kan vara värda mer. Och de vill att leverantören också är nöjd: ni ska göra affärer igen nästa år.",
+      "sv": "Bra inköpare förhandlar om mer än priset: leveranstid och garanti kan vara värda mer. Och de vill att leverantören också är nöjd: ni ska göra affärer igen nästa år.",
       "en": "Good buyers negotiate on more than price: delivery and warranty can be worth more. And they want the supplier to be happy too, because you'll be doing business again next year."
     }
   },
@@ -125,8 +125,8 @@
     "g": "stamp",
     "n": {"sv": "Fakturakollen", "en": "Invoice check"},
     "conn": {
-      "sv": "…kollar notan på restaurangen innan ni swishar – stämmer den med vad ni beställde?",
-      "en": "…check the restaurant bill before you pay: does it match what you ordered?"
+      "sv": "...kollar notan på restaurangen innan ni swishar: stämmer den med vad ni beställde?",
+      "en": "...check the restaurant bill before you pay: does it match what you ordered?"
     },
     "how": {
       "sv": "Fakturorna ska stämma med det du beställt. Jämför med orderlistan till vänster: godkänn, eller stoppa och ring leverantören.",
@@ -175,7 +175,7 @@
         ],
         "a": "stop",
         "k": {
-          "sv": "Priset var 89 kr – 2 700 kr för mycket.",
+          "sv": "Priset var 89 kr, alltså 2 700 kr för mycket.",
           "en": "The price was 89 kr: 2,700 kr too much."
         }
       },
@@ -202,7 +202,7 @@
       }
     ],
     "pro": {
-      "sv": "Inköpare matchar order, leverans och faktura. Det låter tråkigt men sparar miljoner – och bluffakturor stoppas av folk som faktiskt kollar.",
+      "sv": "Inköpare matchar order, leverans och faktura. Det låter tråkigt men sparar miljoner, och bluffakturor stoppas av folk som faktiskt kollar.",
       "en": "Buyers match the order, the delivery and the invoice. It sounds dull but saves millions, and fake invoices get stopped by people who actually check."
     }
   }

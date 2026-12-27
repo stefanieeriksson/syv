@@ -1,0 +1,201 @@
+{
+  "who": {
+    "sv": "Trafikplanerare på Trafikkontoret, Göteborgs Stad",
+    "en": "Traffic planner at the City of Gothenburg's traffic office"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "office",
+      "x": {
+        "sv": "Fyrtio klagomål sedan i fredags: bussarna står i kö på Linnégatan, och spårvagnarna fastnar vid Järntorget.",
+        "en": "Forty complaints since Friday: buses are stuck in queues on Linnégatan, and trams get held up at Järntorget."
+      },
+      "pet": {
+        "sv": "Kö? Jag flyger. Ingen kö. Ingen biljett heller.",
+        "en": "Queues? I fly. No queues. No ticket either."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå ut till Järntorget och titta själv",
+            "en": "Go out to Järntorget and see for yourself"
+          },
+          "run",
+          {
+            "h": 1,
+            "p": 1,
+            "e": -2
+          },
+          "R",
+          {
+            "sv": "Du ser det på tio minuter: spårvagnen får rött precis när den kommer fram. Det syns inte i någon tabell.",
+            "en": "You see it in ten minutes: the tram gets a red light just as it arrives. That doesn't show up in any table."
+          }
+        ],
+        [
+          {
+            "sv": "Plocka fram trafikräkningarna",
+            "en": "Pull up the traffic counts"
+          },
+          "chart",
+          {
+            "s": 3,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Siffrorna visar att antalet cyklister har ökat kraftigt. Signalerna är inställda efter hur det såg ut för tio år sedan.",
+            "en": "The numbers show cycling has risen sharply. The signals are set for how things looked ten years ago."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "tp1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Möte med butiksägare på Linnégatan. Ni vill göra om tolv parkeringsplatser till ett busskörfält.",
+        "en": "Meeting with shop owners on Linnégatan. You want to turn twelve parking spaces into a bus lane."
+      },
+      "pet": {
+        "sv": "Parkering. Jag parkerar på lyktstolpar. Gratis.",
+        "en": "Parking. I park on lampposts. Free."
+      },
+      "c": [
+        [
+          {
+            "sv": "Visa hur kunderna faktiskt kommer till butikerna",
+            "en": "Show how customers actually get to the shops"
+          },
+          "chart",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "De flesta kommer gående, med spårvagn eller cykel. Butiksägarna trodde det var tvärtom. Några blir tysta, andra är fortfarande arga.",
+            "en": "Most come on foot, by tram or by bike. The shop owners thought it was the other way round. Some go quiet, others are still angry."
+          }
+        ],
+        [
+          {
+            "sv": "Lyssna först och skriv ner allt de säger",
+            "en": "Listen first and write down everything they say"
+          },
+          "pen",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "En av dem har en poäng: leveranserna behöver kunna stanna någonstans. Ni lägger till en lastzon i planen.",
+            "en": "One of them has a point: deliveries need somewhere to stop. You add a loading zone to the plan."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "tp2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med en kollega från Västtrafik. ”Om spårvagnen bara fick grönt när den kommer, skulle vi spara tre minuter per tur.”",
+        "en": "Lunch with a colleague from Västtrafik. \"If the tram just got a green when it arrives, we'd save three minutes a trip.\""
+      },
+      "pet": {
+        "sv": "Tre minuter. Då hinner jag sno en pommes till.",
+        "en": "Three minutes. Time to steal one more chip."
+      },
+      "c": [
+        [
+          {
+            "sv": "”Det kan vi testa vid Järntorget.”",
+            "en": "\"We can test that at Järntorget.\""
+          },
+          "flag",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "Det kallas signalprioritering: spårvagnen skickar en signal och får grönt. Ni bokar ett test.",
+            "en": "It's called signal priority: the tram sends a signal and gets a green light. You book a test."
+          }
+        ],
+        [
+          {
+            "sv": "”Då får bilarna vänta längre.”",
+            "en": "\"Then the cars will have to wait longer.\""
+          },
+          "car",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Sant. Allt i trafiken är en fördelning av tid och plats. Frågan är vem som ska vänta.",
+            "en": "True. Everything in traffic is sharing out time and space. The question is who should wait."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "tp3"
+    },
+    {
+      "tm": "16:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem längs Linnégatan. Den står still vid rött i en minut.",
+        "en": "The tram home along Linnégatan. It stands still at a red light for a minute."
+      },
+      "pet": {
+        "sv": "Rött. Igen. Jag tar flyget hem.",
+        "en": "Red. Again. I'm flying home."
+      },
+      "c": [
+        [
+          {
+            "sv": "Skriv ner exakt hur länge den väntade",
+            "en": "Write down exactly how long it waited"
+          },
+          "clock",
+          {
+            "s": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "58 sekunder. Det blir ett bra exempel i rapporten.",
+            "en": "58 seconds. That'll make a good example in the report."
+          }
+        ],
+        [
+          {
+            "sv": "Titta ut över staden du planerar",
+            "en": "Look out over the city you're planning"
+          },
+          "sun",
+          {
+            "e": 3
+          },
+          "A",
+          {
+            "sv": "Varje gata här har någon ritat. Om tio år har du ritat några av dem.",
+            "en": "Somebody drew every street here. In ten years you'll have drawn some of them."
+          }
+        ]
+      ]
+    }
+  ]
+}

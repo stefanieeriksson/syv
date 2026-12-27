@@ -1,0 +1,292 @@
+{
+  "who": {
+    "sv": "Sjuksköterska på medicinavdelning 34, Östra sjukhuset, dagpass",
+    "en": "Nurse on medical ward 34, Östra Hospital, day shift"
+  },
+  "steps": [
+    {
+      "tm": "06:50",
+      "sc": "staff",
+      "x": {
+        "sv": "Rapport från natten. Åtta patienter är dina idag. ”Sal 3 har ringt fjorton gånger.”",
+        "en": "Handover from the night shift. Eight patients are yours today. \"Room 3 rang fourteen times.\""
+      },
+      "pet": {
+        "sv": "Fjorton? Det är jag när någon har en räkmacka.",
+        "en": "Fourteen? That's me when someone has a prawn sandwich."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta rapport på alla åtta, noggrant",
+            "en": "Get the full handover on all eight"
+          },
+          "list",
+          {
+            "s": 1,
+            "p": 1,
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Du vet allt om alla. Kaffet hann bli kallt, men du har koll.",
+            "en": "You know everything about everyone. The coffee went cold, but you're on top of it."
+          }
+        ],
+        [
+          {
+            "sv": "Gå direkt till sal 3",
+            "en": "Go straight to room 3"
+          },
+          "run",
+          {
+            "p": 2,
+            "h": 1,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Hon var törstig och rädd för mörkret. Ett glas vatten och fem minuter, sen somnade hon.",
+            "en": "She was thirsty and scared of the dark. A glass of water and five minutes, then she fell asleep."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sk1"
+    },
+    {
+      "tm": "09:30",
+      "sc": "ward",
+      "x": {
+        "sv": "Herr Johansson, 84, vägrar duscha och är arg. Undersköterskan Mira har redan försökt två gånger.",
+        "en": "Mr Johansson, 84, refuses to shower and is angry. Mira, the assistant nurse, has already tried twice."
+      },
+      "pet": {
+        "sv": "Jag har aldrig duschat. Och se hur bra jag ser ut.",
+        "en": "I've never showered. And look how good I look."
+      },
+      "c": [
+        [
+          {
+            "sv": "Sätt dig och fråga hur han brukade göra förr",
+            "en": "Sit down and ask how he used to do it"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -4
+          },
+          "S",
+          {
+            "sv": "Han var sjöman. Duschar gärna ”som på båten”: snabbt och kallt. Problemet löst på fem minuter.",
+            "en": "He was a sailor. Happy to shower \"like on the boat\": quick and cold. Problem solved in five minutes."
+          }
+        ],
+        [
+          {
+            "sv": "Hoppa över duschen idag",
+            "en": "Skip the shower today"
+          },
+          "clock",
+          {
+            "e": 1
+          },
+          "C",
+          {
+            "sv": "Okej för en dag. Men såret på hälen läker sämre om huden inte sköts. Omvårdnad är också medicin.",
+            "en": "Fine for one day. But the wound on his heel heals worse if the skin isn't cared for. Care is medicine too."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sk2"
+    },
+    {
+      "tm": "11:40",
+      "sc": "ward",
+      "x": {
+        "sv": "Fru Ali, 71, andas snabbare. Syremättnaden har gått från 95 till 90, pulsen är 112. Läkaren är på akuten.",
+        "en": "Mrs Ali, 71, is breathing faster. Her oxygen has gone from 95 to 90, her pulse is 112. The doctor is in the emergency department."
+      },
+      "pet": {
+        "sv": "Siffror. Mina favoriter är ”ett” och ”macka”.",
+        "en": "Numbers. My favourites are \"one\" and \"sandwich\"."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ring läkaren nu, enligt rutinen",
+            "en": "Call the doctor now, by the routine"
+          },
+          "phone",
+          {
+            "p": 2,
+            "e": -4
+          },
+          "I",
+          {
+            "sv": "Läkaren kommer på sex minuter. Lunginflammation, och ni fångade den tidigt. Det var du som såg det.",
+            "en": "The doctor is there in six minutes. Pneumonia, and you caught it early. You were the one who saw it."
+          }
+        ],
+        [
+          {
+            "sv": "Höj syrgasen enligt ordination och mät igen om en kvart",
+            "en": "Raise the oxygen as prescribed and check again in 15 minutes"
+          },
+          "clock",
+          {
+            "h": 2,
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Hon blir inte bättre. Du ringer ändå, nu med bråttom. Värdena säger åt dig när du ska ringa, inte tvärtom.",
+            "en": "She doesn't improve. You call anyway, now in a hurry. The readings tell you when to call, not the other way round."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "12:30",
+      "sc": "canteen",
+      "x": {
+        "sv": "Tjugo minuters lunch. Kollegan Sara säger: ”Jag hinner aldrig vara den sköterskan jag vill vara. Jag funderar på att sluta.”",
+        "en": "Twenty minutes for lunch. Your colleague Sara says: \"I never have time to be the nurse I want to be. I'm thinking of quitting.\""
+      },
+      "pet": {
+        "sv": "Hon får min plats i matkön. Jag är generös idag.",
+        "en": "She can have my place in the food queue. I'm generous today."
+      },
+      "c": [
+        [
+          {
+            "sv": "Lyssna, och fråga vad som skulle hjälpa",
+            "en": "Listen, and ask what would help"
+          },
+          "heart",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "Ni tar det med chefen tillsammans. Bemanning är den stora frågan i vården, och den går att påverka.",
+            "en": "You bring it to your manager together. Staffing is the big issue in healthcare, and it can be changed."
+          }
+        ],
+        [
+          {
+            "sv": "Ät i lugn och ro och vila hjärnan",
+            "en": "Eat in peace and rest your brain"
+          },
+          "food",
+          {
+            "e": 5
+          },
+          "C",
+          {
+            "sv": "Behövs också. Eftermiddagen kräver dig hel.",
+            "en": "Needed too. The afternoon needs all of you."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "13:30",
+      "sc": "ward",
+      "x": {
+        "sv": "Fru Ekström ska hem idag. Hon bor ensam och har fått tre nya mediciner. Hon nickar, men ser osäker ut.",
+        "en": "Mrs Ekström is going home today. She lives alone and has three new medicines. She nods, but looks unsure."
+      },
+      "pet": {
+        "sv": "Jag nickar också när jag inte fattar.",
+        "en": "I nod too when I don't get it."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå igenom medicinerna med henne och gör en lista",
+            "en": "Go through the medicines with her and make a list"
+          },
+          "doc",
+          {
+            "p": 3,
+            "s": 1,
+            "e": -4
+          },
+          "S",
+          {
+            "sv": "Hon läser listan högt för sonen i telefon. Nu klarar hon det.",
+            "en": "She reads the list out to her son on the phone. Now she'll manage."
+          }
+        ],
+        [
+          {
+            "sv": "Skicka med papperen och be hemtjänsten kolla",
+            "en": "Send the papers along and ask home care to check"
+          },
+          "mail",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Smidigt. Två dagar senare är hon tillbaka: hon tog två tabletter av samma sort. Tid att förklara är ingen lyx.",
+            "en": "Smooth. Two days later she's back: she took two pills of the same kind. Time to explain is not a luxury."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "sk3"
+    },
+    {
+      "tm": "15:40",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. 11 200 steg och inget vatten sen lunch.",
+        "en": "The tram home. 11,200 steps and no water since lunch."
+      },
+      "pet": {
+        "sv": "11 200 steg? Jag flög. Fusk, men smart.",
+        "en": "11,200 steps? I flew. Cheating, but smart."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ring en kompis och prata om något helt annat",
+            "en": "Call a friend and talk about something else entirely"
+          },
+          "phone",
+          {
+            "e": 5
+          },
+          "S",
+          {
+            "sv": "Ni pratar om allt utom jobbet. Perfekt.",
+            "en": "You talk about everything but work. Perfect."
+          }
+        ],
+        [
+          {
+            "sv": "Gå igenom passet i huvudet: glömde du något?",
+            "en": "Run through the shift in your head: did you forget anything?"
+          },
+          "list",
+          {
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Du kommer på en sak och ringer. Kvällspasset hade redan fixat den. Du bär inte allt själv, teamet gör det.",
+            "en": "You remember something and call. The evening shift had already sorted it. You don't carry it all alone, the team does."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# How Vad passar mig? is built
+# How Framtidskompassen is built
 
 A one-page map. If you are about to change something, find it here first.
 
@@ -12,18 +12,24 @@ order. Their top-level names are shared through `window`: the art file fills `wi
 
 ```
 index.html              The page shell: header (gull button, wordmark, tabs, profile), #view, #toast.
-                        Links the 9 style files in order and loads js/boot.js. No game code in here.
+                        Links the 14 style files in order and loads js/boot.js. No game code in here.
 css/                    Loaded in this order; later files win when two rules are equally specific.
   base.css              The design brief (voice, idea, picture) as a comment, colour tokens, base page styles.
   header.css            Top bar: gull, destination-sign wordmark, nav, profile menu.
   shared.css            Shared blocks: hero, cards, chips, buttons, stickers, the gull's speech bubble.
-  map.css               The tram map with its workplace buildings, the tooltip, the workplace page.
   job.css               The job page: hero, facts, ways in (journey planner), pivots, branches, the grade calculator.
   day.css               The day player: moments, choices, meters, rating, the tram ticket.
-  games.css             The taster mini-games (all engines) and drag and drop.
+  games.css             The taster mini-games (the original engines) and drag and drop.
+  games2.css            The engines in js/games/more.js.
   pages.css             Swipe, hobbies, scenarios, overview and the gull page.
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
+  explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1, 2 and 5 with the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph and its group list.
+  yh.css                The YH page (js/yh.js).
+  merit.css             The Meritvärde page (js/merit.js).
+  welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
+  nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f. Before themes.css.
+  themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
     index.json          Every profession id, in order: the 16 playable ones, then the 43 neighbour jobs. This order is
@@ -34,10 +40,25 @@ content/                The game's content, as files anyone can edit (see docs/a
     <id>/sticker.svg    Its drawing, if profession.json names it in "sticker".
     ingenjor/           Also holds the engineer branches ("branches", "branchDays" in profession.json),
                         day-ingbygg.json, day-ingkemi.json and the branch stickers (sticker-<branch>.svg).
+  admissions/
+    match.json          Which UHR programmes lead to which professions (job id -> name patterns).
+    programs.json       Made by tools/build_admissions.py from UHR's statistics: autumn terms, urval 2, BI/BII/HP
+                        cut-offs per programme, with city, region and matched jobs. Loaded by js/gap.js when needed.
+    map.json            Made by tools/build_map.js: Sweden's outline (Natural Earth) and x,y for every study town
+                        (GeoNames), for the map mode in Vägen dit.
+    match_yh.json       Which YH programmes lead to which professions (job id -> name patterns).
+    yh.json             Made by tools/build_yh.py from Skolverket's Susa-navet: every full yrkeshögskola programme with
+                        school, towns, regions, points, starts, entry requirements and matched jobs. Loaded by js/yh.js when needed.
+    req.json            Made by tools/build_req.py from Skolverket's Susa-navet: entry requirements and school page per university
+                        programme code (js/way.js, versions 3 to 5).
+    gy25.json           The upper secondary programmes (Gy25): compulsory subjects and points per programme and orientation (js/merit.js).
+    gy11.json           The same for Gy11 courses (some programmes still missing, see CLAUDE.md).
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
-                        hobbyGroups, hobbies, scenarios, gear, levels, badges, petLines, workplaces.
+                        hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
-  boot.js               Has js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
+  look.js               window.LOOK: the display alternatives: the skin (nh.skin), the welcome variant (nh.wel), the job page layout (nh.jobv), the Kompass page variant (nh.nuv), Yrkesfamiljer (nh.famv) and Topplistan (nh.topv)
+                        and whether their pickers show (nh.alts). Loaded first by boot.js so the skin is on from the start.
+  boot.js               Has js/look.js run, then js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
   content.js            The content loader (browser and node): reads the files, builds window.NS in the shape the
                         app uses and window.STICKERS (sticker id -> SVG); fills in the reverse links.
   analytics.js          window.pageView(view, id): sends each view, day and taster to Google Analytics as a page view
@@ -45,12 +66,25 @@ js/
   art/
     art.js              window.ART: job stickers (A.job, from window.STICKERS, with a placeholder for missing ones),
                         sky by clock time, scene backdrops (400x220), icons (24x24), forecast icons, the gull
-                        (with gear), workplace buildings (60x60).
+                        (with gear). (The workplace buildings went with the map, Dec 2026.)
   games/
-    games.js            window.GAMES: the 32 taster engines, their strings (STR) and helpers; GAMES._S is the string
+    more.js             Seventeen more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal, curve, lens, source, ecg, register), added to window.GAMES (Dec 2026).
+    games.js            window.GAMES: the original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
+  nu.js                 window.nuView / nuAfter / nuSay: the Kompass page (#nu) drawn other ways (your wall: 3d polished,
+                        3e step by step, 3f with the board as a profile). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
+                        (data-sc, data-h, data-fut, data-nus, #rescen), so saving and matching are the same in all of them.
+                        nuAfter and nuSay are no-ops kept as hooks (the chat and the character card used them).
+  gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
+                        admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
+                        verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.
+  yh.js                 window.yhView: the YH programmes, a tab in Vägen dit version 1: grouped by job, filters, requirements and links.
+  way.js                window.wayView: Vägen dit versions 1 to 5 (nh.wayv): 1 University (gap.js) and YH (yh.js) as two tabs, 2 both in
+                        one list per job with shared filters, 3 the same with each programme's entry requirements in the row, 4 with sorts
+                        for grades and SweSAT and YH on its own by what it asks for, 5 (default) the same with the YH filter folded and a merit rating link.
+  merit.js              window.meritView: the Meritvärde page (#merit): merit rating from Gy25 subject grades or Gy11 course grades, saved in S.gy / S.gy11. window.meritCalc: the rules.
   app.js                The app, one block: language and UI strings, saved state, interest profile (RIASEC fit),
-                        XP/gear/badges/gull talk, the views (map, workplace, job, ways in, pivots, day player, swipe,
+                        XP/gear/badges/gull talk, the views (job, ways in, pivots, day player, swipe,
                         hobbies, scenarios, overview, gull page), header and profile menu, routing and boot.
 docs/
   adding-a-profession.md  Step-by-step guide to adding or changing a profession, for anyone.
@@ -61,6 +95,12 @@ tools/
                         exists, every text has sv and en. Reports problems by file.
   load.js               Loads the game's content, art and games in node, the way the page does (for check.js and
                         the smoke test).
+  fetch_uhr.py          Fetches UHR's public admission statistics as CSV (runs on GitHub Actions, branch data/uhr only).
+  build_map.js          Makes content/admissions/map.json (run again when new study towns appear).
+  build_admissions.py   Turns those CSV files into content/admissions/programs.json and reports unmatched programmes.
+  build_yh.py           Turns the raw YH files from the data/yh branch into content/admissions/yh.json.
+  build_req.py          Turns the raw university files from the data/yh branch into content/admissions/req.json.
+  build_outlook.py      Turns Arbetsförmedlingens Yrkesbarometer from the data/yh branch into content/world/outlook.json (job outlooks).
   serve.sh              Serve the folder locally (http://localhost:8000).
 tests/
   smoke.py              Opens every page and plays every day in headless Chromium; runs check.js first.
@@ -84,7 +124,7 @@ a `file://` page, the browser refuses to read the content files.
 
 **What the loader builds** (so the app's code didn't have to change): `NS.jobs` (playable professions) and `NS.more`
 (neighbours), in `index.json` order, each with the fields of its `profession.json` except the loader's own
-(`playable`, `hobbies`, `sticker`, `branches`, `branchDays`); `workplaces` stays on the job (the job page and swipe
+(`playable`, `hobbies`, `sticker`, `branches`, `branchDays`); `workplaces` stays on the job (no longer shown in the app; the job page and swipe used to
 card use it, via `wpsFor`). `NS.engBranches` and `NS.dayJob` come from `branches` / `branchDays` (with `base` set to the
 profession). `NS.days`: every main day in profession order, then the branch days. `NS.tasters`: all `tasters.json`
 merged. Each workplace's `j` and each hobby's `jobs` are filled in from the professions that list them, in profession
@@ -97,15 +137,18 @@ order.
 - **State** is one object `S` in app.js, saved to localStorage `nh.v2` after every change (`save()`). It keys
   everything by id: `S.days[dayId]`, `S.rate[dayId]`, `S.enj[tasterId]`, `S.sw[jobId]` (swipes), `S.seen`, `S.hob`,
   `S.sc`, `S.badges`, `S.gear`. Hence: never rename ids.
-- **Routing** is the URL hash: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
+- **Routing** (revamp, try/revamp): `#nu` (Kompass, was "Om mig": scenarios, hobbies and "and then what?" in `S.fut`), `#familjer`,
+  `#swipe` (the two Utforska tabs), `#overview` (Översikt / Overview, its own menu item), `#vagen` (Vägen dit; `#yh` opens its YH tab), `#merit` (Meritvärde). `#map…`, `#wp-…`, `#hobbies` and `#scenarios` now
+  redirect (the map and the workplace pages were removed from the app in Dec 2026; their data stays in content/). Before the revamp: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
   `#overview`, `#pet`, `#wp-<workplaceId>`, `#job-<jobId>`, `#day-<dayId>`. `route()` in app.js
   picks the view; each view is a function returning HTML (`vMap`, `vJob`, `vDay` …) plus a `bind…` for events.
 - **Analytics:** Google Analytics (`G-KGDQT8Z060`) is loaded by an inline script in `index.html`'s `<head>`, only when
   the page is not on localhost (so never locally or in the tests). `route()` and `startGame()` in app.js call
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
-  `/scenarios`, `/overview`, `/gull`, `/workplace/<id>`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
+  `/scenarios`, `/overview`, `/gull`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en). `nh.map` and `nh.routes` are retired (they chose between two versions of the map
+- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.jobv`, `nh.nuv`, `nh.famv`, `nh.topv` (display alternatives, js/look.js; `nh.test` is retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
+  has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 
 ## The data model (window.NS)
@@ -124,10 +167,12 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 | `more` | **Neighbour jobs** (content only, no day). See below. |
 | `styleNames` | Work styles (`people`, `things`, `data`, `ideas`, `desk`, `moving` …) → name. |
 | `riasec` | R I A S E C → `{n, d, c}`. Every choice, hobby and scenario answer nudges the player's profile. |
-| `hobbyGroups`, `hobbies` | Hobbies page: `{id, g: group, n, sk: skills shown, up: level-up tip, r, gear, joke}`, plus `jobs: [job ids]` filled in from the professions' `hobbies`. |
+| `hobbyGroups`, `hobbies` | Hobbies page: `{id, e: emoji (the Kompass variants' tiles and stickers), g: group, n, sk: skills shown, up: level-up tip, r, gear, joke}`, plus `jobs: [job ids]` filled in from the professions' `hobbies`. |
 | `scenarios` | Scenarios page: `{q, ic: icon, o: [[answer, RIASEC letter, icon], …]}`. |
 | `gear`, `levels`, `badges`, `petLines` | The gull: wearable gear (`{slot, n}`), level names, badges (`{id, n, d, c}`), what it says. |
-| `workplaces` | Buildings on the map: `{id, x, y, n, ty: building type (a drawing in `ART._T`), sec, d, g: 1 if it's an example of a kind of place}`, plus `j: [job ids]` filled in from the professions' `workplaces`. This is how jobs are placed: every profession must list at least one workplace. |
+| `regions` | The six regions for Vägen dit and "where do you live": `{id, n, cities: [city names]}`. |
+| `topics` | Nyfiken på (Kompass): `{id, e: emoji, n, r: RIASEC letters (count in the match like a hobby), sec: job areas it points to}`. |
+| `workplaces` | Kept, not shown in the app (Dec 2026). Was: buildings on the map: `{id, x, y, n, ty: building type, sec, d, g: 1 if it's an example of a kind of place}`, plus `j: [job ids]` filled in from the professions' `workplaces`. This is how jobs are placed: every profession must list at least one workplace. |
 | `engBranches` | The engineer branches shown on the Ingenjör page: `{id, t, sub, sec, art, day, does, emp …}`. From `branches` in `content/professions/ingenjor/profession.json`. |
 | `dayJob` | Days that belong to a job but aren't the job's own day: id → `{base: job id, t, art, sub, gear, r}`. From `branchDays` (Ingenjör's Byggingenjör and Kemiingenjör days). |
 | `days` | id (a job id or a dayJob id) → `{who, steps: [...]}`. |
@@ -135,7 +180,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 
 **A playable job** (`NS.jobs[id]`, from `content/professions/<id>/profession.json` with `"playable": true`): `t` title, `sub` subtitle, `sec` sector,
 `art` sticker id (defaults to the job id), `r` RIASEC code (e.g. "SAE"), `s` work styles, `gear` the gull's gear for
-this job, `fc` outlook (sun/cloud/crowded, placeholder), `does`, `pay`, `hours`, `req` (placeholders), `routes` study routes `[{k: route type, stops: [{y: year, l, gate, sc}], endB}]`,
+this job, `yb` its occupation(s) in the Yrkesbarometer (the outlook itself is added as `outlook` from `content/world/outlook.json`), `does`, `pay`, `hours`, `req` (placeholders), `routes` study routes `[{k: route type, stops: [{y: year, l, gate, sc}], endB}]`,
 `nb` neighbour job ids, `cut` an example admission cut-off `{n, v}` (placeholder) for the calculator, `nocalc` hide
 the calculator, `piv` "same training, other doors" `{edu, p: [{to: job id, t: title if not a job, e: 0 nothing
 extra / 1 a course or two / 2 a longer top-up, x}]}`, and optional `grow`, `perk`, `branchNote`. Both kinds also have

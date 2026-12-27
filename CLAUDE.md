@@ -1,18 +1,34 @@
-# Notes for Claude working on Vad passar mig?
+**STOP: no coding before Stefanie has said OK (her rule, carried over from Språkvind, Dec 2026). This wins over everything else in this repo.**
+
+- Starting to code needs her clear OK in the chat for that piece of work: editing files, commits, pushes and branches,
+  however small. An idea, a question or "can we…" is not an OK: discuss it, ask, then wait. Her OK covers what was agreed
+  and nothing more.
+- Background coding (agents, forks, subagents, scheduled jobs) without her OK is just as forbidden.
+- **Test only what is necessary.** Only what the change touched; never what she says is already tested.
+  Layout, theme, colours, design, texts and docs: no tests at all, she looks at them on the preview.
+  `python3 tests/smoke.py` **never runs without her permission**, not parts of it either. `node tools/check.js` only when
+  content files changed. A quick `node --check` of a changed script is fine.
+- **Never write a test for a display alternative** (the A B C D / 1 2 3 pickers, see below): we are still working out
+  how they should behave. Tests come when one is locked in.
+- **Don't lie:** never say something is pushed, merged or on `main` without checking (`git fetch`, look at the remote).
+  Show the push output.
+- She works in English on the preview, but the game is for Swedish students: Swedish stays first in every text.
+
+# Notes for Claude working on Framtidskompassen
 
 Read `WORKFLOW.md` first: how changes go from here to the live site.
 Read `ARCHITECTURE.md` next: the map of every file, the data model and recipes.
 
 ## What this is
 
-The game is called **Vad passar mig?** ("What suits me?"; the same name in both languages). It used to be called
-*Nästa Hållplats*: the localStorage keys (`nh.v2`, `nh.lang`) keep the old name's initials on purpose, and the
+The game is called **Framtidskompassen** (the same name in both languages; new on 23 Dec 2026). Before that it was
+*Vad passar mig?* (the Netlify address keeps that name) and, first of all, *Nästa Hållplats*: the localStorage keys (`nh.v2`, `nh.lang`) keep the old name's initials on purpose, and the
 window names `NH_CONTENT`, `NH_COVERAGE` too. Never rename the keys. "Nästa hållplats" inside the tram mini-game and in the gull's
 lines means "next stop" and is not the app's name.
 
 A career-exploration game for Swedish 16–19-year-olds, in Swedish with English as the second language.
-It is set on a map of Gothenburg: workplaces are small buildings on the map and jobs live in them. The tram stops
-and lines are only scenery (nothing links a job to a stop). A gull rides along and has opinions. Players browse jobs, swipe through a deck, match hobbies and
+It used to be set on a map of Gothenburg with workplaces as buildings; the map and the workplace links were removed from
+the app in Dec 2026 (the data stays in `content/world/` and the professions' `workplaces`, and `check.js` still checks it). A gull rides along and has opinions. Players browse jobs, swipe through a deck, match hobbies and
 scenarios to interests (RIASEC), and play "a day in the life" of a job, with short mini-games (tasters)
 along the way. The tone is cheeky and warm, honest about jobs, never a verdict.
 
@@ -39,9 +55,7 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
    and add it to ARCHITECTURE.md. A new script goes in `SCRIPTS` in `js/boot.js`, at the right place in the order;
    a new style file gets a `<link>` in `index.html` (order matters: later files override earlier ones).
    Content files (JSON, SVG) have no header: JSON can't hold comments, so the docs describe them.
-2. **`python3 tests/smoke.py` never runs without Stefanie's permission**, not parts of it either. Test only what the
-   change touched: `node tools/check.js` when content files changed, `node --check` for a changed script.
-   Layout, design, texts and docs: no tests, she looks at them herself.
+2. Checks: see the top of this file (only what the change touched; the smoke test only with her permission).
    `check.js` checks the content files (valid JSON, folders vs `index.json`, required fields, declared files exist)
    and the links between them (unknown job, workplace, hobby, scene, taster, engine …), and names the file;
    the smoke test opens every page and plays every day in a headless browser.
@@ -53,14 +67,79 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
 4. Content is Swedish first, English second: every player-visible text is `{"sv": …, "en": …}`.
    Both languages, always (`check.js` fails otherwise). UI strings in `app.js` are `'key':[sv, en]` in `UI`;
    game strings are `key:[sv, en]` in `STR` in games.js (one table for all engines: pick a key that isn't taken).
-5. Pay figures (`pay`), job outlooks (`fc`) and admission cut-offs (`cut`) are **placeholders** for now. Don't present them as
-   facts and don't spend effort making them precise: admissions and grade calculations are a later phase.
+5. Pay figures (`pay`) are **placeholders** for now: don't present them as facts. Job outlooks are **real**: Arbetsförmedlingens
+   Yrkesbarometer in `content/world/outlook.json`, via the occupation each profession names in `yb`; no rating = no outlook,
+   never a guess (how to refresh: WORKFLOW.md). The old example
+   cut-off (`cut`) on job pages is no longer shown (revamp): Vägen dit uses **real** cut-offs from UHR
+   (`content/admissions/programs.json`, built by `tools/build_admissions.py`; how to refresh: WORKFLOW.md).
 6. Write for 16–19-year-olds: short, concrete, a bit funny, never preachy. Swedish that sounds like a person.
+   No characters that only AI uses: no curly apostrophe ’ (use '), no → arrows, no … (write ...), no — long dash, and no
+   spaced dash " – " as a sentence break (use a comma, colon or full stop). Fine: Swedish quote marks ”…”, – in ranges
+   (3–4 år), × in maths, · as a separator in the interface.
+   Before writing or changing a day in the life, read `docs/what-makes-a-day-work.md`: a new day must never feel weaker
+   than the existing ones.
 
 7. Keep content in `content/`, code in `js/`. Don't put texts or job data back into JS. A new field in
    `profession.json` goes in `docs/profession-schema.md` (and in `NEED` in `tools/check.js` if every profession must
    have it). Profession order in `content/professions/index.json` matters: it is the order of `NS.jobs` / `NS.more`,
    which the swipe deck shuffles from and workplace and hobby job lists follow; add new ones at the end.
+
+## Settings and display alternatives (Dec 2026)
+
+The header has a Settings gear, icon only (it replaced "Profil"): the gull's name, language, show/hide display
+alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing reads it, don't reuse the name).
+
+**Display alternatives** are what we are trying out, each switched by small round pickers with no label but a hover name:
+**A B C D** for something global, **1 2 3 …** for something on one page.
+- The **look**: A B C D to the right of the gear (`nh.skin`: A original, B Tidtabell, C Nord, D Kväll in `css/themes.css`,
+  set as `data-skin` on `<html>` by `js/look.js`).
+- The **welcome page**: 1 3a 3b 3c 4 at the bottom right of the popup (`nh.wel`: steg, fraga, fragb, fragc, bro; the labels
+  are `WELLAB` in look.js; 2, the gull talking, was dropped). 3a/3b/3c: the one question as cards (plain, with the gull,
+  a fanned hand). It shows on a first visit and when you
+  click the "Truten.nu" wordmark (which no longer goes to Om mig).
+- The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
+- The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
+  original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
+  only show when ready, picked options stay lit, the answer notes keep the colour clicked; 3f: 3e with the board as a
+  profile of you so far: the interest mix split by step, curious about, what matters, no jobs). A list whose first id is '0'
+  shows the ids themselves; a dropped version leaves a gap and nothing is renumbered (dropped: 1, 2, 3a–3c, 4a–4d; a saved
+  dropped one falls back, see `NUOLD` in look.js). Finishing Kompass goes to Översikt.
+  **Every version** has four steps: Hur tänker du? / Fritiden / **Nyfiken på** (topics the player likes learning about,
+  `content/world/topics.json`, saved in `S.learn`; each topic has RIASEC letters that count in the match like hobbies,
+  and `sec`, the job areas it points to, for Vägen dit later) / Sen då?. A step is ready with one pick or after "Inget av
+  det här" (`S.none.hob` / `S.none.learn`). In the situations you can step back (`SCQ`, the dots and "Föregående");
+  changing an answer swaps its points in the interest mix, and starting over takes them back out.
+- **Utforska** tabs: Yrkesfamiljer and **Svep (Ja eller nej)** / Swipe (Yes or no).
+- **Yrkesfamiljer**: 0 1 2 5 by the title (`nh.famv`, default 5; 3 and 4 were dropped). 1: the area graph with area buttons
+  and single-pick filters. 2: the title and area graph stay at the top, area labels beside their clusters, educations below
+  can be picked several at a time and light up their jobs, a job opens in a pop-up. 5: a compact graph without area labels;
+  the areas on the right unfold into their jobs, marked when the day is played, and one or two open areas zoom the graph in.
+  Names show only where they fit; pointing lifts a job and its neighbours without dimming the rest. Its links need support
+  from both jobs or from two sources (`fam5G`).
+- **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
+  0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
+  headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
+- **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 5). 0: university only, as before (`js/gap.js`). 1: two tabs, University
+  (0 as it is) and YH (`js/yh.js`). 2: both in one list per job with shared filters. 3: 2 with each programme's entry requirements
+  (behörighet) in the row. 4: 3 with a sort for grades and one for the SweSAT instead of "easiest", YH in its own section by what
+  it asks for (five groups, `need4`) and a YH filter on those. 5: 4 with that filter folded and a link to #merit; 2 to 5 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab, or only YH in 2 to 5. YH has no cut-offs, so
+  only university programmes are compared with grades. Stars are `S.pinp` ({programme code: 1}, YH as `yh-<id>`). Figures keep
+  two decimals, as UHR publishes them.
+- **Meritvärde** (route `#merit`, its own menu item, no versions; `js/merit.js`, `css/merit.css`): merit rating from Gy25 subject grades
+  or Gy11 course grades. Rules from högskoleförordningen bilaga 3 and UHR (`calc` and `calc11` in merit.js), subjects per programme in
+  `content/admissions/gy25.json` (all 18 with orientations) and `gy11.json` (still missing orientations: SA, TE; missing altogether: BF, EE, FT, FS, IN, NB, RL). Saved in `S.gy` / `S.gy11`; "Använd i Vägen dit" sets `S.mv`. antagning.se has
+  official calculators too, without merit points: the page links to them. To become its own site and repo (Dec 2026).
+- Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
+  (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
+  `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only
+(`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.
+Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can change it.
+
+## The revamp (merged into `main` 27 Dec 2026)
+
+Built on the `try/revamp` branch: Settings and the display alternatives, the skins and the
+welcome page (step 1); a new navigation KOMPASS (was Om mig: scenarios, hobbies and "later on" on one page) / UTFORSKA
+(Yrkesfamiljer, Svep) / ÖVERSIKT (Overview in English; was Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
 
 ## Where this is heading
 

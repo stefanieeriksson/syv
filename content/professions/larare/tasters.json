@@ -3,8 +3,8 @@
     "g": "seats",
     "n": {"sv": "Placeringen", "en": "The seating plan"},
     "conn": {
-      "sv": "…bestämmer vem som ska sitta var på ett kalas – så att ingen bråkar och ingen blir ensam.",
-      "en": "…decide who sits where at a party, so nobody fights and nobody ends up alone."
+      "sv": "...bestämmer vem som ska sitta var på ett kalas, så att ingen bråkar och ingen blir ensam.",
+      "en": "...decide who sits where at a party, so nobody fights and nobody ends up alone."
     },
     "how": {
       "sv": "Tryck på en elev och sen på en plats. Lapparna lyser grönt när de stämmer.",
@@ -51,7 +51,7 @@
       }
     ],
     "pro": {
-      "sv": "Lärare gör placeringar hela tiden. Det handlar inte om att straffa – det handlar om att alla ska kunna lära sig. Och planen ändras när klassen ändras.",
+      "sv": "Lärare gör placeringar hela tiden. Det handlar inte om att straffa. Det handlar om att alla ska kunna lära sig. Och planen ändras när klassen ändras.",
       "en": "Teachers make seating plans all the time. It's not about punishment; it's about everyone being able to learn. And the plan changes as the class does."
     }
   },
@@ -59,8 +59,8 @@
     "g": "attention",
     "n": {"sv": "Håll klassen vaken", "en": "Keep the class awake"},
     "conn": {
-      "sv": "…förklarar ett spel för lillebror och märker att han börjar kolla på mobilen.",
-      "en": "…explain a game to your little brother and notice he's drifting to his phone."
+      "sv": "...förklarar ett spel för lillebror och märker att han börjar kolla på mobilen.",
+      "en": "...explain a game to your little brother and notice he's drifting to his phone."
     },
     "how": {
       "sv": "Lektionen pågår i 40 sekunder. Uppmärksamheten sjunker. Tryck på en elev för att fånga hen, eller använd knapparna.",
@@ -81,8 +81,8 @@
     "g": "support",
     "n": {"sv": "En uppgift, fyra elever", "en": "One task, four students"},
     "conn": {
-      "sv": "…hjälper en kompis med läxan och märker att förklaringen som funkade för dig inte funkar för hen.",
-      "en": "…help a friend with homework and notice the explanation that worked for you doesn't work for them."
+      "sv": "...hjälper en kompis med läxan och märker att förklaringen som funkade för dig inte funkar för hen.",
+      "en": "...help a friend with homework and notice the explanation that worked for you doesn't work for them."
     },
     "how": {
       "sv": "Dra eller tryck stödet till rätt elev. Kolla hur de reagerar.",

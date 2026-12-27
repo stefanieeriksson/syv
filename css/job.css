@@ -8,15 +8,10 @@
 .jtxt{position:relative}.jtitle{font-size:clamp(42px,7vw,64px);color:var(--sc)}
 .jsub{font:700 19px Figtree,sans-serif;margin-top:2px}
 .chip.sect{background:var(--sc);border-color:var(--sc);color:#fff}
-.where{margin-top:18px;padding:16px;border-radius:13px;background:color-mix(in srgb,var(--yel) 22%,var(--card));border:2px dashed color-mix(in srgb,var(--yel) 70%,var(--line))}
-.wh{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:16.5px}.wh>.ic{width:28px;height:28px;color:var(--coral)}.wh>div{flex:1 1 260px}
-.wlist{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
-.wlist li{display:flex;flex-direction:column;padding:8px 12px;border-radius:8px;background:var(--card);border:1.5px solid var(--line);font-size:14.5px}
-.wlist a{text-decoration:none}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}
 .fact{position:relative;padding:14px 16px 14px 52px;border-radius:12px;background:var(--card);border:2px solid var(--line);box-shadow:0 2px 0 var(--shade);font-weight:600}
 .fact>.ic{position:absolute;left:14px;top:14px;width:26px;height:26px;padding:4px;border-radius:7px;color:#fff;box-sizing:content-box;margin:-4px}
-.fact.f1>.ic{background:var(--mint)}.fact.f2>.ic{background:var(--grape)}.fact.f3>.ic{background:var(--coral)}
+.fact.f1>.ic{background:var(--mint)}.fact.f2>.ic{background:var(--grape)}.fact.f3>.ic{background:var(--coral)}.fact.f4>.ic{background:var(--acc,#2c62e3)}
 .fact b{display:block;font:700 15px 'Bricolage Grotesque',sans-serif;color:var(--mute);margin-bottom:2px}.fact small{display:block;font-size:13px;color:var(--mute);margin-top:6px;font-weight:500}
 /* labels in the ways-in journey planner */
 .rl{display:block}
@@ -25,7 +20,7 @@
 @media(min-width:720px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
 .bigv{font:700 clamp(58px,9vw,86px)/1 'Bricolage Grotesque',sans-serif;color:var(--blue);font-variant-numeric:tabular-nums}
 .cut .row{grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em}.cut .me{font-weight:800}
-.cut .tr{position:relative;overflow:visible}.cut .tr i{background:color-mix(in srgb,#2c62e3 35%,transparent)}
+.cut .tr{position:relative;overflow:visible}.cut .tr i{background:color-mix(in srgb,var(--acc,#2c62e3) 35%,transparent)}
 .cut .tr u{position:absolute;top:-6px;bottom:-6px;width:4px;background:var(--ink);border-radius:2px}
 .cut .in .v{color:var(--mint)}
 .pet.big .petfig{max-width:340px;margin:0 auto}
@@ -38,7 +33,7 @@
 .rpm b{display:block;font:700 17px 'Bricolage Grotesque'}
 .rpit li{display:grid;grid-template-columns:76px 22px minmax(0,1fr);gap:8px;align-items:center;padding:6px 0;position:relative}
 .rpit li.dest .rl{font-weight:800}
-a.pv:hover{border-color:#2c62e3}
+a.pv:hover{border-color:var(--acc,#2c62e3)}
 .pvt b{display:block;font:700 15.5px 'Bricolage Grotesque'}
 .pk1 p{margin:2px 0 0}
 .pkl li{display:flex;gap:6px;align-items:center}

@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "EU-handläggare på regionens EU-kontor i Göteborg",
+    "en": "EU officer at the region's EU office in Gothenburg"
+  },
+  "steps": [
+    {
+      "tm": "08:15",
+      "sc": "office",
+      "x": {
+        "sv": "En ny utlysning från EU: pengar till projekt för renare sjöfart. 80 sidor regler. Ansökan ska in om tre veckor.",
+        "en": "A new EU call for proposals: money for cleaner shipping projects. 80 pages of rules. The application is due in three weeks."
+      },
+      "pet": {
+        "sv": "80 sidor. Jag läser en sida, sen äter jag den.",
+        "en": "80 pages. I'll read one page, then eat it."
+      },
+      "c": [
+        [
+          {
+            "sv": "Läs reglerna först, noga",
+            "en": "Read the rules first, carefully"
+          },
+          "doc",
+          {
+            "s": 3,
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Du hittar det viktigaste på sidan 63: minst tre länder måste vara med. Det hade varit dyrt att missa.",
+            "en": "You find the key part on page 63: at least three countries must be involved. That would have been an expensive miss."
+          }
+        ],
+        [
+          {
+            "sv": "Ring hamnen och Chalmers direkt och fråga om de är med",
+            "en": "Call the port and Chalmers straight away and ask if they're in"
+          },
+          "phone",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "De är med! Men vad har ni lovat varandra? Du måste ändå läsa reglerna i kväll.",
+            "en": "They're in! But what exactly have you promised each other? You still have to read the rules tonight."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "eu1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Videomöte med partnerna i Rotterdam och Gdańsk, på engelska. Partnern i Gdańsk vill ha en större del av budgeten.",
+        "en": "Video call with the partners in Rotterdam and Gdańsk, in English. The Gdańsk partner wants a bigger share of the budget."
+      },
+      "pet": {
+        "sv": "Gdańsk. Där finns måsar som är större än jag. Jag gillar dem inte.",
+        "en": "Gdańsk. They have gulls there bigger than me. I don't like them."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga vad de ska göra med pengarna",
+            "en": "Ask what they'd do with the money"
+          },
+          "talk",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "De vill testa en elfärja i hamnen. Det passar projektet perfekt. Du flyttar pengar från Göteborg till dem.",
+            "en": "They want to test an electric ferry in the port. It fits the project perfectly. You move money from Gothenburg to them."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att fördelningen redan är bestämd",
+            "en": "Say the split is already decided"
+          },
+          "flag",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Snabbt, men de låter sura. Ett EU-projekt håller i tre år. Det är länge att samarbeta med någon som är sur.",
+            "en": "Quick, but they sound sulky. An EU project runs for three years. That's a long time to work with someone who's sulking."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "eu2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med en kollega som är hemma från regionens kontor i Bryssel. ”Fem möten om dagen, på engelska och franska. Jag älskar det.”",
+        "en": "Lunch with a colleague home from the region's Brussels office. \"Five meetings a day, in English and French. I love it.\""
+      },
+      "pet": {
+        "sv": "Bryssel har våfflor. Jag säger bara det.",
+        "en": "Brussels has waffles. Just saying."
+      },
+      "c": [
+        [
+          {
+            "sv": "Fråga hur man får jobb där",
+            "en": "Ask how you get a job there"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "E",
+          {
+            "sv": "”Lär dig franska ordentligt, och sök praktik på kommissionen.” Du skriver ner det på en servett.",
+            "en": "\"Learn French properly, and apply for an internship at the Commission.\" You write it on a napkin."
+          }
+        ],
+        [
+          {
+            "sv": "Säg att du trivs bäst här i Göteborg",
+            "en": "Say you're happiest here in Gothenburg"
+          },
+          "home",
+          {
+            "e": 2
+          },
+          "S",
+          {
+            "sv": "Också ett bra val. Pengarna landar ju här, och här ser du vad de blir till.",
+            "en": "Also a good choice. The money lands here, and this is where you see what it turns into."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "eu3"
+    },
+    {
+      "tm": "16:45",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem. På skärmen i vagnen: ”Den här spårvagnen är delvis finansierad av EU.” Det var ditt projekt.",
+        "en": "The tram home. On the screen in the carriage: \"This tram is partly funded by the EU.\" That was your project."
+      },
+      "pet": {
+        "sv": "Jag är också delvis finansierad. Av turister.",
+        "en": "I'm partly funded too. By tourists."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta en bild och skicka till kollegorna",
+            "en": "Take a photo and send it to your colleagues"
+          },
+          "phone",
+          {
+            "p": 1,
+            "e": 2
+          },
+          "S",
+          {
+            "sv": "Tre år av ansökningar och rapporter, och nu rullar den. Det är inte varje dag man ser sitt jobb åka förbi.",
+            "en": "Three years of applications and reports, and now it's rolling. You don't see your work go by every day."
+          }
+        ],
+        [
+          {
+            "sv": "Läs de sista sidorna av reglerna",
+            "en": "Read the last pages of the rules"
+          },
+          "doc",
+          {
+            "s": 2,
+            "e": -3
+          },
+          "C",
+          {
+            "sv": "Sidan 79: rapporterna ska in varje halvår. Bra att veta. Men nu är du ledig.",
+            "en": "Page 79: reports are due every six months. Good to know. But now you're off work."
+          }
+        ]
+      ]
+    }
+  ]
+}

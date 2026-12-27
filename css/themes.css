@@ -1,0 +1,127 @@
+/* css/themes.css: the looks we are trying, A B C D (js/look.js sets data-skin on <html>); loaded last. Light only. */
+/* Every look starts from the same calm base (below): no tilted cards, no bouncing hovers, no 3D button shadows, thin
+   lines, one type scale. Each look then sets its colours, fonts and corner sizes as variables. A look that wants a
+   darker block (Kväll) redefines the colour variables on that block only. Without data-skin only the first line applies. */
+:root{color-scheme:light}
+
+/* ---------- the calm base, shared by every look ---------- */
+:root[data-skin]{--shade:transparent;--tilt:0deg}
+:root[data-skin] *{--tilt:0deg!important}
+:root[data-skin] body{font-family:var(--fb);background:var(--bg);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+:root[data-skin] body :not(svg,svg *){font-family:inherit}
+:root[data-skin] body :is(h1,h2,h3,h4,.h1,.h2,.h3,.h4,.disp,.jtitle,.sign,.bigv,.gbig output,.wbk){font-family:var(--fd)}
+:root[data-skin] :is(h1,h2,h3,.h1,.h2,.h3,.disp,.jtitle){font-weight:var(--fdw);letter-spacing:var(--fdls);line-height:1.1}
+:root[data-skin] .ptitle .h2{font-size:clamp(28px,3vw,38px)}
+:root[data-skin] .ptitle p{font-size:16px;font-weight:500}
+:root[data-skin] .h2{font-size:clamp(22px,2.2vw,28px)}
+:root[data-skin] .h4{font-weight:700;letter-spacing:0}
+:root[data-skin] .jtitle{font-size:clamp(34px,4vw,48px)}
+/* surfaces: one thin line, corners by rank (panels larger, controls smaller), no drop shadows */
+:root[data-skin] :is(.panel,.jc,.stc,.jhero,.fact,.ppcard,.rpr,.pv,.brc,.bnc,.pki,.hcard,.scq,.orow,.meter,.rate,.wstep,.wqa,.wb1,.wb2,.wbub,.tmode,.grl li,.fgr,.gp,.perk,.rpdoor,.cart){border-width:1px;border-color:var(--line);border-radius:var(--r);box-shadow:none}
+:root[data-skin] :is(#prof,.modal .box,.wptip){border:1px solid var(--line);border-radius:var(--r);box-shadow:0 18px 40px -18px rgba(20,25,40,.35)}
+:root[data-skin] :is(.jc,.stc,.orow,.pv,.wstep,.wqa,.fgr,.gp):hover{transform:none;border-color:var(--ink)}
+:root[data-skin] .ch .fr{border-width:1px;border-radius:var(--rs);box-shadow:none}
+:root[data-skin] .ch:not([disabled]):hover .fr{transform:none;border-color:var(--ink)}
+/* controls */
+:root[data-skin] .btn{border-width:1px;border-radius:var(--rs);box-shadow:none;font-weight:700;letter-spacing:0;transition:background .12s,border-color .12s,color .12s}
+:root[data-skin] .btn:hover,:root[data-skin] .btn:active{transform:none;box-shadow:none}
+:root[data-skin] .btn:hover{border-color:var(--ink)}
+:root[data-skin] .btn.pri{background:var(--pri);border-color:var(--pri);color:var(--prit)}
+:root[data-skin] .btn.pri:hover{background:var(--prih);border-color:var(--prih)}
+:root[data-skin] .btn.yel{background:var(--cta);border-color:var(--cta);color:var(--ctat)}
+:root[data-skin] :is(.chip,.pill){border-width:1px;border-radius:var(--rc);font-weight:600}
+:root[data-skin] .chip.pk.on{background:var(--sel);border-color:var(--selb);color:var(--selt)}
+:root[data-skin] .seg{border-width:1px;border-radius:var(--rs);padding:3px;background:var(--card2)}
+:root[data-skin] .seg button{border-radius:calc(var(--rs) - 2px);font-weight:600}
+:root[data-skin] .seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 1px 2px rgba(0,0,0,.06)}
+:root[data-skin] input[type=range]{accent-color:var(--pri)}
+:root[data-skin] :focus-visible{outline-color:var(--focus)!important}
+/* stickers stay, on quieter tiles */
+:root[data-skin] .th{border-radius:var(--rt);box-shadow:none}
+/* big coloured blocks become calm */
+:root[data-skin] .hero{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);box-shadow:none}
+:root[data-skin] .hero::after{display:none}
+:root[data-skin] .hero .lede,:root[data-skin] .hero .chip{color:var(--ink)}
+:root[data-skin] .stc{padding:16px}
+:root[data-skin] .stc.more{background:var(--card2);border-color:var(--line);color:var(--ink)}
+:root[data-skin] .stc.more span{color:var(--mute)}
+:root[data-skin] .stc em{background:var(--sel);color:var(--selt)}
+:root[data-skin] .chip.sect{background:var(--sc);border-color:var(--sc);color:#fff}
+:root[data-skin] .cart .chip.sect{background:rgba(255,255,255,.92);border-color:#fff;color:var(--sd)}
+/* the header */
+:root[data-skin] .top{background:var(--hdr);border-bottom:var(--hdrb);box-shadow:none}
+:root[data-skin] .trow{min-height:60px}
+:root[data-skin] .sign{color:var(--signc);font-weight:var(--signw,800);letter-spacing:var(--fdls);font-size:24px}
+:root[data-skin] .sign:hover{color:var(--signc);opacity:.85}
+:root[data-skin] #tabs a{color:var(--tab);font-weight:600;font-size:15px;border-radius:var(--rs)}
+:root[data-skin] #tabs a:hover{background:var(--tabhb);color:var(--tabh)}
+:root[data-skin] #tabs a[aria-current=page]{background:var(--taba);color:var(--tabat);box-shadow:var(--tabash,none)}
+:root[data-skin] #profbtn{color:var(--tab);border:1px solid var(--tabbd);border-radius:var(--rs)}
+:root[data-skin] .ring{background:conic-gradient(var(--ringc) calc(var(--p)*1%),var(--ringb) 0)}
+/* the new pages' own markers follow the look */
+:root[data-skin] :is(.xtabs a,.nusteps button)[aria-current]{border-bottom-color:var(--mark)}
+:root[data-skin] .nusteps button[aria-current=step] .nn{background:var(--pri);border-color:var(--pri);color:var(--prit)}
+:root[data-skin] .nuhob .hchip[aria-pressed=true] .ic{background:var(--pri);border-color:var(--pri)}
+:root[data-skin] .gbig output{color:var(--pri)}
+:root[data-skin] .wstep .wic{background:var(--pri);color:var(--prit);border-radius:var(--rs)}
+
+/* ---------- Tidtabell: Swedish public-transport signage. Cool paper, navy, signal yellow, one sharp grotesk ---------- */
+:root[data-skin=tidtabell]{
+  --fd:'Schibsted Grotesk',system-ui,sans-serif;--fb:'Schibsted Grotesk',system-ui,sans-serif;--fdw:800;--fdls:-.025em;
+  --bg:#f2f3f1;--card:#ffffff;--card2:#f6f7f5;--ink:#16202b;--mute:#5b6672;--line:#d3d8dd;
+  --acc:#0b3d6e;--blue:#0b3d6e;--blueD:#082c50;--yel:#ffcc00;
+  --pri:#0b3d6e;--prih:#082c50;--prit:#ffffff;--cta:#ffcc00;--ctat:#16202b;--focus:#ffcc00;--mark:#ffcc00;
+  --sel:#0b3d6e;--selb:#0b3d6e;--selt:#ffffff;
+  --r:4px;--rs:3px;--rc:3px;--rt:4px;
+  --hdr:#0b3d6e;--hdrb:0;--signc:#ffffff;
+  --tab:#c9d6e5;--tabh:#ffffff;--tabhb:rgba(255,255,255,.08);--taba:transparent;--tabat:#ffffff;--tabash:inset 0 -4px 0 #ffcc00;--tabbd:rgba(255,255,255,.28);
+  --ringc:#ffcc00;--ringb:rgba(255,255,255,.2)}
+:root[data-skin=tidtabell] #tabs a[aria-current=page]{border-radius:0}
+:root[data-skin=tidtabell] .ptitle{padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:18px}
+:root[data-skin=tidtabell] .xtabs{border-bottom-width:1px}
+:root[data-skin=tidtabell] .xtabs a[aria-current]{border-bottom-width:4px}
+:root[data-skin=tidtabell] :is(.gp,.orow){border-radius:0;border-width:0 0 1px;padding-left:4px;padding-right:4px;background:transparent}
+:root[data-skin=tidtabell] :is(.glist,.olist){gap:0;border-top:1px solid var(--line)}
+:root[data-skin=tidtabell] .gjob .h4{padding:6px 10px;background:var(--pri);color:#fff;border-radius:2px}
+:root[data-skin=tidtabell] .gjob .h4 a,:root[data-skin=tidtabell] .gjob .h4 small{color:#fff}
+:root[data-skin=tidtabell] :is(.gpf,.gbig output,.nusteps small){font-variant-numeric:tabular-nums}
+:root[data-skin=tidtabell] .fn.pl circle{stroke:#ffcc00}
+
+/* ---------- Nord: calm Scandinavian. Sage-grey, pine, lots of air, two Scandinavian grotesks ---------- */
+:root[data-skin=nord]{
+  --fd:'Familjen Grotesk',system-ui,sans-serif;--fb:'Hanken Grotesk',system-ui,sans-serif;--fdw:600;--fdls:-.02em;--signw:700;
+  --bg:#eef1ef;--card:#ffffff;--card2:#f4f6f4;--ink:#1b2a26;--mute:#5e6b67;--line:#d6ddda;
+  --acc:#1e5b4b;--blue:#1e5b4b;--blueD:#164539;--yel:#e8c46a;
+  --pri:#1e5b4b;--prih:#164539;--prit:#ffffff;--cta:#1e5b4b;--ctat:#ffffff;--focus:#e8c46a;--mark:#1e5b4b;
+  --sel:#dce6d4;--selb:#b9cbb0;--selt:#1b2a26;
+  --r:14px;--rs:9px;--rc:999px;--rt:12px;
+  --hdr:#ffffff;--hdrb:1px solid #d6ddda;--signc:#1e5b4b;
+  --tab:#5e6b67;--tabh:#1b2a26;--tabhb:#f0f3f1;--taba:#dce6d4;--tabat:#1b2a26;--tabbd:#d6ddda;
+  --ringc:#1e5b4b;--ringb:#d6ddda}
+:root[data-skin=nord] .shell{padding-top:28px}
+:root[data-skin=nord] .ptitle{margin-bottom:22px}
+:root[data-skin=nord] .numain{padding:28px 32px}
+:root[data-skin=nord] .ring .gull{background:#dce6d4}
+:root[data-skin=nord] .fn.pl circle{stroke:#1e5b4b}
+
+/* ---------- Kväll: evening. Deep indigo header and hero blocks on a light page, apricot only for the main action ---------- */
+:root[data-skin=kvall]{
+  --fd:'Albert Sans',system-ui,sans-serif;--fb:'Albert Sans',system-ui,sans-serif;--fdw:800;--fdls:-.03em;
+  --bg:#f3f2f7;--card:#ffffff;--card2:#f6f5fa;--ink:#1c1a33;--mute:#5f5c78;--line:#dddbe8;
+  --acc:#4b44c6;--blue:#4b44c6;--blueD:#3a34a3;--yel:#ffb37c;
+  --pri:#4b44c6;--prih:#3a34a3;--prit:#ffffff;--cta:#ffb37c;--ctat:#1e1b3f;--focus:#ffb37c;--mark:#4b44c6;
+  --sel:#e6e4fa;--selb:#c3bff2;--selt:#2a2675;
+  --r:16px;--rs:10px;--rc:999px;--rt:12px;
+  --hdr:#1e1b3f;--hdrb:0;--signc:#ffffff;
+  --tab:#b8b5d6;--tabh:#ffffff;--tabhb:rgba(255,255,255,.08);--taba:#ffb37c;--tabat:#1e1b3f;--tabbd:rgba(255,255,255,.22);
+  --ringc:#ffb37c;--ringb:rgba(255,255,255,.18)}
+/* the dark blocks: the job hero and the welcome box's "later" panel */
+:root[data-skin=kvall] :is(.jhero,.wb2){--ink:#f1f0fa;--mute:#b8b5d6;--card:#2a2654;--card2:#2a2654;--line:#3a3670;background:#1e1b3f;color:#f1f0fa;border-color:#1e1b3f}
+:root[data-skin=kvall] .jhero .chip:not(.sect){background:#2a2654;border-color:#3a3670;color:#f1f0fa}
+:root[data-skin=kvall] .jhero .lede{color:#dcdaf0}
+:root[data-skin=kvall] .ptitle .h2{font-size:clamp(30px,3.2vw,42px)}
+:root[data-skin=kvall] .fn.pl circle{stroke:#ffb37c}
+
+/* quieter details on every look: answer icons and the job page's "where" box */
+:root[data-skin] .cic{background:var(--sel);color:var(--selt);border-radius:var(--rs)}
+:root[data-skin=tidtabell] .cic{background:#e8edf3;color:#0b3d6e}

@@ -7,7 +7,7 @@
   "r": "SRA",
   "s": ["people", "moving", "outdoor"],
   "gear": "crayon",
-  "fc": "sun",
+  "yb": ["Barnskötare"],
   "does": {
     "sv": "Ta hand om barn mellan 1 och 5 år: leka, trösta, byta blöjor, gå till skogen och märka när någon behöver lite extra. Ingen dag är den andra lik.",
     "en": "Look after 1 to 5-year-olds: play, comfort, change nappies, go to the woods and notice when someone needs a bit extra. No two days are the same."

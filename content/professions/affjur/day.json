@@ -1,0 +1,200 @@
+{
+  "who": {
+    "sv": "Affärsjurist på e-handelsföretaget i Högsbo",
+    "en": "Business lawyer at the online retailer in Högsbo"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "office",
+      "x": {
+        "sv": "Inköpschefen vill skriva på ett nytt lageravtal i dag. Avtalet är 34 sidor. Hon har läst sidan 1.",
+        "en": "The head of purchasing wants to sign a new warehouse contract today. It's 34 pages. She's read page 1."
+      },
+      "pet": {
+        "sv": "34 sidor. Jag läser bara menyer. Och bara sista sidan, desserterna.",
+        "en": "34 pages. I only read menus. Just the last page, the desserts."
+      },
+      "c": [
+        [
+          {
+            "sv": "Gå direkt på ansvar, pris och uppsägning",
+            "en": "Go straight to liability, price and termination"
+          },
+          "eye",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Där sitter nästan alltid fällorna. Du hittar en på sidan 22 före lunch.",
+            "en": "That's almost always where the traps are. You find one on page 22 before lunch."
+          }
+        ],
+        [
+          {
+            "sv": "Läs alla 34 sidor från början",
+            "en": "Read all 34 pages from the start"
+          },
+          "doc",
+          {
+            "s": 4,
+            "e": -4
+          },
+          "I",
+          {
+            "sv": "Grundligt. Men hon står i dörren klockan elva och undrar. Du lär dig snart var man ska titta först.",
+            "en": "Thorough. But at eleven she's at your door asking. You'll soon learn where to look first."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "aj1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Marknad vill köra en kampanj: ”Sveriges billigaste löparskor!” Den ska ut i morgon.",
+        "en": "Marketing wants to run a campaign: \"Sweden's cheapest running shoes!\" It goes out tomorrow."
+      },
+      "pet": {
+        "sv": "Billigast? Mina pommes är gratis. Om man snor dem.",
+        "en": "Cheapest? My chips are free. If you steal them."
+      },
+      "c": [
+        [
+          {
+            "sv": "Be om bevis för att det stämmer",
+            "en": "Ask for proof that it's true"
+          },
+          "check",
+          {
+            "p": 1,
+            "s": 1,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "De har inga. Reklam måste gå att bevisa, annars kan konkurrenterna anmäla er. Suckar runt bordet.",
+            "en": "They have none. Ads have to be provable, or competitors can report you. Sighs around the table."
+          }
+        ],
+        [
+          {
+            "sv": "Föreslå ”Riktigt bra pris på löparskor” i stället",
+            "en": "Suggest \"A really good price on running shoes\" instead"
+          },
+          "pen",
+          {
+            "p": 2,
+            "e": -1
+          },
+          "A",
+          {
+            "sv": "Mindre häftigt, men lagligt. Och marknad tycker att du hjälper i stället för att stoppa. Det är halva jobbet.",
+            "en": "Less exciting, but legal. And marketing feel you're helping rather than blocking. That's half the job."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "aj2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch med en kompis från plugget som läste vidare till jurist. ”Ska inte du bli advokat?”",
+        "en": "Lunch with a friend from uni who went on to the law degree. \"Aren't you going to be an attorney?\""
+      },
+      "pet": {
+        "sv": "Advokat. Jag har en advokat. Han heter Måsen och tar betalt i bröd.",
+        "en": "An attorney. I have one. His name's Gull and he charges in bread."
+      },
+      "c": [
+        [
+          {
+            "sv": "Nej, jag gillar att vara nära affären",
+            "en": "No, I like being close to the business"
+          },
+          "chart",
+          {
+            "p": 1,
+            "e": 2
+          },
+          "E",
+          {
+            "sv": "Du är med när besluten tas, inte efteråt när det blivit bråk. Det passar dig.",
+            "en": "You're there when decisions are made, not afterwards when it's become a dispute. That suits you."
+          }
+        ],
+        [
+          {
+            "sv": "Kanske, i så fall får jag läsa juristprogrammet",
+            "en": "Maybe. Then I'd have to do the law degree"
+          },
+          "doc",
+          {
+            "e": 1
+          },
+          "I",
+          {
+            "sv": "Ja, för advokat, domare och åklagare krävs juristexamen. Det går att bygga på, men det är några år till.",
+            "en": "Yes, attorneys, judges and prosecutors need the law degree. You can build on, but it's a few more years."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "aj3"
+    },
+    {
+      "tm": "17:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen från Högsbo. Avtalet skrevs inte på i dag. I morgon kommer leverantörens svar.",
+        "en": "The tram from Högsbo. The contract wasn't signed today. The supplier's reply comes tomorrow."
+      },
+      "pet": {
+        "sv": "Ingen påskrift. Ingen kaka. Sorgligt.",
+        "en": "No signature. No cake. Sad."
+      },
+      "c": [
+        [
+          {
+            "sv": "Släpp det till i morgon",
+            "en": "Let it go until tomorrow"
+          },
+          "sleep",
+          {
+            "e": 4
+          },
+          "S",
+          {
+            "sv": "Du har gjort ditt. Ett avtal som väntar en dag är bättre än ett dåligt avtal i fem år.",
+            "en": "You've done your part. A contract that waits a day beats a bad contract for five years."
+          }
+        ],
+        [
+          {
+            "sv": "Skriv ett förslag på ny formulering i mobilen",
+            "en": "Draft a new wording on your phone"
+          },
+          "phone",
+          {
+            "s": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Det blir bra. Men på hållplatsen märker du att du missat din station.",
+            "en": "It's good. But at the stop you realise you've missed your station."
+          }
+        ]
+      ]
+    }
+  ]
+}

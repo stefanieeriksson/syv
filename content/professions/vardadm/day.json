@@ -1,0 +1,246 @@
+{
+  "who": {
+    "sv": "Vårdadministratör på ortopedmottagningen, Mölndals sjukhus",
+    "en": "Healthcare administrator at the orthopaedic clinic, Mölndal Hospital"
+  },
+  "steps": [
+    {
+      "tm": "07:45",
+      "sc": "office",
+      "x": {
+        "sv": "40 diktat i kön från gårdagens operationer. Telefonen öppnar 08:00. Tre patienter ska skrivas ut i dag och behöver sina papper.",
+        "en": "40 dictations queued from yesterday's operations. The phones open at 8:00. Three patients go home today and need their paperwork."
+      },
+      "pet": {
+        "sv": "40 diktat. Jag kan diktera ett: ”Jag vill ha mat.” Klart.",
+        "en": "40 dictations. I can dictate one: \"I want food.\" Done."
+      },
+      "c": [
+        [
+          {
+            "sv": "Börja med de tre som ska hem i dag",
+            "en": "Start with the three going home today"
+          },
+          "list",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Smart. Utan utskrivningsanteckningen kan de inte gå hem, och sängen behövs i eftermiddag. Resten får vänta.",
+            "en": "Smart. Without the discharge note they can't go home, and the beds are needed this afternoon. The rest can wait."
+          }
+        ],
+        [
+          {
+            "sv": "Ta dem i ordning, äldst först",
+            "en": "Take them in order, oldest first"
+          },
+          "clock",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Rättvist, men klockan elva ringer avdelningen: ”Var är papperen till sal 4?” Du får hoppa över ändå.",
+            "en": "Fair, but at eleven the ward calls: \"Where's the paperwork for bay 4?\" You have to skip ahead anyway."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "va1"
+    },
+    {
+      "tm": "09:30",
+      "sc": "office",
+      "x": {
+        "sv": "En man ringer. Hans fru ligger inlagd hos er efter en höftoperation. ”Har hon fått sina provsvar? Jag är hennes man, det är klart jag får veta.”",
+        "en": "A man calls. His wife is an inpatient after a hip operation. \"Has she got her test results? I'm her husband, of course I'm allowed to know.\""
+      },
+      "pet": {
+        "sv": "Jag hade sagt allt. Men jag är en fågel och har ingen sekretess.",
+        "en": "I'd have told him everything. But I'm a bird with no confidentiality."
+      },
+      "c": [
+        [
+          {
+            "sv": "Säg vänligt att du inte kan lämna ut något",
+            "en": "Say kindly that you can't share anything"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Han blir arg. Men sekretessen gäller även makar. Hans fru kanske inte vill att han vet allt, det avgör hon.",
+            "en": "He gets angry. But confidentiality covers spouses too. His wife might not want him to know everything. That's her call."
+          }
+        ],
+        [
+          {
+            "sv": "Erbjud att be avdelningen att hon ringer honom",
+            "en": "Offer to ask the ward to have her call him"
+          },
+          "phone",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Bra lösning: du lämnar inte ut något, och han får ändå svar från rätt person. Han lugnar sig.",
+            "en": "Good solution: you don't share anything, and he still gets an answer from the right person. He calms down."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "va2"
+    },
+    {
+      "tm": "12:15",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. En sjuksköterska sätter sig bredvid dig: ”Kan du skriva intyget till Försäkringskassan för sal 2 nu? Han är så stressad.”",
+        "en": "Lunch. A nurse sits down next to you: \"Could you do the sick-note certificate for bay 2 now? He's so stressed.\""
+      },
+      "pet": {
+        "sv": "Intyg? Jag behöver ett intyg på att jag är hungrig.",
+        "en": "A certificate? I need a certificate saying I'm hungry."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ät klart först, gör det klockan ett",
+            "en": "Finish eating, do it at one"
+          },
+          "food",
+          {
+            "e": 4
+          },
+          "C",
+          {
+            "sv": "Han får intyget en timme senare och märker ingen skillnad. Du orkar resten av dagen.",
+            "en": "He gets the certificate an hour later and doesn't notice the difference. You make it through the rest of the day."
+          }
+        ],
+        [
+          {
+            "sv": "Gå upp direkt",
+            "en": "Go straight back up"
+          },
+          "run",
+          {
+            "p": 1,
+            "e": -3
+          },
+          "S",
+          {
+            "sv": "Snällt, och han blir glad. Men om du gör så varje dag tar lunchen slut för gott.",
+            "en": "Kind, and he's happy. But if you do this every day, lunch disappears for good."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "14:30",
+      "sc": "office",
+      "x": {
+        "sv": "Taligenkänningen har skrivit ett första utkast av ett diktat: ”Patienten har ont i nätet och tar 50 mg alvedon.” Läkaren dikterade i bilen.",
+        "en": "The speech recognition has drafted a dictation: \"The patient has pain in the net and takes 50 mg of paracetamol.\" The doctor dictated it in the car."
+      },
+      "pet": {
+        "sv": "Ont i nätet. Det har jag också, när ingen gillar mina bilder.",
+        "en": "Pain in the net. Me too, when nobody likes my photos."
+      },
+      "c": [
+        [
+          {
+            "sv": "Rätta ”nätet” till ”knät” och skicka",
+            "en": "Fix \"net\" to \"knee\" and send it"
+          },
+          "check",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Knät är säkert rätt. Men 50 mg alvedon finns inte, det är 500. Siffror gissar du aldrig. Du fick ta tillbaka den.",
+            "en": "Knee is surely right. But 50 mg paracetamol doesn't exist, it's 500. You never guess numbers. You had to take it back."
+          }
+        ],
+        [
+          {
+            "sv": "Rätta det du är säker på och fråga läkaren om dosen",
+            "en": "Fix what you're sure of and ask the doctor about the dose"
+          },
+          "talk",
+          {
+            "s": 2,
+            "p": 1,
+            "e": -1
+          },
+          "I",
+          {
+            "sv": "Rätt tänkt. Datorn skriver fortare än du, men du är den som märker när något inte går ihop. Det är därför jobbet finns kvar.",
+            "en": "Right thinking. The computer types faster than you, but you're the one who notices when something doesn't add up. That's why the job still exists."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "va3"
+    },
+    {
+      "tm": "16:30",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem från Mölndal. 23 diktat skrivna, kön nere på 17. I morgon kommer nya.",
+        "en": "The tram home from Mölndal. 23 dictations written, the queue down to 17. Tomorrow there'll be new ones."
+      },
+      "pet": {
+        "sv": "17 kvar. Typ som mina pommes när jag ger upp.",
+        "en": "17 left. Like my chips when I give up."
+      },
+      "c": [
+        [
+          {
+            "sv": "Ta av hörlurarna och bara titta ut",
+            "en": "Take off the headphones and just look out"
+          },
+          "sun",
+          {
+            "e": 5
+          },
+          "S",
+          {
+            "sv": "Hela dagen har du haft någons röst i örat. Nu är det tyst. Skönt.",
+            "en": "All day you've had someone's voice in your ear. Now it's quiet. Nice."
+          }
+        ],
+        [
+          {
+            "sv": "Kolla vem som ska opereras i morgon",
+            "en": "Check who's having surgery tomorrow"
+          },
+          "laptop",
+          {
+            "s": 1,
+            "e": -2
+          },
+          "C",
+          {
+            "sv": "Du är förberedd. Men du har ingen anledning att jobba gratis på spårvagnen.",
+            "en": "You're prepared. But there's no reason to work for free on the tram."
+          }
+        ]
+      ]
+    }
+  ]
+}

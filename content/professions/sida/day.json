@@ -1,0 +1,247 @@
+{
+  "who": {
+    "sv": "Programhandläggare på en biståndsorganisation vid Järntorget, med projekt i norra Uganda",
+    "en": "Programme officer at an aid organisation at Järntorget, with projects in northern Uganda"
+  },
+  "steps": [
+    {
+      "tm": "08:30",
+      "sc": "office",
+      "x": {
+        "sv": "Tre ansökningar ligger på ditt bord från partnerorganisationer i Uganda. Pengarna räcker till en.",
+        "en": "Three funding applications from partner organisations in Uganda are on your desk. The money only covers one."
+      },
+      "pet": {
+        "sv": "Tre ansökningar, en påse pengar. Ge den till den som har bröd.",
+        "en": "Three applications, one bag of money. Give it to whoever has bread."
+      },
+      "c": [
+        [
+          {
+            "sv": "Läs alla tre noga innan du bestämmer dig",
+            "en": "Read all three carefully before deciding"
+          },
+          "doc",
+          {
+            "s": 3,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "Det tar hela förmiddagen. Och det är just det här som är jobbet.",
+            "en": "It takes the whole morning. And this is exactly what the job is."
+          }
+        ],
+        [
+          {
+            "sv": "Ring partnerna först och fråga vad de behöver mest",
+            "en": "Call the partners first and ask what they need most"
+          },
+          "phone",
+          {
+            "p": 3,
+            "e": -2
+          },
+          "S",
+          {
+            "sv": "De vet saker som inte står i ansökan. Men alla tre säger förstås att deras projekt är viktigast.",
+            "en": "They know things that aren't in the application. But all three say their project matters most, of course."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "si1"
+    },
+    {
+      "tm": "10:30",
+      "sc": "meeting",
+      "x": {
+        "sv": "Videomöte med partnern i Gulu. Nätet går ner tre gånger. Ni ska prata om varför rapporten är en månad sen.",
+        "en": "Video call with the partner in Gulu. The connection drops three times. You need to talk about why the report is a month late."
+      },
+      "pet": {
+        "sv": "Nätet går ner. Hos mig går bara humöret ner.",
+        "en": "The connection drops. With me it's only my mood that drops."
+      },
+      "c": [
+        [
+          {
+            "sv": "Byt till telefon och ta det lugnt",
+            "en": "Switch to the phone and take it calmly"
+          },
+          "phone",
+          {
+            "p": 3,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Det visar sig att bokföraren varit sjuk i malaria i tre veckor. Ni gör en ny plan. Det är vanligare än man tror.",
+            "en": "It turns out the bookkeeper has had malaria for three weeks. You make a new plan. It's more common than you'd think."
+          }
+        ],
+        [
+          {
+            "sv": "Påminn om att ni kan dra in pengarna",
+            "en": "Remind them you can withdraw the money"
+          },
+          "flag",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Det är sant, men samtalet blir stelt. Partnern ni behöver lita på känner sig misstrodd.",
+            "en": "True, but the call gets stiff. The partner you need to trust feels mistrusted."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "si2"
+    },
+    {
+      "tm": "13:00",
+      "sc": "canteen",
+      "x": {
+        "sv": "Lunch. Chefen har nyheter: er största finansiär drar ner 20 procent nästa år. Något projekt måste krympas.",
+        "en": "Lunch. Your boss has news: your biggest funder is cutting 20 percent next year. Some project has to shrink."
+      },
+      "pet": {
+        "sv": "20 procent mindre. Som när någon tar en tugga av min macka.",
+        "en": "20 percent less. Like when someone takes a bite of my sandwich."
+      },
+      "c": [
+        [
+          {
+            "sv": "Föreslå att ni krymper det som visat minst resultat",
+            "en": "Suggest shrinking whatever has shown the weakest results"
+          },
+          "chart",
+          {
+            "s": 1,
+            "e": -2
+          },
+          "I",
+          {
+            "sv": "Logiskt. Men bakom de siffrorna finns människor, och partnern blir förtvivlad. Det här är jobbets tyngsta del.",
+            "en": "Logical. But there are people behind those numbers, and the partner is devastated. This is the heaviest part of the job."
+          }
+        ],
+        [
+          {
+            "sv": "Föreslå att alla projekt krymper lite",
+            "en": "Suggest every project shrinks a bit"
+          },
+          "grid",
+          {
+            "p": 1,
+            "e": -1
+          },
+          "S",
+          {
+            "sv": "Rättvist på papperet. Men då kan flera projekt bli för små för att funka alls.",
+            "en": "Fair on paper. But then several projects might become too small to work at all."
+          }
+        ]
+      ]
+    },
+    {
+      "tsr": "si3"
+    },
+    {
+      "tm": "15:30",
+      "sc": "office",
+      "x": {
+        "sv": "I mars åker du till Gulu i två veckor för att besöka projekten. Du planerar resan.",
+        "en": "In March you're going to Gulu for two weeks to visit the projects. You're planning the trip."
+      },
+      "pet": {
+        "sv": "Två veckor bort. Vem ska mata mig? Svara inte.",
+        "en": "Two weeks away. Who's going to feed me? Don't answer."
+      },
+      "c": [
+        [
+          {
+            "sv": "Lägg mest tid ute i byarna",
+            "en": "Spend most of the time out in the villages"
+          },
+          "car",
+          {
+            "p": 2,
+            "h": 1,
+            "e": -2
+          },
+          "R",
+          {
+            "sv": "Där ser du vad som funkar, och vad som bara funkar i rapporterna. Långa dagar i bil på grusvägar.",
+            "en": "That's where you see what works, and what only works in the reports. Long days in a car on dirt roads."
+          }
+        ],
+        [
+          {
+            "sv": "Lägg mest tid på partnerns kontor",
+            "en": "Spend most of the time at the partner's office"
+          },
+          "laptop",
+          {
+            "s": 2,
+            "e": -1
+          },
+          "C",
+          {
+            "sv": "Ni hinner gå igenom all bokföring tillsammans. Men du ser inte så mycket av verkligheten.",
+            "en": "You get through all the bookkeeping together. But you don't see much of reality."
+          }
+        ]
+      ]
+    },
+    {
+      "tm": "17:00",
+      "sc": "tram",
+      "x": {
+        "sv": "Spårvagnen hem över Järntorget. Någon på vagnen pratar om att bistånd ”bara försvinner”.",
+        "en": "The tram home over Järntorget. Someone on the tram says aid money \"just disappears\"."
+      },
+      "pet": {
+        "sv": "Försvinner? Som pommes när jag är i närheten.",
+        "en": "Disappears? Like chips when I'm around."
+      },
+      "c": [
+        [
+          {
+            "sv": "Låt det vara, du är ledig nu",
+            "en": "Let it go, you're off now"
+          },
+          "sleep",
+          {
+            "e": 4
+          },
+          "S",
+          {
+            "sv": "Klokt. Men du tänker på kvinnan i Gulu som nu driver eget tack vare projektet.",
+            "en": "Wise. But you think of the woman in Gulu who now runs her own business thanks to the project."
+          }
+        ],
+        [
+          {
+            "sv": "Berätta vad du såg i en uppföljning i fjol",
+            "en": "Tell them what you saw in a follow-up last year"
+          },
+          "talk",
+          {
+            "p": 2,
+            "e": -2
+          },
+          "E",
+          {
+            "sv": "Hen lyssnar faktiskt. Ibland försvinner pengar, och då är det ditt jobb att märka det. Oftast gör de skillnad.",
+            "en": "They actually listen. Sometimes money does go missing, and then it's your job to notice. Mostly it makes a difference."
+          }
+        ]
+      ]
+    }
+  ]
+}
