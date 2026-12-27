@@ -10,7 +10,8 @@
   const STR = {
     t: ['Vägen dit', 'The way there'],
     l: ['Dina betyg mot förra hösten. Var kommer du in, och vad saknas?', 'Your grades against last autumn. Where do you get in, and what is missing?'],
-    mv: ['Ditt meritvärde', 'Your merit rating'], mvN: ['Max 22,5: 20 från betygen plus upp till 2,5 meritpoäng.', 'Max 22.5: 20 from your grades plus up to 2.5 merit points.'],
+    mv: ['Ditt meritvärde', 'Your merit rating'], mvQ: ['Vet du inte ditt meritvärde?', 'Don\'t know your merit rating?'], mvC: ['Räkna ut det på meritvarde.nu', 'Work it out at meritvarde.nu'], mvNew: ['öppnas i ny flik', 'opens in a new tab'],
+    mvN: ['Max 22,5: 20 från betygen plus upp till 2,5 meritpoäng.', 'Max 22.5: 20 from your grades plus up to 2.5 merit points.'],
     hp: ['Högskoleprovet', 'The SweSAT (högskoleprovet)'], hpN: ['0–2,0. Har du inte skrivit det? Lämna det på 0.', '0–2.0. Not taken it? Leave it at 0.'],
     reg: ['Var', 'Where'], all: ['Hela Sverige', 'All of Sweden'], dist: ['Distans', 'Distance'], sec: ['Område', 'Area'], job: ['Yrke', 'Job'], anyJob: ['Alla yrken', 'All jobs'], q: ['Sök program eller skola', 'Search programme or school'],
     sortJ: ['Per yrke', 'By job'], sortM: ['Närmast att komma in', 'Closest to getting in'], sortK: ['Karta', 'Map'],
@@ -138,12 +139,14 @@
     const order = Object.keys(C.ALL).filter(j => by[j]).sort((a, b) => C.fit(b) - C.fit(a)).concat(by[''] ? [''] : []); // best fit first
     return h + order.map(j => '<section class="gjob"><h3 class="h4">' + (j ? C.thumb(j, 'xs') + '<a href="#job-' + j + '">' + C.esc(C.tx(C.ALL[j].t)) + '</a>' : s('other')) + ' <small class="muted">' + by[j].length + '</small></h3><ul class="glist">' + by[j].slice(0, 60).map(row).join('') + '</ul></section>').join('');
   }
+  // the way to the calculator, in the meritvärde box of every version of Vägen dit (also js/way.js)
+  const mvLink = () => '<a class="btn yel mvlink" href="https://meritvarde.nu" target="_blank" rel="noopener"><span><small>' + s('mvQ') + '</small><b>' + s('mvC') + '</b></span>' + C.ic('next') + '<span class="sr"> (' + s('mvNew') + ')</span></a>';
   function view() {
     const S = C.S;
     if (S.mv == null) S.mv = 17.5;
     if (S.hp == null) S.hp = 0;
     let h = '<header class="ptitle"><h2 class="h2">' + s('t') + '</h2><p>' + s('l') + '</p>' + (C.dots || '') + '</header>';
-    h += '<div class="gin panel"><div><label class="lab" for="gmv">' + s('mv') + '</label><div class="gbig"><output id="gmvv">' + fmt(S.mv, 1) + '</output></div><input type="range" id="gmv" min="10" max="22.5" step="0.1" value="' + S.mv + '"><p class="note">' + s('mvN') + '</p></div>' +
+    h += '<div class="gin panel"><div><label class="lab" for="gmv">' + s('mv') + '</label><div class="gbig"><output id="gmvv">' + fmt(S.mv, 1) + '</output></div><input type="range" id="gmv" min="10" max="22.5" step="0.1" value="' + S.mv + '"><p class="note">' + s('mvN') + '</p>' + mvLink() + '</div>' +
       '<div><label class="lab" for="ghp">' + s('hp') + '</label><div class="gbig"><output id="ghpv">' + fmt(S.hp, 2) + '</output></div><input type="range" id="ghp" min="0" max="2" step="0.05" value="' + S.hp + '"><p class="note">' + s('hpN') + '</p></div></div>';
     if (!DATA) { load(); return h + '<p class="muted gload">' + (FAIL ? s('nodata') : s('loading')) + '</p>'; }
     const regs = F.reg || defaultRegions();
@@ -192,7 +195,7 @@
     return h + '<a class="btn sm" href="#vagen" data-gapjob="' + id + '">' + s('jSee') + '</a>';
   }
   window.gapJob = (id, ctx) => { C = ctx; if (DATA) return '<section class="sec gjsum panel">' + jobBox(id) + '</section>'; load(); return '<section class="sec gjsum panel" id="gjsum" data-job="' + id + '"><p class="muted">' + s('loading') + '</p></section>'; };
-  window.gapApi = { data: () => DATA, fail: () => FAIL, load, best, spark, ctx: c => { C = c; } };
+  window.gapApi = { mvLink, data: () => DATA, fail: () => FAIL, load, best, spark, ctx: c => { C = c; } };
   window.gapView = ctx => { C = ctx; return view(); };
   window.bindGap = () => {};
   document.addEventListener('input', e => {
