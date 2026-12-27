@@ -1,6 +1,6 @@
 // js/look.js: the display alternatives we are trying out: the look (skin, css/themes.css), the welcome page variant and the job page layout.
 // Runs first (js/boot.js), before the content loads, so the skin is on the page from the start. Fills window.LOOK.
-// Saved in localStorage: nh.alts ('0' = the A B C D / 1 2 3 pickers are hidden; shown by default), nh.skin (skin id),
+// Saved in localStorage: nh.alts ('1' / '0' = the A B C D / 1 2 3 pickers are shown / hidden; not set: shown on the preview and locally, hidden on the live site), nh.skin (skin id),
 // nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant), nh.famv (Yrkesfamiljer), nh.topv (Översikt), nh.wayv (Vägen dit). What is picked always applies; hiding the pickers keeps it.
 // (nh.test, the old Test mode switch, is retired: nothing reads it.)
 (function () {
@@ -14,7 +14,7 @@
   // as a profile). Dropped versions keep their number free (1, 2, 3a, 3b, 3c, 4, 4a to 4d); a saved dropped one falls back.
   const NUVS = ['0', '3d', '3e', '3f'];
   const NUOLD = { '1': '0', '2': '0', '3': '3d', '3a': '3d', '3b': '3d', '3c': '3d', '4': '0', '4a': '0', '4b': '0', '4c': '0', '4d': '0' };
-  const WAYVS = ['0', '1', '2', '3', '4', '5']; // Vägen dit: 0 University only, 1 University and YH in two tabs, 2 one combined list, 3 combined with entry requirements, 4 3 with a sort per score and YH by what it asks for, 5 (default) 4 with the YH filter folded and a link to work out your merit rating
+  const WAYVS = ['0', '1', '2', '3', '4', '5']; // Vägen dit: 0 University only, 1 University and YH in two tabs, 2 one combined list, 3 combined with entry requirements, 4 3 with a sort per score and YH by what it asks for, 5 (default) 4 with the YH filter folded
   const FAMVS = ['0', '1', '2', '5']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with filters, 2 sticky graph, education multi-select, job pop-up, 5 (default) foldable areas beside a compact graph that zooms, names where there is room, checked links
   const TOPVS = ['0', '1']; // Översikt (was Topplistan): 0 the old list, 1 grouped, with area toggles and stars
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.
@@ -57,10 +57,10 @@
     topvs: TOPVS,
     topv: TOPVS.includes(get('nh.topv', '')) ? get('nh.topv', '') : '1',
     setTopv(id) { if (!TOPVS.includes(id)) return; L.topv = id; put('nh.topv', id); },
-    alts: get('nh.alts', '') !== '0',
+    alts: (get('nh.alts', '') || (/^(preview--|localhost$|127\.0\.0\.1$)/.test(location.hostname) ? '1' : '0')) === '1',
     skin: SKINS.includes(get('nh.skin', '')) ? get('nh.skin', '') : 'original',
     welcome: WELCOMES.includes(get('nh.wel', '')) ? get('nh.wel', '') : 'steg',
-    setAlts(on) { L.alts = !!on; put('nh.alts', on ? null : '0'); apply(); },
+    setAlts(on) { L.alts = !!on; put('nh.alts', on ? '1' : '0'); apply(); },
     setSkin(id) { if (!SKINS.includes(id)) return; L.skin = id; put('nh.skin', id); apply(); },
     setWelcome(id) { if (!WELCOMES.includes(id)) return; L.welcome = id; put('nh.wel', id); },
     shownWelcome() { return L.welcome; }

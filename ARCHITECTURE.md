@@ -26,7 +26,6 @@ css/                    Loaded in this order; later files win when two rules are
                         without changing how something looks (see its header). Phase 4 places them by hand.
   explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Yrkesfamiljer 1, 2 and 5 with the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph and its group list.
   yh.css                The YH page (js/yh.js).
-  merit.css             The Meritvärde page (js/merit.js).
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
   nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f. Before themes.css.
   themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
@@ -51,8 +50,6 @@ content/                The game's content, as files anyone can edit (see docs/a
                         school, towns, regions, points, starts, entry requirements and matched jobs. Loaded by js/yh.js when needed.
     req.json            Made by tools/build_req.py from Skolverket's Susa-navet: entry requirements and school page per university
                         programme code (js/way.js, versions 3 to 5).
-    gy25.json           The upper secondary programmes (Gy25): compulsory subjects and points per programme and orientation (js/merit.js).
-    gy11.json           The same for Gy11 courses (some programmes still missing, see CLAUDE.md).
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
@@ -81,8 +78,7 @@ js/
   yh.js                 window.yhView: the YH programmes, a tab in Vägen dit version 1: grouped by job, filters, requirements and links.
   way.js                window.wayView: Vägen dit versions 1 to 5 (nh.wayv): 1 University (gap.js) and YH (yh.js) as two tabs, 2 both in
                         one list per job with shared filters, 3 the same with each programme's entry requirements in the row, 4 with sorts
-                        for grades and SweSAT and YH on its own by what it asks for, 5 (default) the same with the YH filter folded and a merit rating link.
-  merit.js              window.meritView: the Meritvärde page (#merit): merit rating from Gy25 subject grades or Gy11 course grades, saved in S.gy / S.gy11. window.meritCalc: the rules.
+                        for grades and SweSAT and YH on its own by what it asks for, 5 (default) the same with the YH filter folded.
   app.js                The app, one block: language and UI strings, saved state, interest profile (RIASEC fit),
                         XP/gear/badges/gull talk, the views (job, ways in, pivots, day player, swipe,
                         hobbies, scenarios, overview, gull page), header and profile menu, routing and boot.
@@ -138,7 +134,7 @@ order.
   everything by id: `S.days[dayId]`, `S.rate[dayId]`, `S.enj[tasterId]`, `S.sw[jobId]` (swipes), `S.seen`, `S.hob`,
   `S.sc`, `S.badges`, `S.gear`. Hence: never rename ids.
 - **Routing** (revamp, try/revamp): `#nu` (Kompass, was "Om mig": scenarios, hobbies and "and then what?" in `S.fut`), `#familjer`,
-  `#swipe` (the two Utforska tabs), `#overview` (Översikt / Overview, its own menu item), `#vagen` (Vägen dit; `#yh` opens its YH tab), `#merit` (Meritvärde). `#map…`, `#wp-…`, `#hobbies` and `#scenarios` now
+  `#swipe` (the two Utforska tabs), `#overview` (Översikt / Overview, its own menu item), `#vagen` (Vägen dit; `#yh` opens its YH tab) (`#merit`, the old calculator page, now lands on `#vagen`). `#map…`, `#wp-…`, `#hobbies` and `#scenarios` now
   redirect (the map and the workplace pages were removed from the app in Dec 2026; their data stays in content/). Before the revamp: `#map`, `#map-<jobId>` (map showing one job), `#swipe`, `#hobbies`, `#scenarios`,
   `#overview`, `#pet`, `#wp-<workplaceId>`, `#job-<jobId>`, `#day-<dayId>`. `route()` in app.js
   picks the view; each view is a function returning HTML (`vMap`, `vJob`, `vDay` …) plus a `bind…` for events.

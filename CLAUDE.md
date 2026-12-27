@@ -21,7 +21,7 @@ Read `ARCHITECTURE.md` next: the map of every file, the data model and recipes.
 
 ## What this is
 
-The game is called **Framtidskompassen** (the same name in both languages; new on 23 Dec 2026). Before that it was
+The game is called **Truten.nu** (the same name in both languages). Before that it was *Framtidskompassen*,
 *Vad passar mig?* (the Netlify address keeps that name) and, first of all, *Nästa Hållplats*: the localStorage keys (`nh.v2`, `nh.lang`) keep the old name's initials on purpose, and the
 window names `NH_CONTENT`, `NH_COVERAGE` too. Never rename the keys. "Nästa hållplats" inside the tram mini-game and in the gull's
 lines means "next stop" and is not the app's name.
@@ -122,14 +122,12 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 5). 0: university only, as before (`js/gap.js`). 1: two tabs, University
   (0 as it is) and YH (`js/yh.js`). 2: both in one list per job with shared filters. 3: 2 with each programme's entry requirements
   (behörighet) in the row. 4: 3 with a sort for grades and one for the SweSAT instead of "easiest", YH in its own section by what
-  it asks for (five groups, `need4`) and a YH filter on those. 5: 4 with that filter folded and a link to #merit; 2 to 5 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab, or only YH in 2 to 5. YH has no cut-offs, so
+  it asks for (five groups, `need4`) and a YH filter on those. 5: 4 with that filter folded; 2 to 5 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab, or only YH in 2 to 5. YH has no cut-offs, so
   only university programmes are compared with grades. Stars are `S.pinp` ({programme code: 1}, YH as `yh-<id>`). Figures keep
   two decimals, as UHR publishes them.
-- **Meritvärde** (route `#merit`, its own menu item, no versions; `js/merit.js`, `css/merit.css`): merit rating from Gy25 subject grades
-  or Gy11 course grades. Rules from högskoleförordningen bilaga 3 and UHR (`calc` and `calc11` in merit.js), subjects per programme in
-  `content/admissions/gy25.json` (all 18 with orientations) and `gy11.json` (still missing orientations: SA, TE; missing altogether: BF, EE, FT, FS, IN, NB, RL). Saved in `S.gy` / `S.gy11`; "Använd i Vägen dit" sets `S.mv`. antagning.se has
-  official calculators too, without merit points: the page links to them. To become its own site and repo (Dec 2026).
-- Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
+- **Meritvärde**: the calculator is its own site, https://meritvarde.nu. The meritvärde box in every version of Vägen dit links to it
+  in a new tab (`mvLink` in `js/gap.js`). The old page here (`#merit`) was removed on 27 Dec 2026; `S.gy` / `S.gy11` are retired: don't reuse them.
+- Settings → "Visa visningsalternativ" (`nh.alts`, '1' shown, '0' hidden; not set: shown on the preview and locally, hidden on the live site) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
   `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only
 (`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.
