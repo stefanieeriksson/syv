@@ -11,12 +11,13 @@ The goal: as little process as possible, while nothing ever gets lost and anyone
 
 There is no Claude artifact any more: the repo is the only home of the game.
 Netlify publishes `main` **only when Stefanie triggers a deploy**, so `main` can be ahead of the live site.
-That is fine: every commit on `main` has passed the checks, so any of them can go live.
+That is fine: `main` is always kept in a state that can go live.
 
 ## Day to day (Stefanie + her Claude chat)
 
 1. Ask for a change in the chat.
-2. Claude makes it and runs the checks: `node tools/check.js` and `python3 tests/smoke.py`.
+2. Claude makes it and tests only what it touched (`node tools/check.js` when content files changed). The smoke test
+   never runs without Stefanie's permission.
 3. Claude commits straight to `main` with a plain-English message saying what changed for the player,
    e.g. `Elektriker: new taster where you label the fuse box`.
 4. When Stefanie wants it live, she triggers a deploy on Netlify.
@@ -36,8 +37,8 @@ Rule of thumb: *if it's ready to go live, it goes to `main`; if it isn't, it goe
 
 ## What every change must keep true
 
-- `node tools/check.js` prints `ok` (warnings are allowed, errors are not).
-- `python3 tests/smoke.py` prints `ok`. GitHub runs both on every push and pull request (`.github/workflows/check.yml`).
+- `node tools/check.js` prints `ok` (warnings are allowed, errors are not). GitHub runs it on pushes to `main` and on
+  pull requests (`.github/workflows/check.yml`). It does not run the smoke test.
 - No id is renamed or removed (see CLAUDE.md, rule 3).
 
 ## Trying it locally

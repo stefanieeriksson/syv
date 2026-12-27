@@ -39,7 +39,9 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
    and add it to ARCHITECTURE.md. A new script goes in `SCRIPTS` in `js/boot.js`, at the right place in the order;
    a new style file gets a `<link>` in `index.html` (order matters: later files override earlier ones).
    Content files (JSON, SVG) have no header: JSON can't hold comments, so the docs describe them.
-2. Before every commit: `node tools/check.js` and `python3 tests/smoke.py` must both pass.
+2. **`python3 tests/smoke.py` never runs without Stefanie's permission**, not parts of it either. Test only what the
+   change touched: `node tools/check.js` when content files changed, `node --check` for a changed script.
+   Layout, design, texts and docs: no tests, she looks at them herself.
    `check.js` checks the content files (valid JSON, folders vs `index.json`, required fields, declared files exist)
    and the links between them (unknown job, workplace, hobby, scene, taster, engine …), and names the file;
    the smoke test opens every page and plays every day in a headless browser.
