@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "IT-forensiker",
-  "sub": {
-    "sv": "Bevis i mobilen",
-    "en": "Digital forensics analyst"
-  },
+  "t": {"sv": "IT-forensiker", "en": "Digital forensics analyst"},
+  "sub": {"sv": "Bevis i mobilen", "en": "Evidence in the phone"},
   "sec": "trygg",
   "r": "ICR",
   "s": [

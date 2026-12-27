@@ -1,6 +1,6 @@
 {
   "playable": false,
-  "t": "Ambulanssjuksköterska",
+  "t": {"sv": "Ambulanssjuksköterska", "en": "Ambulance nurse"},
   "sec": "vard",
   "p": "sjukskot",
   "r": "SRE",
@@ -10,10 +10,7 @@
     "outdoor"
   ],
   "yb": ["Sjuksköterskor inom akutsjukvård"],
-  "sub": {
-    "sv": "Först på plats",
-    "en": "Ambulance nurse"
-  },
+  "sub": {"sv": "Först på plats", "en": "First on the scene"},
   "does": {
     "sv": "Den första vårdpersonen på plats, i ett fordon i rörelse, klockan tre på natten.",
     "en": "First medical person on the scene, in a moving vehicle, at 3 am."

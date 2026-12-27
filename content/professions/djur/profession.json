@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Djurvårdare",
+  "t": {"sv": "Djurvårdare", "en": "Animal keeper"},
   "sec": "hav",
   "r": "RS",
   "s": ["things", "moving"],
   "yb": ["Djurvårdare"],
   "gem": 1,
-  "sub": {"sv": "Hajar mitt i stan", "en": "Animal keeper"},
+  "sub": {"sv": "Hajar mitt i stan", "en": "Sharks in the middle of the city"},
   "does": {
     "sv": "Ta hand om regnskogsdjur och hajar mitt i stan.",
     "en": "Look after rainforest animals and sharks in the middle of the city."

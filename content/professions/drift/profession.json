@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Drifttekniker",
+  "t": {"sv": "Drifttekniker", "en": "Operations technician"},
   "sec": "teknik",
   "p": "ingenjor",
   "r": "RC",
   "s": ["things", "moving"],
   "yb": ["Fastighetstekniker", "Drifttekniker vid värme- och vattenverk"],
-  "sub": {"sv": "Värme, el och ventilation", "en": "Operations technician"},
+  "sub": {"sv": "Värme, el och ventilation", "en": "Heating, power and ventilation"},
   "does": {
     "sv": "Håller värme, el och ventilation igång i stora byggnader och anläggningar.",
     "en": "Keep heating, power and ventilation running in big buildings and plants."

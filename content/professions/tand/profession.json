@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Tandhygienist",
-  "sub": {
-    "sv": "Rena tänder",
-    "en": "Dental hygienist"
-  },
+  "t": {"sv": "Tandhygienist", "en": "Dental hygienist"},
+  "sub": {"sv": "Rena tänder", "en": "Clean teeth"},
   "sec": "vard",
   "r": "SRI",
   "s": [

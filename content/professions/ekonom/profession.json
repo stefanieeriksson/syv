@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Ekonom",
+  "t": {"sv": "Ekonom", "en": "Finance professional"},
   "sec": "pengar",
   "art": "ekonom",
-  "sub": {"sv": "Ekonom eller controller", "en": "Economist / business professional"},
+  "sub": {"sv": "Ekonom eller controller", "en": "Economist or controller"},
   "r": "CEI",
   "s": ["data", "desk", "people"],
   "gear": "tie",
@@ -50,7 +50,7 @@
       "stops": [
         {"y": 0, "sc": 1, "l": {"sv": "Komvux: läs Matematik 3", "en": "Komvux: take Matematik 3"}},
         {"y": 1, "gate": "b", "l": {"sv": "Ekonomprogrammet", "en": "Business programme"}},
-        {"y": 5, "l": {"sv": "Ekonom", "en": "Ekonom"}}
+        {"y": 5, "l": {"sv": "Ekonom", "en": "Finance professional"}}
       ]
     },
     {
@@ -80,7 +80,7 @@
             "en": "Study business knowing how it really works"
           }
         },
-        {"y": 5, "l": {"sv": "Ekonom", "en": "Ekonom"}}
+        {"y": 5, "l": {"sv": "Ekonom", "en": "Finance professional"}}
       ]
     }
   ],

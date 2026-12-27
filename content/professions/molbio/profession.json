@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Molekylärbiolog",
-  "sub": {
-    "sv": "Biologin bakom nya mediciner",
-    "en": "Molecular biologist"
-  },
+  "t": {"sv": "Molekylärbiolog", "en": "Molecular biologist"},
+  "sub": {"sv": "Biologin bakom nya mediciner", "en": "The biology behind new medicines"},
   "sec": "forsk",
   "r": "IRC",
   "s": [

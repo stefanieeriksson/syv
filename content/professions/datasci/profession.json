@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Data scientist",
-  "sub": {
-    "sv": "Mönster i enorma datamängder",
-    "en": "Data scientist"
-  },
+  "t": {"sv": "Data scientist", "en": "Data scientist"},
+  "sub": {"sv": "Mönster i enorma datamängder", "en": "Patterns in huge data sets"},
   "sec": "teknik",
   "r": "ICR",
   "s": [

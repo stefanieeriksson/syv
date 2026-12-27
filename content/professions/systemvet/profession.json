@@ -1,12 +1,9 @@
 {
   "playable": true,
-  "t": "IT-analytiker",
+  "t": {"sv": "IT-analytiker", "en": "Systems analyst"},
   "sec": "teknik",
   "art": "systemvet",
-  "sub": {
-    "sv": "Bron mellan folk och IT. Utbildningen heter ofta systemvetenskap",
-    "en": "The bridge between people and IT. The degree is often called information systems"
-  },
+  "sub": {"sv": "Bron mellan folk och IT. Utbildningen heter ofta systemvetenskap", "en": "The bridge between people and IT. The degree is often called information systems"},
   "r": "ICE",
   "s": [
     "data",

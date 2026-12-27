@@ -1,6 +1,6 @@
 {
   "playable": false,
-  "t": "Lots",
+  "t": {"sv": "Lots", "en": "Maritime pilot"},
   "sec": "hav",
   "r": "R",
   "s": [
@@ -9,10 +9,7 @@
   ],
   "yb": ["Fartygsbefäl"],
   "gem": 1,
-  "sub": {
-    "sv": "Styr in jättefartyg",
-    "en": "Maritime pilot"
-  },
+  "sub": {"sv": "Styr in jättefartyg", "en": "Steers giant ships into port"},
   "does": {
     "sv": "Kliv ombord på enorma fartyg ute till havs och styr in dem säkert i hamnen.",
     "en": "Climb aboard huge ships at sea and steer them safely into the harbour."

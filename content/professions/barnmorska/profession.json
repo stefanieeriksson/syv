@@ -1,6 +1,6 @@
 {
   "playable": false,
-  "t": "Barnmorska",
+  "t": {"sv": "Barnmorska", "en": "Midwife"},
   "sec": "vard",
   "r": "SR",
   "s": [
@@ -9,10 +9,7 @@
   ],
   "yb": ["Barnmorskor"],
   "gem": 1,
-  "sub": {
-    "sv": "Med när livet börjar",
-    "en": "Midwife"
-  },
+  "sub": {"sv": "Med när livet börjar", "en": "There when life begins"},
   "does": {
     "sv": "Följ gravida genom graviditeten och var med när barnen föds. Nätter ingår.",
     "en": "Follow pregnant people through pregnancy and be there when babies are born. Nights included."

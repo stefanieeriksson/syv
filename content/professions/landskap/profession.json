@@ -1,6 +1,6 @@
 {
   "playable": false,
-  "t": "Landskapsarkitekt",
+  "t": {"sv": "Landskapsarkitekt", "en": "Landscape architect"},
   "sec": "hav",
   "r": "AI",
   "s": [
@@ -9,10 +9,7 @@
   ],
   "yb": ["Landskapsarkitekter"],
   "gem": 1,
-  "sub": {
-    "sv": "Parker folk vill hänga i",
-    "en": "Landscape architect"
-  },
+  "sub": {"sv": "Parker folk vill hänga i", "en": "Parks people want to hang out in"},
   "does": {
     "sv": "Rita parker, skolgårdar och gator som folk faktiskt vill hänga på.",
     "en": "Design parks, schoolyards and streets people actually want to hang out in."

@@ -88,7 +88,7 @@
       if (!js.length) (area[p.a] = area[p.a] || []).push(p);
     });
     const jobs = Object.keys(A).filter(j => job[j]).sort((a, b) => C.fit(b) - C.fit(a)); // best fit first
-    return h + jobs.map(j => group('j-' + j, C.thumb(j, 'xs') + '<a href="#job-' + j + '">' + E(A[j].t) + '</a>', job[j], CAP)).join('') +
+    return h + jobs.map(j => group('j-' + j, C.thumb(j, 'xs') + '<a href="#job-' + j + '">' + E(C.tx(A[j].t)) + '</a>', job[j], CAP)).join('') +
       Object.keys(C.N.sectors).concat('').filter(k => area[k]).map(k => group('a-' + k, k ? s('rest', E(C.tx(C.N.sectors[k].n))) : s('restX'), area[k], CAP)).join('');
   }
   function view() {
@@ -101,7 +101,7 @@
     h += '<div>' + chip(F.basic, 'data-ybasic', s('onlyB')) + '</div>';
     const jobs = Object.keys(C.ALL).filter(j => DATA.p.some(p => p.j.includes(j)));
     h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-yf="sec">' + opt('', F.sec, '–') + Object.keys(C.N.sectors).map(k => opt(k, F.sec, E(C.tx(C.N.sectors[k].n)))).join('') + '</select></label>' +
-      '<label><span class="lab">' + s('job') + '</span><select data-yf="job">' + opt('', F.job, s('anyJob')) + jobs.map(j => opt(j, F.job, E(C.ALL[j].t))).join('') + '</select></label>' +
+      '<label><span class="lab">' + s('job') + '</span><select data-yf="job">' + opt('', F.job, s('anyJob')) + jobs.map(j => opt(j, F.job, E(C.tx(C.ALL[j].t)))).join('') + '</select></label>' +
       '<label class="gq"><span class="lab">' + s('q') + '</span><input type="search" data-yf="q" value="' + E(F.q) + '"></label>' +
       '<div class="seg"><button type="button" data-ysort="job" aria-pressed="' + (F.sort === 'job') + '">' + s('sortJ') + '</button><button type="button" data-ysort="start" aria-pressed="' + (F.sort === 'start') + '">' + s('sortS') + '</button></div></div></div>';
     return h + '<p class="ghelp">' + s('help') + '</p><div id="ylist">' + list() + '</div><p class="note">' + s('src', day(DATA.fetched)) + '</p>';

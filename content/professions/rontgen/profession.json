@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Röntgensjuksköterska",
-  "sub": {
-    "sv": "Bilder inuti kroppen",
-    "en": "Radiography nurse"
-  },
+  "t": {"sv": "Röntgensjuksköterska", "en": "Radiography nurse"},
+  "sub": {"sv": "Bilder inuti kroppen", "en": "Pictures inside the body"},
   "sec": "vard",
   "r": "RSI",
   "s": [

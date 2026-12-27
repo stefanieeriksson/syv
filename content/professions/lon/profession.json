@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Lönespecialist",
+  "t": {"sv": "Lönespecialist", "en": "Payroll specialist"},
   "sec": "pengar",
   "p": "ekonom",
   "r": "C",
   "s": ["data", "desk"],
   "yb": ["Löne- och personaladministratörer"],
-  "sub": {"sv": "Lön den 25:e", "en": "Payroll specialist"},
+  "sub": {"sv": "Lön den 25:e", "en": "Payday on the 25th"},
   "does": {
     "sv": "Se till att 5 000 personer får rätt lön den 25:e.",
     "en": "Make sure 5,000 people get paid the right amount on the 25th."

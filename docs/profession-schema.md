@@ -15,7 +15,7 @@ content/professions/<id>/
 
 **Texts.** Everything a player reads is written twice, Swedish first:
 `{"sv": "Svensk text", "en": "English text"}`. Both are required (`node tools/check.js` says which one is missing).
-Titles (`t`) are the exception: they are plain Swedish and shown in both languages.
+Titles (`t`) too.
 
 **Placeholders.** Pay (`pay`) is a rough example value for now. `cut` (an example cut-off) is no
 longer shown: job pages and Vägen dit use the real UHR cut-offs in `content/admissions/` (set `"cut": null` on new
@@ -34,8 +34,8 @@ uses the engine to see its settings.
 | Field | What it is | Example |
 |---|---|---|
 | `playable` | `true` if it has a day in the life (then `day.json` and `tasters.json` are required), `false` for a neighbour job (content only). | `false` |
-| `t` | The title, in Swedish. | `"Biomedicinsk analytiker"` |
-| `sub` | A short subtitle. | `{"sv": "Sjukhuslabbet", "en": "Biomedical lab scientist"}` |
+| `t` | The title. | `{"sv": "Biomedicinsk analytiker", "en": "Biomedical lab scientist"}` |
+| `sub` | The small line under the title: short and catchy, not the title again. | `{"sv": "Sjukhuslabbet", "en": "The hospital lab"}` |
 | `sec` | The sector, which decides the colours. One of `vard`, `teknik`, `social`, `trygg`, `pengar`, `skola`, `forsk`, `hav`, `kultur` (`content/world/sectors.json`). | `"vard"` |
 | `r` | RIASEC code: 1–3 letters from R I A S E C, strongest first. Used to match the job to a player's interests. | `"IRC"` |
 | `s` | Work styles, from `people`, `things`, `data`, `ideas`, `outdoor`, `moving`, `desk`. | `["things", "data", "desk"]` |

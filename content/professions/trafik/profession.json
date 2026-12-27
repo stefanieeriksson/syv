@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Trafikplanerare",
-  "sub": {
-    "sv": "Någon planerade din spårvagn",
-    "en": "Transport planner"
-  },
+  "t": {"sv": "Trafikplanerare", "en": "Transport planner"},
+  "sub": {"sv": "Någon planerade din spårvagn", "en": "Someone planned your tram"},
   "sec": "teknik",
   "r": "ICE",
   "s": [

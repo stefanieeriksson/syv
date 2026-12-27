@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Sjöingenjör",
+  "t": {"sv": "Sjöingenjör", "en": "Marine engineer"},
   "sec": "hav",
   "art": "sjoing",
-  "sub": {"sv": "Maskinrummet på ett fartyg", "en": "Marine engineer"},
+  "sub": {"sv": "Maskinrummet på ett fartyg", "en": "A ship's engine room"},
   "r": "RIC",
   "s": ["things", "moving"],
   "gear": "earmuffs",

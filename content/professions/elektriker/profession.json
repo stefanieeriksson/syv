@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Elektriker",
+  "t": {"sv": "Elektriker", "en": "Electrician"},
   "sec": "teknik",
   "art": "elektriker",
-  "sub": {"sv": "Ström överallt", "en": "Electrician"},
+  "sub": {"sv": "Ström överallt", "en": "Power everywhere"},
   "r": "RCI",
   "s": ["things", "moving"],
   "gear": "hardhat",

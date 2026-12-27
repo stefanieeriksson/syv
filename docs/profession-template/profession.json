@@ -1,6 +1,6 @@
 {
   "playable": false,
-  "t": "Yrkets namn",
+  "t": {"sv": "Yrkets namn", "en": "Job title"},
   "sec": "vard",
   "p": "lakare",
   "r": "SIC",

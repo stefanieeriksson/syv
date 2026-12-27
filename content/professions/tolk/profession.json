@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Tolk",
+  "t": {"sv": "Tolk", "en": "Interpreter"},
   "sec": "kultur",
   "r": "SA",
   "s": ["people"],
   "yb": ["Tolkar"],
   "gem": 1,
-  "sub": {"sv": "Rösten mellan två språk", "en": "Interpreter"},
+  "sub": {"sv": "Rösten mellan två språk", "en": "The voice between two languages"},
   "does": {
     "sv": "Var rösten mellan två personer i rätten, på sjukhuset eller hos polisen. Ditt hemspråk är verktyget.",
     "en": "Be the voice between two people in court, hospital or police. Your home language is the tool."

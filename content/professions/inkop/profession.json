@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Inköpare",
+  "t": {"sv": "Inköpare", "en": "Purchaser"},
   "sec": "pengar",
   "art": "inkop",
-  "sub": {"sv": "Inköpare eller upphandlare", "en": "Purchaser or procurement specialist"},
+  "sub": {"sv": "Inköpare eller upphandlare", "en": "Purchasing or public procurement"},
   "r": "ECI",
   "s": ["people", "data", "desk"],
   "gear": "calc",

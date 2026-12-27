@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Utredare",
-  "sub": {
-    "sv": "Svaret politikerna behöver",
-    "en": "Policy analyst"
-  },
+  "t": {"sv": "Utredare", "en": "Policy analyst"},
+  "sub": {"sv": "Svaret politikerna behöver", "en": "The answer politicians need"},
   "sec": "forsk",
   "r": "ICS",
   "s": [

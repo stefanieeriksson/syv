@@ -1,6 +1,6 @@
 {
   "playable": true,
-  "t": "Handläggare",
+  "t": {"sv": "Handläggare", "en": "Case officer"},
   "sec": "social",
   "art": "handlagg",
   "sub": {"sv": "I offentlig förvaltning", "en": "In public administration"},

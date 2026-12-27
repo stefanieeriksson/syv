@@ -1,6 +1,6 @@
 {
   "playable": false,
-  "t": "Folkhälsovetare",
+  "t": {"sv": "Folkhälsovetare", "en": "Public health specialist"},
   "sec": "forsk",
   "p": "beteende",
   "r": "SI",
@@ -9,10 +9,7 @@
     "ideas"
   ],
   "yb": ["Planerare och utredare"],
-  "sub": {
-    "sv": "Friskare stadsdelar",
-    "en": "Public health specialist"
-  },
+  "sub": {"sv": "Friskare stadsdelar", "en": "Healthier neighbourhoods"},
   "does": {
     "sv": "Driv projekt som gör en hel stadsdel friskare: mindre rökning, mer sömn, tryggare gator.",
     "en": "Run projects that make a whole area healthier: less smoking, more sleep, safer streets."

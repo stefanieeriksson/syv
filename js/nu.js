@@ -45,7 +45,7 @@
   const futOn = (k, v, multi) => { const f = C.S.fut || {}; return multi ? (f[k] || []).includes(v) : f[k] === v; };
   const futChosen = q => { const f = C.S.fut || {}; if (q[3]) return q[2].filter(o => (f[q[0]] || []).includes(o[0])).map(o => o[1]); const o = q[2].find(o => o[0] === f[q[0]]); return o ? [o[1]] : []; };
   const futOpts = q => q[2].map(o => '<button type="button" data-fut="' + q[0] + '" data-fv="' + o[0] + '" aria-pressed="' + futOn(q[0], o[0], q[3]) + '">' + e(o[1]) + '</button>').join('');
-  const jobLinks = (n, cls) => C.topJobs(n).map(id => '<a class="' + cls + '" href="#job-' + id + '">' + C.thumb(id, 'xs') + '<b>' + e(C.ALL[id].t) + '</b></a>').join('');
+  const jobLinks = (n, cls) => C.topJobs(n).map(id => '<a class="' + cls + '" href="#job-' + id + '">' + C.thumb(id, 'xs') + '<b>' + e(C.tx(C.ALL[id].t)) + '</b></a>').join('');
   const last = () => C.steps.length - 1;
   // gated (3e/3f): the forward button only once this step is ready
   const stepNav = (cls, gated) => {

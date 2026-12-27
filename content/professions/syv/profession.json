@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Studie- och yrkesvägledare",
-  "sub": {
-    "sv": "SYV",
-    "en": "Career counsellor"
-  },
+  "t": {"sv": "Studie- och yrkesvägledare", "en": "Career counsellor"},
+  "sub": {"sv": "SYV", "en": "Helps you choose a career"},
   "sec": "skola",
   "r": "SEC",
   "s": [

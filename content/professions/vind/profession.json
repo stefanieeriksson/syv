@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Vindkraftstekniker",
+  "t": {"sv": "Vindkraftstekniker", "en": "Wind turbine technician"},
   "sec": "hav",
   "r": "R",
   "s": ["things", "outdoor", "moving"],
   "yb": ["Underhållsmekaniker och maskinreparatörer"],
   "gem": 1,
-  "sub": {"sv": "Jobb på 100 meters höjd", "en": "Wind turbine technician"},
+  "sub": {"sv": "Jobb på 100 meters höjd", "en": "High up in the air"},
   "does": {
     "sv": "Laga vindkraftverk 100 meter upp. Grym utsikt, starka ben.",
     "en": "Fix turbines 100 metres up. Great view, strong legs."

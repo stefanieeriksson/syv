@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Psykolog",
-  "sub": {
-    "sv": "Samtal som hjälper",
-    "en": "Psychologist"
-  },
+  "t": {"sv": "Psykolog", "en": "Psychologist"},
+  "sub": {"sv": "Samtal som hjälper", "en": "Conversations that help"},
   "sec": "forsk",
   "r": "SIA",
   "s": [

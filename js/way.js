@@ -135,7 +135,7 @@
     if (sortNow() === 'chance') return h + [0, 1, 2, 3, 4, 5, 6].map(k => { const g = xs.filter(x => x.rk === k).sort(order); return g.length ? group('s' + k, s('s' + k) + (k === 0 ? ' <small class="muted">(' + s('elig') + ')</small>' : ''), g, CAPS) : ''; }).join('');
     const job = {}, area = {}, rest = [];
     xs.forEach(x => { const js = x.p.j.filter(j => A[j] && (!F.job || j === F.job) && (!F.sec || F.job || A[j].sec === F.sec)); js.forEach(j => { (job[j] = job[j] || []).push(x); }); if (!js.length) { if (x.p.a) (area[x.p.a] = area[x.p.a] || []).push(x); else rest.push(x); } });
-    return h + Object.keys(A).filter(j => job[j]).sort((a, b) => C.fit(b) - C.fit(a)).map(j => group('j-' + j, C.thumb(j, 'xs') + '<a href="#job-' + j + '">' + E(A[j].t) + '</a>', weave(job[j]), CAP)).join('') +
+    return h + Object.keys(A).filter(j => job[j]).sort((a, b) => C.fit(b) - C.fit(a)).map(j => group('j-' + j, C.thumb(j, 'xs') + '<a href="#job-' + j + '">' + E(C.tx(A[j].t)) + '</a>', weave(job[j]), CAP)).join('') +
       Object.keys(C.N.sectors).filter(k => area[k]).map(k => group('a-' + k, s('rest', E(C.tx(C.N.sectors[k].n))), VER >= '4' ? weave(area[k]) : area[k].sort(order), CAP)).join('') + (rest.length ? group('rest', s('restU'), rest.sort(order), CAP) : '');
   }
   // Version 4 sorted by a score: the university steps, then YH on its own, by what it asks for. "Minst krav" is only the YH part.
@@ -162,7 +162,7 @@
       h += VER === '4' ? '<div><span class="lab">' + s('reqL') + '</span>' + chips + '</div>' : '<details class="wyfold"' + (F.reqOpen ? ' open' : '') + '><summary><span class="lab">' + s('reqL') + '</span>' + (F.req.length ? '<small>' + s('reqN', F.req.length) + '</small>' : '') + '</summary>' + chips + '</details>';
     }
     const has = new Set(); G().data().p.concat(Y().data().p).forEach(p => p.j.forEach(j => has.add(j)));
-    h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-wf="sec">' + opt('', F.sec, '–') + Object.keys(C.N.sectors).map(k => opt(k, F.sec, E(C.tx(C.N.sectors[k].n)))).join('') + '</select></label><label><span class="lab">' + s('job') + '</span><select data-wf="job">' + opt('', F.job, s('anyJob')) + Object.keys(C.ALL).filter(j => has.has(j)).map(j => opt(j, F.job, E(C.ALL[j].t))).join('') + '</select></label>' +
+    h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-wf="sec">' + opt('', F.sec, '–') + Object.keys(C.N.sectors).map(k => opt(k, F.sec, E(C.tx(C.N.sectors[k].n)))).join('') + '</select></label><label><span class="lab">' + s('job') + '</span><select data-wf="job">' + opt('', F.job, s('anyJob')) + Object.keys(C.ALL).filter(j => has.has(j)).map(j => opt(j, F.job, E(C.tx(C.ALL[j].t)))).join('') + '</select></label>' +
       '<label class="gq"><span class="lab">' + s('q') + '</span><input type="search" data-wf="q" value="' + E(F.q) + '"></label>' + seg('wsort', sortNow(), [['job', 'sortJ']].concat(VER < '4' ? [['chance', 'sortC']] : F.kind === 'yh' ? [['min', 'sortM']] : [['bi', 'sortB'], ['hp', 'sortH']])) + '</div></div>';
     return h + '<p class="ghelp">' + (VER < '4' ? s('help') : (F.kind === 'yh' ? '' : s('help') + ' ' + s('help4')) + (F.kind === '' ? '<br>' : '') + (F.kind === 'uni' ? '' : s('helpY'))) + '</p><div id="wlist">' + list() + '</div><p class="note">' + s('src', [G().data().latest, Y().data().fetched]) + '</p>';
   }

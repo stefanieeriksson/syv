@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Beteendevetare",
+  "t": {"sv": "Beteendevetare", "en": "Behavioural scientist"},
   "sec": "forsk",
   "art": "beteende",
-  "sub": {"sv": "Expert på hur människor funkar", "en": "Behavioural scientist"},
+  "sub": {"sv": "Expert på hur människor funkar", "en": "Expert on how people work"},
   "r": "ISA",
   "s": ["people", "ideas", "desk"],
   "gear": "notebook",

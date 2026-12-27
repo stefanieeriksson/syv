@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Ingenjör",
+  "t": {"sv": "Ingenjör", "en": "Engineer"},
   "sec": "teknik",
   "art": "ingenjor",
-  "sub": {"sv": "Civil- eller högskoleingenjör", "en": "Engineer (civil- or högskoleingenjör)"},
+  "sub": {"sv": "Civil- eller högskoleingenjör", "en": "Master's or bachelor's in engineering"},
   "r": "IRC",
   "s": ["things", "ideas", "desk"],
   "gear": "hardhat",
@@ -22,7 +22,7 @@
   },
   "req": {
     "sv": "Civilingenjör: grundläggande behörighet plus Fysik 2, Kemi 1 och Matematik 4.",
-    "en": "Civilingenjör: basic eligibility plus Fysik 2, Kemi 1 and Matematik 4."
+    "en": "Master of engineering: basic eligibility plus Fysik 2, Kemi 1 and Matematik 4."
   },
   "routes": [
     {
@@ -275,16 +275,16 @@
   ],
   "branchDays": {
     "ingbygg": {
-      "t": "Byggingenjör",
+      "t": {"sv": "Byggingenjör", "en": "Civil engineer"},
       "art": "ingbygg",
-      "sub": {"sv": "Väg och vatten", "en": "Civil engineer"},
+      "sub": {"sv": "Väg och vatten", "en": "Roads, bridges, buildings"},
       "gear": "hardhat",
       "r": "RIE"
     },
     "ingkemi": {
-      "t": "Kemiingenjör",
+      "t": {"sv": "Kemiingenjör", "en": "Chemical engineer"},
       "art": "ingkemi",
-      "sub": {"sv": "Kemi och bioteknik", "en": "Chemical and biotech engineer"},
+      "sub": {"sv": "Kemi och bioteknik", "en": "Chemistry and biotech"},
       "gear": "goggles",
       "r": "IRC"
     }

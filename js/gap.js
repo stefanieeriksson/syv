@@ -136,7 +136,7 @@
     }
     const by = {}; ps.forEach(p => { const js = (p.j && p.j.length ? p.j : ['']); js.forEach(j => { if (F.job && j !== F.job) return; (by[j] = by[j] || []).push(p); }); });
     const order = Object.keys(C.ALL).filter(j => by[j]).sort((a, b) => C.fit(b) - C.fit(a)).concat(by[''] ? [''] : []); // best fit first
-    return h + order.map(j => '<section class="gjob"><h3 class="h4">' + (j ? C.thumb(j, 'xs') + '<a href="#job-' + j + '">' + C.esc(C.ALL[j].t) + '</a>' : s('other')) + ' <small class="muted">' + by[j].length + '</small></h3><ul class="glist">' + by[j].slice(0, 60).map(row).join('') + '</ul></section>').join('');
+    return h + order.map(j => '<section class="gjob"><h3 class="h4">' + (j ? C.thumb(j, 'xs') + '<a href="#job-' + j + '">' + C.esc(C.tx(C.ALL[j].t)) + '</a>' : s('other')) + ' <small class="muted">' + by[j].length + '</small></h3><ul class="glist">' + by[j].slice(0, 60).map(row).join('') + '</ul></section>').join('');
   }
   function view() {
     const S = C.S;
@@ -152,7 +152,7 @@
     h += '<div class="gstar"><button type="button" class="chip pk' + (F.star ? ' on' : '') + '" data-gstar>★ ' + s('star') + ' <small>' + nStar + '</small></button></div>';
     const jobsWith = Object.keys(C.ALL).filter(j => DATA.p.some(p => (p.j || []).includes(j)));
     h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-gf="sec"><option value="">–</option>' + Object.keys(C.N.sectors).map(k => '<option value="' + k + '"' + (F.sec === k ? ' selected' : '') + '>' + C.esc(C.tx(C.N.sectors[k].n)) + '</option>').join('') + '</select></label>' +
-      '<label><span class="lab">' + s('job') + '</span><select data-gf="job"><option value="">' + s('anyJob') + '</option>' + jobsWith.map(j => '<option value="' + j + '"' + (F.job === j ? ' selected' : '') + '>' + C.esc(C.ALL[j].t) + '</option>').join('') + '</select></label>' +
+      '<label><span class="lab">' + s('job') + '</span><select data-gf="job"><option value="">' + s('anyJob') + '</option>' + jobsWith.map(j => '<option value="' + j + '"' + (F.job === j ? ' selected' : '') + '>' + C.esc(C.tx(C.ALL[j].t)) + '</option>').join('') + '</select></label>' +
       '<label class="gq"><span class="lab">' + s('q') + '</span><input type="search" data-gf="q" value="' + C.esc(F.q) + '"></label>' +
       '<div class="seg"><button type="button" data-gsort="job" aria-pressed="' + (F.sort === 'job') + '">' + s('sortJ') + '</button><button type="button" data-gsort="close" aria-pressed="' + (F.sort === 'close') + '">' + s('sortM') + '</button><button type="button" data-gsort="map" aria-pressed="' + (F.sort === 'map') + '">' + s('sortK') + '</button></div></div></div>';
     h += '<p class="ghelp">' + s('help') + '</p><div id="glist">' + list() + '</div>';

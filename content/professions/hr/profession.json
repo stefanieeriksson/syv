@@ -1,6 +1,6 @@
 {
   "playable": true,
-  "t": "HR-specialist",
+  "t": {"sv": "HR-specialist", "en": "HR specialist"},
   "sec": "social",
   "art": "hr",
   "sub": {"sv": "Rätt folk, och att de trivs", "en": "The right people, and keeping them happy"},

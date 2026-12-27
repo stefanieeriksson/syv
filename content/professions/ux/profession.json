@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "UX-researcher",
-  "sub": {
-    "sv": "Varför fastnar folk i appen?",
-    "en": "User experience researcher"
-  },
+  "t": {"sv": "UX-researcher", "en": "UX researcher"},
+  "sub": {"sv": "Varför fastnar folk i appen?", "en": "Why do people get stuck in the app?"},
   "sec": "forsk",
   "r": "IAS",
   "s": [

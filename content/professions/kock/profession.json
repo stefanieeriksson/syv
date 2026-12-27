@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Kock",
+  "t": {"sv": "Kock", "en": "Chef"},
   "sec": "kultur",
   "r": "RA",
   "s": ["things", "moving", "people"],
   "yb": ["Kockar"],
   "gem": 1,
-  "sub": {"sv": "Fredagsrusch i köket", "en": "Chef"},
+  "sub": {"sv": "Fredagsrusch i köket", "en": "Friday rush in the kitchen"},
   "does": {
     "sv": "Laga 200 portioner på en kväll med ett team som pratar i korta rop.",
     "en": "Cook 200 plates in one evening with a team that talks in short shouts."

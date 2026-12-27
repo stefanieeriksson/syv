@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Yrkeslärare",
+  "t": {"sv": "Yrkeslärare", "en": "Vocational teacher"},
   "sec": "skola",
   "p": "larare",
   "r": "SR",
   "s": ["people", "things", "moving"],
   "yb": ["Lärare i yrkesämnen"],
-  "sub": {"sv": "Lär ut ditt hantverk", "en": "Vocational teacher"},
+  "sub": {"sv": "Lär ut ditt hantverk", "en": "Teach your trade"},
   "does": {
     "sv": "Lär blivande elektriker, kockar eller mekaniker yrket du själv jobbat i.",
     "en": "Teach electricians, chefs or mechanics the trade you used to work in."

@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Fältsekreterare",
+  "t": {"sv": "Fältsekreterare", "en": "Street-level youth worker"},
   "sec": "social",
   "p": "socionom",
   "r": "SE",
   "s": ["people", "outdoor", "moving"],
   "yb": ["Socialsekreterare"],
-  "sub": {"sv": "Ute där unga är", "en": "Street-level youth worker"},
+  "sub": {"sv": "Ute där unga är", "en": "Out where young people are"},
   "does": {
     "sv": "Var ute där unga är på kvällarna, innan små problem växer.",
     "en": "Be out where young people are in the evenings, before small problems grow."

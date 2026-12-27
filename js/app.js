@@ -17,6 +17,8 @@ const pick = a => a[Math.floor(Math.random() * a.length)];
 let LANG = 'sv';
 try{ LANG = localStorage.getItem(LKEY) === 'en' ? 'en' : 'sv'; }catch(e){}
 const tx = v => v == null ? '' : (typeof v === 'object' && !Array.isArray(v) && 'sv' in v) ? v[LANG] : v;
+// a job's title after "as": Swedish needs no article, English does ("as a Teacher", "as an HR specialist")
+const asJob = j => LANG === 'en' ? (/^([AEIO]|HR)/.test(tx(j.t)) ? 'an ' : 'a ') + tx(j.t) : tx(j.t);
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
  'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['A B C D byter utseende på allt, 1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','A B C D switch the look of everything, 1 2 3 ... switch a single page. Hidden keeps what you picked.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],
@@ -201,7 +203,7 @@ const outFact = j => '<div class="fact f4">' + ic('chart') + '<b>' + t('j.out') 
 const gemChip = () => '<span class="chip gem">' + ic('star') + t('j.gem') + '</span>';
 function jcard(id){
   const j = ALL[id], anchor = !!N.jobs[id];
-  return '<a class="jc" href="#job-' + id + '" style="--sc:' + sec(j).c + '">' + thumb(id) + '<span class="jct"><b>' + esc(j.t) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="jcd">' + esc(tx(j.does)) + '</span><span class="meta">' + fcChip(j) + (anchor ? '<span class="chip play">' + ic('play') + t('j.play') + '</span>' : '') + (j.gem ? gemChip() : '') + '</span></span></a>';
+  return '<a class="jc" href="#job-' + id + '" style="--sc:' + sec(j).c + '">' + thumb(id) + '<span class="jct"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="jcd">' + esc(tx(j.does)) + '</span><span class="meta">' + fcChip(j) + (anchor ? '<span class="chip play">' + ic('play') + t('j.play') + '</span>' : '') + (j.gem ? gemChip() : '') + '</span></span></a>';
 }
 
 /* ---------- views ---------- */
@@ -246,14 +248,14 @@ function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
   // The page is built in parts, so we can try other orders and layouts (LK.shownJobv(): a original, b compact, c story; the 1 2 3 in the hero).
   let back = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>', hero = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
-  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + altDots('jv', 'jvdots') + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(j.t) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
+  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + altDots('jv', 'jvdots') + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(tx(j.t)) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
   if(anchor){ const ds = daysOf(id);
-    if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : dj.t) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
-    else { const d = S.days[id]; hero += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(j.t))) + '</a></div>'; } }
+    if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : tx(dj.t)) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
+    else { const d = S.days[id]; hero += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(asJob(j)))) + '</a></div>'; } }
   hero += '</div></section>';
   facts += '<div class="facts">';
   if(anchor) facts += '<div class="fact f1">' + ic('chart') + '<b>' + t('j.pay') + '</b>' + esc(tx(j.pay)) + '<small>' + t('j.payN') + '</small></div><div class="fact f2">' + ic('clock') + '<b>' + t('j.hours') + '</b>' + esc(tx(j.hours)) + '</div><div class="fact f3">' + ic('doc') + '<b>' + t('j.need') + '</b>' + esc(tx(j.req)) + '</div>';
-  else { facts += '<div class="fact f1">' + ic('next') + '<b>' + t('j.way') + '</b>' + esc(tx(j.route)) + '</div>'; if(j.p) facts += '<div class="fact f2">' + ic('play') + '<b>' + t('j.close') + '</b><a href="#job-' + j.p + '">' + esc(N.jobs[j.p].t) + '</a>, ' + t('j.closeP') + '</div>'; }
+  else { facts += '<div class="fact f1">' + ic('next') + '<b>' + t('j.way') + '</b>' + esc(tx(j.route)) + '</div>'; if(j.p) facts += '<div class="fact f2">' + ic('play') + '<b>' + t('j.close') + '</b><a href="#job-' + j.p + '">' + esc(tx(N.jobs[j.p].t)) + '</a>, ' + t('j.closeP') + '</div>'; }
   facts += outFact(j) + '</div>';
   if(anchor){
     if(j.perk) extra += perkHTML(j.perk);
@@ -261,7 +263,7 @@ function vJob(id){
     if(j.grow) extra += growHTML(j.grow);
     routes = routesHTML(j);
     if(j.piv) piv = pivHTML(j);
-    nbs = '<section class="sec"><h2 class="h2">' + t('j.nb', esc(j.t)) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN', outWhen()) + '</p></section>';
+    nbs = '<section class="sec"><h2 class="h2">' + t('j.nb', esc(tx(j.t))) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN', outWhen()) + '</p></section>';
   }
   const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
   const v = LK.shownJobv ? LK.shownJobv() : 'a';
@@ -325,7 +327,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-rs]'
 function pivHTML(j){
   const P = j.piv;
   return '<section class="sec piv"><h2 class="h2">' + t('pv.t') + '</h2><p class="muted">' + t('pv.l', esc(tx(P.edu))) + '</p>' + (j.perk ? '<p class="pvperk">' + ic('star') + '<b>' + esc(tx(j.perk.t)) + '.</b> ' + esc(tx(j.perk.x)) + '</p>' : '') + '<div class="pivg">' + P.p.map(p => {
-    const J0 = p.to && ALL[p.to], name = p.t ? tx(p.t) : J0 ? J0.t : '';
+    const J0 = p.to && ALL[p.to], name = p.t ? tx(p.t) : J0 ? tx(J0.t) : '';
     const inner = (J0 ? thumb(p.to, 'xs') : '<span class="th xs pvx">' + ic('star') + '</span>') + '<span class="pvt"><b>' + esc(name) + '</b><small>' + esc(tx(p.x)) + '</small></span><em class="pe e' + p.e + '">' + t('pv.e' + p.e) + '</em>';
     return J0 ? '<a class="pv" href="#job-' + p.to + '">' + inner + '</a>' : '<div class="pv">' + inner + '</div>';
   }).join('') + '</div></section>';
@@ -334,12 +336,12 @@ function perkHTML(P){
   return '<section class="sec perk"><div class="pk1">' + ic('star') + '<div><h2 class="h3">' + esc(tx(P.t)) + '</h2><p>' + esc(tx(P.x)) + '</p></div></div><ul class="pkl">' + tx(P.list).map(x => '<li>' + ic('check') + esc(x) + '</li>').join('') + '</ul></section>';
 }
 function growHTML(G0){
-  return '<section class="sec grow"><h2 class="h2">' + esc(tx(G0.t)) + '</h2><p class="muted">' + esc(tx(G0.x)) + '</p><ol class="grl">' + G0.p.map(g => '<li><span class="g1">' + (g.to && ALL[g.to] ? '<a href="#job-' + g.to + '">' + thumb(g.to, 'xs') + esc(tx(g.f)) + '</a>' : '<span>' + ic('user') + esc(tx(g.f)) + '</span>') + '</span><span class="g2">' + ic('next') + esc(tx(g.y)) + '<small>' + esc(tx(g.w)) + '</small></span><span class="g3">' + ic('next') + '<b>' + esc(N.jobs.projled.t) + '</b></span></li>').join('') + '</ol></section>';
+  return '<section class="sec grow"><h2 class="h2">' + esc(tx(G0.t)) + '</h2><p class="muted">' + esc(tx(G0.x)) + '</p><ol class="grl">' + G0.p.map(g => '<li><span class="g1">' + (g.to && ALL[g.to] ? '<a href="#job-' + g.to + '">' + thumb(g.to, 'xs') + esc(tx(g.f)) + '</a>' : '<span>' + ic('user') + esc(tx(g.f)) + '</span>') + '</span><span class="g2">' + ic('next') + esc(tx(g.y)) + '<small>' + esc(tx(g.w)) + '</small></span><span class="g3">' + ic('next') + '<b>' + esc(tx(N.jobs.projled.t)) + '</b></span></li>').join('') + '</ol></section>';
 }
 function branchHTML(){
   const B0 = N.engBranches || [];
   return '<section class="sec br"><h2 class="h2">' + t('br.t') + '</h2><p class="muted">' + t('br.l') + '</p><div class="brg">' + B0.map(b => {
-    const J0 = b.job && ALL[b.job], name = J0 ? J0.t : tx(b.t), sub = J0 ? tx(J0.sub) : tx(b.sub), does = J0 ? tx(J0.does) : tx(b.does), art = J0 ? A.job(J0.art, J0.sec) : A.job(b.art, b.sec), sc = sec(J0 || b);
+    const J0 = b.job && ALL[b.job], name = J0 ? tx(J0.t) : tx(b.t), sub = J0 ? tx(J0.sub) : tx(b.sub), does = J0 ? tx(J0.does) : tx(b.does), art = J0 ? A.job(J0.art, J0.sec) : A.job(b.art, b.sec), sc = sec(J0 || b);
     const act = b.day ? '<a class="btn sm yel" href="#day-' + b.day + '">' + ic(S.days[b.day] && S.days[b.day].done ? 'check' : 'play') + t('br.play') + '</a>' : J0 ? '<a class="btn sm" href="#job-' + b.job + '">' + t('br.read') + ic('next') + '</a>' : '';
     return '<div class="brc" style="--sc:' + sc.c + ';--sd:' + sc.d + '"><span class="th">' + art + '</span><div class="brt"><b>' + esc(name) + '</b><small>' + esc(sub) + '</small><p>' + esc(does) + '</p><p class="bre">' + ic('pin') + esc(tx(b.emp)) + '</p><p class="bre">' + ic('clock') + esc(tx(b.len)) + '</p>' + act + '</div></div>';
   }).join('') + '</div></section>';
@@ -363,8 +365,8 @@ function dayState(id){ return S.days[id] || (S.days[id] = {i:0, m:{p:0,h:0,s:0},
 function meterVals(D){ const tot = Math.max(1, D.m.p + D.m.h + D.m.s); return [D.m.p / tot * 100, D.m.h / tot * 100, D.m.s / tot * 100, D.e]; }
 function vDay(id){
   const j = DJ(id), D = dayState(id), steps = N.days[id].steps, s = sec(j);
-  let h = '<a class="back" href="#job-' + dayBase(id) + '">' + ic('back') + esc(N.jobs[dayBase(id)].t) + '</a>';
-  h += '<div class="dayhead" style="--sc:' + s.c + '">' + thumb(id) + '<div><h2 class="h2">' + t('d.as', esc(j.t)) + '</h2><p class="muted">' + esc(tx(N.days[id].who)) + '</p></div></div>';
+  let h = '<a class="back" href="#job-' + dayBase(id) + '">' + ic('back') + esc(tx(N.jobs[dayBase(id)].t)) + '</a>';
+  h += '<div class="dayhead" style="--sc:' + s.c + '">' + thumb(id) + '<div><h2 class="h2">' + t('d.as', esc(asJob(j))) + '</h2><p class="muted">' + esc(tx(N.days[id].who)) + '</p></div></div>';
   h += '<div class="prog" aria-hidden="true">' + steps.map((st, i) => '<i class="' + (i < D.i ? 'd' : i === D.i ? 'c' : '') + (st.tsr ? ' tz' : '') + '"></i>').join('') + '</div>';
   const M = [['d.p', '#14b37d', 'people'], ['d.h', '#ff8a1f', 'tool'], ['d.s', '#2c62e3', 'laptop'], ['d.e', '#f5c842', 'bolt']], mv = meterVals(D);
   h += '<div class="meters" id="meters">' + M.map((m, k) => '<div class="meter">' + ic(m[2]) + '<span>' + t(m[0]) + '<b>' + Math.round(mv[k]) + '%</b></span><div class="tr"><i style="width:' + Math.max(0, Math.min(100, mv[k])) + '%;background:' + m[1] + '"></i></div></div>').join('') + '</div>';
@@ -407,7 +409,7 @@ function startGame(id, tid){
 const feelFace = v => '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="' + ['#ff8a7f', '#f5c842', '#5fe0a8'][v] + '"/><circle cx="14" cy="16" r="2.5" fill="#222"/><circle cx="26" cy="16" r="2.5" fill="#222"/><path d="' + ['M12 29 Q20 22 28 29', 'M12 26 H28', 'M11 23 Q20 33 29 23'][v] + '" stroke="#222" stroke-width="2.8" fill="none" stroke-linecap="round"/></svg>';
 function rateHTML(id){
   const j = DJ(id);
-  return '<div class="rate"><div class="rgull">' + gullSVG('proud') + '</div><h3 class="h1">' + t('d.over') + '</h3><p class="lede">' + t('d.rateQ', esc(j.t)) + '</p><div class="rbtns">' + [1, 2, 3, 4, 5].map(v => '<button type="button" class="rb r' + v + '" data-rate="' + v + '"><b>' + v + '</b>' + t('d.r' + v) + '</button>').join('') + '</div></div>';
+  return '<div class="rate"><div class="rgull">' + gullSVG('proud') + '</div><h3 class="h1">' + t('d.over') + '</h3><p class="lede">' + t('d.rateQ', esc(asJob(j))) + '</p><div class="rbtns">' + [1, 2, 3, 4, 5].map(v => '<button type="button" class="rb r' + v + '" data-rate="' + v + '"><b>' + v + '</b>' + t('d.r' + v) + '</button>').join('') + '</div></div>';
 }
 function bindDay(id){
   const stage = $('#stage'); if(!stage) return;
@@ -448,7 +450,7 @@ function ticket(id){
   const ts = N.days[id].steps.map((x, i) => x.tsr ? [N.tasters[x.tsr].n, D.pk[i]] : null).filter(Boolean);
   const F = [t('d.f0'), t('d.f1'), t('d.f2')], liked = ts.filter(x => x[1] === 2).length;
   const today = new Date(), ds = today.getDate() + '/' + (today.getMonth() + 1);
-  let h = '<div class="ticket" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="tkh"><div><small>' + t('d.tk') + '</small><b>' + t('d.tkSub', esc(j.t)) + '</b></div>' + thumb(id) + '</div><div class="tkb">';
+  let h = '<div class="ticket" style="--sc:' + s.c + ';--sd:' + s.d + '"><div class="tkh"><div><small>' + t('d.tk') + '</small><b>' + t('d.tkSub', esc(asJob(j))) + '</b></div>' + thumb(id) + '</div><div class="tkb">';
   h += '<p class="tkl">' + t('d.made') + '</p><div class="bars">' + [['d.p', mv[0], '#14b37d'], ['d.h', mv[1], '#ff8a1f'], ['d.s', mv[2], '#2c62e3']].map(m => '<div class="row"><span>' + t(m[0]) + '</span><span class="tr"><i style="width:' + m[1] + '%;background:' + m[2] + '"></i></span><span class="v">' + Math.round(m[1]) + '%</span></div>').join('') + '</div>';
   h += '<div class="rline"><span>' + t('d.eLeft') + '</span><span>' + Math.round(D.e) + '%</span></div>';
   ts.forEach(x => h += '<div class="rline"><span>' + t('d.tst', esc(tx(x[0]))) + '</span><span>' + (x[1] != null ? F[x[1]] : '–') + '</span></div>');
@@ -466,7 +468,7 @@ const DECK = (() => { const r = Object.keys(ALL); let s = 2026; for(let i = r.le
 const nextCard = () => DECK.find(id => S.sw[id] == null);
 function cardHTML(id, under){
   const j = ALL[id], s = sec(j);
-  return '<div class="card' + (under ? ' under' : '') + '" data-id="' + id + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + (under ? '' : '<span class="stamp2 y">' + t('sw.y') + '</span><span class="stamp2 n">' + t('sw.n') + '</span>') + '<div class="cart"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (j.gem ? '<span class="gemst">' + ic('star') + t('j.gem') + '</span>' : '') + A.job(j.art, j.sec) + '</div><div class="cbody"><h3>' + esc(j.t) + '</h3><div class="sub">' + esc(tx(j.sub)) + '</div><p>' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + '</div></div></div>';
+  return '<div class="card' + (under ? ' under' : '') + '" data-id="' + id + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + (under ? '' : '<span class="stamp2 y">' + t('sw.y') + '</span><span class="stamp2 n">' + t('sw.n') + '</span>') + '<div class="cart"><span class="chip sect">' + esc(tx(s.n)) + '</span>' + (j.gem ? '<span class="gemst">' + ic('star') + t('j.gem') + '</span>' : '') + A.job(j.art, j.sec) + '</div><div class="cbody"><h3>' + esc(tx(j.t)) + '</h3><div class="sub">' + esc(tx(j.sub)) + '</div><p>' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + '</div></div></div>';
 }
 function pattern(){
   const n = Object.keys(S.sw).length; if(n < 12) return null;
@@ -474,7 +476,7 @@ function pattern(){
   const l = top(S.lk), d = top(S.nk);
   let s = t('sw.p1', l ? tx(N.styleNames[l[0]]) : '...');
   if(d && (!l || d[0] !== l[0])) s += t('sw.p2', tx(N.styleNames[d[0]]));
-  const gems = topJobs(12).filter(id => S.sw[id] == null).slice(0, 2).map(id => ALL[id].t);
+  const gems = topJobs(12).filter(id => S.sw[id] == null).slice(0, 2).map(id => tx(ALL[id].t));
   return s + '.' + (gems.length ? t('sw.p3', gems.join(t('and'))) : '');
 }
 function vSwipe(){
@@ -524,7 +526,7 @@ function vHobbies(bare){
   h += N.hobbyGroups.map(g => '<div class="hg"><h3 class="h4">' + esc(tx(g.n)) + '</h3><div class="hchips">' + N.hobbies.filter(x => x.g === g.id).map(x => '<button type="button" class="hchip" data-h="' + x.id + '" aria-pressed="' + S.hob.includes(x.id) + '">' + ic(S.hob.includes(x.id) ? 'check' : 'star') + esc(tx(x.n)) + (x.joke ? ' <small>(' + t('h.joke') + ')</small>' : '') + '</button>').join('') + '</div></div>').join('');
   const sel = N.hobbies.filter(x => S.hob.includes(x.id));
   if(bare) return h;
-  h += '<div class="hres">' + (sel.length ? sel.map(x => '<div class="hcard"><h4>' + esc(tx(x.n)) + '</h4><div class="hrow"><span class="lab">' + t('h.shows') + '</span><div>' + tx(x.sk).map(s => '<span class="skill">' + esc(s) + '</span>').join('') + '</div></div><div class="lvup">' + ic('bolt') + '<p><b>' + t('h.up') + ':</b> ' + esc(tx(x.up).replace(/^(Nästa nivå|Level up): /, '')) + '</p></div><div class="hrow"><span class="lab">' + t('h.jobs') + '</span><div class="jl">' + x.jobs.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + '</div></div></div>').join('') : '<p class="muted empty">' + t('h.none') + '</p>') + '</div>';
+  h += '<div class="hres">' + (sel.length ? sel.map(x => '<div class="hcard"><h4>' + esc(tx(x.n)) + '</h4><div class="hrow"><span class="lab">' + t('h.shows') + '</span><div>' + tx(x.sk).map(s => '<span class="skill">' + esc(s) + '</span>').join('') + '</div></div><div class="lvup">' + ic('bolt') + '<p><b>' + t('h.up') + ':</b> ' + esc(tx(x.up).replace(/^(Nästa nivå|Level up): /, '')) + '</p></div><div class="hrow"><span class="lab">' + t('h.jobs') + '</span><div class="jl">' + x.jobs.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(tx(ALL[id].t)) + '</a>').join('') + '</div></div></div>').join('') : '<p class="muted empty">' + t('h.none') + '</p>') + '</div>';
   return h;
 }
 document.addEventListener('click', e => {
@@ -640,7 +642,7 @@ function nuSide(){
   if(ev < 3){ h += '<p class="muted small">' + t('nu.soN') + '</p></div>'; return h; }
   const sorted = Object.keys(S.r).sort((a, b) => S.r[b] - S.r[a]), mx = Math.max(1, ...Object.values(S.r));
   h += '<ul class="numix">' + sorted.slice(0, 3).map(L => '<li><span>' + esc(tx(N.riasec[L].n)) + '</span><span class="tr"><i style="width:' + Math.max(4, S.r[L] / mx * 100) + '%;background:' + N.riasec[L].c + '"></i></span></li>').join('') + '</ul>';
-  h += '<h4 class="nuh">' + t('nu.jobs') + '</h4><ul class="nujobs">' + topJobs(4).map(id => '<li><a href="#job-' + id + '">' + thumb(id, 'xs') + '<b>' + esc(ALL[id].t) + '</b><small>' + Math.round(fit(id) * 100) + '%</small></a></li>').join('') + '</ul>';
+  h += '<h4 class="nuh">' + t('nu.jobs') + '</h4><ul class="nujobs">' + topJobs(4).map(id => '<li><a href="#job-' + id + '">' + thumb(id, 'xs') + '<b>' + esc(tx(ALL[id].t)) + '</b><small>' + Math.round(fit(id) * 100) + '%</small></a></li>').join('') + '</ul>';
   return h + '<a class="btn sm" href="#overview">' + t('nu.all') + '</a></div>';
 }
 function reNu(){ if(V !== 'nu') return; const y = window.scrollY; $('#view').innerHTML = vNu(); window.scrollTo(0, y); if(window.nuAfter) window.nuAfter(LK.nuv || '0'); }
@@ -683,7 +685,7 @@ function famData(mode, only){
   } else if(mode === 'kind'){
     Object.keys(N.jobs).forEach(id => { (N.jobs[id].nb || []).forEach(n => link(J(id), J(n), 0)); });
     Object.keys(N.more).forEach(id => { if(N.more[id].p) link(J(id), J(N.more[id].p), 0); });
-    Object.keys(N.jobs).forEach(id => groups.push({label:N.jobs[id].t, sec:N.jobs[id].sec, jobs:[id].concat((N.jobs[id].nb || []).filter(n => J(n) != null))}));
+    Object.keys(N.jobs).forEach(id => groups.push({label:tx(N.jobs[id].t), sec:N.jobs[id].sec, jobs:[id].concat((N.jobs[id].nb || []).filter(n => J(n) != null))}));
   } else {
     Object.keys(N.sectors).forEach(sc => {
       const hub = add('s:' + sc, {k:'hub', label:tx(N.sectors[sc].n), sec:sc, area:1});
@@ -736,7 +738,7 @@ function famSVG(G, lab){
   G.nodes.forEach((n, i) => { if(n.k !== 'hub') return; const s = N.sectors[n.sec], w = Math.max(60, n.label.length * 7.6 + 22), p = P(i);
     h += '<g class="fh" data-n="' + i + '" transform="translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')" style="--sc:' + s.c + ';--sd:' + s.d + '"><rect x="' + (-w / 2) + '" y="-14" width="' + w + '" height="28" rx="14"/><text y="5">' + esc(n.label) + '</text></g>'; });
   G.nodes.forEach((n, i) => { if(n.k !== 'job') return; const j = ALL[n.id], s = sec(j), r = n.play ? 24 : 17;
-    h += '<a href="#job-' + n.id + '" class="fn' + (n.play ? ' pl' : '') + '" data-n="' + i + '" transform="translate(' + n.x.toFixed(1) + ',' + n.y.toFixed(1) + ')" style="--sc:' + s.c + ';--sd:' + s.d + '"><circle r="' + r + '"/>' + A.job(j.art, j.sec).replace('<svg ', '<svg x="' + (-r * .8) + '" y="' + (-r * .8) + '" width="' + (r * 1.6) + '" height="' + (r * 1.6) + '" ') + '<text y="' + (r + 14) + '">' + esc(j.t) + '</text></a>'; });
+    h += '<a href="#job-' + n.id + '" class="fn' + (n.play ? ' pl' : '') + '" data-n="' + i + '" transform="translate(' + n.x.toFixed(1) + ',' + n.y.toFixed(1) + ')" style="--sc:' + s.c + ';--sd:' + s.d + '"><circle r="' + r + '"/>' + A.job(j.art, j.sec).replace('<svg ', '<svg x="' + (-r * .8) + '" y="' + (-r * .8) + '" width="' + (r * 1.6) + '" height="' + (r * 1.6) + '" ') + '<text y="' + (r + 14) + '">' + esc(tx(j.t)) + '</text></a>'; });
   return h + '</g></svg>';
 }
 // Version 1 (display alternative, the 0 1 by the title): only the area graph; the groups below (by area or by
@@ -759,12 +761,12 @@ function vFam1(){
   h += '<section class="sec f1list"><div class="f1head"><h2 class="h2">' + t('f1.list') + '</h2><div class="seg">' + [['a', 'f1.byA'], ['e', 'f1.byE']].map(x => '<button type="button" data-f1l="' + x[0] + '" aria-pressed="' + (FL === x[0]) + '">' + t(x[1]) + '</button>').join('') + '</div></div><p class="muted">' + t(FL === 'a' ? 'f1.tapA' : 'f1.tapE') + '</p>';
   if(FL === 'a'){
     h += '<div class="fgroups">' + order.map(sc => { const m = Object.keys(ALL).filter(id => ALL[id].sec === sc && (!FP || N.jobs[id])); if(!m.length) return '';
-      return '<div class="fgr f1card' + (FSEL && FSEL.k === 'a' && FSEL.v === sc ? ' on' : '') + '" style="--sc:' + N.sectors[sc].c + '"><button type="button" class="f1t" data-f1a="' + sc + '"><b>' + esc(tx(N.sectors[sc].n)) + '</b><small>' + m.length + '</small></button><div class="jl">' + m.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + '</div></div>'; }).join('') + '</div>';
+      return '<div class="fgr f1card' + (FSEL && FSEL.k === 'a' && FSEL.v === sc ? ' on' : '') + '" style="--sc:' + N.sectors[sc].c + '"><button type="button" class="f1t" data-f1a="' + sc + '"><b>' + esc(tx(N.sectors[sc].n)) + '</b><small>' + m.length + '</small></button><div class="jl">' + m.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(tx(ALL[id].t)) + '</a>').join('') + '</div></div>'; }).join('') + '</div>';
   } else {
     const eg = eduGroups();
     h += order.map(sc => { const gs = eg.map((g, i) => [g, i]).filter(x => x[0].sec === sc); if(!gs.length) return '';
       return '<div class="f1sec" style="--sc:' + N.sectors[sc].c + '"><button type="button" class="f1st" data-f1a="' + sc + '" aria-pressed="' + !!(FSEL && FSEL.k === 'a' && FSEL.v === sc) + '"><i></i>' + esc(tx(N.sectors[sc].n)) + '</button><div class="f1edus">' + gs.map(x => { const g = x[0];
-        return '<button type="button" class="f1edu" data-f1e="' + x[1] + '" aria-pressed="' + !!(FSEL && FSEL.k === 'e' && FSEL.v === x[1]) + '"><b>' + esc(g.label) + '</b><span>' + g.jobs.map(id => esc(ALL[id].t)).join(' · ') + '</span>' + (g.extra.length ? '<small>' + t('f1.more', g.extra.length) + '</small>' : '') + '</button>'; }).join('') + '</div></div>'; }).join('');
+        return '<button type="button" class="f1edu" data-f1e="' + x[1] + '" aria-pressed="' + !!(FSEL && FSEL.k === 'e' && FSEL.v === x[1]) + '"><b>' + esc(g.label) + '</b><span>' + g.jobs.map(id => esc(tx(ALL[id].t))).join(' · ') + '</span>' + (g.extra.length ? '<small>' + t('f1.more', g.extra.length) + '</small>' : '') + '</button>'; }).join('') + '</div></div>'; }).join('');
   }
   return h + '</section>';
 }
@@ -814,11 +816,11 @@ function fam2Groups(eg){ // the groups below the graph, by area or education
   let h = '<section class="sec f1list"><div class="f1head"><h2 class="h2">' + t('f1.list') + '</h2><div class="seg">' + [['a', 'f1.byA'], ['e', 'f1.byE']].map(x => '<button type="button" data-f1l="' + x[0] + '" aria-pressed="' + (FL === x[0]) + '">' + t(x[1]) + '</button>').join('') + '</div></div>';
   if(FL === 'a'){
     h += '<div class="fgroups">' + order.map(sc => { const m = Object.keys(ALL).filter(id => ALL[id].sec === sc && (!FP || N.jobs[id])); if(!m.length) return '';
-      return '<div class="fgr" style="--sc:' + N.sectors[sc].c + '"><b>' + esc(tx(N.sectors[sc].n)) + ' <small class="muted">' + m.length + '</small></b><div class="jl">' + m.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + '</div></div>'; }).join('') + '</div>';
+      return '<div class="fgr" style="--sc:' + N.sectors[sc].c + '"><b>' + esc(tx(N.sectors[sc].n)) + ' <small class="muted">' + m.length + '</small></b><div class="jl">' + m.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(tx(ALL[id].t)) + '</a>').join('') + '</div></div>'; }).join('') + '</div>';
   } else {
     h += '<p class="muted">' + t('f2.tap') + '</p>' + order.map(sc => { const gs = eg.map((g, i) => [g, i]).filter(x => x[0].sec === sc); if(!gs.length) return '';
       return '<div class="f1sec" style="--sc:' + N.sectors[sc].c + '"><h3 class="f2st"><i></i>' + esc(tx(N.sectors[sc].n)) + '</h3><div class="f1edus">' + gs.map(x => { const g = x[0];
-        return '<button type="button" class="f1edu" data-f2e="' + x[1] + '" aria-pressed="' + F2.includes(x[1]) + '"><b>' + esc(g.label) + '</b><span>' + g.jobs.map(id => esc(ALL[id].t)).join(' · ') + '</span>' + (g.extra.length ? '<small>' + t('f1.more', g.extra.length) + '</small>' : '') + '</button>'; }).join('') + '</div></div>'; }).join('');
+        return '<button type="button" class="f1edu" data-f2e="' + x[1] + '" aria-pressed="' + F2.includes(x[1]) + '"><b>' + esc(g.label) + '</b><span>' + g.jobs.map(id => esc(tx(ALL[id].t))).join(' · ') + '</span>' + (g.extra.length ? '<small>' + t('f1.more', g.extra.length) + '</small>' : '') + '</button>'; }).join('') + '</div></div>'; }).join('');
   }
   return h + '</section>';
 }
@@ -865,8 +867,8 @@ function fam5G(){
 function fam5SVG(G){
   return '<svg class="fgraph g5" viewBox="0 0 ' + F5W + ' ' + F5H + '" role="img" aria-label="' + esc(t('fam.t')) + '"><g class="fe">' + G.edges.map((e, i) => '<line data-e="' + i + '"/>').join('') + '</g><g class="fnodes">' +
     G.nodes.map((n, i) => { const j = ALL[n.id], r = n.r, s = sec(j), fs = n.play ? 13 : 12;
-      return '<a href="#job-' + n.id + '" class="fn' + (n.play ? ' pl' : '') + '" data-n="' + i + '" data-job="' + n.id + '" aria-label="' + esc(j.t) + '" style="--sc:' + s.c + ';--sd:' + s.d + '"><circle r="' + r + '"/>' + A.job(j.art, j.sec).replace('<svg ', '<svg x="' + (-r * .8) + '" y="' + (-r * .8) + '" width="' + (r * 1.6) + '" height="' + (r * 1.6) + '" ') +
-        '<text style="font-size:' + fs + 'px">' + famLines(j.t).map((l, k) => '<tspan x="0" y="' + (r + 3 + fs * (.9 + k * 1.1)).toFixed(1) + '">' + esc(l) + '</tspan>').join('') + '</text></a>'; }).join('') + '</g><g class="f5top"></g></svg>';
+      return '<a href="#job-' + n.id + '" class="fn' + (n.play ? ' pl' : '') + '" data-n="' + i + '" data-job="' + n.id + '" aria-label="' + esc(tx(j.t)) + '" style="--sc:' + s.c + ';--sd:' + s.d + '"><circle r="' + r + '"/>' + A.job(j.art, j.sec).replace('<svg ', '<svg x="' + (-r * .8) + '" y="' + (-r * .8) + '" width="' + (r * 1.6) + '" height="' + (r * 1.6) + '" ') +
+        '<text style="font-size:' + fs + 'px">' + famLines(tx(j.t)).map((l, k) => '<tspan x="0" y="' + (r + 3 + fs * (.9 + k * 1.1)).toFixed(1) + '">' + esc(l) + '</tspan>').join('') + '</text></a>'; }).join('') + '</g><g class="f5top"></g></svg>';
 }
 // Where to look: the open areas when there are one or two, otherwise everything.
 function fam5View(G){
@@ -900,12 +902,12 @@ function bindFam5(svg){
   const light = el => { clear(); if(!el) return; const i = +el.dataset.n, near = [];
     el.classList.add('on'); G.edges.forEach((ed, k) => { if(ed.a !== i && ed.b !== i) return; const o = ed.a === i ? ed.b : ed.a; near.push(o); lines[k].classList.add('on'); els[o].classList.add('nb'); });
     const busy = [i].concat(near).map(k => taken[k]);
-    top.innerHTML = [i].concat(near).map(k => { const n = G.nodes[k], p = spot(n), main = k === i, fs = main ? 15 : 13, w = ALL[n.id].t.length * fs * .56 + 14, h = fs + 9, r = (n.r + 4) * to.s;
+    top.innerHTML = [i].concat(near).map(k => { const n = G.nodes[k], p = spot(n), main = k === i, fs = main ? 15 : 13, w = tx(ALL[n.id].t).length * fs * .56 + 14, h = fs + 9, r = (n.r + 4) * to.s;
       if(p[0] < 0 || p[1] < 0 || p[0] > F5W || p[1] > F5H) return ''; // zoomed out of sight
       const cx = Math.max(w / 2 + 2, Math.min(F5W - w / 2 - 2, p[0]));
       const b = [[cx - w / 2, p[1] + r], [cx - w / 2, p[1] - r - h], [p[0] + r, p[1] - h / 2], [p[0] - r - w, p[1] - h / 2]].map(q => [q[0], q[1], q[0] + w, q[1] + h]).find(q => q[0] >= 0 && q[1] >= 0 && q[2] <= F5W && q[3] <= F5H && !busy.some(x => hit(q, x)));
       if(!b && !main) return ''; const q = b || [cx - w / 2, Math.min(F5H - h, p[1] + r), 0, 0]; busy.push([q[0], q[1], q[0] + w, q[1] + h]); els[k].classList.add('pill');
-      return '<g class="' + (main ? 'main' : '') + '" transform="translate(' + q[0].toFixed(1) + ',' + q[1].toFixed(1) + ')"><rect width="' + w.toFixed(1) + '" height="' + h + '" rx="6"/><text x="' + (w / 2).toFixed(1) + '" y="' + (h / 2 + fs * .35).toFixed(1) + '" style="font-size:' + fs + 'px">' + esc(ALL[n.id].t) + '</text></g>'; }).join(''); };
+      return '<g class="' + (main ? 'main' : '') + '" transform="translate(' + q[0].toFixed(1) + ',' + q[1].toFixed(1) + ')"><rect width="' + w.toFixed(1) + '" height="' + h + '" rx="6"/><text x="' + (w / 2).toFixed(1) + '" y="' + (h / 2 + fs * .35).toFixed(1) + '" style="font-size:' + fs + 'px">' + esc(tx(ALL[n.id].t)) + '</text></g>'; }).join(''); };
   svg.addEventListener('mouseover', e => light(e.target.closest('[data-n]'))); svg.addEventListener('mouseleave', clear);
   svg.addEventListener('focusin', e => light(e.target.closest('[data-n]'))); svg.addEventListener('focusout', clear);
   const leg = $('.f3leg'); leg.addEventListener('mouseover', e => { const a = e.target.closest('[data-fj]'); light(a && svg.querySelector('[data-job="' + a.dataset.fj + '"]')); }); leg.addEventListener('mouseleave', clear);
@@ -920,7 +922,7 @@ function vFam5(){
   h += '<div class="f3grid v4"><div class="panel fwrap">' + fam5SVG(fam5G()) + '</div><aside class="f3side"><div class="f3leg" aria-label="' + esc(t('f1.areas')) + '">';
   h += order.map(sc => { const s = N.sectors[sc], on = FA.includes(sc), jobs = areaJobs(sc), pl = jobs.filter(id => N.jobs[id]), dn = pl.filter(doneOf).length;
     let r = '<div class="f3a' + (on ? ' on' : '') + '" style="--sc:' + s.c + '"><button type="button" data-f3a="' + sc + '" aria-expanded="' + on + '"><i></i><b>' + esc(tx(s.n)) + '</b>' + (pl.length ? '<small title="' + esc(t('f4.count', [dn, pl.length])) + '">' + dn + '/' + pl.length + '</small>' : '') + '</button>';
-    if(on) r += '<ul>' + jobs.map(id => { const p = N.jobs[id], d = p && doneOf(id); return '<li><a href="#job-' + id + '" data-fj="' + id + '">' + thumb(id, 'xs') + '<span>' + esc(ALL[id].t) + '</span>' + (p ? '<em class="' + (d ? 'dn' : '') + '" title="' + esc(t(d ? 'f4.done' : 'f4.todo')) + '">' + ic(d ? 'check' : 'play') + '<span class="sr">' + t(d ? 'f4.done' : 'f4.todo') + '</span></em>' : '') + '</a></li>'; }).join('') + '</ul>';
+    if(on) r += '<ul>' + jobs.map(id => { const p = N.jobs[id], d = p && doneOf(id); return '<li><a href="#job-' + id + '" data-fj="' + id + '">' + thumb(id, 'xs') + '<span>' + esc(tx(ALL[id].t)) + '</span>' + (p ? '<em class="' + (d ? 'dn' : '') + '" title="' + esc(t(d ? 'f4.done' : 'f4.todo')) + '">' + ic(d ? 'check' : 'play') + '<span class="sr">' + t(d ? 'f4.done' : 'f4.todo') + '</span></em>' : '') + '</a></li>'; }).join('') + '</ul>';
     return r + '</div>'; }).join('');
   return h + '</div><button type="button" class="f4all" data-f4all>' + t(FA.length === order.length ? 'f4.fold' : 'f4.open') + '</button><p class="f3key"><em class="dn">' + ic('check') + '</em>' + t('f4.done') + '</p><p class="f3key"><em>' + ic('play') + '</em>' + t('f4.todo') + '</p><p class="f3key"><i class="fbig"></i>' + t('fam.big') + '</p></aside></div>';
 }
@@ -939,7 +941,7 @@ function jobModal(id){
   if(!ALL[id]) return;
   closeJobModal(); S.seen[id] = 1; save();
   const m = document.createElement('div'); m.className = 'modal jobm'; m.dataset.id = id;
-  m.innerHTML = '<div class="box jobbox" role="dialog" aria-modal="true" aria-label="' + esc(ALL[id].t) + '"><button type="button" class="jobx" data-jobx aria-label="' + esc(t('f2.close')) + '">×</button>' + vJob(id) + '</div>';
+  m.innerHTML = '<div class="box jobbox" role="dialog" aria-modal="true" aria-label="' + esc(tx(ALL[id].t)) + '"><button type="button" class="jobx" data-jobx aria-label="' + esc(t('f2.close')) + '">×</button>' + vJob(id) + '</div>';
   document.body.appendChild(m); document.body.classList.add('noscroll'); bindCalc();
   m.querySelector('.jobx').focus();
 }
@@ -965,8 +967,8 @@ function vFam(){
   h += '<div class="panel fwrap">' + famSVG(G) + '</div>';
   const lg = FM === 'edu' ? [['w0', 'fam.lgE0'], ['w1', 'fam.lgE1'], ['w2', 'fam.lgE2']] : FM === 'kind' ? [['w0', 'fam.lgK']] : [['w0', 'fam.lgA'], ['wx', 'fam.lgX']];
   h += '<div class="flg">' + lg.map(l => '<span><svg viewBox="0 0 40 10" aria-hidden="true"><line class="' + l[0] + '" x1="2" y1="5" x2="38" y2="5"/></svg>' + t(l[1]) + '</span>').join('') + '<span><i class="fbig"></i>' + t('fam.big') + '</span></div>';
-  h += '<section class="sec"><h2 class="h2">' + t('fam.list') + '</h2><div class="fgroups">' + G.groups.filter(g => g.jobs.length).map(g => { const s = N.sectors[g.sec]; return '<div class="fgr" style="--sc:' + s.c + '"><b>' + esc(g.label) + '</b><div class="jl">' + g.jobs.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + (g.extra || []).map(x => '<span class="fx">' + esc(x) + '</span>').join('') + '</div></div>'; }).join('') + '</div>';
-  if(G.loose.length) h += '<h3 class="h4">' + t('fam.loose') + '</h3><p class="note">' + t('fam.looseN') + '</p><div class="jl">' + G.loose.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(ALL[id].t) + '</a>').join('') + '</div>';
+  h += '<section class="sec"><h2 class="h2">' + t('fam.list') + '</h2><div class="fgroups">' + G.groups.filter(g => g.jobs.length).map(g => { const s = N.sectors[g.sec]; return '<div class="fgr" style="--sc:' + s.c + '"><b>' + esc(g.label) + '</b><div class="jl">' + g.jobs.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(tx(ALL[id].t)) + '</a>').join('') + (g.extra || []).map(x => '<span class="fx">' + esc(x) + '</span>').join('') + '</div></div>'; }).join('') + '</div>';
+  if(G.loose.length) h += '<h3 class="h4">' + t('fam.loose') + '</h3><p class="note">' + t('fam.looseN') + '</p><div class="jl">' + G.loose.map(id => '<a href="#job-' + id + '">' + thumb(id, 'xs') + esc(tx(ALL[id].t)) + '</a>').join('') + '</div>';
   return h + '</section>';
 }
 function reFam(){ const y = window.scrollY; $('#view').innerHTML = xtabs('familjer') + vFam(); bindFam(); window.scrollTo(0, y); }
@@ -1040,7 +1042,7 @@ function vTop1(){
   h += '<div class="t1bar"><span class="lab">' + t('t1.areas') + '</span><div class="t1areas"><button type="button" data-oa=""' + (OA.length ? '' : ' aria-pressed="true"') + '>' + t('t1.allA') + '</button>' + order.map(sc => '<button type="button" data-oa="' + sc + '" aria-pressed="' + OA.includes(sc) + '" style="--sc:' + N.sectors[sc].c + '"><i></i>' + esc(tx(N.sectors[sc].n)) + '</button>').join('') + '</div></div>';
   h += '<div class="t1bar"><span class="lab">' + t('t1.sort') + '</span><div class="seg t1sort">' + [['fit', 't1.sFit'], ['area', 't1.sArea'], ['edu', 't1.sEdu']].map(x => '<button type="button" data-og="' + x[0] + '" aria-pressed="' + (OG === x[0]) + '">' + t(x[1]) + '</button>').join('') + '</div></div>';
   const row = id => { const j = ALL[id], f = Math.round(fit(id) * 100), s = N.sectors[j.sec];
-    return '<li class="t1row" style="--sc:' + s.c + '">' + pinBtn(id) + '<a class="orow" href="#job-' + id + '">' + thumb(id, 'xs') + '<span class="ot"><b>' + esc(j.t) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="chips">' + ochips(id) + '</span></span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '</span></a></li>'; };
+    return '<li class="t1row" style="--sc:' + s.c + '">' + pinBtn(id) + '<a class="orow" href="#job-' + id + '">' + thumb(id, 'xs') + '<span class="ot"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="chips">' + ochips(id) + '</span></span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '</span></a></li>'; };
   const block = (title, sc, ids2, cls) => ids2.length ? '<section class="t1grp ' + (cls || '') + '"' + (sc ? ' style="--sc:' + N.sectors[sc].c + '"' : '') + '><h3 class="h4">' + title + ' <small>' + ids2.length + '</small></h3><ul class="t1list">' + ids2.map(row).join('') + '</ul></section>' : '';
   h += '<p class="note">' + t('o.help') + '</p>';
   // your stars first (unless you are already looking at only them)
@@ -1068,7 +1070,7 @@ function vOver(){
   const vis = id => S.seen[id] || doneOf(id);
   const F = {all:() => true, ns:id => S.sw[id] == null, lk:id => S.sw[id] === 1, pa:id => S.sw[id] === 0, vi:id => vis(id), nv:id => !vis(id), pl:id => !!N.jobs[id]};
   let list = ids.filter(F[OF] || F.all);
-  list.sort(OS === 'az' ? (a, b) => ALL[a].t.localeCompare(ALL[b].t, 'sv') : (a, b) => fit(b) - fit(a));
+  list.sort(OS === 'az' ? (a, b) => tx(ALL[a].t).localeCompare(tx(ALL[b].t), LANG) : (a, b) => fit(b) - fit(a));
   let h = ptitle(t('o.t'), t('o.l'), altDots('top', 'nudots'));
   h += '<div class="ostats">' + t('o.stats', [swN, ids.length, dN, Object.keys(N.days).length, vN]) + '</div>';
   h += '<div class="ofilt"><div class="chips scr">' + ['all', 'ns', 'lk', 'pa', 'vi', 'nv', 'pl'].map(k => '<button type="button" class="chip pk' + (OF === k ? ' on' : '') + '" data-of="' + k + '">' + t('o.' + k) + ' <small>' + ids.filter(F[k]).length + '</small></button>').join('') + '</div><label class="osort"><span>' + t('o.sort') + '</span><select id="osort"><option value="fit"' + (OS === 'fit' ? ' selected' : '') + '>' + t('o.sFit') + '</option><option value="az"' + (OS === 'az' ? ' selected' : '') + '>' + t('o.sAz') + '</option></select></label></div>';
@@ -1076,7 +1078,7 @@ function vOver(){
     const chips = [(sw === 1 ? '<span class="chip st y">' + ic('heart') + t('o.y') + '</span>' : sw === 0 ? '<span class="chip st n">' + ic('x') + t('o.n') + '</span>' : '<span class="chip st x">' + t('o.x') + '</span>'),
       (dn ? '<span class="chip st d">' + ic('check') + t('o.day') + (rt ? ' · ' + '<span class="stars">' + '★'.repeat(rt) + '<span>' + '★'.repeat(5 - rt) + '</span></span>' : '') + '</span>' : S.seen[id] ? '<span class="chip st v">' + ic('eye') + t('o.seen') + '</span>' : ''),
       (N.jobs[id] && !dn ? '<span class="chip play">' + ic('play') + t('j.play') + '</span>' : ''), (j.gem ? gemChip() : '')].join('');
-    return '<li><a class="orow" href="#job-' + id + '">' + thumb(id) + '<span class="ot"><b>' + esc(j.t) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="chips">' + chips + '</span></span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '<em>' + t('o.fit') + '</em></span></a></li>'; }).join('') : '<li class="muted empty">' + t('o.empty') + '</li>') + '</ul>';
+    return '<li><a class="orow" href="#job-' + id + '">' + thumb(id) + '<span class="ot"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="chips">' + chips + '</span></span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '<em>' + t('o.fit') + '</em></span></a></li>'; }).join('') : '<li class="muted empty">' + t('o.empty') + '</li>') + '</ul>';
   return h;
 }
 document.addEventListener('click', e => { if(V !== 'overview') return; const b = e.target.closest('[data-of]'); if(b){ OF = b.dataset.of; reOver(); } });
@@ -1089,7 +1091,7 @@ function sideHTML(big){
   const who = '<div class="pname"><h2 class="h2">' + esc(S.name || 'Gösta') + '</h2><button type="button" class="btn sm" data-rename>' + t('prof.rename') + '</button></div><div class="lvl">' + t('p.lvl', [l + 1, tx(N.levels[l])]) + '</div><div class="xp"><i style="width:' + pct + '%"></i></div><div class="small muted">' + (nxt ? t('p.next', nxt - S.xp) + (l < 2 ? t('p.adult') : '') : t('p.max')) + '</div>';
   const gear = '<h3 class="h4">' + t('p.gear') + '</h3><div class="ward">' + S.gear.filter(g => N.gear[g]).map(g => '<button type="button" data-gear="' + g + '" aria-pressed="' + (S.eq[N.gear[g].slot] === g) + '">' + esc(tx(N.gear[g].n)) + '</button>').join('') + '</div><p class="note">' + t('p.gearN') + '</p>';
   const badges = '<h3 class="h4">' + t('prof.badges') + ' <small class="muted">' + t('p.badgesN', [S.badges.length, N.badges.length]) + '</small></h3><div class="badges">' + N.badges.map(b => '<span class="bdg" title="' + esc(tx(b.d)) + '">' + badgeHTML(b, S.badges.includes(b.id)) + '<small>' + esc(tx(b.n)) + '</small></span>').join('') + '</div>';
-  const lit = '<h3 class="h4">' + t('p.lit') + '</h3>' + (evidence() >= 5 ? '<ul class="toplist">' + topJobs(5).map(id => '<li><a href="#job-' + id + '">' + thumb(id, 'xs') + '<b>' + esc(ALL[id].t) + '</b><small>' + Math.round(fit(id) * 100) + '%</small></a></li>').join('') + '</ul>' : '<p class="small muted">' + t('p.litN') + '</p>');
+  const lit = '<h3 class="h4">' + t('p.lit') + '</h3>' + (evidence() >= 5 ? '<ul class="toplist">' + topJobs(5).map(id => '<li><a href="#job-' + id + '">' + thumb(id, 'xs') + '<b>' + esc(tx(ALL[id].t)) + '</b><small>' + Math.round(fit(id) * 100) + '%</small></a></li>').join('') + '</ul>' : '<p class="small muted">' + t('p.litN') + '</p>');
   if(!big) return fig + who + gear + badges + lit;
   return '<div class="ptitle"><h1 class="h2">' + t('nav.pet') + '</h1><p>' + (LANG === 'sv' ? 'Den växer med allt du testar. Tryck på den om du vågar.' : 'It grows with everything you try. Poke it if you dare.') + '</p></div><div class="pp"><div class="pp-l">' + fig + '<div class="ppcard">' + who + '</div></div><div class="pp-r"><section class="ppcard">' + gear + '</section><section class="ppcard">' + badges + '</section><section class="ppcard">' + lit + '</section></div></div>';
 }

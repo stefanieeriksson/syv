@@ -93,6 +93,10 @@ for (const id of ids) {
     if (!worldHob.has(h)) err(`${at}: hobby "${h}" does not exist in content/world/hobbies.json`);
     if (a.indexOf(h) !== i) err(`${at}: hobby "${h}" is listed twice`);
   });
+  // titles are texts too: plain text would show Swedish to English players
+  const title = (t, k) => (t && typeof t === 'object' && t.sv && t.en) || warn(`${at}: ${k} is Swedish only, so English players see Swedish (use {"sv": "...", "en": "..."})`);
+  if (has(p, 't')) title(p.t, '"t"');
+  Object.entries(p.branchDays || {}).forEach(([d, b]) => title(b.t, `branchDays.${d}.t`));
   walk(p, at);
 
   // the files this profession declares, and nothing else

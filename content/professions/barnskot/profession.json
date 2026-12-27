@@ -1,6 +1,6 @@
 {
   "playable": true,
-  "t": "Barnskötare",
+  "t": {"sv": "Barnskötare", "en": "Childcare worker"},
   "sec": "skola",
   "art": "barnskot",
   "sub": {"sv": "På förskolan", "en": "At preschool"},
