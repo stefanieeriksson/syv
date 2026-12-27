@@ -127,7 +127,7 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
   two decimals, as UHR publishes them.
 - **Meritvärde**: the calculator is its own site, https://meritvarde.nu. The meritvärde box in every version of Vägen dit links to it
   in a new tab (`mvLink` in `js/gap.js`). The old page here (`#merit`) was removed on 27 Dec 2026; `S.gy` / `S.gy11` are retired: don't reuse them.
-- Settings → "Visa visningsalternativ" (`nh.alts`, '0' = hidden; shown by default) hides every picker
+- Settings → "Visa visningsalternativ" (`nh.alts`, '1' shown, '0' hidden; not set: shown on the preview and locally, hidden on the live site) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
   `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only
 (`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.

@@ -1,6 +1,6 @@
 // js/look.js: the display alternatives we are trying out: the look (skin, css/themes.css), the welcome page variant and the job page layout.
 // Runs first (js/boot.js), before the content loads, so the skin is on the page from the start. Fills window.LOOK.
-// Saved in localStorage: nh.alts ('0' = the A B C D / 1 2 3 pickers are hidden; shown by default), nh.skin (skin id),
+// Saved in localStorage: nh.alts ('1' / '0' = the A B C D / 1 2 3 pickers are shown / hidden; not set: shown on the preview and locally, hidden on the live site), nh.skin (skin id),
 // nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant), nh.famv (Yrkesfamiljer), nh.topv (Översikt), nh.wayv (Vägen dit). What is picked always applies; hiding the pickers keeps it.
 // (nh.test, the old Test mode switch, is retired: nothing reads it.)
 (function () {
@@ -57,10 +57,10 @@
     topvs: TOPVS,
     topv: TOPVS.includes(get('nh.topv', '')) ? get('nh.topv', '') : '1',
     setTopv(id) { if (!TOPVS.includes(id)) return; L.topv = id; put('nh.topv', id); },
-    alts: get('nh.alts', '') !== '0',
+    alts: (get('nh.alts', '') || (/^(preview--|localhost$|127\.0\.0\.1$)/.test(location.hostname) ? '1' : '0')) === '1',
     skin: SKINS.includes(get('nh.skin', '')) ? get('nh.skin', '') : 'original',
     welcome: WELCOMES.includes(get('nh.wel', '')) ? get('nh.wel', '') : 'steg',
-    setAlts(on) { L.alts = !!on; put('nh.alts', on ? null : '0'); apply(); },
+    setAlts(on) { L.alts = !!on; put('nh.alts', on ? '1' : '0'); apply(); },
     setSkin(id) { if (!SKINS.includes(id)) return; L.skin = id; put('nh.skin', id); apply(); },
     setWelcome(id) { if (!WELCOMES.includes(id)) return; L.welcome = id; put('nh.wel', id); },
     shownWelcome() { return L.welcome; }
