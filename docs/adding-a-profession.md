@@ -80,7 +80,6 @@ at the end of [profession-schema.md](profession-schema.md); the easiest way is t
 ```
 node tools/check.js          # a few seconds: every id exists, every text has both languages
 tools/serve.sh               # then open http://localhost:8000 and look at the page
-python3 tests/smoke.py       # a few minutes: opens every page and plays every day
 ```
 
 `check.js` names the file and the field for each problem, e.g.

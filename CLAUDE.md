@@ -135,12 +135,11 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 (`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.
 Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can change it.
 
-## The revamp (try/revamp, Dec 2026)
+## The revamp (merged into `main` 27 Dec 2026)
 
-Work in progress on the `try/revamp` branch, shown on the preview only: Settings and the display alternatives, the skins and the
+Built on the `try/revamp` branch: Settings and the display alternatives, the skins and the
 welcome page (step 1); a new navigation KOMPASS (was Om mig: scenarios, hobbies and "later on" on one page) / UTFORSKA
 (Yrkesfamiljer, Svep) / ÖVERSIKT (Overview in English; was Min matchning) / VÄGEN DIT (step 2; the map goes); real admission cut-offs from UHR in Vägen dit (step 3).
-It goes to `main` only when Stefanie says so.
 
 ## Where this is heading
 

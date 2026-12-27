@@ -105,7 +105,7 @@ tools/
 tests/
   smoke.py              Opens every page and plays every day in headless Chromium; runs check.js first.
 netlify.toml            How Netlify publishes: copies index.html, css/, js/ and content/ into dist/.
-.github/workflows/check.yml   Runs check.js and smoke.py on every push and pull request.
+.github/workflows/check.yml   Runs check.js on pushes to main and on pull requests (not the smoke test).
 ```
 
 ## How loading works
@@ -217,7 +217,7 @@ for drag and drop (tap-to-place stays as the fallback) and are listed in `DNDG` 
 
 ## Recipes
 
-Run `node tools/check.js` and `python3 tests/smoke.py` after each. The full, plain-language version of the
+Run `node tools/check.js` after each (the smoke test only with Stefanie's permission). The full, plain-language version of the
 profession recipes is [docs/adding-a-profession.md](docs/adding-a-profession.md).
 
 **Add a neighbour job** (content only): a new folder `content/professions/<new id>/` with a `profession.json`
@@ -251,6 +251,6 @@ create `content/world/<key>.json`.
 ## Tests
 
 - `node tools/check.js`: the content files, their links and languages. Fast; run it after every content edit.
-- `python3 tests/smoke.py` (about 2–3 minutes; `--quick` plays only one day): every view, workplace and job page
+- `python3 tests/smoke.py`, only with Stefanie's permission (about 2–3 minutes; `--quick` plays only one day): every view, workplace and job page
   (Swedish and English), and every day played to the ticket, starting each
   taster's game. Fails on any page error, console error or "undefined"/"NaN" shown as text.
