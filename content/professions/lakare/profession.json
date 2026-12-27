@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Läkare",
+  "t": {"sv": "Läkare", "en": "Doctor"},
   "sec": "vard",
   "art": "lakare",
-  "sub": {"sv": "Doktor", "en": "Doctor"},
+  "sub": {"sv": "Doktor", "en": "Physician"},
   "r": "ISR",
   "s": ["people", "ideas", "moving"],
   "gear": "stetho",

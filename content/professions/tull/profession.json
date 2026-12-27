@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Tulltjänsteman",
+  "t": {"sv": "Tulltjänsteman", "en": "Customs officer"},
   "sec": "trygg",
   "p": "polis",
   "r": "RCE",
   "s": ["people", "things", "outdoor"],
   "fc": "cloud",
-  "sub": {"sv": "Koll i hamnen", "en": "Customs officer"},
+  "sub": {"sv": "Koll i hamnen", "en": "Eyes on the port"},
   "does": {
     "sv": "Kontrollera varor och resenärer i hamnen. Hundar, scanners och näsa för historier som inte går ihop.",
     "en": "Check goods and travellers at the port. Dogs, scanners and a nose for stories that don't add up."

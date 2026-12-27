@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "UX-researcher",
+  "t": {"sv": "UX-researcher", "en": "UX researcher"},
   "sec": "forsk",
   "p": "beteende",
   "r": "IAS",
   "s": ["people", "ideas", "desk"],
   "fc": "cloud",
-  "sub": {"sv": "Varför fastnar folk i appen?", "en": "User experience researcher"},
+  "sub": {"sv": "Varför fastnar folk i appen?", "en": "Why do people get stuck in the app?"},
   "does": {
     "sv": "Titta på när folk använder en app, hitta var de fastnar och övertyga teamet att fixa det.",
     "en": "Watch people use an app, find where they get stuck, and convince the team to fix it."

@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Automationstekniker",
+  "t": {"sv": "Automationstekniker", "en": "Automation technician"},
   "sec": "teknik",
   "p": "ingenjor",
   "r": "RIC",
   "s": ["things", "moving"],
   "fc": "sun",
-  "sub": {"sv": "Robotarnas bästa vän", "en": "Automation technician"},
+  "sub": {"sv": "Robotarnas bästa vän", "en": "The robots' best friend"},
   "does": {
     "sv": "Programmera och laga robotarna som bygger bilar. När linan stannar tittar alla på dig.",
     "en": "Program and fix the robots that build cars. When the line stops, everyone looks at you."

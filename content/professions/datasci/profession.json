@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Data scientist",
+  "t": {"sv": "Data scientist", "en": "Data scientist"},
   "sec": "teknik",
   "r": "IC",
   "s": ["data", "desk", "ideas"],
   "fc": "cloud",
   "gem": 1,
-  "sub": {"sv": "Mönster i enorma datamängder", "en": "Data scientist"},
+  "sub": {"sv": "Mönster i enorma datamängder", "en": "Patterns in huge data sets"},
   "does": {
     "sv": "Hitta mönster i jättestora datamängder, t.ex. hur självkörande bilar ser vägen.",
     "en": "Find patterns in huge data sets, like how self-driving cars see the road."

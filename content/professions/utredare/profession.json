@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Utredare",
+  "t": {"sv": "Utredare", "en": "Policy analyst"},
   "sec": "forsk",
   "p": "beteende",
   "r": "IC",
   "s": ["data", "desk", "ideas"],
   "fc": "cloud",
-  "sub": {"sv": "Svaret politikerna behöver", "en": "Policy analyst"},
+  "sub": {"sv": "Svaret politikerna behöver", "en": "The answer politicians need"},
   "does": {
     "sv": "Gräv i en fråga åt staden eller en myndighet och skriv rapporten som avgör vad som händer.",
     "en": "Dig into a question for the city or an agency and write the report that decides what happens."

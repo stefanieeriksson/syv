@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Lärare i fritidshem",
+  "t": {"sv": "Lärare i fritidshem", "en": "After-school teacher"},
   "sec": "skola",
   "p": "larare",
   "r": "SA",
   "s": ["people", "moving", "outdoor"],
   "fc": "sun",
-  "sub": {"sv": "Eftermiddagarna på lågstadiet", "en": "After-school teacher"},
+  "sub": {"sv": "Eftermiddagarna på lågstadiet", "en": "Afternoons at primary school"},
   "does": {
     "sv": "Styr eftermiddagarna för 6–12-åringar: lekar, projekt, bråk och mellanmål.",
     "en": "Run the afternoons for 6–12-year-olds: games, projects, fights and snacks."

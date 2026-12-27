@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Studie- och yrkesvägledare",
+  "t": {"sv": "Studie- och yrkesvägledare", "en": "Career counsellor"},
   "sec": "skola",
   "p": "larare",
   "r": "SE",
   "s": ["people"],
   "fc": "cloud",
-  "sub": {"sv": "SYV", "en": "Career counsellor"},
+  "sub": {"sv": "SYV", "en": "Helps you choose a career"},
   "does": {
     "sv": "Hjälpa elever lista ut vad som kommer sen. (Ja, som personen som kanske visar dig det här.)",
     "en": "Help students work out what comes next. (Yes, like the person who might show you this.)"

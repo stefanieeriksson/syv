@@ -1,6 +1,6 @@
 {
   "playable": true,
-  "t": "Projektledare",
+  "t": {"sv": "Projektledare", "en": "Project manager"},
   "sec": "pengar",
   "art": "projled",
   "sub": {"sv": "Får saker att hända – i tid", "en": "Makes things happen, on time"},

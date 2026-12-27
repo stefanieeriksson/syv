@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Kurator",
+  "t": {"sv": "Kurator", "en": "School or hospital counsellor"},
   "sec": "social",
   "p": "socionom",
   "r": "S",
   "s": ["people"],
   "fc": "cloud",
-  "sub": {"sv": "Den man pratar med", "en": "School or hospital counsellor"},
+  "sub": {"sv": "Den man pratar med", "en": "The one you talk to"},
   "does": {
     "sv": "Personen elever och patienter pratar med när det känns tungt.",
     "en": "The person students and patients talk to when things are heavy."

@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Kriminaltekniker",
+  "t": {"sv": "Kriminaltekniker", "en": "Crime scene investigator"},
   "sec": "trygg",
   "p": "polis",
   "r": "IR",
   "s": ["things", "data"],
   "fc": "crowded",
-  "sub": {"sv": "Spåren på brottsplatsen", "en": "Crime scene investigator"},
+  "sub": {"sv": "Spåren på brottsplatsen", "en": "The traces at the crime scene"},
   "does": {
     "sv": "Säkra och analysera spår på brottsplatser. Långsamt, noggrant, viktigt.",
     "en": "Collect and analyse traces at crime scenes. Slow, careful, important."

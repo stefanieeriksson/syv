@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Medicinteknisk ingenjör",
+  "t": {"sv": "Medicinteknisk ingenjör", "en": "Medical device engineer"},
   "sec": "teknik",
   "p": "lakare",
   "r": "RIC",
   "s": ["things", "moving"],
   "fc": "sun",
-  "sub": {"sv": "Sjukhusets maskiner", "en": "Medical device engineer"},
+  "sub": {"sv": "Sjukhusets maskiner", "en": "The hospital's machines"},
   "does": {
     "sv": "Håller sjukhusets maskiner vid liv: respiratorer, röntgen, pumpar.",
     "en": "Keep the hospital's machines alive: ventilators, scanners, pumps."

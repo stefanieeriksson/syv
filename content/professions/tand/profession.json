@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Tandhygienist",
+  "t": {"sv": "Tandhygienist", "en": "Dental hygienist"},
   "sec": "vard",
   "r": "SR",
   "s": ["people", "things"],
   "fc": "sun",
   "gem": 1,
-  "sub": {"sv": "Rena tänder", "en": "Dental hygienist"},
+  "sub": {"sv": "Rena tänder", "en": "Clean teeth"},
   "does": {
     "sv": "Rengör tänder, upptäck problem tidigt och håll tandtrådsföreläsningen.",
     "en": "Clean teeth, spot problems early and give the floss lecture."

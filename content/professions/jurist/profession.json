@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Jurist",
+  "t": {"sv": "Jurist", "en": "Lawyer"},
   "sec": "trygg",
   "art": "jurist",
-  "sub": {"sv": "Tingsnotarie, advokat, bolagsjurist…", "en": "Court clerk, lawyer, in-house counsel…"},
+  "sub": {"sv": "Tingsnotarie, advokat, bolagsjurist…", "en": "Court clerk, advocate, in-house counsel…"},
   "r": "EIC",
   "s": ["people", "desk", "ideas"],
   "gear": "gavel",

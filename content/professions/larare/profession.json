@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Lärare",
+  "t": {"sv": "Lärare", "en": "Teacher"},
   "sec": "skola",
   "art": "larare",
-  "sub": {"sv": "Lärare på gymnasiet", "en": "Teacher (upper secondary)"},
+  "sub": {"sv": "Lärare på gymnasiet", "en": "At upper secondary school"},
   "r": "SAE",
   "s": ["people", "ideas", "moving"],
   "gear": "glasses",

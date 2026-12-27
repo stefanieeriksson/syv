@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Brandman",
+  "t": {"sv": "Brandman", "en": "Firefighter"},
   "sec": "trygg",
   "r": "RS",
   "s": ["moving", "outdoor", "people"],
   "fc": "crowded",
   "gem": 1,
-  "sub": {"sv": "Mest räddning, lite eld", "en": "Firefighter"},
+  "sub": {"sv": "Mest räddning, lite eld", "en": "Mostly rescues, a little fire"},
   "does": {
     "sv": "Bränder, ja – men mest trafikolyckor, räddningar och att lära ut brandsäkerhet.",
     "en": "Fires, yes, but mostly traffic accidents, rescues and teaching fire safety."

@@ -133,7 +133,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 | `days` | id (a job id or a dayJob id) → `{who, steps: [...]}`. |
 | `tasters` | id → `{g: engine, n: name, conn: how it connects to your life, how: instructions, pro: what a pro would do, …engine settings}`. |
 
-**A playable job** (`NS.jobs[id]`, from `content/professions/<id>/profession.json` with `"playable": true`): `t` title (Swedish, used in both languages), `sub` subtitle, `sec` sector,
+**A playable job** (`NS.jobs[id]`, from `content/professions/<id>/profession.json` with `"playable": true`): `t` title, `sub` subtitle, `sec` sector,
 `art` sticker id (defaults to the job id), `r` RIASEC code (e.g. "SAE"), `s` work styles, `gear` the gull's gear for
 this job, `fc` outlook (sun/cloud/crowded, placeholder), `does`, `pay`, `hours`, `req` (placeholders), `routes` study routes `[{k: route type, stops: [{y: year, l, gate, sc}], endB}]`,
 `nb` neighbour job ids, `cut` an example admission cut-off `{n, v}` (placeholder) for the calculator, `nocalc` hide

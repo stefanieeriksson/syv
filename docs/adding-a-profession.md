@@ -38,7 +38,7 @@ points at it.
 1. **Pick an id**: short, lower-case letters and digits only, not already used (look in
    `content/professions/index.json`). For example `farmaceut`. It can never change later.
 2. **Make the folder** `content/professions/farmaceut/` and copy `docs/profession-template/profession.json` into it.
-3. **Fill it in**: the title `t` (Swedish), `sub`, `does`, `route`, the sector `sec`, the parent job `p` (the
+3. **Fill it in**: the title `t` (both languages), `sub`, `does`, `route`, the sector `sec`, the parent job `p` (the
    playable job it sits next to), RIASEC `r`, work styles `s`, outlook `fc`, and at least one workplace.
    [profession-schema.md](profession-schema.md) lists the allowed values.
 4. **List the id** in `content/professions/index.json`, at the end of the list (inside the brackets, with a comma

@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Polis",
+  "t": {"sv": "Polis", "en": "Police officer"},
   "sec": "trygg",
   "art": "polis",
-  "sub": {"sv": "Polis i yttre tjänst", "en": "Police officer"},
+  "sub": {"sv": "Polis i yttre tjänst", "en": "On patrol"},
   "r": "SRE",
   "s": ["people", "moving", "outdoor"],
   "gear": "cap",

@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Kriminalvårdare",
+  "t": {"sv": "Kriminalvårdare", "en": "Prison and probation officer"},
   "sec": "trygg",
   "p": "polis",
   "r": "SE",
   "s": ["people", "moving"],
   "fc": "sun",
-  "sub": {"sv": "Häkte och frivård", "en": "Prison and probation officer"},
+  "sub": {"sv": "Häkte och frivård", "en": "Custody and probation"},
   "does": {
     "sv": "Håll en anstalt trygg och hjälp de som sitter där att bli redo för livet utanför.",
     "en": "Keep a facility safe and help people inside get ready for life outside."

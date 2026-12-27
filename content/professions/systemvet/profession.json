@@ -1,6 +1,6 @@
 {
   "playable": true,
-  "t": "Systemvetare",
+  "t": {"sv": "Systemvetare", "en": "Systems analyst"},
   "sec": "teknik",
   "art": "systemvet",
   "sub": {"sv": "Bron mellan folk och IT", "en": "The bridge between people and IT"},

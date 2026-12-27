@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Molekylärbiolog",
+  "t": {"sv": "Molekylärbiolog", "en": "Molecular biologist"},
   "sec": "forsk",
   "r": "I",
   "s": ["things", "data", "ideas"],
   "fc": "cloud",
   "gem": 1,
-  "sub": {"sv": "Biologin bakom nya mediciner", "en": "Molecular biologist"},
+  "sub": {"sv": "Biologin bakom nya mediciner", "en": "The biology behind new medicines"},
   "does": {
     "sv": "Jobba med biologin bakom nya mediciner i ett forskningslabb.",
     "en": "Work on the biology behind new medicines in a research lab."

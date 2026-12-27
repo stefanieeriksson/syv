@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Spelljuddesigner",
+  "t": {"sv": "Spelljuddesigner", "en": "Game sound designer"},
   "sec": "kultur",
   "r": "AR",
   "s": ["ideas", "desk"],
   "fc": "crowded",
   "gem": 1,
-  "sub": {"sv": "Ljudet i spelet", "en": "Game sound designer"},
+  "sub": {"sv": "Ljudet i spelet", "en": "The sound in the game"},
   "does": {
     "sv": "Gör fotstegen, explosionerna och musiken som får ett spel att kännas levande.",
     "en": "Make the footsteps, explosions and music that make a game feel alive."

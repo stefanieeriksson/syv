@@ -1,12 +1,12 @@
 {
   "playable": false,
-  "t": "Psykolog",
+  "t": {"sv": "Psykolog", "en": "Psychologist"},
   "sec": "forsk",
   "p": "beteende",
   "r": "SI",
   "s": ["people", "ideas"],
   "fc": "sun",
-  "sub": {"sv": "Samtal som hjälper", "en": "Psychologist"},
+  "sub": {"sv": "Samtal som hjälper", "en": "Conversations that help"},
   "does": {
     "sv": "Bedöm och behandla psykisk ohälsa genom samtal och metod.",
     "en": "Assess and treat mental health problems through conversation and method."

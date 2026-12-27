@@ -1,9 +1,9 @@
 {
   "playable": true,
-  "t": "Socionom",
+  "t": {"sv": "Socionom", "en": "Social worker"},
   "sec": "social",
   "art": "socionom",
-  "sub": {"sv": "Socialsekreterare och mycket mer", "en": "Social worker and much more"},
+  "sub": {"sv": "Socialsekreterare och mycket mer", "en": "Social services and much more"},
   "r": "SEC",
   "s": ["people", "desk", "ideas"],
   "gear": "lanyard",
