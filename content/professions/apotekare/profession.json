@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Apotekare",
-  "sub": {
-    "sv": "Läkemedelsexperten, sista kontrollen",
-    "en": "Pharmacist"
-  },
+  "t": {"sv": "Apotekare", "en": "Pharmacist"},
+  "sub": {"sv": "Läkemedelsexperten, sista kontrollen", "en": "The medicine expert, the final check"},
   "sec": "vard",
   "r": "ICS",
   "s": [

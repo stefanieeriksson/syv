@@ -1,10 +1,7 @@
 {
   "playable": false,
-  "t": "Lantmätare",
-  "sub": {
-    "sv": "Vet var gränsen går",
-    "en": "Land surveyor"
-  },
+  "t": {"sv": "Lantmätare", "en": "Land surveyor"},
+  "sub": {"sv": "Vet var gränsen går", "en": "Knows where the border goes"},
   "sec": "teknik",
   "r": "RIC",
   "s": [

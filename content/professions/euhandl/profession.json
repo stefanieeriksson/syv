@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "EU-handläggare",
-  "sub": {
-    "sv": "Där Bryssel möter Göteborg",
-    "en": "Where Brussels meets Gothenburg"
-  },
+  "t": {"sv": "EU-handläggare", "en": "EU project officer"},
+  "sub": {"sv": "Där Bryssel möter Göteborg", "en": "Where Brussels meets Gothenburg"},
   "sec": "social",
   "r": "CEI",
   "s": [

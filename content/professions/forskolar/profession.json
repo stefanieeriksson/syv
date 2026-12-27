@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Förskollärare",
-  "sub": {
-    "sv": "Undervisning som ser ut som lek",
-    "en": "Preschool teacher"
-  },
+  "t": {"sv": "Förskollärare", "en": "Preschool teacher"},
+  "sub": {"sv": "Undervisning som ser ut som lek", "en": "Teaching that looks like play"},
   "sec": "skola",
   "r": "SAI",
   "s": [

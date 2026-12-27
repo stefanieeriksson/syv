@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Journalist",
-  "sub": {
-    "sv": "Granskar makten och berättar vad som händer",
-    "en": "Journalist"
-  },
+  "t": {"sv": "Journalist", "en": "Journalist"},
+  "sub": {"sv": "Granskar makten och berättar vad som händer", "en": "Holds power to account and tells the story"},
   "sec": "kultur",
   "r": "AIS",
   "s": [

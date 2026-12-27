@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Veterinär",
-  "sub": {
-    "sv": "Läkare för djur",
-    "en": "Vet"
-  },
+  "t": {"sv": "Veterinär", "en": "Vet"},
+  "sub": {"sv": "Läkare för djur", "en": "A doctor for animals"},
   "sec": "hav",
   "r": "IRS",
   "s": [

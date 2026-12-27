@@ -1,10 +1,7 @@
 {
   "playable": false,
-  "t": "Receptarie",
-  "sub": {
-    "sv": "Recepten i disken",
-    "en": "Prescriptionist"
-  },
+  "t": {"sv": "Receptarie", "en": "Dispensing pharmacist"},
+  "sub": {"sv": "Recepten i disken", "en": "Prescriptions at the counter"},
   "sec": "vard",
   "r": "CSI",
   "s": [

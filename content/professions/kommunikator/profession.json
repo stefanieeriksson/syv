@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Kommunikatör",
-  "sub": {
-    "sv": "Ser till att rätt folk hör rätt sak",
-    "en": "Communications officer"
-  },
+  "t": {"sv": "Kommunikatör", "en": "Communications officer"},
+  "sub": {"sv": "Ser till att rätt folk hör rätt sak", "en": "Gets the right message to the right people"},
   "sec": "kultur",
   "r": "AES",
   "s": [

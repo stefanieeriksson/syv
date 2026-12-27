@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Butikschef",
-  "sub": {
-    "sv": "En butik, ett team, en budget",
-    "en": "One shop, one team, one budget"
-  },
+  "t": {"sv": "Butikschef", "en": "Store manager"},
+  "sub": {"sv": "En butik, ett team, en budget", "en": "One shop, one team, one budget"},
   "sec": "pengar",
   "r": "ESC",
   "s": [

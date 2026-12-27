@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Programhandläggare, bistånd",
-  "sub": {
-    "sv": "Pengar som ska göra skillnad, på riktigt",
-    "en": "Money that has to make a real difference"
-  },
+  "t": {"sv": "Programhandläggare, bistånd", "en": "Aid programme officer"},
+  "sub": {"sv": "Pengar som ska göra skillnad, på riktigt", "en": "Money that has to make a real difference"},
   "sec": "social",
   "r": "SEI",
   "s": [

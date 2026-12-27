@@ -94,7 +94,7 @@ for (const id of ids) {
     if (a.indexOf(h) !== i) err(`${at}: hobby "${h}" is listed twice`);
   });
   // titles are texts too: plain text would show Swedish to English players
-  const title = (t, k) => (t && typeof t === 'object' && t.sv && t.en) || warn(`${at}: ${k} is Swedish only, so English players see Swedish (use {"sv": "...", "en": "..."})`);
+  const title = (t, k) => (t && typeof t === 'object' && t.sv && t.en) || err(`${at}: ${k} must be {"sv": "...", "en": "..."}`);
   if (has(p, 't')) title(p.t, '"t"');
   Object.entries(p.branchDays || {}).forEach(([d, b]) => title(b.t, `branchDays.${d}.t`));
   walk(p, at);

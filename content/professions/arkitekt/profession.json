@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Arkitekt",
-  "sub": {
-    "sv": "Ritar husen vi ska leva i",
-    "en": "Architect"
-  },
+  "t": {"sv": "Arkitekt", "en": "Architect"},
+  "sub": {"sv": "Ritar husen vi ska leva i", "en": "Draws the buildings we'll live in"},
   "sec": "kultur",
   "r": "AIR",
   "s": [

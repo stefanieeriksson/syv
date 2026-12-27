@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Diplomat",
-  "sub": {
-    "sv": "Sveriges röst i ett annat land",
-    "en": "Sweden's voice in another country"
-  },
+  "t": {"sv": "Diplomat", "en": "Diplomat"},
+  "sub": {"sv": "Sveriges röst i ett annat land", "en": "Sweden's voice in another country"},
   "sec": "trygg",
   "r": "ESI",
   "s": [

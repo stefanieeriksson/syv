@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Vårdadministratör",
-  "sub": {
-    "sv": "Ordning i vården, bakom kulisserna",
-    "en": "Keeps healthcare running, behind the scenes"
-  },
+  "t": {"sv": "Vårdadministratör", "en": "Healthcare administrator"},
+  "sub": {"sv": "Ordning i vården, bakom kulisserna", "en": "Keeps healthcare running, behind the scenes"},
   "sec": "vard",
   "r": "CSI",
   "s": [

@@ -1,10 +1,7 @@
 {
   "playable": false,
-  "t": "Dietist",
-  "sub": {
-    "sv": "Mat som behandling",
-    "en": "Dietitian"
-  },
+  "t": {"sv": "Dietist", "en": "Dietitian"},
+  "sub": {"sv": "Mat som behandling", "en": "Food as treatment"},
   "sec": "vard",
   "r": "ISC",
   "s": [

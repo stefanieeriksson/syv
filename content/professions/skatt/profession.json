@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Skatterådgivare",
-  "sub": {
-    "sv": "Rätt skatt, inte en krona för mycket",
-    "en": "The right tax, not a krona too much"
-  },
+  "t": {"sv": "Skatterådgivare", "en": "Tax adviser"},
+  "sub": {"sv": "Rätt skatt, inte en krona för mycket", "en": "The right tax, not a dime too much"},
   "sec": "pengar",
   "r": "CEI",
   "s": [

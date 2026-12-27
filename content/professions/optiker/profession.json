@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Optiker",
-  "sub": {
-    "sv": "Ser till att du ser",
-    "en": "Optician"
-  },
+  "t": {"sv": "Optiker", "en": "Optician"},
+  "sub": {"sv": "Ser till att du ser", "en": "Makes sure you can see"},
   "sec": "vard",
   "r": "IRS",
   "s": [

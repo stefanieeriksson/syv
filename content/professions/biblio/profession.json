@@ -1,10 +1,7 @@
 {
   "playable": false,
-  "t": "Bibliotekarie",
-  "sub": {
-    "sv": "Hitta rätt, bland allt som finns",
-    "en": "Find the right thing, among everything there is"
-  },
+  "t": {"sv": "Bibliotekarie", "en": "Librarian"},
+  "sub": {"sv": "Hitta rätt, bland allt som finns", "en": "Find the right thing, among everything there is"},
   "sec": "kultur",
   "p": "grundlar",
   "r": "SCI",

@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Kriminolog",
-  "sub": {
-    "sv": "Varför brott händer, och vad som stoppar dem",
-    "en": "Criminologist"
-  },
+  "t": {"sv": "Kriminolog", "en": "Criminologist"},
+  "sub": {"sv": "Varför brott händer, och vad som stoppar dem", "en": "Why crime happens, and what stops it"},
   "sec": "trygg",
   "r": "ISC",
   "s": [

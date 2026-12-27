@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Fysioterapeut",
-  "sub": {
-    "sv": "Får folk att röra sig igen",
-    "en": "Physiotherapist"
-  },
+  "t": {"sv": "Fysioterapeut", "en": "Physiotherapist"},
+  "sub": {"sv": "Får folk att röra sig igen", "en": "Gets people moving again"},
   "sec": "vard",
   "r": "RSI",
   "s": [

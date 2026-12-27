@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Grundlärare",
-  "sub": {
-    "sv": "Lär barn läsa, skriva och räkna",
-    "en": "Primary school teacher"
-  },
+  "t": {"sv": "Grundlärare", "en": "Primary school teacher"},
+  "sub": {"sv": "Lär barn läsa, skriva och räkna", "en": "Teaches kids to read, write and count"},
   "sec": "skola",
   "r": "SAE",
   "s": [

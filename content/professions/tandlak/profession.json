@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Tandläkare",
-  "sub": {
-    "sv": "Tänder, käkar och nervösa patienter",
-    "en": "Dentist"
-  },
+  "t": {"sv": "Tandläkare", "en": "Dentist"},
+  "sub": {"sv": "Tänder, käkar och nervösa patienter", "en": "Teeth, jaws and nervous patients"},
   "sec": "vard",
   "r": "IRS",
   "s": [

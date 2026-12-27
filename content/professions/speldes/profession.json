@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Speldesigner",
-  "sub": {
-    "sv": "Reglerna som gör ett spel roligt",
-    "en": "The rules that make a game fun"
-  },
+  "t": {"sv": "Speldesigner", "en": "Game designer"},
+  "sub": {"sv": "Reglerna som gör ett spel roligt", "en": "The rules that make a game fun"},
   "sec": "kultur",
   "r": "AIE",
   "s": [

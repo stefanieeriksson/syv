@@ -1,10 +1,7 @@
 {
   "playable": false,
-  "t": "Produktdesigner",
-  "sub": {
-    "sv": "Formar sakerna vi använder varje dag",
-    "en": "Product designer"
-  },
+  "t": {"sv": "Produktdesigner", "en": "Product designer"},
+  "sub": {"sv": "Formar sakerna vi använder varje dag", "en": "Shapes the gadgets we use every day"},
   "sec": "teknik",
   "r": "ARI",
   "s": [

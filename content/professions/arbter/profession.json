@@ -1,10 +1,7 @@
 {
   "playable": false,
-  "t": "Arbetsterapeut",
-  "sub": {
-    "sv": "Gör vardagen möjlig igen",
-    "en": "Occupational therapist"
-  },
+  "t": {"sv": "Arbetsterapeut", "en": "Occupational therapist"},
+  "sub": {"sv": "Gör vardagen möjlig igen", "en": "Makes everyday life possible again"},
   "sec": "vard",
   "r": "SRA",
   "s": [

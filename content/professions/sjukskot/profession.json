@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Sjuksköterska",
-  "sub": {
-    "sv": "Vårdens ryggrad, dygnet runt",
-    "en": "Nurse"
-  },
+  "t": {"sv": "Sjuksköterska", "en": "Nurse"},
+  "sub": {"sv": "Vårdens ryggrad, dygnet runt", "en": "The backbone of healthcare, day and night"},
   "sec": "vard",
   "r": "SIR",
   "s": [

@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Affärsjurist",
-  "sub": {
-    "sv": "Avtalen, reglerna och det finstilta i ett företag",
-    "en": "Contracts, rules and the small print in a company"
-  },
+  "t": {"sv": "Affärsjurist", "en": "Business lawyer"},
+  "sub": {"sv": "Avtalen, reglerna och det finstilta i ett företag", "en": "Contracts, rules and the small print in a company"},
   "sec": "pengar",
   "r": "ECI",
   "s": [

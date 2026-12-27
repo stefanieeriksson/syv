@@ -1,10 +1,7 @@
 {
   "playable": true,
-  "t": "Affärssystemkonsult",
-  "sub": {
-    "sv": "Systemet som håller ihop hela företaget",
-    "en": "The system that holds the whole company together"
-  },
+  "t": {"sv": "Affärssystemkonsult", "en": "Business systems consultant"},
+  "sub": {"sv": "Systemet som håller ihop hela företaget", "en": "The system that holds the whole company together"},
   "sec": "teknik",
   "r": "CIE",
   "s": [
