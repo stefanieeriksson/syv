@@ -26,8 +26,10 @@
   const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { toast('Could not save in this browser. Export now so nothing is lost.'); return false; } } };
   const empty = () => ({ jobs: {}, pairs: {}, links: {} });
   let R = empty(); // what you have written
-  const P = Object.assign({ lang: 'en', cols: ['does', 'sec', 'int', 'hob', 'req', 'out', 'prog'], q: '', sec: '', st: '', miss: false,
-    types: Object.keys(TYPES), shared: [], chk: '', tq: '', tsec: '', tst: '', sort: 'a', job: '', jq: '', jsec: '', msec: '', mb: '' }, store.get('nh.review.view', {}));
+  const P = Object.assign({ lang: 'en', cols: ['does', 'sec', 'int', 'hob', 'req', 'out', 'prog'], q: '', sec: [], st: [], miss: false,
+    types: Object.keys(TYPES), shared: [], chk: [], tq: '', tsec: [], tst: [], sort: 'a', job: '', jq: '', jsec: [], msec: [], mb: [], fold: false }, store.get('nh.review.view', {}));
+  ['sec', 'st', 'chk', 'tsec', 'tst', 'jsec', 'msec', 'mb'].forEach(k => { if (!Array.isArray(P[k])) P[k] = P[k] ? [P[k]] : []; });
+  const any = (list, v) => !list.length || list.includes(v); // toggles in one row: any of the picked ones
   const saveP = () => { try { localStorage.setItem('nh.review.view', JSON.stringify(P)); } catch (e) {} };
   const tx = o => o == null ? '' : typeof o === 'string' ? o : o[P.lang] || o.sv || '';
   const now = () => new Date().toISOString();
@@ -98,8 +100,13 @@
   const status = (kind, k) => '<div class="st" role="group" aria-label="Status">' + Object.keys(STAT).map(s => '<button type="button" data-st="' + kind + '" data-k="' + esc(k) + '" data-s="' + s + '" aria-pressed="' + (stOf(kind, k) === s) + '" title="' + STATL[s] + '">' + STAT[s] + '</button>').join('') + '</div>';
   const comment = (kind, k) => '<textarea data-cm="' + kind + '" data-k="' + esc(k) + '" aria-label="Comment" placeholder="Comment">' + esc((R[kind][k] || {}).comment) + '</textarea>';
   const tog = (attr, v, on, label, c) => '<button type="button" class="tog" ' + attr + '="' + v + '" aria-pressed="' + on + '"' + (c ? ' style="--c:' + c + '"' : '') + '>' + (c ? '<i></i>' : '') + esc(label) + '</button>';
-  const secSel = (k, all) => '<select data-p="' + k + '" aria-label="Area"><option value="">' + all + '</option>' + Object.keys(N.sectors).map(s => '<option value="' + s + '"' + (P[k] === s ? ' selected' : '') + '>' + esc(tx(N.sectors[s].n)) + '</option>').join('') + '</select>';
-  const stSel = k => '<select data-p="' + k + '" aria-label="Status"><option value="">Any status</option>' + Object.keys(STATL).map(s => '<option value="' + s + '"' + (P[k] === s ? ' selected' : '') + '>' + STATL[s] + '</option>').join('') + '</select>';
+  const frow = (k, label, vals) => '<div class="brow"><span class="lab">' + label + '</span>' + vals.map(v => tog('data-f="' + k + '" data-v', v[0], P[k].includes(v[0]), v[1], v[2])).join('') + '</div>';
+  const secRow = k => frow(k, 'Areas', Object.keys(N.sectors).map(s => [s, tx(N.sectors[s].n), N.sectors[s].c]));
+  const stTogs = k => Object.keys(STATL).map(s => tog('data-f="' + k + '" data-v', s, P[k].includes(s), STATL[s], { ok: 'var(--ok)', todo: '#b9bfd4', change: 'var(--chg)' }[s])).join('');
+  // the first row is always there; the toggle rows below it can be hidden
+  const FILT = { professions: ['sec', 'st', 'miss'], job: ['jsec'], table: ['tsec', 'tst', 'chk', 'shared'], matrix: ['msec', 'mb'] };
+  const nOn = () => FILT[view()].reduce((n, k) => n + (Array.isArray(P[k]) ? P[k].length : P[k] ? 1 : 0), 0);
+  const bar = (first, rows) => '<div class="bar"><div class="brow">' + first + (nOn() ? '<button type="button" class="link" data-clear>Clear ' + nOn() + (nOn() > 1 ? ' filters' : ' filter') + '</button>' : '') + '<button type="button" class="link" data-fold aria-expanded="' + !P.fold + '">' + (P.fold ? 'Show filters' : 'Hide filters') + '</button>' + progBar() + '</div>' + (P.fold ? '' : rows) + '</div>';
   const search = (k, ph) => '<input type="search" data-p="' + k + '" value="' + esc(P[k]) + '" placeholder="' + ph + '" aria-label="' + ph + '">';
   const hits = (id, q) => !q || (J[id].p.t.sv + ' ' + J[id].p.t.en).toLowerCase().includes(q.trim().toLowerCase());
   const progBar = () => '<div class="prog" id="prog"></div>';
@@ -151,9 +158,9 @@
   function vProfessions() {
     const cols = Object.keys(COLS).filter(c => P.cols.includes(c));
     const lacks = id => cols.some(c => !COLS[c].h(J[id]) && !(COLS[c].skip && COLS[c].skip(J[id])));
-    const ids = IDS.filter(id => hits(id, P.q) && (!P.sec || J[id].sec === P.sec) && (!P.st || stOf('jobs', id) === P.st) && (!VF || VAL[VF.k](J[id], VF.v)) && (!P.miss || lacks(id)));
-    let h = '<div class="bar"><div class="brow">' + search('q', 'Find a job') + secSel('sec', 'All areas') + stSel('st') + tog('data-miss', 1, P.miss, 'Something missing') + (VF ? '<button type="button" class="vf" data-vf="">' + esc(VF.label) + ' ×</button>' : '') + '<span class="muted">' + ids.length + ' jobs</span>' + progBar() + '</div>';
-    h += '<div class="brow"><span class="lab">Facts</span>' + Object.keys(COLS).map(c => tog('data-col', c, P.cols.includes(c), COLS[c].n)).join('') + '<button type="button" class="link" data-cols="all">All</button><button type="button" class="link" data-cols="none">None</button></div></div>';
+    const ids = IDS.filter(id => hits(id, P.q) && any(P.sec, J[id].sec) && any(P.st, stOf('jobs', id)) && (!VF || VAL[VF.k](J[id], VF.v)) && (!P.miss || lacks(id)));
+    let h = bar(search('q', 'Find a job') + stTogs('st') + tog('data-miss', 1, P.miss, 'Something missing') + (VF ? '<button type="button" class="vf" data-vf="">' + esc(VF.label) + ' ×</button>' : '') + '<span class="muted">' + ids.length + ' jobs</span>',
+      secRow('sec') + '<div class="brow"><span class="lab">Facts</span>' + Object.keys(COLS).map(c => tog('data-col', c, P.cols.includes(c), COLS[c].n)).join('') + '<button type="button" class="link" data-cols="all">All</button><button type="button" class="link" data-cols="none">None</button></div>');
     if (!ids.length) return h + '<p class="none">No job matches. Clear a filter to see more.</p>';
     h += '<div class="scroll" data-keep="grid"><table class="g"><thead><tr><th class="c1">Job and status</th><th class="c2">Comment</th>' + cols.map(c => '<th>' + COLS[c].n + '</th>').join('') + (cols.length ? '' : '<th>Pick a fact above to see it here</th>') + '</tr></thead><tbody>';
     h += ids.map(id => '<tr><td class="c1">' + jobCell(id, tx(J[id].p.sub)) + status('jobs', id) + '</td><td class="c2">' + comment('jobs', id) + '</td>' + cols.map(c => '<td><div class="fc' + (COLS[c].w ? ' w' : '') + '">' + (COLS[c].h(J[id]) || (COLS[c].skip && COLS[c].skip(J[id]) ? '<span class="muted">None</span>' : '<span class="miss">Missing</span>')) + '</div></td>').join('') + (cols.length ? '' : '<td></td>') + '</tr>').join('');
@@ -168,8 +175,8 @@
   function vJob() {
     if (!J[P.job]) P.job = IDS[0];
     const mine = id => Object.keys(PAIRS).filter(k => k.split('|').includes(id));
-    const ids = IDS.filter(id => hits(id, P.jq) && (!P.jsec || J[id].sec === P.jsec)).sort((a, b) => name(a).localeCompare(name(b), P.lang));
-    let h = '<div class="bar"><div class="brow"><span class="muted">Pick a job to see everything it is linked to. An arrow pointing right means it is written on this job, left means on the other one.</span>' + progBar() + '</div></div><div class="two"><div class="side"><div class="sf">' + search('jq', 'Find a job') + secSel('jsec', 'All areas') + '</div><ul class="jl" data-keep="side">';
+    const ids = IDS.filter(id => hits(id, P.jq) && any(P.jsec, J[id].sec)).sort((a, b) => name(a).localeCompare(name(b), P.lang));
+    let h = bar('<span class="muted">Pick a job to see everything it is linked to. An arrow pointing right means it is written on this job, left means on the other one.</span>', secRow('jsec')) + '<div class="two"><div class="side"><div class="sf">' + search('jq', 'Find a job') + '</div><ul class="jl" data-keep="side">';
     h += ids.map(id => { const m = mine(id), d = m.filter(k => stOf('pairs', k) !== 'todo').length; return '<li><button type="button" data-job="' + id + '" aria-current="' + (id === P.job) + '">' + thumb(id, 'xs') + '<span>' + esc(name(id)) + '</span><em class="' + (m.length && d === m.length ? 'full' : '') + '" title="Reviewed links">' + d + '/' + m.length + '</em></button></li>'; }).join('') + '</ul></div>';
     const a = P.job, ks = mine(a), s = N.sectors[J[a].sec];
     h += '<div class="jv" data-keep="jv-' + a + '"><div class="jh">' + thumb(a) + '<div><h1>' + esc(name(a)) + '</h1><p>' + esc(tx(s.n)) + '. ' + esc(tx(J[a].p.does)) + '</p></div><button type="button" class="btn" data-add="' + a + '">Add a relation</button></div>';
@@ -180,40 +187,40 @@
     return h + '</div></div>';
   }
 
-  const CHK = { '': 'All relations', one: 'Neighbour from one side only', noline: 'No line in the game\'s graph', line: 'Has a line in the graph', cross: 'Between different areas', nofact: 'No shared area, programme or occupation', edit: 'Changed by you' };
+  const CHK = { one: 'Neighbour from one side only', noline: 'No line in the game\'s graph', line: 'Has a line in the graph', cross: 'Between different areas', nofact: 'No shared area, programme or occupation', edit: 'Changed by you' };
   const ofTypes = k => linksOf(k).some(l => P.types.includes(l.type)) || P.shared.some(t => FACT[k][t]);
-  const check = k => { const f = FACT[k], n = linksOf(k).filter(l => l.action !== 'remove').length; return { '': true, one: oneSided(k), noline: n > 0 && !LINE.has(k), line: LINE.has(k), cross: !f.sec, nofact: !f.sec && !f.prog && !f.yb, edit: linksOf(k).some(l => l.action !== 'keep') }[P.chk]; };
-  const typeRow = () => '<div class="brow"><span class="lab">Relations</span>' + Object.keys(TYPES).map(t => tog('data-type', t, P.types.includes(t), TYPES[t].n, TYPES[t].c)).join('');
+  const check = k => { const f = FACT[k], n = linksOf(k).filter(l => l.action !== 'remove').length; const is = { one: oneSided(k), noline: n > 0 && !LINE.has(k), line: LINE.has(k), cross: !f.sec, nofact: !f.sec && !f.prog && !f.yb, edit: linksOf(k).some(l => l.action !== 'keep') }; return !P.chk.length || P.chk.some(c => is[c]); };
+  const typeRow = () => '<div class="brow"><span class="lab">Relations</span>' + Object.keys(TYPES).map(t => tog('data-type', t, P.types.includes(t), TYPES[t].n, TYPES[t].c)).join('') + '</div>';
   function vTable() {
-    let ks = (P.shared.length ? Object.keys(FACT) : Object.keys(PAIRS)).filter(k => { const p = k.split('|'); return ofTypes(k) && check(k) && (!P.tsec || p.some(x => J[x].sec === P.tsec)) && (!P.tst || stOf('pairs', k) === P.tst) && p.some(x => hits(x, P.tq)); });
+    let ks = (P.shared.length ? Object.keys(FACT) : Object.keys(PAIRS)).filter(k => { const p = k.split('|'); return ofTypes(k) && check(k) && p.some(x => any(P.tsec, J[x].sec)) && any(P.tst, stOf('pairs', k)) && p.some(x => hits(x, P.tq)); });
     // the job a link is written on comes first; a search or an area puts the job you asked for first
-    const rows = ks.map(k => { const p = k.split('|'), want = x => (P.tq && hits(x, P.tq) ? 2 : 0) + (P.tsec && J[x].sec === P.tsec ? 1 : 0), l = linksOf(k)[0], f = want(p[0]) !== want(p[1]) ? (want(p[0]) > want(p[1]) ? p[0] : p[1]) : l ? l.from : p[0]; return [k, f, f === p[0] ? p[1] : p[0]]; });
+    const rows = ks.map(k => { const p = k.split('|'), want = x => (P.tq && hits(x, P.tq) ? 2 : 0) + (P.tsec.includes(J[x].sec) ? 1 : 0), l = linksOf(k)[0], f = want(p[0]) !== want(p[1]) ? (want(p[0]) > want(p[1]) ? p[0] : p[1]) : l ? l.from : p[0]; return [k, f, f === p[0] ? p[1] : p[0]]; });
     const by = (x, y) => name(x).localeCompare(name(y), P.lang), si = x => Object.keys(N.sectors).indexOf(J[x].sec), rank = k => { const f = FACT[k]; return (f.yb ? 40 : 0) + (f.prog ? 30 + Math.min(20, f.prog.length) : 0) + (f.sec ? 5 : 0) + (f.r ? 4 : 0) + (f.hob || []).length + (f.wp || []).length; };
     rows.sort({ a: (x, y) => by(x[1], y[1]) || by(x[2], y[2]), sec: (x, y) => si(x[1]) - si(y[1]) || by(x[1], y[1]) || by(x[2], y[2]), most: (x, y) => rank(y[0]) - rank(x[0]), least: (x, y) => rank(x[0]) - rank(y[0]) }[P.sort]);
-    let h = '<div class="bar"><div class="brow">' + search('tq', 'Find a job') + secSel('tsec', 'All areas') + stSel('tst') + '<select data-p="chk" aria-label="Look for">' + Object.keys(CHK).map(c => '<option value="' + c + '"' + (P.chk === c ? ' selected' : '') + '>' + CHK[c] + '</option>').join('') + '</select><select data-p="sort" aria-label="Sort">' + [['a', 'Sort: A to Z'], ['sec', 'Sort: by area'], ['least', 'Sort: least in common'], ['most', 'Sort: most in common']].map(s => '<option value="' + s[0] + '"' + (P.sort === s[0] ? ' selected' : '') + '>' + s[1] + '</option>').join('') + '</select><span class="muted">' + rows.length + ' pairs</span><button type="button" class="btn sm" data-add="">Add a relation</button>' + progBar() + '</div>';
-    h += typeRow() + '</div><div class="brow"><span class="lab">Also show pairs that share</span>' + Object.keys(SHARED).map(t => tog('data-sh', t, P.shared.includes(t), SHARED[t].replace('Same ', '').replace(/^./, c => c.toUpperCase()))).join('') + '</div></div>';
+    let h = bar(search('tq', 'Find a job') + stTogs('tst') + '<span class="muted">' + rows.length + ' pairs</span><button type="button" class="btn sm" data-add="">Add a relation</button><span class="lab nar">Sort</span><span class="seg lt">' + [['a', 'A to Z'], ['sec', 'Area'], ['least', 'Least in common'], ['most', 'Most in common']].map(s => '<button type="button" data-sort="' + s[0] + '" aria-pressed="' + (P.sort === s[0]) + '">' + s[1] + '</button>').join('') + '</span>',
+      secRow('tsec') + frow('chk', 'Look for', Object.keys(CHK).map(c => [c, CHK[c]])) + typeRow() + '<div class="brow"><span class="lab">Also show</span>' + Object.keys(SHARED).map(t => tog('data-sh', t, P.shared.includes(t), SHARED[t])).join('') + '</div>');
     if (!rows.length) return h + '<p class="none">No pair matches. Turn on a relation type or clear a filter.</p>';
     return h + '<div class="scroll" data-keep="table"><table class="g rt">' + thead(true) + '<tbody>' + rows.slice(0, LIMIT).map(r => row(r[0], r[1], true)).join('') + '</tbody></table>' + (rows.length > LIMIT ? '<button type="button" class="btn more" data-more>Show ' + Math.min(200, rows.length - LIMIT) + ' more</button>' : '') + '</div>';
   }
 
   function vMatrix() {
     const order = Object.keys(N.sectors).flatMap(s => IDS.filter(id => J[id].sec === s).sort((a, b) => name(a).localeCompare(name(b), P.lang)));
-    const rows = P.msec ? order.filter(id => J[id].sec === P.msec) : order, at = {};
+    const rows = order.filter(id => any(P.msec, J[id].sec)), at = {};
     live().forEach(l => { if (P.types.includes(l.type)) (at[l.from + '>' + l.to] = at[l.from + '>' + l.to] || []).push(l.type); });
     const last = (id, list) => { const i = list.indexOf(id); return i < list.length - 1 && J[list[i + 1]].sec !== J[id].sec; };
-    let h = '<div class="bar"><div class="brow">' + secSel('msec', 'All areas') + '<label class="lab">Shade pairs that share <select data-p="mb"><option value="">nothing</option>' + Object.keys(SHARED).map(t => '<option value="' + t + '"' + (P.mb === t ? ' selected' : '') + '>' + SHARED[t].replace('Same ', '') + '</option>').join('') + '</select></label><span class="mxr" id="mxr"><span class="muted">Point at a square to read it, click to edit.</span></span>' + progBar() + '</div>' + typeRow() + '</div></div>';
+    let h = bar('<span class="mxr" id="mxr"><span class="muted">Point at a square to read it, click to edit.</span></span>', secRow('msec') + typeRow() + frow('mb', 'Shade', Object.keys(SHARED).map(t => [t, SHARED[t]])));
     h += '<div class="scroll" data-keep="matrix"><table class="mx"><thead><tr><th>Written on the job to the left, about the job above</th>' + order.map(b => '<th data-c="' + b + '" style="--sc:' + N.sectors[J[b].sec].c + '"><span>' + esc(name(b)) + '</span></th>').join('') + '</tr></thead><tbody>';
     h += rows.map(a => '<tr class="' + (last(a, rows) ? 'gy' : '') + '"><th data-r="' + a + '" style="--sc:' + N.sectors[J[a].sec].c + '">' + esc(name(a)) + '</th>' + order.map(b => {
       const g = last(b, order) ? ' gx' : ''; if (a === b) return '<td class="self' + g + '"></td>';
       const k = pk(a, b), t = Object.keys(TYPES).filter(x => (at[a + '>' + b] || []).includes(x)), c = t.map(x => TYPES[x].c), st = t.length ? stOf('pairs', k) : 'todo';
-      return '<td class="' + (P.mb && FACT[k][P.mb] ? 'sh' : '') + g + '"><u data-a="' + a + '" data-b="' + b + '"' + (st !== 'todo' ? ' class="k-' + st + '"' : '') + (c.length ? ' style="background:' + (c.length > 1 ? 'linear-gradient(135deg,' + c[0] + ' 50%,' + c[1] + ' 50%)' : c[0]) + '"' : '') + '></u></td>'; }).join('') + '</tr>').join('');
+      return '<td class="' + (P.mb.some(t => FACT[k][t]) ? 'sh' : '') + g + '"><u data-a="' + a + '" data-b="' + b + '"' + (st !== 'todo' ? ' class="k-' + st + '"' : '') + (c.length ? ' style="background:' + (c.length > 1 ? 'linear-gradient(135deg,' + c[0] + ' 50%,' + c[1] + ' 50%)' : c[0]) + '"' : '') + '></u></td>'; }).join('') + '</tr>').join('');
     return h + '</tbody></table></div>';
   }
   document.addEventListener('mouseover', e => {
     const u = e.target.closest('.mx u'); if (!u) return;
     const a = u.dataset.a, b = u.dataset.b, k = pk(a, b), l = linksOf(k).filter(x => x.from === a && x.action !== 'remove');
     $$('.mx .hot').forEach(x => x.classList.remove('hot')); $('.mx [data-r="' + a + '"]').classList.add('hot'); $('.mx [data-c="' + b + '"]').classList.add('hot');
-    $('#mxr').textContent = name(a) + ' and ' + name(b) + ': ' + (l.length ? l.map(x => TYPES[x.type].n).join(', ') : 'nothing written on ' + name(a)) + (P.mb && FACT[k][P.mb] ? '. ' + shareText(P.mb, FACT[k][P.mb]) : '');
+    $('#mxr').textContent = name(a) + ' and ' + name(b) + ': ' + (l.length ? l.map(x => TYPES[x.type].n).join(', ') : 'nothing written on ' + name(a)) + P.mb.filter(t => FACT[k][t]).map(t => '. ' + shareText(t, FACT[k][t])).join('');
   });
 
   /* ---------- the panel: one pair ---------- */
@@ -225,7 +232,7 @@
     h += '<h3>How they are linked</h3>' + (ls.length ? ls.map(l => { const off = l.action === 'remove';
       return '<div class="lk ' + l.action + '" style="--c:' + TYPES[l.type].c + '"><span class="say">' + esc(say(l)) + '</span>' + (l.as ? '<small class="muted">Shown as: ' + esc(tx(l.as)) + '</small>' : '') + (off ? '<span class="was">Removed by you</span>' : l.action === 'add' ? '<span class="was">Added by you</span>' : l.action === 'change' ? '<span class="was">Changed by you. Before: ' + esc(say(l.was)) + '</span>' : '') +
         (off ? '' : '<input data-note="' + esc(l.key) + '" value="' + esc(tx(l.note)) + '" placeholder="Note, for example what it takes" aria-label="Note">') +
-        '<div class="r">' + (off ? '' : '<select data-ltype="' + esc(l.key) + '" aria-label="Type">' + Object.keys(TYPES).map(t => '<option value="' + t + '"' + (t === l.type ? ' selected' : '') + (t !== l.type && has(t, l.from, l.to) ? ' disabled' : '') + '>' + TYPES[t].n + '</option>').join('') + '</select><button type="button" class="btn sm" data-swap="' + esc(l.key) + '"' + (has(l.type, l.to, l.from) ? ' disabled title="It is already written on both jobs"' : '') + '>Swap direction</button>') +
+        '<div class="r">' + (off ? '' : '<span class="types" role="group" aria-label="Type">' + Object.keys(TYPES).map(t => '<button type="button" class="tog" style="--c:' + TYPES[t].c + '" data-ltype="' + esc(l.key) + '" data-t="' + t + '" aria-pressed="' + (t === l.type) + '"' + (t !== l.type && has(t, l.from, l.to) ? ' disabled title="They already have this one"' : '') + '><i></i>' + TYPES[t].n + '</button>').join('') + '</span><button type="button" class="btn sm" data-swap="' + esc(l.key) + '"' + (has(l.type, l.to, l.from) ? ' disabled title="It is already written on both jobs"' : '') + '>Swap direction</button>') +
         (off || l.action === 'change' ? '<button type="button" class="btn sm" data-restore="' + esc(l.key) + '">Undo</button>' : '') + (off ? '' : '<button type="button" class="btn sm red" data-del="' + esc(l.key) + '">Remove</button>') + '</div></div>'; }).join('') : '<p class="muted">They are not linked.</p>');
     h += '<h3>Add a relation</h3><div class="adds">' + Object.keys(TYPES).map(t => { const d = !has(t, a, b) ? [a, b] : !has(t, b, a) ? [b, a] : null; return d ? '<button type="button" class="btn sm" data-new="' + t + '" data-from="' + d[0] + '" data-to="' + d[1] + '" title="' + esc(say({ type: t, from: d[0], to: d[1] })) + '">' + TYPES[t].n + '</button>' : ''; }).join('') + '</div>';
     h += '<h3>What they share</h3>' + (Object.keys(f).length ? '<ul class="ev">' + Object.keys(f).map(t => '<li>' + esc(shareText(t, f[t])) + '</li>').join('') + '</ul>' : '<p class="muted">Nothing in our data.</p>');
@@ -248,7 +255,8 @@
   /* ---------- drawing ---------- */
   const view = () => { const v = location.hash.slice(1).split('-')[0]; return VIEWS.some(x => x[0] === v) ? v : 'professions'; };
   function draw(keep) {
-    const pos = {}, v = view(), ae = document.activeElement, foc = keep && ae && ae.dataset && ae.dataset.p ? [ae.dataset.p, ae.selectionStart] : null;
+    const pos = {}, v = view(), ae = document.activeElement, foc = keep && ae && ae.dataset && ae.dataset.p ? [ae.dataset.p, ae.selectionStart] : null,
+      fb = keep && !foc && ae && ae.closest && ae.closest('.bar, #panel') && ae.tagName === 'BUTTON' ? Object.keys(ae.dataset).map(k => '[data-' + k + '=' + JSON.stringify(ae.dataset[k]) + ']').join('') : '';
     if (keep) $$('[data-keep]').forEach(x => { pos[x.dataset.keep] = [x.scrollTop, x.scrollLeft]; });
     $('#tabs').innerHTML = VIEWS.map((x, i) => (i === 1 ? '<span>Relations</span>' : '') + '<a href="#' + x[0] + '"' + (x[0] === v ? ' aria-current="page"' : '') + '>' + x[1] + '</a>').join('');
     $$('#lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === P.lang));
@@ -257,6 +265,7 @@
     if (foc) { const i = $('#view [data-p="' + foc[0] + '"]'); if (i) { i.focus(); if (foc[1] != null && i.setSelectionRange) i.setSelectionRange(foc[1], foc[1]); } }
     if (!keep && v === 'job') { const c = $('.jl [aria-current=true]'); if (c) c.scrollIntoView({ block: 'nearest' }); }
     progress(); panel(); saveP();
+    if (fb) { const x = $(fb); if (x) x.focus({ preventScroll: true }); }
   }
   const flip = (list, v) => list.includes(v) ? list.filter(x => x !== v) : list.concat(v);
 
@@ -269,13 +278,18 @@
     if ((b = q('[data-lang]'))) { P.lang = b.dataset.lang; draw(true); return; }
     if ((b = q('[data-col]'))) { P.cols = flip(P.cols, b.dataset.col); draw(true); return; }
     if ((b = q('[data-cols]'))) { P.cols = b.dataset.cols === 'all' ? Object.keys(COLS) : []; draw(true); return; }
+    if ((b = q('[data-f]'))) { P[b.dataset.f] = flip(P[b.dataset.f], b.dataset.v); LIMIT = 200; draw(true); return; }
+    if ((b = q('[data-sort]'))) { P.sort = b.dataset.sort; LIMIT = 200; draw(true); return; }
+    if (q('[data-fold]')) { P.fold = !P.fold; draw(true); return; }
+    if (q('[data-clear]')) { FILT[view()].forEach(k => { P[k] = Array.isArray(P[k]) ? [] : false; }); LIMIT = 200; draw(true); return; }
+    if ((b = q('[data-ltype]'))) { if (b.getAttribute('aria-pressed') !== 'true') edit(b.dataset.ltype, { type: b.dataset.t }); return; }
     if (q('[data-miss]')) { P.miss = !P.miss; draw(true); return; }
     if ((b = q('[data-vf]'))) { VF = b.dataset.vf ? { k: b.dataset.vf, v: b.dataset.v, label: b.textContent } : null; draw(); return; }
     if ((b = q('[data-type]'))) { P.types = flip(P.types, b.dataset.type); draw(true); return; }
     if ((b = q('[data-sh]'))) { P.shared = flip(P.shared, b.dataset.sh); LIMIT = 200; draw(true); return; }
     if (q('[data-more]')) { LIMIT += 200; draw(true); return; }
     if ((b = q('[data-job]'))) { P.job = b.dataset.job; OPEN = null; draw(true); return; }
-    if ((b = q('[data-go]'))) { P.job = b.dataset.go; P.jq = ''; P.jsec = ''; OPEN = null; if (view() === 'job') draw(); else location.hash = '#job'; return; }
+    if ((b = q('[data-go]'))) { P.job = b.dataset.go; P.jq = ''; P.jsec = []; OPEN = null; if (view() === 'job') draw(); else location.hash = '#job'; return; }
     if ((b = q('[data-open]'))) { const k = b.dataset.open.split('|'), a = b.dataset.a; OPEN = { a, b: k[0] === a ? k[1] : k[0] }; $('#panel').scrollTop = 0; panel(); return; }
     if ((b = q('.mx u'))) { OPEN = { a: b.dataset.a, b: b.dataset.b }; $('#panel').scrollTop = 0; panel(); return; }
     if (q('[data-close]')) { OPEN = null; panel(); if (view() !== 'professions') draw(true); return; }
@@ -301,18 +315,20 @@
   });
   document.addEventListener('change', e => {
     const d = e.target.dataset;
-    if (d.p && e.target.tagName === 'SELECT') { P[d.p] = e.target.value; LIMIT = 200; draw(true); }
-    else if (d.ltype) edit(d.ltype, { type: e.target.value });
-    else if (d.note) { const b = BASE.find(l => l.key === d.note); edit(d.note, { note: b && e.target.value === tx(b.note) ? '' : e.target.value }); }
+    if (d.note) { const b = BASE.find(l => l.key === d.note); edit(d.note, { note: b && e.target.value === tx(b.note) ? '' : e.target.value }); }
     else if (e.target.id === 'file' && e.target.files[0]) { const f = e.target.files[0]; f.text().then(importText); e.target.value = ''; }
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && OPEN && !$('#dlg').open) { OPEN = null; draw(true); } });
   window.addEventListener('hashchange', () => { OPEN = null; draw(); });
 
-  function pickPair(a) {
-    const opt = s => [...IDS].sort((x, y) => name(x).localeCompare(name(y), P.lang)).map(id => '<option value="' + id + '"' + (id === s ? ' selected' : '') + '>' + esc(name(id)) + '</option>').join('');
-    ask('<h2>Add a relation</h2><p>Pick the two jobs. You choose the type of relation in the next step.</p><label>First job<select id="pa"><option value="">Pick a job</option>' + opt(a) + '</select></label><label>Second job<select id="pb"><option value="">Pick a job</option>' + opt('') + '</select></label>', [['go', 'Next', 1], ['', 'Cancel']],
-      () => { const x = $('#pa').value, y = $('#pb').value; if (!x || !y || x === y) { toast('Pick two different jobs.'); return; } OPEN = { a: x, b: y }; panel(); });
+  function pickPair(a) { // two toggles on = the pair
+    let on = a ? [a] : [];
+    const list = f => [...IDS].filter(id => on.includes(id) || hits(id, f)).sort((x, y) => name(x).localeCompare(name(y), P.lang)).map(id => tog('data-pj', id, on.includes(id), name(id), N.sectors[J[id].sec].c)).join('');
+    ask('<h2>Add a relation</h2><p>Pick two jobs. You choose the type of relation in the next step.</p><input type="search" id="pf" placeholder="Find a job" aria-label="Find a job"><div class="pjs"></div>', [['go', 'Next', 1], ['', 'Cancel']], () => { OPEN = { a: on[0], b: on[1] }; panel(); });
+    const d = $('#dlg'), show = () => { d.querySelector('.pjs').innerHTML = list($('#pf').value); d.querySelector('[data-ans=go]').disabled = on.length !== 2; };
+    $('#pf').oninput = show;
+    d.querySelector('.pjs').onclick = e => { const b = e.target.closest('[data-pj]'); if (!b) return; const id = b.dataset.pj; on = on.includes(id) ? on.filter(x => x !== id) : on.slice(-1).concat(id); show(); };
+    show(); $('#pf').focus();
   }
   function ask(html, btns, fn) {
     const d = $('#dlg'); d.innerHTML = html + '<div class="r">' + btns.map(b => '<button type="button" class="btn' + (b[2] ? ' pri' : '') + '" data-ans="' + b[0] + '">' + b[1] + '</button>').join('') + '</div>';

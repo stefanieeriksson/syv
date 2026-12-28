@@ -134,7 +134,7 @@ Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can ch
 ## The review page (Dec 2026)
 
 `/review` (`review/`, linked in the header on the preview) is where Stefanie and one other person check every profession and
-relation. English only, not for players. It never writes to `content/`: she exports a JSON file and gives it to Claude, who
+relation. English only, not for players. Filters there are toggles you can pick several of, no dropdowns (her wish). It never writes to `content/`: she exports a JSON file and gives it to Claude, who
 makes the changes after her OK. `jobs` and `pairs` have a status (`ok`, `todo`, `change`) and a comment; `links` lists relations
 to add, change or remove, with `was` for how it is now. If `famGraph` in `js/app.js` changes, change `graph()` in
 `review/review.js` too.
