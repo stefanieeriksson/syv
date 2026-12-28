@@ -210,7 +210,7 @@ function clearTimers(){ TIM.forEach(x => { clearInterval(x); clearTimeout(x); })
 function route(){
   clearTimers(); closeJobModal();
   { const tt = $('#toast'); if(tt) tt.classList.remove('on'); }
-  const h = (location.hash || '#nu').slice(1);
+  const h = (location.hash || '#' + (LK.page || 'nu')).slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
   if(v === 'yh'){ if(window.wayTab) window.wayTab('yh'); location.replace('#vagen'); return; } // the YH page became a tab in Vägen dit
   if(v === 'merit'){ location.replace('#vagen'); return; } // the calculator moved to meritvarde.nu: Vägen dit links to it
@@ -695,18 +695,22 @@ function famLines(s){
 }
 // Names show only where there is room; pointing at a job lifts it, its
 // links and its neighbours' names without dimming the rest; one or two open areas zoom the graph in, so more names fit.
-// Links: how well two jobs belong together, from everything the professions say about each other (famGraph).
+// Links: how well two jobs belong together, from everything the professions say about each other (famLinks).
 const FW = 1000, FH = 700;
 let FV = {k:1, x:0, y:0, s:1}; // what the graph shows now: zoom, offset, size of the jobs
-function famGraph(){
-  const key = FP ? 'play' : 'all'; if(FCACHE[key]) return FCACHE[key];
-  const ids = Object.keys(ALL).filter(id => !FP || N.jobs[id]), at = {}, sc = {}; ids.forEach((id, i) => { at[id] = i; });
-  const add = (a, b, v) => { if(at[a] == null || at[b] == null || a === b) return; const k = [a, b].sort().join('|'); sc[k] = (sc[k] || 0) + v; };
-  Object.keys(N.jobs).forEach(id => { const j = N.jobs[id]; (j.nb || []).forEach(n => add(id, n, 2)); if(j.piv) j.piv.p.forEach(p => { if(p.to) add(id, p.to, p.e === 0 ? 2 : 1); }); });
-  Object.keys(N.more).forEach(id => { if(N.more[id].p) add(id, N.more[id].p, 3); });
+function famLinks(ids){ // sc: points per pair 'a|b'; work: the pairs that are similar work, not only related training; keep: the pairs that get a line
+  const at = new Set(ids), sc = {}, work = new Set();
+  const add = (a, b, v, w) => { if(!at.has(a) || !at.has(b) || a === b) return; const k = [a, b].sort().join('|'); sc[k] = (sc[k] || 0) + v; if(w) work.add(k); };
+  Object.keys(N.jobs).forEach(id => { const j = N.jobs[id]; (j.nb || []).forEach(n => add(id, n, 2, 1)); if(j.piv) j.piv.p.forEach(p => { if(p.to) add(id, p.to, p.e === 0 ? 2 : 1); }); });
+  Object.keys(N.more).forEach(id => { if(N.more[id].p) add(id, N.more[id].p, 3, 1); });
   // one single mention (2) is not enough: it takes a mention from both sides or from two sources; a job left alone keeps its best one
   const keep = new Set(Object.keys(sc).filter(k => sc[k] >= 3)), has = new Set([...keep].join('|').split('|'));
   ids.forEach(id => { if(has.has(id)) return; const b = Object.keys(sc).filter(k => k.split('|').includes(id)).sort((x, y) => sc[y] - sc[x])[0]; if(b) keep.add(b); });
+  return {sc, work, keep};
+}
+function famGraph(){
+  const key = FP ? 'play' : 'all'; if(FCACHE[key]) return FCACHE[key];
+  const ids = Object.keys(ALL).filter(id => !FP || N.jobs[id]), at = {}, keep = famLinks(ids).keep; ids.forEach((id, i) => { at[id] = i; });
   const nodes = ids.map(id => ({id, sec:ALL[id].sec, play:!!N.jobs[id], deg:0}));
   const edges = [...keep].map(k => { const p = k.split('|'), a = at[p[0]], b = at[p[1]]; nodes[a].deg++; nodes[b].deg++; return {a, b}; });
   const G = famLayout({nodes, edges});
@@ -731,6 +735,7 @@ function famView(G){
   return {k, x:FW / 2 - (x0 + x1) / 2 * k, y:FH / 2 - 10 - (y0 + y1) / 2 * k, s:Math.min(1.3, 1 + (k - 1) * .3)};
 }
 function bindFam(){
+  const v = famVersion(); if(v){ window.famVer.bind(v, famCtx(), reFam); return; }
   const svg = $('.fgraph'); if(!svg) return;
   const G = famGraph(), els = [...svg.querySelectorAll('.fn')], lines = [...svg.querySelectorAll('line')], top = svg.querySelector('.famtop'), to = famView(G), lit = n => !FA.length || FA.includes(n.sec);
   const all = G.nodes.every(lit), hit = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
@@ -767,7 +772,18 @@ function bindFam(){
   const leg = $('.famleg'); leg.addEventListener('mouseover', e => { const a = e.target.closest('[data-fj]'); light(a && svg.querySelector('[data-job="' + a.dataset.fj + '"]')); }); leg.addEventListener('mouseleave', clear);
 }
 const areaJobs = sc => Object.keys(ALL).filter(id => ALL[id].sec === sc && (!FP || N.jobs[id]));
+// Versions of this page for phones, on their own address: /familjer/v2 to v5 (js/families.js).
+const famVersion = () => { const v = LK.version ? LK.version('familjer') : 1; return window.famVer && window.famVer.has(v) ? v : 0; };
+let FLINK;
+function famCtx(){
+  const L = FLINK || (FLINK = famLinks(Object.keys(ALL)));
+  return {N, ALL, LANG, tx, esc, ic, thumb, doneOf, topJobs, only:FP, title:line => ptitle(t('fam.t'), line),
+    only_:'<label class="fpl"><input type="checkbox" data-fp' + (FP ? ' checked' : '') + '> ' + t('fam.play') + '</label>',
+    lines:() => [...L.keep], // the pairs with a line in the graph
+    near:id => Object.keys(L.sc).filter(k => k.split('|').includes(id)).sort((a, b) => L.sc[b] - L.sc[a]).map(k => ({id:k.split('|').find(x => x !== id), k:L.work.has(k) ? 'work' : 'edu'}))};
+}
 function vFam(){
+  const v = famVersion(); if(v) return window.famVer.view(v, famCtx());
   const order = Object.keys(N.sectors).filter(sc => areaJobs(sc).length);
   FA = FA.filter(sc => order.includes(sc));
   const now = FA.map(sc => tx(N.sectors[sc].n));
@@ -1027,7 +1043,7 @@ function start(d){
   renderChrome();
   window.addEventListener('hashchange', route);
   renderMini(); renderSide(); route();
-  if(!S.wel) welcome(); else if(!S.name) nameModal();
+  if(LK.page){ /* a version's own address: straight to the page */ } else if(!S.wel) welcome(); else if(!S.name) nameModal();
   try{ window.claude?.hot?.snapshot?.(() => ({S})); }catch(e){}
 }
 if(window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data ?? {});

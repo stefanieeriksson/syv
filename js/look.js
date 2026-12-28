@@ -37,8 +37,12 @@
     }
   };
   const PREVIEW = /^(preview--|localhost$|127\.0\.0\.1$)/.test(location.hostname); // the preview site or a local copy, not the live site
+  // A version of a page has its own address, /<page>/v<number> (/familjer/v2). Only on the preview and locally: the live site shows version 1.
+  const AT = PREVIEW && /^\/([a-z]+)(?:\/v(\d+))?\/?$/.exec(location.pathname);
   const L = {
     preview: PREVIEW,
+    page: AT ? AT[1] : '', // the page the address names; opened when there is no #
+    version(page) { return AT && AT[1] === page ? +(AT[2] || 1) : 1; },
     skins: SKINS,
     welcomes: WELCOMES,
     welLab: WELLAB,

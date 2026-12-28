@@ -42,7 +42,7 @@
     if (then && !DATA) WAIT.push(then);
     if (DATA || LOADING) return;
     LOADING = true;
-    fetch('content/admissions/yh.json').then(r => { if (!r.ok) throw new Error('yh.json ' + r.status); return r.json(); })
+    fetch('/content/admissions/yh.json').then(r => { if (!r.ok) throw new Error('yh.json ' + r.status); return r.json(); })
       .then(d => { DATA = d; }).catch(e => { FAIL = true; console.error(e); }).finally(() => { LOADING = false; const w = WAIT; WAIT = []; w.forEach(f => f()); if (here()) redraw(); });
   }
   function regions() {

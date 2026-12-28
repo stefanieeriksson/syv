@@ -89,6 +89,12 @@ Published on Netlify only (no Claude artifact). The page fetches its content, so
 The header has a Settings gear, icon only (it replaced "Profil"): the gull's name, language, show/hide display
 alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing reads it, don't reuse the name).
 
+**New versions of a page get their own address, no picker** (her new way of working, 29 Dec 2026): `/<page>/v<number>`, for example
+`/familjer/v2`. `LOOK.version(page)` in `js/look.js` reads it (1 on the plain address and always on the live site), and
+`netlify.toml` sends the address to `index.html` (add a `[[redirects]]` for a new page, and the page in `tools/serve.sh`). The whole app works under
+the address, so a version stays on while you click around. Asset paths start with `/` because of this. The pickers below are the
+old way: they stay until she drops them, don't add new ones.
+
 **Display alternatives** are what we are trying out, each switched by small round pickers with no label but a hover name:
 **A B C D** for something global, **1 2 3 …** for something on one page.
 - The **look**: A B C D to the right of the gear (`nh.skin`: A original, B Tidtabell, C Nord, D Kväll in `css/themes.css`,
@@ -113,7 +119,9 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 - **Yrkesfamiljer** has one version (the old 5, locked in 28 Dec 2026; `nh.famv` is retired: nothing reads it, don't reuse the name):
   a compact graph; the areas on the right unfold into their jobs, marked when the day is played, and one or two open areas
   zoom the graph in. A job opens in a pop-up. Names show only where they fit; pointing lifts a job and its neighbours
-  without dimming the rest. Its links need support from both jobs or from two sources (`famGraph`).
+  without dimming the rest. Its links need support from both jobs or from two sources (`famLinks`).
+  **Being tried for phones** (`js/families.js`, `css/families.css`): `/familjer/v2` areas that unfold, `v3` every job as a sticker wall, `v4` one job
+  in the middle with its closest jobs around it, `v5` one area at a time as a small graph. `/familjer` and `v1`: the graph.
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
   0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
   headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
@@ -136,7 +144,7 @@ Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can ch
 `/review` (`review/`, linked in the header on the preview) is where Stefanie and one other person check every profession and
 relation. English only, not for players. Filters there are toggles you can pick several of, no dropdowns (her wish). It never writes to `content/`: she exports a JSON file and gives it to Claude, who
 makes the changes after her OK. `jobs` and `pairs` have a status (`ok`, `todo`, `change`) and a comment; `links` lists relations
-to add, change or remove, with `was` for how it is now. If `famGraph` in `js/app.js` changes, change `graph()` in
+to add, change or remove, with `was` for how it is now. If `famLinks` in `js/app.js` changes, change `graph()` in
 `review/review.js` too.
 
 ## The revamp (merged into `main` 27 Dec 2026)

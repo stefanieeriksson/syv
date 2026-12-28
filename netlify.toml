@@ -11,6 +11,12 @@
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
+# A version of a page has its own address (/familjer/v2): the same index.html, js/look.js reads the address.
+[[redirects]]
+  from = "/familjer/*"
+  to = "/index.html"
+  status = 200
+
 # No automatic production deploys (Dec 2026, same as Språkvind): a push or merge to main is cancelled here.
 # Stefanie deploys by hand on Netlify. Branch deploys (the free "preview" branch) still build.
 [context.production]

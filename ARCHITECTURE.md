@@ -12,7 +12,7 @@ order. Their top-level names are shared through `window`: the art file fills `wi
 
 ```
 index.html              The page shell: header (gull button, wordmark, tabs, profile), #view, #toast.
-                        Links the 14 style files in order and loads js/boot.js. No game code in here.
+                        Links the 15 style files in order and loads js/boot.js. No game code in here.
 css/                    Loaded in this order; later files win when two rules are equally specific.
   base.css              The design brief (voice, idea, picture) as a comment, colour tokens, base page styles.
   header.css            Top bar: gull, destination-sign wordmark, nav, profile menu.
@@ -25,6 +25,7 @@ css/                    Loaded in this order; later files win when two rules are
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
   explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, the job pop-up, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph with its areas.
+  families.css          Yrkesfamiljer for phones, versions 2 to 5 (js/families.js).
   yh.css                The YH page (js/yh.js).
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
   nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f. Before themes.css.
@@ -35,7 +36,7 @@ review/                 The review page (/review): for us, laptop only, on the p
   review.js             Filters are toggles, several at a time, never dropdowns. Professions with their facts, and their relations by job, as a table and as a matrix; a status and
                         a comment on each; relations can be added, changed and removed. Changes no content: it is saved in
                         the browser (nh.review, view settings in nh.review.view) and exported / imported as one JSON file. graph() repeats
-                        famGraph()'s rule from js/app.js.
+                        famLinks()'s rule from js/app.js.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
     index.json          Every profession id, in order: the 16 playable ones, then the 43 neighbour jobs. This order is
@@ -79,6 +80,8 @@ js/
                         3e step by step, 3f with the board as a profile). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
                         (data-sc, data-h, data-fut, data-nus, #rescen), so saving and matching are the same in all of them.
                         nuAfter and nuSay are no-ops kept as hooks (the chat and the character card used them).
+  families.js           window.famVer: Yrkesfamiljer for phones, versions on their own address: /familjer/v2 areas that unfold, v3 a sticker
+                        wall, v4 one job at a time, v5 one area at a time. app.js hands over a ctx (famCtx) and draws the graph for v1.
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real
                         admission cut-offs (content/admissions/programs.json), filters (region, area, job, search),
                         verdicts Säker / På gränsen / Under / Alla kom in, 3-year range, 7-year trend.

@@ -1,6 +1,7 @@
 // js/boot.js: starts Framtidskompassen: reads the content/ files (js/content.js), then loads the scripts below in order.
 // Classic scripts, no modules, no build step: every file's top-level names (window.NS, window.ART, window.GAMES ...)
 // are shared. A new script goes in SCRIPTS at the right place, and in ARCHITECTURE.md.
+// Paths start with / because a version has a deeper address (/familjer/v2).
 // The page must be served over http (tools/serve.sh locally, Netlify live): opened as file:// the browser refuses
 // to fetch the content files.
 (function () {
@@ -13,6 +14,7 @@
     'yh.js', // window.yhView: the YH programmes, a tab in Vägen dit (version 1)
     'way.js', // window.wayView: Vägen dit versions 1 to 3 (tabs, one list, entry requirements); app.js draws it
     'nu.js', // window.nuView: the Kompass page's display alternatives 1–4 (Wrapped, chat, wall, character); app.js draws 0
+    'families.js', // window.famVer: Yrkesfamiljer for phones, versions on their own address (/familjer/v2 to v5); app.js draws it
     'app.js' // the app itself; starts as soon as it runs
   ];
   const add = (src, onload) => {
@@ -25,7 +27,7 @@
   };
   // Reads one file under content/: parsed JSON for .json, text for anything else (the .svg stickers).
   const read = p =>
-    fetch('content/' + p).then(r => {
+    fetch('/content/' + p).then(r => {
       if (!r.ok) throw new Error('content/' + p + ': ' + r.status + ' ' + r.statusText);
       return r.text().then(t => {
         if (!p.endsWith('.json')) return t;
@@ -37,12 +39,12 @@
     const v = document.getElementById('view');
     if (v) v.textContent = 'Could not load the content: ' + e.message;
   };
-  add('js/look.js'); // window.LOOK: the display alternatives (look, welcome page, job page layout); first, so the skin is on from the start
-  add('js/content.js', () => {
+  add('/js/look.js'); // window.LOOK: the display alternatives (look, welcome page, job page layout); first, so the skin is on from the start
+  add('/js/content.js', () => {
     window.NH_CONTENT.build(read).then(c => {
       window.NS = c.NS;
       window.STICKERS = c.stickers;
-      SCRIPTS.forEach(p => add('js/' + p));
+      SCRIPTS.forEach(p => add('/js/' + p));
     }).catch(fail);
   });
 })();

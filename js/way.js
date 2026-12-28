@@ -46,7 +46,7 @@
   function load() {
     G().load(ready2); Y().load(ready2);
     if (VER >= '3' && !REQ && !REQL && !REQF) { REQL = true;
-      fetch('content/admissions/req.json').then(r => { if (!r.ok) throw new Error('req.json ' + r.status); return r.json(); }).then(d => { REQ = d; }).catch(e => { REQF = true; console.error(e); }).finally(() => { REQL = false; ready2(); }); }
+      fetch('/content/admissions/req.json').then(r => { if (!r.ok) throw new Error('req.json ' + r.status); return r.json(); }).then(d => { REQ = d; }).catch(e => { REQF = true; console.error(e); }).finally(() => { REQL = false; ready2(); }); }
   }
   function ready2() { if (here() && VER > '1' && (ready() || G().fail() || Y().fail())) redraw(); }
 

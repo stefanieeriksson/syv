@@ -46,7 +46,7 @@
     if (then && !DATA) WAIT.push(then);
     if (DATA || LOADING) return;
     LOADING = true;
-    const get = f => fetch('content/admissions/' + f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
+    const get = f => fetch('/content/admissions/' + f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
     Promise.all([get('programs.json'), get('map.json')])
       .then(d => { DATA = d[0]; MAP = d[1]; }).catch(e => { FAIL = String(e); }).finally(() => { LOADING = false; const w = WAIT; WAIT = []; w.forEach(f => f()); if (here()) redraw(); const g = document.getElementById('gjsum'); if (g && DATA) g.innerHTML = jobBox(g.dataset.job); });
   }

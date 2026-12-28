@@ -71,7 +71,7 @@
     LINKS.forEach(l => { (PAIRS[pk(l.from, l.to)] = PAIRS[pk(l.from, l.to)] || []).push(l); });
     graph();
   }
-  // Which pairs get a line in the game's job graph. The same rule as famGraph() in js/app.js: change both together.
+  // Which pairs get a line in the game's job graph. The same rule as famLinks() in js/app.js: change both together.
   let LINE = new Set();
   function graph() {
     const sc = {}, pts = { nb: 2, piv0: 2, piv1: 1, piv2: 1, par: 3, grow: 0 };
