@@ -3,6 +3,7 @@
   "t": {"sv": "Medicinteknisk ingenjör", "en": "Medical device engineer"},
   "sec": "teknik",
   "p": "lakare",
+  "nb": ["ingenjor"],
   "r": "RIC",
   "s": [
     "things",

@@ -2,6 +2,7 @@
   "playable": false,
   "t": {"sv": "Brandman", "en": "Firefighter"},
   "sec": "trygg",
+  "nb": ["polis"],
   "r": "RS",
   "s": ["moving", "outdoor", "people"],
   "yb": ["Brandmän"],

@@ -3,6 +3,10 @@
   "t": {"sv": "Kurator", "en": "School or hospital counsellor"},
   "sec": "social",
   "p": "socionom",
+  "piv": {
+    "edu": {"sv": "socionomprogrammet", "en": "the social work programme"},
+    "p": [{"to": "falt", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}}]
+  },
   "r": "S",
   "s": ["people"],
   "yb": ["Kuratorer"],

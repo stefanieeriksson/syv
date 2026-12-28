@@ -115,9 +115,7 @@
   "nb": [
     "inkop",
     "ekonom",
-    "hr",
-    "kommunikator",
-    "affsys"
+    "hr"
   ],
   "cut": null,
   "piv": {
@@ -144,14 +142,6 @@
         "x": {
           "sv": "Webbshoppen, leveranserna och returerna.",
           "en": "The online shop, deliveries and returns."
-        }
-      },
-      {
-        "to": "hr",
-        "e": 1,
-        "x": {
-          "sv": "HR: du har redan anställt, schemalagt och haft svåra samtal.",
-          "en": "HR: you've already hired, done rotas and had difficult conversations."
         }
       },
       {

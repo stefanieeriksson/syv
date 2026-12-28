@@ -133,7 +133,7 @@
         "x": {"sv": "Några års erfarenhet först", "en": "A few years of experience first"}
       },
       {
-        "to": "medtek",
+        "to": null,
         "t": {"sv": "Medicinteknik och e-hälsa", "en": "Medical tech and e-health"},
         "e": 1,
         "x": {"sv": "En kurs i programmering", "en": "A programming course"}

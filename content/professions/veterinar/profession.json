@@ -170,14 +170,6 @@
         }
       },
       {
-        "to": "molbio",
-        "e": 1,
-        "x": {
-          "sv": "Forska om sjukdomar som smittar mellan djur och människor.",
-          "en": "Research diseases that spread between animals and humans."
-        }
-      },
-      {
         "to": null,
         "t": {
           "sv": "Läkemedelsföretag",

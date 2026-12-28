@@ -109,8 +109,7 @@
     "sjukskot",
     "lakare",
     "handlagg",
-    "bma",
-    "systemvet"
+    "bma"
   ],
   "cut": null,
   "piv": {
@@ -153,14 +152,6 @@
         "x": {
           "sv": "Sätt rätt diagnoskoder så att vården får rätt pengar och forskarna rätt siffror.",
           "en": "Set the right diagnosis codes so healthcare gets the right money and researchers the right numbers."
-        }
-      },
-      {
-        "to": "systemvet",
-        "e": 2,
-        "x": {
-          "sv": "Med en högskoleutbildning i IT: bygg nästa journalsystem.",
-          "en": "With an IT degree: build the next journal system."
         }
       },
       {

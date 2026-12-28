@@ -45,7 +45,7 @@
     [['uni', progs], ['yh', yh]].forEach(x => x[1].forEach(q => (q.j || []).forEach(id => J[id] && J[id][x[0]].push(q))));
     // the links, in the order the game reads them (the graph's choices depend on it)
     const add = (type, from, to, note, as) => { if (J[from] && J[to]) BASE.push({ key: type + ':' + from + '>' + to, type, from, to, note, as }); };
-    IDS.filter(id => J[id].play).forEach(id => { const p = J[id].p; (p.nb || []).forEach(n => add('nb', id, n)); if (p.piv) p.piv.p.forEach(d => { if (d.to) add('piv' + d.e, id, d.to, d.x, d.t); }); });
+    IDS.forEach(id => { const p = J[id].p; (p.nb || []).forEach(n => add('nb', id, n)); if (p.piv) p.piv.p.forEach(d => { if (d.to) add('piv' + d.e, id, d.to, d.x, d.t); }); });
     IDS.forEach(id => { if (!J[id].play && J[id].p.p) add('par', id, J[id].p.p); });
     IDS.forEach(id => { const g = J[id].p.grow; if (g) g.p.forEach(x => { if (x.to) add('grow', x.to, id, { sv: tx2(x, 'sv'), en: tx2(x, 'en') }, x.f); }); });
     IDS.forEach((a, i) => IDS.slice(i + 1).forEach(b => { FACT[pk(a, b)] = facts(J[a], J[b]); }));
@@ -64,7 +64,7 @@
   }
   // the content's links with your edits on top; a removed one stays in the list, marked
   function derive() {
-    LINKS = BASE.map(l => { const e = R.links[l.key]; return !e || e.action === 'keep' ? Object.assign({ action: 'keep' }, l) : Object.assign({}, l, { action: e.action, type: e.type, from: e.from, to: e.to, note: e.note != null && e.note !== '' ? e.note : l.note, was: l }); });
+    LINKS = BASE.map(l => { const e = R.links[l.key]; return !e || e.action === 'keep' || e.action === 'add' ? Object.assign({ action: 'keep' }, l) : Object.assign({}, l, { action: e.action, type: e.type, from: e.from, to: e.to, note: e.note != null && e.note !== '' ? e.note : l.note, was: l }); });
     const known = new Set(BASE.map(l => l.key));
     Object.keys(R.links).forEach(k => { const e = R.links[k]; if (!known.has(k) && e.action === 'add') LINKS.push({ key: k, action: 'add', type: e.type, from: e.from, to: e.to, note: e.note }); });
     PAIRS = {};
@@ -74,8 +74,8 @@
   // Which pairs get a line in the game's job graph. The same rule as famLinks() in js/app.js: change both together.
   let LINE = new Set();
   function graph() {
-    const sc = {}, pts = { nb: 2, piv0: 2, piv1: 1, piv2: 1, par: 3, grow: 0 };
-    live().forEach(l => { if (!pts[l.type]) return; const k = pk(l.from, l.to); sc[k] = (sc[k] || 0) + pts[l.type]; });
+    const sc = {}, pts = { nb: 4, piv0: 2, piv1: 1, piv2: 1, par: 3, grow: 0 }, nbs = new Set();
+    live().forEach(l => { const k = pk(l.from, l.to); if (!pts[l.type] || (l.type === 'nb' && nbs.has(k))) return; if (l.type === 'nb') nbs.add(k); sc[k] = (sc[k] || 0) + pts[l.type]; });
     LINE = new Set(Object.keys(sc).filter(k => sc[k] >= 3)); const has = new Set([...LINE].join('|').split('|'));
     IDS.forEach(id => { if (has.has(id)) return; const b = Object.keys(sc).filter(k => k.split('|').includes(id)).sort((x, y) => sc[y] - sc[x])[0]; if (b) LINE.add(b); });
   }

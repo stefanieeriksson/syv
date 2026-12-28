@@ -699,11 +699,12 @@ function famLines(s){
 const FW = 1000, FH = 700;
 let FV = {k:1, x:0, y:0, s:1}; // what the graph shows now: zoom, offset, size of the jobs
 function famLinks(ids){ // sc: points per pair 'a|b'; work: the pairs that are similar work, not only related training; keep: the pairs that get a line
-  const at = new Set(ids), sc = {}, work = new Set();
+  const at = new Set(ids), sc = {}, work = new Set(), nbs = new Set();
   const add = (a, b, v, w) => { if(!at.has(a) || !at.has(b) || a === b) return; const k = [a, b].sort().join('|'); sc[k] = (sc[k] || 0) + v; if(w) work.add(k); };
-  Object.keys(N.jobs).forEach(id => { const j = N.jobs[id]; (j.nb || []).forEach(n => add(id, n, 2, 1)); if(j.piv) j.piv.p.forEach(p => { if(p.to) add(id, p.to, p.e === 0 ? 2 : 1); }); });
+  // a neighbour counts both ways, whichever of the two jobs it is written on (every pair was reviewed 29 Dec 2026): 4
+  Object.keys(ALL).forEach(id => { const j = ALL[id]; (j.nb || []).forEach(n => { const k = [id, n].sort().join('|'); if(!nbs.has(k)){ nbs.add(k); add(id, n, 4, 1); } }); if(j.piv) j.piv.p.forEach(p => { if(p.to) add(id, p.to, p.e === 0 ? 2 : 1); }); });
   Object.keys(N.more).forEach(id => { if(N.more[id].p) add(id, N.more[id].p, 3, 1); });
-  // one single mention (2) is not enough: it takes a mention from both sides or from two sources; a job left alone keeps its best one
+  // related training alone (2 or less) is not enough for a line; a job left alone keeps its best one
   const keep = new Set(Object.keys(sc).filter(k => sc[k] >= 3)), has = new Set([...keep].join('|').split('|'));
   ids.forEach(id => { if(has.has(id)) return; const b = Object.keys(sc).filter(k => k.split('|').includes(id)).sort((x, y) => sc[y] - sc[x])[0]; if(b) keep.add(b); });
   return {sc, work, keep};

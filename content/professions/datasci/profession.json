@@ -176,14 +176,6 @@
           "sv": "Doktorsexamen och forskning på Chalmers eller ett stort företag.",
           "en": "A PhD and research at Chalmers or a big company."
         }
-      },
-      {
-        "to": "kriminolog",
-        "e": 1,
-        "x": {
-          "sv": "Samma metoder, andra frågor: brott, hälsa eller klimat.",
-          "en": "The same methods, different questions: crime, health or climate."
-        }
       }
     ]
   }

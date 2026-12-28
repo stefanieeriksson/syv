@@ -3,6 +3,7 @@
   "t": {"sv": "Controller", "en": "Business controller"},
   "sec": "pengar",
   "p": "ekonom",
+  "nb": ["revisor"],
   "r": "CE",
   "s": ["data", "people", "desk"],
   "yb": ["Controllrar"],

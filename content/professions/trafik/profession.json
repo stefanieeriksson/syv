@@ -123,14 +123,6 @@
     },
     "p": [
       {
-        "to": "arkitekt",
-        "e": 2,
-        "x": {
-          "sv": "Stadsplanerare: hela kvarter, inte bara gatorna.",
-          "en": "Urban planner: whole blocks, not just the streets."
-        }
-      },
-      {
         "to": "landskap",
         "e": 2,
         "x": {

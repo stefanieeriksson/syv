@@ -108,7 +108,7 @@
       },
       {"to": "spec", "t": null, "e": 2, "x": {"sv": "Lärare plus 1,5 år", "en": "Teacher plus 1.5 years"}},
       {
-        "to": "hr",
+        "to": null,
         "t": {"sv": "Utbildningsansvarig på ett företag", "en": "Training lead at a company"},
         "e": 0,
         "x": {"sv": "Inget extra, du kan redan lära ut", "en": "Nothing extra: you can already teach"}

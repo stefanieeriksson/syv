@@ -116,12 +116,6 @@
         "x": {"sv": "Inget extra, erfarenheten räcker", "en": "Nothing extra: the experience is enough"}
       },
       {
-        "to": "tull",
-        "t": null,
-        "e": 1,
-        "x": {"sv": "Tullverkets egen utbildning", "en": "Customs' own training"}
-      },
-      {
         "to": null,
         "t": {"sv": "Förhandlare", "en": "Negotiator"},
         "e": 2,

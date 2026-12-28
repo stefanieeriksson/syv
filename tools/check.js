@@ -175,6 +175,8 @@ function linkChecks(N, A, G) {
     if (j.outlook && !(['stora', 'medelstora', 'små'].includes(j.outlook.o) && ['öka', 'vara oförändrad', 'minska'].includes(j.outlook.f))) err(`content/world/outlook.json: unknown outlook for "${id}"`);
     if (j.outlook && !(j.yb || []).length) err(`${w}: has an outlook but no "yb" (run tools/build_outlook.py)`);
     for (const f of ['at', 'emp']) if (f in j) err(`${w}: has "${f}", but jobs are no longer linked to tram stops (list workplaces instead)`);
+    (j.nb || []).forEach(n => anyJob(n) || err(`${w}: neighbour "${n}" in nb is not a profession`));
+    if (j.piv) (j.piv.p || []).forEach(p => !p.to || anyJob(p.to) || err(`${w}: pivot to "${p.to}" is not a profession`));
     if (!stickers.has(j.art || id)) warn(`no sticker yet: ${id} (it shows a placeholder; add a sticker.svg and name it in "sticker")`);
   };
   for (const id of jobs) {
@@ -182,8 +184,6 @@ function linkChecks(N, A, G) {
     checkJob(id, j);
     if (j.gear != null && !gear.has(j.gear)) err(`${P(id)}: unknown gear "${j.gear}" (see content/world/gear.json)`);
     (j.routes || []).forEach(r => routeTypes.has(r.k) || err(`${P(id)}: unknown route type "${r.k}" (see content/world/routeTypes.json)`));
-    (j.nb || []).forEach(n => anyJob(n) || err(`${P(id)}: neighbour "${n}" in nb is not a profession`));
-    if (j.piv) (j.piv.p || []).forEach(p => !p.to || anyJob(p.to) || err(`${P(id)}: pivot to "${p.to}" is not a profession`));
   }
   for (const id of more) {
     const j = N.more[id];

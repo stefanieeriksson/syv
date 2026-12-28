@@ -3,6 +3,7 @@
   "t": {"sv": "Ambulanssjuksköterska", "en": "Ambulance nurse"},
   "sec": "vard",
   "p": "sjukskot",
+  "nb": ["barnmorska"],
   "r": "SRE",
   "s": [
     "people",

@@ -3,6 +3,7 @@
   "t": {"sv": "Biståndshandläggare", "en": "Care needs assessor"},
   "sec": "social",
   "p": "socionom",
+  "nb": ["kurator", "falt"],
   "r": "SC",
   "s": ["people", "desk"],
   "yb": ["Biståndsbedömare"],

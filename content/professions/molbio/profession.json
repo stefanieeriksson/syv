@@ -135,8 +135,7 @@
     "bma",
     "apotekare",
     "ingenjor",
-    "lakare",
-    "datasci"
+    "lakare"
   ],
   "cut": null,
   "piv": {
@@ -163,14 +162,6 @@
         "x": {
           "sv": "Utveckla och testa nya läkemedel, till exempel i Mölndal.",
           "en": "Develop and test new medicines, for example in Mölndal."
-        }
-      },
-      {
-        "to": "datasci",
-        "e": 1,
-        "x": {
-          "sv": "Bioinformatik: analysera DNA med programmering.",
-          "en": "Bioinformatics: analyse DNA with programming."
         }
       },
       {

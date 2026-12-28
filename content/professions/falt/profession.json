@@ -3,6 +3,11 @@
   "t": {"sv": "Fältsekreterare", "en": "Street-level youth worker"},
   "sec": "social",
   "p": "socionom",
+  "nb": ["kurator"],
+  "piv": {
+    "edu": {"sv": "socionomprogrammet", "en": "the social work programme"},
+    "p": [{"to": "kurator", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}}]
+  },
   "r": "SE",
   "s": ["people", "outdoor", "moving"],
   "yb": ["Socialsekreterare"],

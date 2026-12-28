@@ -125,12 +125,6 @@
         "w": {"sv": "IT-projekt", "en": "IT projects"}
       },
       {
-        "to": "elektriker",
-        "f": {"sv": "Elektriker eller snickare", "en": "Electrician or carpenter"},
-        "y": {"sv": "5+ år, arbetsledare först", "en": "5+ years, supervisor first"},
-        "w": {"sv": "Byggprojekt", "en": "Construction projects"}
-      },
-      {
         "to": "event",
         "f": {"sv": "Eventkoordinator", "en": "Event coordinator"},
         "y": {"sv": "2–3 år", "en": "2–3 years"},

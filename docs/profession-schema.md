@@ -53,6 +53,7 @@ uses the engine to see its settings.
 |---|---|
 | `p` | The parent: the playable job it sits next to (shown as "neighbour to …"). Optional. |
 | `route` | One line on how you get there. `{"sv": "3 år på högskolan", "en": "3 years at university"}` |
+| `nb`, `piv` | Optional, as for playable jobs. They count in the maps in Utforska but are not shown on the page yet. |
 
 ### Playable jobs (`"playable": true`)
 
@@ -61,7 +62,7 @@ uses the engine to see its settings.
 | `gear` | What the gull wears on this job's day, from `content/world/gear.json` (`hardhat`, `stetho`, `gavel` …). |
 | `pay`, `hours`, `req` | Pay (placeholder), working hours, entry requirements. Texts. |
 | `routes` | Ways in, drawn like a journey planner. See below. |
-| `nb` | Neighbour jobs shown on the page: profession ids. |
+| `nb` | Neighbour jobs shown on the page: profession ids. In the maps in Utforska a neighbour counts both ways, so write it on one of the two jobs, or on both if both pages should show it. |
 | `cut` | An example admission cut-off for the grade calculator (placeholder): `{"n": {"sv": "Ämneslärare (exempel)", "en": "…"}, "v": 15.5}`, or `null` if there isn't one. |
 | `nocalc` | `1` hides the grade calculator (for jobs you don't get into with grades). Optional. |
 | `piv` | "Same training, other doors". See below. |

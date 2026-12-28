@@ -2,6 +2,7 @@
   "playable": false,
   "t": {"sv": "Kock", "en": "Chef"},
   "sec": "kultur",
+  "nb": ["event"],
   "r": "RA",
   "s": ["things", "moving", "people"],
   "yb": ["Kockar"],

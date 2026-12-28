@@ -119,7 +119,8 @@ old way: they stay until she drops them, don't add new ones.
 - **Yrkesfamiljer** has one version (the old 5, locked in 28 Dec 2026; `nh.famv` is retired: nothing reads it, don't reuse the name):
   a compact graph; the areas on the right unfold into their jobs, marked when the day is played, and one or two open areas
   zoom the graph in. A job opens in a pop-up. Names show only where they fit; pointing lifts a job and its neighbours
-  without dimming the rest. Its links need support from both jobs or from two sources (`famLinks`).
+  without dimming the rest. A neighbour (`nb`) gives a line whichever of the two jobs it is written on; related training
+  alone does not (`famLinks`). All relations were reviewed 29 Dec 2026; how much to show, and where, is still to be decided.
   **Being tried for phones** (`js/families.js`, `css/families.css`): `/familjer/v2` areas that unfold, `v4` one job
   in the middle with its closest jobs around it, `v5` a list of areas, then a small map of the one you pick with every area at a fixed
   place around it, `v6` the same but it starts with a map of the areas (line width: how many job pairs link them). `v3`, a sticker wall, was
