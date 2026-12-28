@@ -17,9 +17,9 @@
 :root[data-skin] .h4{font-weight:700;letter-spacing:0}
 :root[data-skin] .jtitle{font-size:clamp(34px,4vw,48px)}
 /* surfaces: one thin line, corners by rank (panels larger, controls smaller), no drop shadows */
-:root[data-skin] :is(.panel,.jc,.stc,.jhero,.fact,.ppcard,.rpr,.pv,.brc,.bnc,.pki,.hcard,.scq,.orow,.meter,.rate,.wstep,.wqa,.wb1,.wb2,.wbub,.tmode,.grl li,.fgr,.gp,.perk,.rpdoor,.cart){border-width:1px;border-color:var(--line);border-radius:var(--r);box-shadow:none}
+:root[data-skin] :is(.panel,.jc,.stc,.jhero,.fact,.ppcard,.rpr,.pv,.brc,.bnc,.pki,.hcard,.scq,.orow,.meter,.rate,.wstep,.wqa,.wb1,.wb2,.wbub,.tmode,.grl li,.gp,.perk,.rpdoor,.cart){border-width:1px;border-color:var(--line);border-radius:var(--r);box-shadow:none}
 :root[data-skin] :is(#prof,.modal .box,.wptip){border:1px solid var(--line);border-radius:var(--r);box-shadow:0 18px 40px -18px rgba(20,25,40,.35)}
-:root[data-skin] :is(.jc,.stc,.orow,.pv,.wstep,.wqa,.fgr,.gp):hover{transform:none;border-color:var(--ink)}
+:root[data-skin] :is(.jc,.stc,.orow,.pv,.wstep,.wqa,.gp):hover{transform:none;border-color:var(--ink)}
 :root[data-skin] .ch .fr{border-width:1px;border-radius:var(--rs);box-shadow:none}
 :root[data-skin] .ch:not([disabled]):hover .fr{transform:none;border-color:var(--ink)}
 /* controls */

@@ -1,8 +1,8 @@
 // js/look.js: the display alternatives we are trying out: the look (skin, css/themes.css), the welcome page variant and the job page layout.
 // Runs first (js/boot.js), before the content loads, so the skin is on the page from the start. Fills window.LOOK.
 // Saved in localStorage: nh.alts ('1' / '0' = the A B C D / 1 2 3 pickers are shown / hidden; not set: shown on the preview and locally, hidden on the live site), nh.skin (skin id),
-// nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant), nh.famv (Yrkesfamiljer), nh.topv (Översikt), nh.wayv (Vägen dit). What is picked always applies; hiding the pickers keeps it.
-// (nh.test, the old Test mode switch, is retired: nothing reads it.)
+// nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant), nh.topv (Översikt), nh.wayv (Vägen dit). What is picked always applies; hiding the pickers keeps it.
+// (nh.test, the old Test mode switch, and nh.famv, the Yrkesfamiljer version, are retired: nothing reads them.)
 (function () {
   const SKINS = ['original', 'tidtabell', 'nord', 'kvall'];
   // welcome page: shown as 1 3a 3b 3c 4 (WELLAB). 2 (gosta, the gull talks) was dropped; 3a/3b/3c are the one-question page as
@@ -15,7 +15,6 @@
   const NUVS = ['0', '3d', '3e', '3f'];
   const NUOLD = { '1': '0', '2': '0', '3': '3d', '3a': '3d', '3b': '3d', '3c': '3d', '4': '0', '4a': '0', '4b': '0', '4c': '0', '4d': '0' };
   const WAYVS = ['0', '1', '2', '3', '4', '5']; // Vägen dit: 0 University only, 1 University and YH in two tabs, 2 one combined list, 3 combined with entry requirements, 4 3 with a sort per score and YH by what it asks for, 5 (default) 4 with the YH filter folded
-  const FAMVS = ['0', '1', '2', '5']; // Yrkesfamiljer: 0 as before (three groupings), 1 area graph with filters, 2 sticky graph, education multi-select, job pop-up, 5 (default) foldable areas beside a compact graph that zooms, names where there is room, checked links
   const TOPVS = ['0', '1']; // Översikt (was Topplistan): 0 the old list, 1 grouped, with area toggles and stars
   // Each skin's fonts (Google Fonts), loaded only when the skin is picked.
   const FONTS = {
@@ -48,9 +47,6 @@
     nuvs: NUVS,
     nuv: (v => NUVS.includes(v) ? v : NUOLD[v] || '0')(get('nh.nuv', '')),
     setNuv(id) { if (!NUVS.includes(id)) return; L.nuv = id; put('nh.nuv', id); },
-    famvs: FAMVS,
-    famv: FAMVS.includes(get('nh.famv', '')) ? get('nh.famv', '') : '5',
-    setFamv(id) { if (!FAMVS.includes(id)) return; L.famv = id; put('nh.famv', id); },
     wayvs: WAYVS,
     wayv: WAYVS.includes(get('nh.wayv', '')) ? get('nh.wayv', '') : '5',
     setWayv(id) { if (!WAYVS.includes(id)) return; L.wayv = id; put('nh.wayv', id); },
