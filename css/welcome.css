@@ -74,9 +74,12 @@
 .jhero .jvdots{position:absolute;top:10px;right:12px;z-index:2}
 /* phones: the header gets crowded, so the look picker drops to its own line on the right */
 @media(max-width:520px){
- .trow{flex-wrap:wrap;row-gap:4px}
+ .top .trow{flex-wrap:wrap;gap:4px 6px;padding:6px 10px}
+ #mini,.ring{width:42px;height:42px}.ring .gull{width:35px;height:35px}
+ .sign{font-size:18px;padding:4px 2px}
+ #tabs{margin-left:0}#tabs a{padding:6px 8px}
  #altlook{order:9;width:100%;justify-content:flex-end;margin:0 0 2px}
- #profbtn{margin-left:auto}
+ #profbtn{margin-left:auto;padding:5px 7px}
  #altlook button{width:26px;height:26px;font-size:12px}
 }
 
