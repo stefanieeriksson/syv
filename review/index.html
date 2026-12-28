@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- review/index.html: the review page (/review): professions with their facts, and the relations between them. For us, not for players: only on the preview and locally. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Review · Truten.nu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/review/review.css">
+</head>
+<body>
+<header class="top">
+  <a class="sign" href="/">Truten.nu</a>
+  <nav id="tabs" aria-label="Review"></nav>
+  <div class="tools">
+    <div class="seg" id="lang" role="group" aria-label="Language of the content"><button type="button" data-lang="sv">SV</button><button type="button" data-lang="en">EN</button></div>
+    <button type="button" class="btn" id="imp">Import</button>
+    <button type="button" class="btn pri" id="exp">Export</button>
+    <input type="file" id="file" accept=".json,application/json" hidden>
+  </div>
+</header>
+<p class="small">This page needs a laptop. Open it on a wider screen.</p>
+<main id="view"><p class="load">Loading the content ...</p></main>
+<aside id="panel" aria-label="Relation" hidden></aside>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="/js/content.js"></script>
+<script src="/review/review.js"></script>
+</body>
+</html>

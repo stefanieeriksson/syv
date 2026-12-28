@@ -36,7 +36,9 @@
       if (ln.href !== href) ln.href = href;
     }
   };
+  const PREVIEW = /^(preview--|localhost$|127\.0\.0\.1$)/.test(location.hostname); // the preview site or a local copy, not the live site
   const L = {
+    preview: PREVIEW,
     skins: SKINS,
     welcomes: WELCOMES,
     welLab: WELLAB,
@@ -53,7 +55,7 @@
     topvs: TOPVS,
     topv: TOPVS.includes(get('nh.topv', '')) ? get('nh.topv', '') : '1',
     setTopv(id) { if (!TOPVS.includes(id)) return; L.topv = id; put('nh.topv', id); },
-    alts: (get('nh.alts', '') || (/^(preview--|localhost$|127\.0\.0\.1$)/.test(location.hostname) ? '1' : '0')) === '1',
+    alts: (get('nh.alts', '') || (PREVIEW ? '1' : '0')) === '1',
     skin: SKINS.includes(get('nh.skin', '')) ? get('nh.skin', '') : 'original',
     welcome: WELCOMES.includes(get('nh.wel', '')) ? get('nh.wel', '') : 'steg',
     setAlts(on) { L.alts = !!on; put('nh.alts', on ? '1' : '0'); apply(); },

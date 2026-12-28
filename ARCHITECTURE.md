@@ -29,6 +29,13 @@ css/                    Loaded in this order; later files win when two rules are
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
   nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f. Before themes.css.
   themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
+review/                 The review page (/review): for us, laptop only, on the preview and locally, never in the live build (netlify.toml).
+  index.html            Its shell. Loads js/content.js and none of the game's other scripts or styles.
+  review.css            Its styles.
+  review.js             Professions with their facts, and their relations by job, as a table and as a matrix; a status and
+                        a comment on each; relations can be added, changed and removed. Changes no content: it is saved in
+                        the browser (nh.review, view settings in nh.review.view) and exported / imported as one JSON file. graph() repeats
+                        famGraph()'s rule from js/app.js.
 content/                The game's content, as files anyone can edit (see docs/adding-a-profession.md).
   professions/
     index.json          Every profession id, in order: the 16 playable ones, then the 43 neighbour jobs. This order is

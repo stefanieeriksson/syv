@@ -131,6 +131,14 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 (`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.
 Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can change it.
 
+## The review page (Dec 2026)
+
+`/review` (`review/`, linked in the header on the preview) is where Stefanie and one other person check every profession and
+relation. English only, not for players. It never writes to `content/`: she exports a JSON file and gives it to Claude, who
+makes the changes after her OK. `jobs` and `pairs` have a status (`ok`, `todo`, `change`) and a comment; `links` lists relations
+to add, change or remove, with `was` for how it is now. If `famGraph` in `js/app.js` changes, change `graph()` in
+`review/review.js` too.
+
 ## The revamp (merged into `main` 27 Dec 2026)
 
 Built on the `try/revamp` branch: Settings and the display alternatives, the skins and the

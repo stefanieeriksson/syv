@@ -32,7 +32,7 @@ const UI = {
  'w.g1':['Hej! Jag är {0}, en trut. Jag har sett många jobb uppifrån.','Hi! I am {0}, a gull. I have seen a lot of jobs from above.'],'w.g2':['Ingen här kommer att säga åt dig vad du ska bli. Men vi kan ta reda på vad du verkar gilla, och hur du tar dig dit.','Nobody here will tell you what to become. But we can find out what you seem to like, and how to get there.'],'w.g3':['Börjar vi med dig?','Shall we start with you?'],'w.gGo':['Kör!','Let\'s go!'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
- 'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],
+ 'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],'nav.rev':['Granska','Review'],
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep (Ja eller nej)','Swipe (Yes or no)'],'x.match':['Min matchning','My match'],
  'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.3e':['Din vägg, steg för steg','Your wall, step by step'],'nv.3f':['Din vägg som profil','Your wall as a profile'],'fam.close':['Stäng','Close'],
  'fam.tap':['Fäll ut ett eller två områden så zoomar kartan in.','Unfold one or two areas and the map zooms in.'],
@@ -924,7 +924,7 @@ function renderChrome(){
   document.documentElement.lang = LANG;
   const nav = [['nu', 'user', 'nav.nu'], ['utforska', 'map', 'nav.exp'], ['overview', 'grid', 'nav.top'], ['vagen', 'pin', 'nav.gap']];
   const links = nav.map(n => '<a href="#' + n[0] + '" data-v="' + n[0] + '">' + ic(n[1]) + '<span>' + t(n[2]) + '</span></a>').join('');
-  $('#tabs').innerHTML = links;
+  $('#tabs').innerHTML = links + (LK.preview ? '<a class="rev" href="/review/">' + ic('eye') + '<span>' + t('nav.rev') + '</span></a>' : ''); // the review page: for us, never on the live site
   $('#profbtn').innerHTML = GEAR;
   $('#profbtn').setAttribute('aria-label', t('set'));
   $('#profbtn').title = t('set');
