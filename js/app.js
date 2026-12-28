@@ -772,7 +772,7 @@ function bindFam(){
   const leg = $('.famleg'); leg.addEventListener('mouseover', e => { const a = e.target.closest('[data-fj]'); light(a && svg.querySelector('[data-job="' + a.dataset.fj + '"]')); }); leg.addEventListener('mouseleave', clear);
 }
 const areaJobs = sc => Object.keys(ALL).filter(id => ALL[id].sec === sc && (!FP || N.jobs[id]));
-// Versions of this page for phones, on their own address: /familjer/v2 to v5 (js/families.js).
+// Versions of this page for phones, on their own address: /familjer/v2, v4, v5, v6 (js/families.js).
 const famVersion = () => { const v = LK.version ? LK.version('familjer') : 1; return window.famVer && window.famVer.has(v) ? v : 0; };
 let FLINK;
 function famCtx(){
@@ -780,6 +780,7 @@ function famCtx(){
   return {N, ALL, LANG, tx, esc, ic, thumb, doneOf, topJobs, only:FP, title:line => ptitle(t('fam.t'), line),
     only_:'<label class="fpl"><input type="checkbox" data-fp' + (FP ? ' checked' : '') + '> ' + t('fam.play') + '</label>',
     lines:() => [...L.keep], // the pairs with a line in the graph
+    pairs:() => Object.keys(L.sc), // every linked pair
     near:id => Object.keys(L.sc).filter(k => k.split('|').includes(id)).sort((a, b) => L.sc[b] - L.sc[a]).map(k => ({id:k.split('|').find(x => x !== id), k:L.work.has(k) ? 'work' : 'edu'}))};
 }
 function vFam(){

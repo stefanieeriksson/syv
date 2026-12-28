@@ -120,8 +120,10 @@ old way: they stay until she drops them, don't add new ones.
   a compact graph; the areas on the right unfold into their jobs, marked when the day is played, and one or two open areas
   zoom the graph in. A job opens in a pop-up. Names show only where they fit; pointing lifts a job and its neighbours
   without dimming the rest. Its links need support from both jobs or from two sources (`famLinks`).
-  **Being tried for phones** (`js/families.js`, `css/families.css`): `/familjer/v2` areas that unfold, `v3` every job as a sticker wall, `v4` one job
-  in the middle with its closest jobs around it, `v5` one area at a time as a small graph. `/familjer` and `v1`: the graph.
+  **Being tried for phones** (`js/families.js`, `css/families.css`): `/familjer/v2` areas that unfold, `v4` one job
+  in the middle with its closest jobs around it, `v5` a list of areas, then a small map of the one you pick with every area at a fixed
+  place around it, `v6` the same but it starts with a map of the areas (line width: how many job pairs link them). `v3`, a sticker wall, was
+  dropped: the number stays free. No sideways scrolling on phones (her wish). `/familjer` and `v1`: the graph.
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
   0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
   headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
