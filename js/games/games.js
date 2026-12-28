@@ -41,38 +41,44 @@ var STR = {
  conc:['Koncentration','Concentration'], vol:['Volym','Volume'], stockL:['Stamlösning ({0} %)','Stock solution ({0}%)'], waterL:['Vatten','Water'], sendLab:['Skicka till analys','Send for analysis'], target:['Mål: {0} % ± {1}, minst {2} ml','Target: {0}% ± {1}, at least {2} ml'], inSpec:['Inom spec!','In spec!'], outSpec:['Utanför spec','Out of spec']
 };
 function S(ctx, k, a){ var s = (STR[k] || [k, k])[ctx.lang === 'en' ? 1 : 0]; if(a != null) [].concat(a).forEach(function(v, i){ s = s.split('{' + i + '}').join(v); }); return s; }
+// phones: one card at a time and tapping only (css/overrides.css has the matching styles, same width)
+function PH(){ return window.matchMedia('(max-width:719px)').matches; }
 function shuffle(arr, seed){ var r = arr.slice(), s = seed || 7, i, k, t; for(i = r.length - 1; i > 0; i--){ s = s * 16807 % 2147483647; k = s % (i + 1); t = r[i]; r[i] = r[k]; r[k] = t; } return r; }
 function fmt(X, v, d){ return (+v).toLocaleString(X.lang === 'en' ? 'en-GB' : 'sv-SE', {maximumFractionDigits:d == null ? 0 : d, minimumFractionDigits:d == null ? 0 : d}); }
 G._S = S;
 
 /* ---------- lanes: things arrive on a timer, sort them into urgency lanes ---------- */
 G.lanes = function(el, c, X, done){
-  var n = c.items.length, arrived = 2, place = {}, sel = null, revealed = false;
+  var n = c.items.length, arrived = 2, place = {}, sel = null, revealed = false, hist = [];
   function draw(){
     var q = [], i; for(i = 0; i < arrived; i++) if(place[i] == null) q.push(i);
-    var h = '<div class="lanes lanes-' + (c.theme || 'er') + '"><div class="lq"><div class="lqh">' + X.icon(c.theme === 'radio' ? 'phone' : c.theme === 'pm' ? 'bolt' : 'people') + (c.qn ? X.esc(X.tx(c.qn)) : S(X, c.theme === 'radio' ? 'radio' : 'waiting')) + ' <b class="pill">' + q.length + '</b></div><div class="lqc">';
-    h += q.length ? q.map(function(i){ return '<button type="button" class="tk' + (sel === i ? ' sel' : '') + (i === arrived - 1 && arrived > 2 ? ' pop' : '') + '" data-i="' + i + '">' + X.esc(X.tx(c.items[i].t)) + '</button>'; }).join('') : '<p class="muted small">' + S(X, arrived < n ? 'nobody' : 'nobody') + '</p>';
+    var one = PH() && !revealed; if(one && sel == null && q.length) sel = q[0];
+    var show = one ? (sel == null ? [] : [sel]) : q;
+    var h = '<div class="lanes lanes-' + (c.theme || 'er') + (revealed ? ' rev' : '') + '"><div class="lq"><div class="lqh">' + X.icon(c.theme === 'radio' ? 'phone' : c.theme === 'pm' ? 'bolt' : 'people') + (c.qn ? X.esc(X.tx(c.qn)) : S(X, c.theme === 'radio' ? 'radio' : 'waiting')) + ' <b class="pill">' + q.length + '</b></div><div class="lqc">';
+    h += show.length ? show.map(function(i){ return '<button type="button" class="tk' + (sel === i ? ' sel' : '') + (i === arrived - 1 && arrived > 2 && !one ? ' pop' : '') + '" data-i="' + i + '">' + X.esc(X.tx(c.items[i].t)) + '</button>'; }).join('') : '<p class="muted small">' + S(X, arrived < n ? 'nobody' : 'nobody') + '</p>';
     if(arrived < n) h += '<p class="muted small arr">' + S(X, 'more') + '</p>';
     h += '</div></div><div class="lgrid">' + c.lanes.map(function(L){
       var inl = Object.keys(place).filter(function(k){ return place[k] === L.id; });
       return '<button type="button" class="lane" data-l="' + L.id + '" style="--lc:' + L.c + '"><span class="lh">' + X.esc(X.tx(L.n)) + '</span>' + inl.map(function(k){ var it = c.items[k], pro = c.lanes.filter(function(z){ return z.id === it.a; })[0];
         return '<span class="pl' + (sel === +k ? ' sel' : '') + '" data-p="' + k + '">' + X.esc(X.tx(it.t)) + (revealed ? '<em class="' + (it.a === L.id ? 'ok' : 'df') + '">' + (it.a === L.id ? S(X, 'same') : S(X, 'pro') + ': ' + X.esc(X.tx(pro.n))) + '</em><small>' + X.esc(X.tx(it.k)) + '</small>' : '') + '</span>'; }).join('') + '</button>';
     }).join('') + '</div></div>';
+    if(one && hist.length) h += '<div class="gact"><button type="button" class="btn" data-u>' + X.icon('undo') + S(X, 'undo') + '</button></div>';
     if(Object.keys(place).length === n && !revealed) h += '<div class="gact"><button type="button" class="btn pri" data-cmp>' + S(X, 'compare') + '</button></div>';
     el.innerHTML = h;
   }
   X.every(function(){ if(arrived < n){ arrived++; draw(); } }, c.every || 3000);
   el.onclick = function(e){
     if(revealed){ if(e.target.closest('[data-cmp]')) return; }
+    if(e.target.closest('[data-u]')){ sel = hist.pop(); delete place[sel]; draw(); return; }
     var b = e.target.closest('[data-i]'); if(b){ sel = sel === +b.dataset.i ? null : +b.dataset.i; draw(); return; }
     var p = e.target.closest('[data-p]'), l = e.target.closest('[data-l]');
     if(l && !revealed){
-      if(sel != null && !(p && +p.dataset.p === sel)){ place[sel] = l.dataset.l; sel = null; draw(); return; }
+      if(sel != null && !(p && +p.dataset.p === sel)){ if(place[sel] == null) hist.push(sel); place[sel] = l.dataset.l; sel = null; draw(); return; }
       if(p){ sel = sel === +p.dataset.p ? null : +p.dataset.p; draw(); return; }
       X.say(S(X, 'tapFirst'), 'think'); return; }
     if(e.target.closest('[data-cmp]')){ revealed = true; draw(); var same = c.items.filter(function(it, i){ return place[i] === it.a; }).length; done('<p class="big2">' + same + ' / ' + n + '</p><p>' + S(X, 'same') + '</p>'); }
   };
-  el._dnd = {src:'.tk[data-i], .pl[data-p]', dst:'.lane[data-l]', drop:function(s, d){ if(revealed) return; var k = s.dataset.i != null ? +s.dataset.i : +s.dataset.p; place[k] = d.dataset.l; sel = null; draw(); }};
+  el._dnd = {src:'.tk[data-i], .pl[data-p]', dst:'.lane[data-l]', drop:function(s, d){ if(revealed) return; var k = s.dataset.i != null ? +s.dataset.i : +s.dataset.p; if(place[k] == null) hist.push(k); place[k] = d.dataset.l; sel = null; draw(); }};
   draw();
 };
 
@@ -418,7 +424,12 @@ G.observe = function(el, c, X, done){
 G.timeline = function(el, c, X, done){
   var order = shuffle(c.ev.map(function(_, i){ return i; }), 29), pick = [], fin = false;
   function draw(){
-    var h = '<div class="tl"><ol class="rep">' + pick.map(function(i, k){ return '<li class="' + (fin ? (i === k ? 'ok' : 'df') : '') + '"' + (fin ? '' : ' data-pk="' + k + '"') + '><span class="n">' + (k + 1) + '</span><span>' + X.esc(X.tx(c.ev[i])) + '</span></li>'; }).join('') + (pick.length < c.ev.length ? '<li class="ph"><span class="n">' + (pick.length + 1) + '</span>...</li>' : '') + '</ol><div class="tnotes">' + order.filter(function(i){ return pick.indexOf(i) < 0; }).map(function(i, k){
+    if(PH() && !fin){
+      el.innerHTML = '<div class="gtl"><div class="tords">' + order.map(function(i){ var k = pick.indexOf(i);
+        return '<button type="button" class="tord' + (k >= 0 ? ' on' : '') + '" data-o="' + i + '" aria-pressed="' + (k >= 0) + '"><span class="n">' + (k >= 0 ? k + 1 : '') + '</span><span>' + X.esc(X.tx(c.ev[i])) + '</span></button>'; }).join('') + '</div>' +
+        (pick.length === c.ev.length ? '<div class="gact"><button type="button" class="btn pri" data-f>' + S(X, 'compare') + '</button></div>' : '') + '</div>';
+      return; }
+    var h = '<div class="gtl"><ol class="rep">' + pick.map(function(i, k){ return '<li class="' + (fin ? (i === k ? 'ok' : 'df') : '') + '"' + (fin ? '' : ' data-pk="' + k + '"') + '><span class="n">' + (k + 1) + '</span><span>' + X.esc(X.tx(c.ev[i])) + '</span></li>'; }).join('') + (pick.length < c.ev.length ? '<li class="ph"><span class="n">' + (pick.length + 1) + '</span>...</li>' : '') + '</ol><div class="tnotes">' + order.filter(function(i){ return pick.indexOf(i) < 0; }).map(function(i, k){
       return '<button type="button" class="tnote" data-e="' + i + '" style="--r:' + ((k % 3) - 1) * 2 + 'deg">' + X.esc(X.tx(c.ev[i])) + '</button>'; }).join('') + '</div>';
     if(fin) h += '<div class="pro2"><b>' + S(X, 'pro') + '</b><ol>' + c.ev.map(function(e){ return '<li>' + X.esc(X.tx(e)) + '</li>'; }).join('') + '</ol></div>';
     else h += '<div class="gact">' + (pick.length ? '<button type="button" class="btn" data-u>' + X.icon('undo') + S(X, 'undo') + '</button>' : '') + (pick.length === c.ev.length ? '<button type="button" class="btn pri" data-f>' + S(X, 'compare') + '</button>' : '') + '</div>';
@@ -426,6 +437,7 @@ G.timeline = function(el, c, X, done){
   }
   el.onclick = function(e){
     if(fin) return;
+    var o = e.target.closest('[data-o]'); if(o){ var at = pick.indexOf(+o.dataset.o); if(at >= 0) pick.splice(at, 1); else pick.push(+o.dataset.o); draw(); return; }
     var b = e.target.closest('[data-e]'); if(b){ pick.push(+b.dataset.e); draw(); return; }
     if(e.target.closest('[data-u]')){ pick.pop(); draw(); return; }
     if(e.target.closest('[data-f]')){ fin = true; draw(); var ok = pick.filter(function(i, k){ return i === k; }).length; done('<p>' + S(X, 'timelineOk', [ok, c.ev.length]) + '</p>'); }
@@ -567,28 +579,36 @@ G.affinity = function(el, c, X, done){
 /* ---------- more engines (same contract). Anything that moves between places also gets el._dnd so it can be dragged (tap-to-place stays as the fallback) ---------- */
 /* ---------- bins: sort cards into labelled boxes (optional capacity), then compare ---------- */
 G.bins = function(el, c, X, done){
-  var n = c.items.length, at = {}, sel = null, rev = false, order = shuffle(c.items.map(function(_, i){ return i; }), c.seed || 11);
+  var n = c.items.length, at = {}, sel = null, rev = false, hist = [], order = shuffle(c.items.map(function(_, i){ return i; }), c.seed || 11);
   function cnt(b){ return Object.keys(at).filter(function(k){ return at[k] === b; }).length; }
   function card(i, inBin){ var it = c.items[i], pro = rev && c.bins.filter(function(b){ return b.id === it.a; })[0];
     return '<button type="button" class="bnc' + (sel === i ? ' sel' : '') + (rev ? (at[i] === it.a ? ' ok' : ' df') : '') + '" data-i="' + i + '"' + (rev ? ' disabled' : '') + '>' + (it.ic ? X.icon(it.ic) : '') + '<span>' + X.esc(X.tx(it.t)) + '</span>' + (rev ? '<em>' + (at[i] === it.a ? S(X, 'same') : S(X, 'pro') + ': ' + X.esc(X.tx(pro.n))) + '</em>' + (it.k ? '<small>' + X.esc(X.tx(it.k)) + '</small>' : '') : '') + '</button>'; }
   function draw(){
-    var pool = order.filter(function(i){ return at[i] == null; });
-    var h = '<div class="bng"><div class="bnpool"><div class="lqh">' + X.icon('cards') + S(X, 'pool') + ' <b class="pill">' + pool.length + '</b></div><div class="bnpc">' + (pool.length ? pool.map(function(i){ return card(i); }).join('') : '<p class="muted small">✓</p>') + '</div></div>';
+    var pool = order.filter(function(i){ return at[i] == null; }), one = PH() && !rev;
+    if(one && sel == null && pool.length) sel = pool[0];
+    var show = one ? (sel == null ? [] : [sel]) : pool;
+    var h = '<div class="bng' + (rev ? ' rev' : '') + '"><div class="bnpool"><div class="lqh">' + X.icon('cards') + S(X, 'pool') + ' <b class="pill">' + pool.length + '</b></div><div class="bnpc">' + (show.length ? show.map(function(i){ return card(i); }).join('') : '<p class="muted small">✓</p>') + '</div></div>';
     h += '<div class="bnbins" style="--n:' + c.bins.length + '">' + c.bins.map(function(b){ var k = cnt(b.id);
       return '<div class="bnb" role="button" tabindex="0" data-b="' + b.id + '" style="--bc:' + b.c + '"><div class="bnh"><b>' + X.esc(X.tx(b.n)) + '</b>' + (b.cap ? '<span class="pill' + (k >= b.cap ? ' full' : '') + '">' + k + '/' + b.cap + '</span>' : '') + '</div>' + (b.d ? '<small class="muted">' + X.esc(X.tx(b.d)) + '</small>' : '') + Object.keys(at).filter(function(i){ return at[i] === b.id; }).map(function(i){ return card(+i, 1); }).join('') + '</div>'; }).join('') + '</div></div>';
+    if(one && hist.length) h += '<div class="gact"><button type="button" class="btn" data-u>' + X.icon('undo') + S(X, 'undo') + '</button></div>';
     if(Object.keys(at).length === n && !rev) h += '<div class="gact"><button type="button" class="btn pri" data-cmp>' + S(X, 'compare') + '</button></div>';
     el.innerHTML = h;
   }
-  function put(i, b){ var B0 = c.bins.filter(function(x){ return x.id === b; })[0]; if(B0.cap && cnt(b) >= B0.cap && at[i] !== b){ X.say(S(X, 'full'), 'shock'); return; } at[i] = b; sel = null; draw(); }
+  function drop(i){ delete at[i]; hist = hist.filter(function(x){ return x !== i; }); }
+  function put(i, b, on){ var B0 = c.bins.filter(function(x){ return x.id === b; })[0];
+    // phones: a full box swaps: the card you tapped (or its only card) goes back on top
+    if(PH() && B0.cap && cnt(b) >= B0.cap && at[i] !== b){ var out = on != null ? on : B0.cap === 1 ? +Object.keys(at).filter(function(k){ return at[k] === b; })[0] : null; if(out != null){ drop(out); if(at[i] == null) hist.push(i); at[i] = b; sel = out; draw(); return; } }
+    if(B0.cap && cnt(b) >= B0.cap && at[i] !== b){ X.say(S(X, 'full'), 'shock'); return; } if(at[i] == null) hist.push(i); at[i] = b; sel = null; draw(); }
   el.onclick = function(e){
     if(rev) return;
     if(e.target.closest('[data-cmp]')){ rev = true; draw(); var same = c.items.filter(function(it, i){ return at[i] === it.a; }).length; if(same === n) X.confetti(el); done('<p class="big2">' + same + ' / ' + n + '</p><p>' + S(X, 'same') + '</p>'); return; }
+    if(e.target.closest('[data-u]')){ sel = hist.pop(); delete at[sel]; draw(); return; }
     var b = e.target.closest('[data-i]'), bin = e.target.closest('[data-b]');
     if(b && !(bin && sel != null && +b.dataset.i !== sel)){ sel = sel === +b.dataset.i ? null : +b.dataset.i; draw(); return; }
-    if(bin){ if(sel == null){ X.say(S(X, 'tapFirst'), 'think'); return; } put(sel, bin.dataset.b); }
+    if(bin){ if(sel == null){ X.say(S(X, 'tapFirst'), 'think'); return; } put(sel, bin.dataset.b, b ? +b.dataset.i : null); }
   };
   el.onkeydown = function(e){ var bin = e.target.closest && e.target.closest('[data-b]'); if(bin && (e.key === 'Enter' || e.key === ' ') && sel != null){ e.preventDefault(); put(sel, bin.dataset.b); } };
-  el._dnd = {src:'.bnc[data-i]', dst:'.bnb[data-b], .bnpool', drop:function(s, d){ if(rev) return; var i = +s.dataset.i; if(d.classList.contains('bnpool')){ delete at[i]; sel = null; draw(); return; } put(i, d.dataset.b); }};
+  el._dnd = {src:'.bnc[data-i]', dst:'.bnb[data-b], .bnpool', drop:function(s, d){ if(rev) return; var i = +s.dataset.i; if(d.classList.contains('bnpool')){ drop(i); sel = null; draw(); return; } put(i, d.dataset.b); }};
   draw();
 };
 /* ---------- spot: tap the dodgy bits in a document ---------- */
@@ -900,7 +920,7 @@ G.dose = function(el, c, X, done){
   function host(n){ while(n && n !== document){ if(n._dnd) return n; n = n.parentNode; } return null; }
   function hit(x, y, sel){ var e = document.elementFromPoint(x, y); return e && e.closest ? e.closest(sel) : null; }
   document.addEventListener('pointerdown', function(e){
-    if(e.button > 0 || D) return;
+    if(e.button > 0 || D || (e.pointerType === 'touch' && PH())) return;
     var h = host(e.target); if(!h) return;
     var s = e.target.closest(h._dnd.src); if(!s || !h.contains(s) || s.disabled) return;
     D = {h:h, spec:h._dnd, s:s, x:e.clientX, y:e.clientY, id:e.pointerId, on:false, g:null, over:null};
