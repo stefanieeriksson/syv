@@ -22,6 +22,7 @@ const asJob = j => LANG === 'en' ? (/^([AEIO]|HR)/.test(tx(j.t)) ? 'an ' : 'a ')
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
  'set':['Inställningar','Settings'],'set.welB':['Visa välkomstskärmen','Launch welcome screen'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','1 2 3 ... switch a single page. Hidden keeps what you picked.'],
+ 'set.wbg':['Bakgrund bakom truten','Background behind the gull'],'wb.0':['Gul','Yellow'],'wb.1':['Blå','Blue'],'wb.2':['Grön','Green'],'wb.3':['Blå med gult golv','Blue with a yellow floor'],
  'w.t':['Truten.nu','Truten.nu'],'w.skip':['Jag kikar runt själv','I will look around myself'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],'nav.rev':['Granska','Review'],
@@ -878,7 +879,7 @@ const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentCol
 const LK = window.LOOK || {alts:false, setAlts(){}};
 /* ---------- display alternatives: small round pickers, 1 2 3 ..., for one page each.
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
-const ALTS = {nu:['nuvs', 'nuv', 'nv.', 'set.nu']};
+const ALTS = {nu:['nuvs', 'nuv', 'nv.', 'set.nu'], wbg:['wbgs', 'wbg', 'wb.', 'set.wbg']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
   return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
@@ -905,6 +906,7 @@ document.addEventListener('click', e => {
   if(alt){
     const kind = alt.dataset.alt, k = alt.dataset.k;
     if(kind === 'nu'){ LK.setNuv(k); reNu(); }
+    if(kind === 'wbg'){ LK.setWbg(k); alt.closest('.modal').dataset.wbg = k; alt.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === alt)); }
     return;
   }
   if(e.target.closest('[data-welcome]')){ profMenu(false); welcome(); return; }
@@ -935,9 +937,9 @@ function nameModal(){
 const GO = {now:'#nu', explore:'#familjer', gap:'#vagen'}; // where each answer leads
 function welcome(){
   const old = document.querySelector('.modal.wel'); if(old) old.remove();
-  const m = document.createElement('div'); m.className = 'modal wel';
+  const m = document.createElement('div'); m.className = 'modal wel'; m.dataset.wbg = LK.wbg || '0';
   const rows = [['now', 'w.q1', 'user'], ['explore', 'w.q2', 'grid'], ['gap', 'w.q3', 'pin']].map(a => '<button type="button" class="wcard" data-wgo="' + a[0] + '"><span class="wci">' + ic(a[2]) + '</span><b>' + t(a[1]) + '</b><span class="wct">' + t(a[1] + 't') + '</span>' + ic('next') + '</button>').join('');
-  m.innerHTML = '<div class="box" tabindex="-1" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button><div class="wgull">' + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div><div class="wside"><h2 class="h1">' + t('w.q') + '</h2><div class="wcards">' + rows + '</div><button type="button" class="wskip" data-wgo="">' + t('w.skip') + '</button></div></div>';
+  m.innerHTML = '<div class="box" tabindex="-1" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button><div class="wgull">' + altDots('wbg') + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div><div class="wside"><h2 class="h1">' + t('w.q') + '</h2><div class="wcards">' + rows + '</div><button type="button" class="wskip" data-wgo="">' + t('w.skip') + '</button></div></div>';
   document.body.appendChild(m);
   const close = to => { m.remove(); if(!S.wel){ S.wel = 1; save(); } if(to) location.hash = to; if(!S.name) nameModal(); };
   m.addEventListener('click', e => { const b = e.target.closest('[data-wgo]'); if(b) close(GO[b.dataset.wgo] || ''); else if(e.target === m) close(''); });

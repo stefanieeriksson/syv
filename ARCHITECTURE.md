@@ -159,7 +159,7 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.nuv` (display alternatives, js/look.js; `nh.test`, `nh.famv`, `nh.jobv`, `nh.skin`, `nh.topv`, `nh.wel` and `nh.wayv` are retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
+- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.nuv`, `nh.wbg` (display alternatives, js/look.js; `nh.test`, `nh.famv`, `nh.jobv`, `nh.skin`, `nh.topv`, `nh.wel` and `nh.wayv` are retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 

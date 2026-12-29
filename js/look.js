@@ -1,13 +1,14 @@
 // js/look.js: the display alternatives of the Kompass page; and which version of a page the address asks for.
 // Runs first (js/boot.js), before the content loads, so a hidden picker never flashes. Fills window.LOOK.
 // Saved in localStorage: nh.alts ('1' / '0' = the 1 2 3 pickers are shown / hidden; not set: shown on the preview and locally, hidden on the live site),
-// nh.nuv (Kompass page variant). What is picked always applies; hiding the pickers keeps it.
+// nh.nuv (Kompass page variant), nh.wbg (the colour behind the gull on the welcome screen). What is picked always applies; hiding the pickers keeps it.
 // (nh.test, the old Test mode switch, nh.famv, the Yrkesfamiljer version, nh.jobv, the job page layout, nh.topv, the Översikt version, nh.wel, the welcome page, nh.wayv, the Vägen dit version, and nh.skin, the look, are retired: nothing reads them.)
 (function () {
   // Kompass page (js/nu.js): 0 the step-by-step original; your wall 3d (polished), 3e (step by step), 3f (3e with the board
   // as a profile). Dropped versions keep their number free (1, 2, 3a, 3b, 3c, 4, 4a to 4d); a saved dropped one falls back.
   const NUVS = ['0', '3d', '3e', '3f'];
   const NUOLD = { '1': '0', '2': '0', '3': '3d', '3a': '3d', '3b': '3d', '3c': '3d', '4': '0', '4a': '0', '4b': '0', '4c': '0', '4d': '0' };
+  const WBGS = ['0', '1', '2', '3']; // behind the gull on the welcome screen (css/welcome.css): 0 yellow, 1 blue, 2 green, 3 blue with a yellow floor
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   const put = (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} };
   const apply = () => {
@@ -51,6 +52,9 @@
     nuvs: NUVS,
     nuv: (v => NUVS.includes(v) ? v : NUOLD[v] || '0')(get('nh.nuv', '')),
     setNuv(id) { if (!NUVS.includes(id)) return; L.nuv = id; put('nh.nuv', id); },
+    wbgs: WBGS,
+    wbg: (v => WBGS.includes(v) ? v : '0')(get('nh.wbg', '')),
+    setWbg(id) { if (!WBGS.includes(id)) return; L.wbg = id; put('nh.wbg', id); },
     get wayv() { const v = L.version('vagen'); return String(v <= 5 ? v : 5); }, // as text: js/way.js and js/gap.js compare it that way
     alts: (get('nh.alts', '') || (PREVIEW ? '1' : '0')) === '1',
     setAlts(on) { L.alts = !!on; put('nh.alts', on ? '1' : '0'); apply(); }

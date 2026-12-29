@@ -18,12 +18,18 @@
 /* welcome popup, like the job page: the gull on a yellow panel, the question and three rows beside it */
 .modal.wel .box{position:relative;grid-template-columns:300px minmax(0,1fr);gap:0;max-width:920px;padding:0;overflow:hidden;border-radius:20px;background:#fff;color:#000;text-align:left;box-shadow:none}.modal.wel .box:focus{outline:0}
 .modal.wel .wx{position:absolute;z-index:1;top:10px;right:12px;width:36px;height:36px;border:0;border-radius:8px;background:none;font-size:26px;line-height:1;color:#000}.modal.wel .wx:hover{background:rgba(0,0,0,.08)}
-.wgull{display:grid;align-items:end;padding:26px 14px 34px;background:var(--yel)}.wgull svg{display:block;width:100%;animation:bob 3s ease-in-out infinite}
+.wgull{position:relative;display:grid;align-items:end;padding:26px 14px 34px;background:var(--yel)}.wgull svg{display:block;width:100%;animation:bob 3s ease-in-out infinite}
 .wside{padding:36px 34px 28px}.wside .h1{margin:0 24px 18px 0;color:#000;letter-spacing:-.02em;font-size:clamp(26px,3.1vw,36px);text-wrap:balance}
 .wcards{display:grid;gap:10px}.wcard{display:grid;grid-template-columns:44px minmax(0,1fr) 20px;align-items:center;gap:2px 16px;padding:14px 18px 14px 14px;border:0;border-radius:14px;background:#f4f4f5;color:#000;text-align:left;cursor:pointer;transition:background .12s}.wcard:hover{background:#e8e8ea}
 .wcard b{align-self:end;font:800 19px/1.2 'Bricolage Grotesque',sans-serif}.wci{grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#000;color:var(--yel)}
 .wct{grid-column:2;align-self:start;color:#55555a;font-weight:500;font-size:15px;line-height:1.4}.wcard>.ic{grid-area:1/3/3/4}
 .wskip{margin-top:16px;padding:6px 2px;border:0;background:none;color:#000;font:600 16px Figtree,sans-serif;text-decoration:underline;text-underline-offset:4px}
+/* tried out: the colour behind the gull, 0 1 2 3 on the panel itself (nh.wbg in js/look.js). 0 is the yellow above */
+.wgull .dots{position:absolute;z-index:1;top:14px;left:14px}
+.modal[data-wbg="1"] .wgull{background:var(--acc)}
+.modal[data-wbg="2"] .wgull{background:#0b5d4a}
+.modal[data-wbg="3"] .wgull{--floor:84px;background:linear-gradient(to top,var(--yel) var(--floor),var(--acc) 0)}
+@media(max-width:700px){.wgull .dots{top:10px;left:10px;flex-direction:column}.modal[data-wbg="3"] .wgull{--floor:32px}.modal.wel:is([data-wbg="1"],[data-wbg="2"],[data-wbg="3"]) .wx{color:#fff}}
 @media(max-width:700px){.modal.wel .box{grid-template-columns:1fr}.wgull{padding:12px 0 8px}.wgull svg{width:150px;margin:0 auto}.wside{padding:22px 18px 18px}}
 
 /* the display alternatives: round pickers, 1 2 3 …, on the page they change.
