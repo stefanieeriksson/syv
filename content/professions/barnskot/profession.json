@@ -29,56 +29,8 @@
     {
       "k": "voc",
       "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {
-            "sv": "Barn- och fritidsprogrammet: sök jobb direkt",
-            "en": "Child and recreation programme: apply for jobs straight away"
-          }
-        },
+        {"y": 0, "ty": "work", "l": {"sv": "Barn- och fritidsprogrammet: sök jobb direkt", "en": "Child and recreation programme: apply for jobs straight away"}},
         {"y": 0.5, "l": {"sv": "Barnskötare", "en": "Childcare worker"}}
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Komvux: barnskötarutbildning (ca 1 år)",
-            "en": "Komvux: childcare course (about 1 year)"
-          }
-        },
-        {"y": 1, "l": {"sv": "Barnskötare", "en": "Childcare worker"}}
-      ]
-    },
-    {
-      "k": "folk",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {"sv": "Folkhögskola: barnskötare (1 år)", "en": "Folkhögskola: childcare (1 year)"}
-        },
-        {"y": 1, "l": {"sv": "Barnskötare", "en": "Childcare worker"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {"sv": "Jobba med något annat, t.ex. i butik", "en": "Work at something else, e.g. retail"}
-        },
-        {
-          "y": 2,
-          "sc": 1,
-          "l": {"sv": "Komvux på kvällar eller distans", "en": "Komvux in the evenings or online"}
-        },
-        {"y": 3, "l": {"sv": "Barnskötare", "en": "Childcare worker"}}
       ]
     }
   ],

@@ -43,102 +43,16 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Kriminologi, kandidat (3 år, t.ex. Stockholm, Malmö, Örebro eller Halmstad)",
-            "en": "Criminology, bachelor's (3 years, e.g. Stockholm, Malmö, Örebro or Halmstad)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Analytiker, utredare eller trygghetssamordnare",
-            "en": "Analyst, investigator or community safety coordinator"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Kriminologi, kandidat (3 år, t.ex. Stockholm, Malmö, Örebro eller Halmstad)", "en": "Criminology, bachelor's (3 years, e.g. Stockholm, Malmö, Örebro or Halmstad)"}},
+        {"y": 3, "l": {"sv": "Analytiker, utredare eller trygghetssamordnare", "en": "Analyst, investigator or community safety coordinator"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Kriminologi, kandidat (3 år)",
-            "en": "Criminology, bachelor's (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master i kriminologi (2 år till)",
-            "en": "Master's in criminology (2 more years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Forskare eller analytiker på Brå",
-            "en": "Researcher or analyst at Brå, the crime prevention council"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Komvux: läs Samhällskunskap 1b",
-            "en": "Komvux: take Social Studies 1b"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Kriminologi, kandidat",
-            "en": "Criminology, bachelor's"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Kriminolog",
-            "en": "Criminologist"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Polisutbildningen (2,5 år) och jobba några år",
-            "en": "Police training (2.5 years) and work a few years"
-          },
-          "gate": "pol"
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Läs kriminologi på distans vid sidan av",
-            "en": "Study criminology remotely on the side"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Analytiker med erfarenhet från gatan",
-            "en": "An analyst with street experience"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Kriminologi, kandidat (3 år)", "en": "Criminology, bachelor's (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master i kriminologi (2 år till)", "en": "Master's in criminology (2 more years)"}},
+        {"y": 5, "l": {"sv": "Forskare eller analytiker på Brå", "en": "Researcher or analyst at Brå, the crime prevention council"}}
       ]
     }
   ],

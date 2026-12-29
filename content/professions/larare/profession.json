@@ -28,70 +28,16 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {"sv": "Ämneslärarprogrammet (4,5–5,5 år)", "en": "Subject teacher programme (4.5–5.5 years)"}
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Lärarlegitimation: du kan börja jobba",
-            "en": "Teaching licence: you can start working"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Ämneslärarprogrammet (4,5–5,5 år)", "en": "Subject teacher programme (4.5–5.5 years)"}},
+        {"y": 5, "l": {"sv": "Lärarlegitimation: du kan börja jobba", "en": "Teaching licence: you can start working"}}
       ]
     },
     {
-      "k": "komvux",
+      "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {"sv": "Komvux: läs in kursen som saknas", "en": "Komvux: take the missing course"}
-        },
-        {"y": 1, "gate": "b", "l": {"sv": "Söker med dina nya betyg", "en": "Apply with your new grades"}},
-        {"y": 6, "l": {"sv": "Lärarlegitimation", "en": "Teaching licence"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Plugga ett ämne du gillar, t.ex. historia",
-            "en": "Study a subject you love, e.g. history"
-          }
-        },
-        {
-          "y": 3,
-          "sc": 1,
-          "l": {"sv": "KPU: 1,5 år lärarutbildning ovanpå", "en": "KPU: 1.5 years of teacher training on top"}
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "Plugga ett ämne du gillar, t.ex. historia", "en": "Study a subject you love, e.g. history"}},
+        {"y": 3, "ty": "study", "l": {"sv": "KPU: 1,5 år lärarutbildning ovanpå", "en": "KPU: 1.5 years of teacher training on top"}},
         {"y": 5, "l": {"sv": "Lärarlegitimation", "en": "Teaching licence"}}
-      ]
-    },
-    {
-      "k": "voc",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Jobba i ditt yrke efter ett yrkesprogram",
-            "en": "Work in your trade after a vocational programme"
-          }
-        },
-        {
-          "y": 3,
-          "sc": 1,
-          "l": {
-            "sv": "Yrkeslärarprogrammet (1,5 år, går på deltid)",
-            "en": "Vocational teacher programme (1.5 years, can be part-time)"
-          }
-        },
-        {"y": 5, "l": {"sv": "Lär ut ditt yrke", "en": "Teach your trade"}}
       ]
     }
   ],

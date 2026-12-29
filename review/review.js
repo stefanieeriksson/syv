@@ -144,7 +144,7 @@
     int: { n: 'Interests and style', h: j => '<div>' + (j.p.r || '').split('').map(c => val('r', c, tx(N.riasec[c].n))).join('') + '</div><small>' + (j.p.s || []).map(s => val('s', s, tx(N.styleNames[s]))).join('') + '</small>' },
     hob: { n: 'Hobbies', w: 1, h: j => j.hob.map(h => val('hob', h, tx(N.hobbies.find(x => x.id === h).n))).join('') },
     req: { n: 'What it takes', w: 1, h: j => { const x = tx(j.p.req) || tx(j.p.route); return x && '<p>' + esc(x) + '</p>'; } },
-    ways: { n: 'Ways in', w: 1, h: j => (j.p.routes || []).map(r => '<p><b>' + esc(tx(N.routeTypes[r.k].n)) + '</b><br><small>' + r.stops.concat(r.endB || []).map(s => esc(s && s.l ? tx(s.l) : tx(s))).filter(Boolean).join(', then ') + '</small></p>').join(''), skip: j => !j.play },
+    ways: { n: 'Ways in', w: 1, h: j => (j.p.routes || []).map(r => '<p><b>' + esc(tx(N.routeTypes[r.k].n)) + '</b><br><small>' + r.stops.map(s => esc(tx(s.l))).join(', then ') + '</small></p>').join(''), skip: j => !j.play },
     pay: { n: 'Pay and hours', w: 1, h: j => j.play ? '<p>' + esc(tx(j.p.pay)) + ' <small>(placeholder)</small></p><p><small>' + esc(tx(j.p.hours)) + '</small></p>' : '', skip: j => !j.play },
     out: { n: 'Job outlook', h: j => (j.p.yb || []).map(y => val('yb', y, y)).join('') + (j.p.outlook ? '<div>' + val('out', j.p.outlook.o, OUT[j.p.outlook.o]) + '<small>' + FUT[j.p.outlook.f] + '</small></div>' : '') },
     prog: { n: 'Real programmes', w: 1, h: j => plist(j.uni, 'at university') + plist(j.yh, 'at YH') },

@@ -39,89 +39,18 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Globala studier eller freds- och utvecklingsstudier (3 år, t.ex. Göteborg, Uppsala eller Lund)",
-            "en": "Global studies or peace and development studies (3 years, e.g. Gothenburg, Uppsala or Lund)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Praktik eller volontärjobb på en hjälporganisation",
-            "en": "An internship or volunteer job at an aid organisation"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Programhandläggare",
-            "en": "Programme officer"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Globala studier eller freds- och utvecklingsstudier (3 år, t.ex. Göteborg, Uppsala eller Lund)", "en": "Global studies or peace and development studies (3 years, e.g. Gothenburg, Uppsala or Lund)"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Praktik eller volontärjobb på en hjälporganisation", "en": "An internship or volunteer job at an aid organisation"}},
+        {"y": 4, "l": {"sv": "Programhandläggare", "en": "Programme officer"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Globala studier (3 år)",
-            "en": "Global studies (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master i utvecklingsstudier (2 år)",
-            "en": "Master's in development studies (2 years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "FN:s program för unga akademiker (JPO), som Sida betalar för",
-            "en": "The UN's programme for young graduates (JPO), funded by Sida"
-          }
-        },
-        {
-          "y": 7,
-          "l": {
-            "sv": "Bistånd på FN, Sida eller en stor organisation",
-            "en": "Aid work at the UN, Sida or a large organisation"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Bli sjuksköterska, ingenjör eller socionom först",
-            "en": "Become a nurse, engineer or social worker first"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Jobba ute på fältet i ett projekt",
-            "en": "Work in the field on a project"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Programhandläggare som kan verkligheten på plats",
-            "en": "A programme officer who knows the reality on the ground"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Globala studier (3 år)", "en": "Global studies (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master i utvecklingsstudier (2 år)", "en": "Master's in development studies (2 years)"}},
+        {"y": 5, "ty": "work", "l": {"sv": "FN:s program för unga akademiker (JPO), som Sida betalar för", "en": "The UN's programme for young graduates (JPO), funded by Sida"}},
+        {"y": 7, "l": {"sv": "Bistånd på FN, Sida eller en stor organisation", "en": "Aid work at the UN, Sida or a large organisation"}}
       ]
     }
   ],

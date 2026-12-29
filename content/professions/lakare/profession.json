@@ -28,73 +28,9 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Läkarprogrammet (6 år, t.ex. Sahlgrenska akademin)",
-            "en": "Medical programme (6 years, e.g. Sahlgrenska Academy)"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Legitimation. Sen ca 5 år till specialist",
-            "en": "Licence. Then about 5 years to specialist"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Läkarprogrammet (6 år, t.ex. Sahlgrenska akademin)", "en": "Medical programme (6 years, e.g. Sahlgrenska Academy)"}},
+        {"y": 6, "l": {"sv": "Legitimation. Sen ca 5 år till specialist", "en": "Licence. Then about 5 years to specialist"}}
       ]
-    },
-    {
-      "k": "bas",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Saknar Fysik 2 eller Kemi 2? Komvux eller basår",
-            "en": "Missing Fysik 2 or Kemi 2? Komvux or a foundation year"
-          }
-        },
-        {"y": 1, "gate": 1, "l": {"sv": "Läkarprogrammet", "en": "Medical programme"}},
-        {"y": 7, "l": {"sv": "Legitimerad läkare", "en": "Licensed doctor"}}
-      ]
-    },
-    {
-      "k": "abroad",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Plugga medicin utomlands, t.ex. i Polen",
-            "en": "Study medicine abroad, e.g. in Poland"
-          }
-        },
-        {
-          "y": 6,
-          "sc": 1,
-          "l": {"sv": "Få legitimationen godkänd i Sverige", "en": "Get your licence recognised in Sweden"}
-        },
-        {"y": 7, "l": {"sv": "Jobba som läkare här", "en": "Work as a doctor here"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {"sv": "Sjuksköterskeprogrammet (3 år)", "en": "Nursing programme (3 years)"}
-        },
-        {"y": 3, "l": {"sv": "Jobba som sjuksköterska", "en": "Work as a nurse"}},
-        {
-          "y": 5,
-          "sc": 1,
-          "gate": 1,
-          "l": {"sv": "Läkarprogrammet, med vårderfarenhet", "en": "Medical programme, with care experience"}
-        }
-      ],
-      "endB": {"y": 11, "l": {"sv": "Legitimerad läkare", "en": "Licensed doctor"}}
     }
   ],
   "nb": ["bma", "rontgen", "audionom", "ambulans", "medtek"],

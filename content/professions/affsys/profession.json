@@ -42,81 +42,17 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Ekonomi och IT, kandidat (3 år, t.ex. Stockholm, Borås eller Karlstad)",
-            "en": "Business and IT, bachelor's (3 years, e.g. Stockholm, Borås or Karlstad)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Juniorkonsult på ett konsultbolag",
-            "en": "Junior consultant at a consultancy"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Affärssystemkonsult",
-            "en": "Business systems consultant"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Ekonomi och IT, kandidat (3 år, t.ex. Stockholm, Borås eller Karlstad)", "en": "Business and IT, bachelor's (3 years, e.g. Stockholm, Borås or Karlstad)"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Juniorkonsult på ett konsultbolag", "en": "Junior consultant at a consultancy"}},
+        {"y": 5, "l": {"sv": "Affärssystemkonsult", "en": "Business systems consultant"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: affärssystem eller ERP-konsult (2 år)",
-            "en": "Vocational: business systems or ERP consultant (2 years)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Support och förvaltning av affärssystem",
-            "en": "Support and maintenance of business systems"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Affärssystemkonsult",
-            "en": "Business systems consultant"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Ekonomprogrammet (3 år)",
-            "en": "Economics (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Jobba på en ekonomiavdelning och bli den som kan systemet",
-            "en": "Work in a finance department and become the one who knows the system"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Byt till konsult",
-            "en": "Switch to consulting"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: affärssystem eller ERP-konsult (2 år)", "en": "Vocational: business systems or ERP consultant (2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Support och förvaltning av affärssystem", "en": "Support and maintenance of business systems"}},
+        {"y": 4, "l": {"sv": "Affärssystemkonsult", "en": "Business systems consultant"}}
       ]
     }
   ],

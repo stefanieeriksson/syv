@@ -45,89 +45,18 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Molekylärbiologi, kandidat (3 år, t.ex. Göteborg, Uppsala eller Stockholm)",
-            "en": "Molecular biology, bachelor's (3 years, e.g. Gothenburg, Uppsala or Stockholm)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master i molekylärbiologi (2 år)",
-            "en": "Master's in molecular biology (2 years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Labbjobb i industrin, till exempel läkemedel",
-            "en": "Lab job in industry, for example pharmaceuticals"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Molekylärbiologi, kandidat (3 år, t.ex. Göteborg, Uppsala eller Stockholm)", "en": "Molecular biology, bachelor's (3 years, e.g. Gothenburg, Uppsala or Stockholm)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master i molekylärbiologi (2 år)", "en": "Master's in molecular biology (2 years)"}},
+        {"y": 5, "l": {"sv": "Labbjobb i industrin, till exempel läkemedel", "en": "Lab job in industry, for example pharmaceuticals"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Molekylärbiologi, kandidat (3 år)",
-            "en": "Molecular biology, bachelor's (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master (2 år)",
-            "en": "Master's (2 years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Doktorand, med lön (4–5 år)",
-            "en": "PhD student, paid (4–5 years)"
-          }
-        },
-        {
-          "y": 10,
-          "l": {
-            "sv": "Forskare",
-            "en": "Researcher"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Biomedicinsk analytiker (3 år) och jobba på sjukhuslabb",
-            "en": "Biomedical scientist (3 years) and work in a hospital lab"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Läs en master i molekylärbiologi",
-            "en": "Take a master's in molecular biology"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Forskningslabb",
-            "en": "Research lab"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Molekylärbiologi, kandidat (3 år)", "en": "Molecular biology, bachelor's (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master (2 år)", "en": "Master's (2 years)"}},
+        {"y": 5, "ty": "work", "l": {"sv": "Doktorand, med lön (4–5 år)", "en": "PhD student, paid (4–5 years)"}},
+        {"y": 10, "l": {"sv": "Forskare", "en": "Researcher"}}
       ]
     }
   ],

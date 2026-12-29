@@ -17,14 +17,14 @@ css/                    Loaded in this order; later files win when two rules are
   base.css              The design brief (voice, idea, picture) as a comment, colour tokens, base page styles.
   header.css            Top bar: gull, destination-sign wordmark, nav, profile menu.
   shared.css            Shared blocks: hero, cards, chips, buttons, stickers, the gull's speech bubble.
-  job.css               The job page: hero, facts, ways in (journey planner), pivots, branches, the grade calculator.
+  job.css               The job page: hero, facts, who it suits, ways in, pivots, branches, the grade calculator.
   day.css               The day player: moments, choices, meters, rating, the tram ticket.
   games.css             The taster mini-games (the original engines) and drag and drop.
   games2.css            The engines in js/games/more.js.
   pages.css             Swipe, hobbies, scenarios, overview and the gull page.
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
-  explore.css           The revamp's pages (and the job page's "getting in" box and its alternative layouts, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph with its areas.
+  explore.css           The revamp's pages (and the job page's "getting in" box, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph with its areas.
   families.css          Yrkesfamiljer for phones, versions 2, 4, 5 and 6 (js/families.js).
   yh.css                The YH page (js/yh.js).
   welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
@@ -62,7 +62,7 @@ content/                The game's content, as files anyone can edit (see docs/a
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
-  look.js               window.LOOK: the display alternatives: the skin (nh.skin), the welcome variant (nh.wel), the job page layout (nh.jobv), the Kompass page variant (nh.nuv), and Topplistan (nh.topv)
+  look.js               window.LOOK: the display alternatives: the skin (nh.skin), the welcome variant (nh.wel), the Kompass page variant (nh.nuv), and Topplistan (nh.topv)
                         and whether their pickers show (nh.alts). Loaded first by boot.js so the skin is on from the start.
   boot.js               Has js/look.js run, then js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
   content.js            The content loader (browser and node): reads the files, builds window.NS in the shape the
@@ -154,7 +154,7 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.jobv`, `nh.nuv`, `nh.topv` (display alternatives, js/look.js; `nh.test` and `nh.famv` are retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
+- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.nuv`, `nh.topv` (display alternatives, js/look.js; `nh.test`, `nh.famv` and `nh.jobv` are retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 
@@ -169,7 +169,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 | `sectors` | id → `{c: colour, d: dark ink, n: name}`. Colours every sticker, card and hero. |
 | `stations` | Tram stops, **only drawn on the map**: `{id, name, x, y (1000x700 map), lx, ly, ta (label placement)}`. Nothing else points at them except the lines. |
 | `lines` | Tram lines: `{c: colour, n: number, p: [station ids in order]}`. |
-| `routeTypes` | Kinds of study route on job pages: id → `{c, n}` (uni, komvux, yh, switch …). |
+| `routeTypes` | Kinds of study route on job pages: id → `{n}` (uni, uni2, yh, voc). |
 | `jobs` | **Playable jobs** (have a day). See below. |
 | `more` | **Neighbour jobs** (content only, no day). See below. |
 | `styleNames` | Work styles (`people`, `things`, `data`, `ideas`, `desk`, `moving` …) → name. |

@@ -27,79 +27,26 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Bli ingenjör eller systemvetare först (3–5 år)",
-            "en": "Become an engineer or IT specialist first (3–5 years)"
-          }
-        },
-        {
-          "y": 4,
-          "ty": "work",
-          "l": {
-            "sv": "Jobba i projekt, ta mer och mer ansvar",
-            "en": "Work in projects, take on more and more"
-          }
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "Bli ingenjör eller systemvetare först (3–5 år)", "en": "Become an engineer or IT specialist first (3–5 years)"}},
+        {"y": 4, "ty": "work", "l": {"sv": "Jobba i projekt, ta mer och mer ansvar", "en": "Work in projects, take on more and more"}},
         {"y": 8, "l": {"sv": "Projektledare", "en": "Project manager"}}
       ]
     },
     {
       "k": "voc",
       "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {
-            "sv": "Byggnads- eller elprogrammet: jobba i yrket",
-            "en": "Building or electrical programme: work in your trade"
-          }
-        },
+        {"y": 0, "ty": "work", "l": {"sv": "Byggnads- eller elprogrammet: jobba i yrket", "en": "Building or electrical programme: work in your trade"}},
         {"y": 5, "ty": "work", "l": {"sv": "Arbetsledare på bygget", "en": "Site supervisor"}},
-        {"y": 7, "sc": 1, "l": {"sv": "Kurs i projektledning", "en": "Project management course"}},
+        {"y": 7, "ty": "study", "l": {"sv": "Kurs i projektledning", "en": "Project management course"}},
         {"y": 8, "l": {"sv": "Projektledare", "en": "Project manager"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {
-            "sv": "Jobba med event, butik eller kundtjänst",
-            "en": "Work in events, retail or customer service"
-          }
-        },
-        {
-          "y": 2,
-          "sc": 1,
-          "l": {"sv": "YH: projektledning (1,5–2 år)", "en": "YH: project management (1.5–2 years)"}
-        },
-        {"y": 4, "ty": "work", "l": {"sv": "Projektkoordinator", "en": "Project coordinator"}},
-        {"y": 6, "l": {"sv": "Projektledare", "en": "Project manager"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Sjuksköterska, lärare eller ekonom (3–4 år)",
-            "en": "Nurse, teacher or business (3–4 years)"
-          }
-        },
-        {
-          "y": 4,
-          "ty": "work",
-          "l": {"sv": "Jobba i yrket, driv förbättringar", "en": "Work in the job, drive improvements"}
-        },
-        {"y": 7, "sc": 1, "l": {"sv": "Ta över projekten", "en": "Take over the projects"}},
-        {"y": 8, "l": {"sv": "Projektledare", "en": "Project manager"}}
+        {"y": 0, "ty": "study", "l": {"sv": "YH: projektledning (1,5–2 år)", "en": "YH: project management (1.5–2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Projektkoordinator", "en": "Project coordinator"}},
+        {"y": 4, "l": {"sv": "Projektledare", "en": "Project manager"}}
       ]
     }
   ],

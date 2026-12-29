@@ -30,56 +30,15 @@
     {
       "k": "voc",
       "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {
-            "sv": "El- och energiprogrammet: lärling på elfirma",
-            "en": "Electrical programme: apprentice at an electrical firm"
-          }
-        },
+        {"y": 0, "ty": "work", "l": {"sv": "El- och energiprogrammet: lärling på elfirma", "en": "Electrical programme: apprentice at an electrical firm"}},
         {"y": 2, "l": {"sv": "Elektriker med yrkesbevis", "en": "Electrician with a trade certificate"}}
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Yrkesvux: el (ca 1–1,5 år)",
-            "en": "Adult vocational education: electrical (about 1–1.5 years)"
-          }
-        },
-        {"y": 1.5, "ty": "work", "l": {"sv": "Lärling på elfirma", "en": "Apprentice at an electrical firm"}},
-        {"y": 3.5, "l": {"sv": "Elektriker", "en": "Electrician"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: elinstallation eller elkraft (ca 2 år)",
-            "en": "YH: electrical installation or power (about 2 years)"
-          }
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "YH: elinstallation eller elkraft (ca 2 år)", "en": "YH: electrical installation or power (about 2 years)"}},
         {"y": 2, "l": {"sv": "Elektriker eller elkonstruktör", "en": "Electrician or electrical designer"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {"sv": "Jobba som montör eller på lager", "en": "Work as an assembler or in a warehouse"}
-        },
-        {"y": 2, "sc": 1, "l": {"sv": "Yrkesvux: el", "en": "Adult vocational education: electrical"}},
-        {"y": 3, "ty": "work", "l": {"sv": "Lärling", "en": "Apprentice"}},
-        {"y": 5, "l": {"sv": "Elektriker", "en": "Electrician"}}
       ]
     }
   ],

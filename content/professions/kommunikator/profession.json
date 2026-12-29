@@ -44,94 +44,15 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Medie- och kommunikationsvetenskap eller PR, kandidat (3 år)",
-            "en": "Media and communication or PR, bachelor's (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Kommunikatör på myndighet, företag eller byrå",
-            "en": "Communications officer at an agency, company or consultancy"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Medie- och kommunikationsvetenskap eller PR, kandidat (3 år)", "en": "Media and communication or PR, bachelor's (3 years)"}},
+        {"y": 3, "l": {"sv": "Kommunikatör på myndighet, företag eller byrå", "en": "Communications officer at an agency, company or consultancy"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: digital marknadsförare eller kommunikatör (1,5–2 år)",
-            "en": "YH: digital marketer or communicator (1.5–2 years)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Jobb på byrå eller i ett företag",
-            "en": "A job at an agency or a company"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Driv sociala medier åt en förening eller ett eget konto",
-            "en": "Run social media for a club or your own account"
-          },
-          "ty": "work"
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Bygg en portfolio med det som funkade",
-            "en": "Build a portfolio of what worked"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Juniorjobb på en byrå",
-            "en": "A junior job at an agency"
-          }
-        }
-      ]
-    },
-    {
-      "k": "folk",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Folkhögskola med journalistik eller media",
-            "en": "Folk high school with journalism or media"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Kommunikation, kandidat",
-            "en": "Communication, bachelor's"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Kommunikatör",
-            "en": "Communications officer"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: digital marknadsförare eller kommunikatör (1,5–2 år)", "en": "YH: digital marketer or communicator (1.5–2 years)"}},
+        {"y": 2, "l": {"sv": "Jobb på byrå eller i ett företag", "en": "A job at an agency or a company"}}
       ]
     }
   ],

@@ -42,75 +42,16 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Europaprogrammet i Göteborg (3 år, med en termin utomlands)",
-            "en": "The Europe programme in Gothenburg (3 years, with a term abroad)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "EU-handläggare på region, kommun eller myndighet",
-            "en": "EU officer at a region, council or agency"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Europaprogrammet i Göteborg (3 år, med en termin utomlands)", "en": "The Europe programme in Gothenburg (3 years, with a term abroad)"}},
+        {"y": 3, "l": {"sv": "EU-handläggare på region, kommun eller myndighet", "en": "EU officer at a region, council or agency"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Statsvetenskap eller ekonomi (3 år)",
-            "en": "Political science or economics (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Praktik på EU-kommissionen i Bryssel (5 månader, betald)",
-            "en": "Internship at the European Commission in Brussels (5 months, paid)"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "EU-handläggare med kontakter i Bryssel",
-            "en": "An EU officer with contacts in Brussels"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Jobba som projektledare eller ekonom",
-            "en": "Work as a project manager or economist"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Ta över ett EU-projekt på jobbet",
-            "en": "Take over an EU project at work"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "EU-handläggare",
-            "en": "EU officer"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Statsvetenskap eller ekonomi (3 år)", "en": "Political science or economics (3 years)"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Praktik på EU-kommissionen i Bryssel (5 månader, betald)", "en": "Internship at the European Commission in Brussels (5 months, paid)"}},
+        {"y": 4, "l": {"sv": "EU-handläggare med kontakter i Bryssel", "en": "An EU officer with contacts in Brussels"}}
       ]
     }
   ],

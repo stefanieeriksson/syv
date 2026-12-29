@@ -27,63 +27,11 @@
   "routes": [
     {
       "k": "uni",
+      "note": "pol",
       "stops": [
-        {
-          "y": 0,
-          "gate": "pol",
-          "l": {
-            "sv": "Polisutbildningen (2,5 år, sista halvåret betald aspirantpraktik)",
-            "en": "Police education (2.5 years, the last half-year a paid trainee period)"
-          }
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "Polisutbildningen (2,5 år, sista halvåret betald aspirantpraktik)", "en": "Police education (2.5 years, the last half-year a paid trainee period)"}},
         {"y": 2.5, "l": {"sv": "Polis, placerad i en region", "en": "Police officer, placed in a region"}}
       ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Komvux: fyll luckorna och ta körkort",
-            "en": "Komvux: fill the gaps and get a driving licence"
-          }
-        },
-        {"y": 1, "gate": "pol", "l": {"sv": "Polisutbildningen", "en": "Police education"}},
-        {"y": 3.5, "l": {"sv": "Polis", "en": "Police officer"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {"y": 0, "l": {"sv": "Jobba några år med vad som helst", "en": "Work a few years at anything"}},
-        {
-          "y": 3,
-          "sc": 1,
-          "gate": "pol",
-          "l": {
-            "sv": "Sök i 20- eller 30-årsåldern: livserfarenhet räknas",
-            "en": "Apply in your 20s or 30s: life experience counts"
-          }
-        },
-        {"y": 5.5, "l": {"sv": "Polis", "en": "Police officer"}}
-      ]
-    },
-    {
-      "k": "voc",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Väktare eller ordningsvakt (kortare kurser)",
-            "en": "Security guard or crowd control (short courses)"
-          }
-        },
-        {"y": 1, "l": {"sv": "Testa om du gillar jobbet", "en": "See if you like the work"}},
-        {"y": 2, "sc": 1, "gate": "pol", "l": {"sv": "Polisutbildningen", "en": "Police education"}}
-      ],
-      "endB": {"y": 4.5, "l": {"sv": "Polis", "en": "Police officer"}}
     }
   ],
   "nb": ["kriminaltek", "tull", "kriminalvard", "itforens"],

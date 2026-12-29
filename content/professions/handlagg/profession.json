@@ -28,58 +28,15 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Samhällsvetenskap, offentlig förvaltning eller juridik (3 år)",
-            "en": "Social science, public administration or law (3 years)"
-          }
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "Samhällsvetenskap, offentlig förvaltning eller juridik (3 år)", "en": "Social science, public administration or law (3 years)"}},
         {"y": 3, "l": {"sv": "Handläggare på en myndighet", "en": "Case officer at an agency"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {
-            "sv": "Kundtjänst på en myndighet, direkt efter studenten",
-            "en": "Customer service at an agency, straight after school"
-          }
-        },
-        {"y": 2, "sc": 1, "l": {"sv": "Internutbildning på jobbet", "en": "Training on the job"}},
-        {"y": 3, "l": {"sv": "Handläggare", "en": "Case officer"}}
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {"sv": "Komvux: fyll på det som saknas", "en": "Komvux: top up what is missing"}
-        },
-        {"y": 1, "gate": "b", "l": {"sv": "Samhällsvetenskapligt program", "en": "Social science programme"}},
-        {"y": 4, "l": {"sv": "Handläggare", "en": "Case officer"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: t.ex. ekonomi eller administration (2 år)",
-            "en": "YH: e.g. accounting or administration (2 years)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {"sv": "Handläggare, t.ex. på Skatteverket", "en": "Case officer, e.g. at the tax agency"}
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: t.ex. ekonomi eller administration (2 år)", "en": "YH: e.g. accounting or administration (2 years)"}},
+        {"y": 2, "l": {"sv": "Handläggare, t.ex. på Skatteverket", "en": "Case officer, e.g. at the tax agency"}}
       ]
     }
   ],

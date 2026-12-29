@@ -28,41 +28,15 @@
     {
       "k": "yh",
       "stops": [
-        {"y": 0, "l": {"sv": "YH: inköpare (ca 2 år)", "en": "YH: purchaser (about 2 years)"}},
+        {"y": 0, "ty": "study", "l": {"sv": "YH: inköpare (ca 2 år)", "en": "YH: purchaser (about 2 years)"}},
         {"y": 2, "l": {"sv": "Inköpare", "en": "Purchaser"}}
       ]
     },
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {"sv": "Ekonomi eller logistik (3 år)", "en": "Business or logistics (3 years)"}
-        },
-        {
-          "y": 3,
-          "l": {"sv": "Upphandlare eller strategisk inköpare", "en": "Procurement officer or strategic buyer"}
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {
-            "sv": "Jobba på lager, i butik eller i kundtjänst",
-            "en": "Work in a warehouse, shop or customer service"
-          }
-        },
-        {
-          "y": 2,
-          "sc": 1,
-          "l": {"sv": "YH på deltid eller utbildning på jobbet", "en": "Part-time YH or training on the job"}
-        },
-        {"y": 4, "l": {"sv": "Inköpare", "en": "Purchaser"}}
+        {"y": 0, "ty": "study", "l": {"sv": "Ekonomi eller logistik (3 år)", "en": "Business or logistics (3 years)"}},
+        {"y": 3, "l": {"sv": "Upphandlare eller strategisk inköpare", "en": "Procurement officer or strategic buyer"}}
       ]
     }
   ],

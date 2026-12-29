@@ -71,7 +71,6 @@
 /* the welcome popup: bottom right */
 .modal.wel .wdots{justify-self:end;margin-top:6px}
 /* the job page hero: top right, above the coloured block on phones too */
-.jhero .jvdots{position:absolute;top:10px;right:12px;z-index:2}
 /* phones: the header gets crowded, so the look picker drops to its own line on the right */
 @media(max-width:520px){
  .top .trow{flex-wrap:wrap;gap:4px 6px;padding:6px 10px}

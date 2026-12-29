@@ -1,15 +1,14 @@
-// js/look.js: the display alternatives we are trying out: the look (skin, css/themes.css), the welcome page variant and the job page layout.
+// js/look.js: the display alternatives we are trying out: the look (skin, css/themes.css), the welcome page variant and more.
 // Runs first (js/boot.js), before the content loads, so the skin is on the page from the start. Fills window.LOOK.
 // Saved in localStorage: nh.alts ('1' / '0' = the A B C D / 1 2 3 pickers are shown / hidden; not set: shown on the preview and locally, hidden on the live site), nh.skin (skin id),
-// nh.wel (welcome variant id), nh.jobv (job page layout), nh.nuv (Kompass page variant), nh.topv (Översikt), nh.wayv (Vägen dit). What is picked always applies; hiding the pickers keeps it.
-// (nh.test, the old Test mode switch, and nh.famv, the Yrkesfamiljer version, are retired: nothing reads them.)
+// nh.wel (welcome variant id), nh.nuv (Kompass page variant), nh.topv (Översikt), nh.wayv (Vägen dit). What is picked always applies; hiding the pickers keeps it.
+// (nh.test, the old Test mode switch, nh.famv, the Yrkesfamiljer version, and nh.jobv, the job page layout, are retired: nothing reads them.)
 (function () {
   const SKINS = ['original', 'tidtabell', 'nord', 'kvall'];
   // welcome page: shown as 1 3a 3b 3c 4 (WELLAB). 2 (gosta, the gull talks) was dropped; 3a/3b/3c are the one-question page as
   // cards: plain cards, with the gull, and a fanned hand of cards.
   const WELCOMES = ['steg', 'fraga', 'fragb', 'fragc', 'bro'];
   const WELLAB = { steg: '1', fraga: '3a', fragb: '3b', fragc: '3c', bro: '4' };
-  const JOBVS = ['a', 'b', 'c']; // job page layouts: original, compact (facts in a side column), story (a peek at the day first, long parts folded)
   // Kompass page (js/nu.js): 0 the step-by-step original; your wall 3d (polished), 3e (step by step), 3f (3e with the board
   // as a profile). Dropped versions keep their number free (1, 2, 3a, 3b, 3c, 4, 4a to 4d); a saved dropped one falls back.
   const NUVS = ['0', '3d', '3e', '3f'];
@@ -46,10 +45,6 @@
     skins: SKINS,
     welcomes: WELCOMES,
     welLab: WELLAB,
-    jobvs: JOBVS,
-    jobv: JOBVS.includes(get('nh.jobv', '')) ? get('nh.jobv', '') : 'a',
-    setJobv(id) { if (!JOBVS.includes(id)) return; L.jobv = id; put('nh.jobv', id); },
-    shownJobv() { return L.jobv; },
     nuvs: NUVS,
     nuv: (v => NUVS.includes(v) ? v : NUOLD[v] || '0')(get('nh.nuv', '')),
     setNuv(id) { if (!NUVS.includes(id)) return; L.nuv = id; put('nh.nuv', id); },

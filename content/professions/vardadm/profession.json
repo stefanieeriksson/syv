@@ -42,66 +42,15 @@
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: vårdadministratör / medicinsk sekreterare (2 år, med praktik)",
-            "en": "Vocational: healthcare administrator / medical secretary (2 years, with placements)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Vårdadministratör på sjukhus eller vårdcentral",
-            "en": "Healthcare administrator at a hospital or health centre"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: vårdadministratör / medicinsk sekreterare (2 år, med praktik)", "en": "Vocational: healthcare administrator / medical secretary (2 years, with placements)"}},
+        {"y": 2, "l": {"sv": "Vårdadministratör på sjukhus eller vårdcentral", "en": "Healthcare administrator at a hospital or health centre"}}
       ]
     },
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Vårdadministrativa programmet (3 år, på distans)",
-            "en": "Healthcare administration programme (3 years, distance learning)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Vårdadministratör, ofta med mer ansvar för system och kvalitet",
-            "en": "Healthcare administrator, often with more responsibility for systems and quality"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Jobba som undersköterska några år",
-            "en": "Work as a nursing assistant for a few years"
-          }
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "YH: vårdadministratör (2 år)",
-            "en": "Vocational: healthcare administrator (2 years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Vårdadministratör som kan vården inifrån",
-            "en": "A healthcare administrator who knows care from the inside"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Vårdadministrativa programmet (3 år, på distans)", "en": "Healthcare administration programme (3 years, distance learning)"}},
+        {"y": 3, "l": {"sv": "Vårdadministratör, ofta med mer ansvar för system och kvalitet", "en": "Healthcare administrator, often with more responsibility for systems and quality"}}
       ]
     }
   ],

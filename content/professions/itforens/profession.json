@@ -44,74 +44,24 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "IT-forensik och informationssäkerhet (3 år, t.ex. Halmstad)",
-            "en": "Digital forensics and information security (3 years, e.g. Halmstad)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "IT-forensiker hos polisen, Tullverket eller ett säkerhetsföretag",
-            "en": "Digital forensics at the police, customs or a security firm"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "IT-forensik och informationssäkerhet (3 år, t.ex. Halmstad)", "en": "Digital forensics and information security (3 years, e.g. Halmstad)"}},
+        {"y": 3, "l": {"sv": "IT-forensiker hos polisen, Tullverket eller ett säkerhetsföretag", "en": "Digital forensics at the police, customs or a security firm"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Datavetenskap eller informationssäkerhet (3 år)",
-            "en": "Computer science or information security (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Jobba med IT-säkerhet på ett företag",
-            "en": "Work in IT security at a company"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Specialisera dig på incidenter och forensik",
-            "en": "Specialise in incidents and forensics"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Datavetenskap eller informationssäkerhet (3 år)", "en": "Computer science or information security (3 years)"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Jobba med IT-säkerhet på ett företag", "en": "Work in IT security at a company"}},
+        {"y": 5, "l": {"sv": "Specialisera dig på incidenter och forensik", "en": "Specialise in incidents and forensics"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: IT-säkerhet (2 år)",
-            "en": "Vocational: IT security (2 years)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "IT-säkerhetstekniker",
-            "en": "IT security technician"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Väx in i forensik",
-            "en": "Grow into forensics"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: IT-säkerhet (2 år)", "en": "Vocational: IT security (2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "IT-säkerhetstekniker", "en": "IT security technician"}},
+        {"y": 5, "l": {"sv": "Väx in i forensik", "en": "Grow into forensics"}}
       ]
     }
   ],

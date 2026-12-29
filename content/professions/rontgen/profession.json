@@ -42,75 +42,8 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Röntgensjuksköterskeprogrammet (3 år, t.ex. Göteborg, Jönköping, Linköping eller Lund)",
-            "en": "The radiography programme (3 years, e.g. Gothenburg, Jönköping, Linköping or Lund)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Legitimerad röntgensjuksköterska",
-            "en": "Licensed radiographer"
-          }
-        }
-      ]
-    },
-    {
-      "k": "uni2",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Röntgensjuksköterskeprogrammet (3 år)",
-            "en": "The radiography programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Jobba några år",
-            "en": "Work a few years"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Specialisera dig: MR, nuklearmedicin eller strålbehandling av cancer",
-            "en": "Specialise: MRI, nuclear medicine or radiotherapy for cancer"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Komvux: läs Fysik 1 och Kemi 1",
-            "en": "Adult education: take Physics 1 and Chemistry 1"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Röntgensjuksköterskeprogrammet (3 år)",
-            "en": "The radiography programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Röntgensjuksköterska",
-            "en": "Radiographer"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Röntgensjuksköterskeprogrammet (3 år, t.ex. Göteborg, Jönköping, Linköping eller Lund)", "en": "The radiography programme (3 years, e.g. Gothenburg, Jönköping, Linköping or Lund)"}},
+        {"y": 3, "l": {"sv": "Legitimerad röntgensjuksköterska", "en": "Licensed radiographer"}}
       ]
     }
   ],

@@ -40,82 +40,17 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Veterinärprogrammet (5,5 år, bara i Uppsala)",
-            "en": "The veterinary programme (5.5 years, only in Uppsala)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Legitimerad veterinär",
-            "en": "Licensed vet"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Veterinärprogrammet (5,5 år, bara i Uppsala)", "en": "The veterinary programme (5.5 years, only in Uppsala)"}},
+        {"y": 6, "l": {"sv": "Legitimerad veterinär", "en": "Licensed vet"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Djursjukskötarprogrammet (3 år)",
-            "en": "Veterinary nursing (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Jobba som djursjukskötare",
-            "en": "Work as a veterinary nurse"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Sök till veterinärprogrammet med högskoleprovet",
-            "en": "Apply to vet school with the SweSAT"
-          }
-        },
-        {
-          "y": 11,
-          "l": {
-            "sv": "Veterinär",
-            "en": "Vet"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Komvux: höj betygen och läs in Fysik 2 och Kemi 2",
-            "en": "Adult education: raise your grades and take Physics 2 and Chemistry 2"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Veterinärprogrammet (5,5 år)",
-            "en": "The veterinary programme (5.5 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 8,
-          "l": {
-            "sv": "Veterinär",
-            "en": "Vet"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Djursjukskötarprogrammet (3 år)", "en": "Veterinary nursing (3 years)"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Jobba som djursjukskötare", "en": "Work as a veterinary nurse"}},
+        {"y": 5, "ty": "study", "l": {"sv": "Sök till veterinärprogrammet med högskoleprovet", "en": "Apply to vet school with the SweSAT"}},
+        {"y": 11, "l": {"sv": "Veterinär", "en": "Vet"}}
       ]
     }
   ],

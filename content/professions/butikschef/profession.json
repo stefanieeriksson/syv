@@ -40,75 +40,18 @@
   "nocalc": 1,
   "routes": [
     {
-      "k": "voc",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Extrajobb som säljare redan i gymnasiet",
-            "en": "A part-time job as a sales assistant while still at school"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Säljare på heltid",
-            "en": "Full-time sales assistant"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Butikschef, med internutbildning",
-            "en": "Shop manager, with in-house training"
-          }
-        }
-      ]
-    },
-    {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Retail management eller handelsekonomi (3 år, t.ex. Helsingborg, Kalmar, Skövde eller Stockholm)",
-            "en": "Retail management or retail business (3 years, e.g. Helsingborg, Kalmar, Skövde or Stockholm)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Butikschef eller trainee på en kedja",
-            "en": "Shop manager or trainee at a chain"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Regionchef eller inköpare",
-            "en": "Regional manager or buyer"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Retail management eller handelsekonomi (3 år, t.ex. Helsingborg, Kalmar, Skövde eller Stockholm)", "en": "Retail management or retail business (3 years, e.g. Helsingborg, Kalmar, Skövde or Stockholm)"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Butikschef eller trainee på en kedja", "en": "Shop manager or trainee at a chain"}},
+        {"y": 6, "l": {"sv": "Regionchef eller inköpare", "en": "Regional manager or buyer"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: butikschef eller e-handel (1,5–2 år)",
-            "en": "Vocational: shop management or e-commerce (1.5–2 years)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Butikschef",
-            "en": "Shop manager"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: butikschef eller e-handel (1,5–2 år)", "en": "Vocational: shop management or e-commerce (1.5–2 years)"}},
+        {"y": 2, "l": {"sv": "Butikschef", "en": "Shop manager"}}
       ]
     }
   ],

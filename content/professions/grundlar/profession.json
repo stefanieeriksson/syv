@@ -40,76 +40,8 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Grundlärarprogrammet F–3 eller 4–6 (4 år)",
-            "en": "Primary teacher programme, years F–3 or 4–6 (4 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Lärarlegitimation: egen klass",
-            "en": "Teaching licence: your own class"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Jobba som elevassistent eller i fritids",
-            "en": "Work as a teaching assistant or at after-school care"
-          },
-          "ty": "work"
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Grundlärarprogrammet, med erfarenhet",
-            "en": "The primary teacher programme, with experience"
-          },
-          "gate": 1
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Grundlärare",
-            "en": "Primary teacher"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Komvux: läs Matematik 2 eller Samhällskunskap",
-            "en": "Komvux: take Maths 2 or Social Studies"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Grundlärarprogrammet",
-            "en": "The primary teacher programme"
-          },
-          "gate": 1
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Grundlärare",
-            "en": "Primary teacher"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Grundlärarprogrammet F–3 eller 4–6 (4 år)", "en": "Primary teacher programme, years F–3 or 4–6 (4 years)"}},
+        {"y": 4, "l": {"sv": "Lärarlegitimation: egen klass", "en": "Teaching licence: your own class"}}
       ]
     }
   ],

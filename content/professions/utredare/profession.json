@@ -46,68 +46,16 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Statsvetenskap, sociologi eller samhällsvetarprogrammet (3 år)",
-            "en": "Political science, sociology or the social science programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Utredare på en kommun, region eller myndighet",
-            "en": "Analyst at a council, region or agency"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Statsvetenskap, sociologi eller samhällsvetarprogrammet (3 år)", "en": "Political science, sociology or the social science programme (3 years)"}},
+        {"y": 3, "l": {"sv": "Utredare på en kommun, region eller myndighet", "en": "Analyst at a council, region or agency"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Sociologi eller statsvetenskap (3 år)",
-            "en": "Sociology or political science (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master med statistik eller utvärdering (2 år)",
-            "en": "A master's in statistics or evaluation (2 years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Analytiker på en myndighet eller i riksdagen",
-            "en": "Analyst at an agency or in parliament"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Bli socionom eller lärare och jobba några år",
-            "en": "Become a social worker or teacher and work a few years"
-          },
-          "gate": 1
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Utredare som kan verksamheten inifrån",
-            "en": "An analyst who knows the work from inside"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Sociologi eller statsvetenskap (3 år)", "en": "Sociology or political science (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master med statistik eller utvärdering (2 år)", "en": "A master's in statistics or evaluation (2 years)"}},
+        {"y": 5, "l": {"sv": "Analytiker på en myndighet eller i riksdagen", "en": "Analyst at an agency or in parliament"}}
       ]
     }
   ],

@@ -103,7 +103,9 @@ old way: they stay until she drops them, don't add new ones.
   are `WELLAB` in look.js; 2, the gull talking, was dropped). 3a/3b/3c: the one question as cards (plain, with the gull,
   a fanned hand). It shows on a first visit and when you
   click the "Truten.nu" wordmark (which no longer goes to Om mig).
-- The **job page layout**: 1 2 3 in the hero's top right (`nh.jobv`: 1 original, 2 Kompakt, 3 Berättelse).
+- The **job page** has one layout (the old 1, 29 Dec 2026; `nh.jobv` is retired). New versions of it get an address, like Yrkesfamiljer. Under the hero:
+  who it suits (`likes`: interests and work style as pills, green when it is a strong side of the player). Ways in: only university and / or
+  vocational, kept simple (her wish): no komvux, foundation year, abroad or work-first routes.
 - The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
   original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
   only show when ready, picked options stay lit, the answer notes keep the colour clicked; 3f: 3e with the board as a

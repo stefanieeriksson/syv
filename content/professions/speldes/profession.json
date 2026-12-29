@@ -42,87 +42,17 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Speldesign eller datorspelsutveckling (3 år, t.ex. Skövde, Uppsala/Gotland eller Malmö)",
-            "en": "Game design or game development (3 years, e.g. Skövde, Uppsala/Gotland or Malmö)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Juniordesigner på en spelstudio",
-            "en": "Junior designer at a game studio"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Speldesigner",
-            "en": "Game designer"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Speldesign eller datorspelsutveckling (3 år, t.ex. Skövde, Uppsala/Gotland eller Malmö)", "en": "Game design or game development (3 years, e.g. Skövde, Uppsala/Gotland or Malmö)"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Juniordesigner på en spelstudio", "en": "Junior designer at a game studio"}},
+        {"y": 5, "l": {"sv": "Speldesigner", "en": "Game designer"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: speldesign eller spelgrafik (2 år, med praktik)",
-            "en": "Vocational: game design or game art (2 years, with placements)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Junior på en studio, ofta via praktiken",
-            "en": "Junior at a studio, often via the placement"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Speldesigner",
-            "en": "Game designer"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Bygg egna små spel hemma, gratis verktyg finns",
-            "en": "Build your own small games at home, free tools exist"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Gå med i game jams och visa upp det du gjort",
-            "en": "Join game jams and show what you've made"
-          }
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Testare eller QA på en studio",
-            "en": "Tester or QA at a studio"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Speldesigner",
-            "en": "Game designer"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: speldesign eller spelgrafik (2 år, med praktik)", "en": "Vocational: game design or game art (2 years, with placements)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Junior på en studio, ofta via praktiken", "en": "Junior at a studio, often via the placement"}},
+        {"y": 4, "l": {"sv": "Speldesigner", "en": "Game designer"}}
       ]
     }
   ],

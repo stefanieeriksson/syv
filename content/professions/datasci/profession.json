@@ -48,74 +48,24 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Civilingenjör i datateknik, teknisk fysik eller data science (5 år)",
-            "en": "MSc in engineering: computer science, engineering physics or data science (5 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Data scientist",
-            "en": "Data scientist"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Civilingenjör i datateknik, teknisk fysik eller data science (5 år)", "en": "MSc in engineering: computer science, engineering physics or data science (5 years)"}},
+        {"y": 5, "l": {"sv": "Data scientist", "en": "Data scientist"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Statistik, matematik eller datavetenskap, kandidat (3 år)",
-            "en": "Statistics, maths or computer science, bachelor's (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master i data science eller maskininlärning (2 år)",
-            "en": "Master's in data science or machine learning (2 years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Data scientist",
-            "en": "Data scientist"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Statistik, matematik eller datavetenskap, kandidat (3 år)", "en": "Statistics, maths or computer science, bachelor's (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master i data science eller maskininlärning (2 år)", "en": "Master's in data science or machine learning (2 years)"}},
+        {"y": 5, "l": {"sv": "Data scientist", "en": "Data scientist"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: dataanalys eller data engineering (2 år)",
-            "en": "Vocational: data analysis or data engineering (2 years)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Dataanalytiker",
-            "en": "Data analyst"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Väx in i data science, ofta med kurser vid sidan av",
-            "en": "Grow into data science, often with courses on the side"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: dataanalys eller data engineering (2 år)", "en": "Vocational: data analysis or data engineering (2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Dataanalytiker", "en": "Data analyst"}},
+        {"y": 5, "l": {"sv": "Väx in i data science, ofta med kurser vid sidan av", "en": "Grow into data science, often with courses on the side"}}
       ]
     }
   ],

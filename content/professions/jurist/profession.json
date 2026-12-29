@@ -28,76 +28,17 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Juristprogrammet (4,5 år, t.ex. Göteborgs universitet)",
-            "en": "Law programme (4.5 years, e.g. University of Gothenburg)"
-          }
-        },
-        {
-          "y": 4.5,
-          "l": {
-            "sv": "Jurist. Många gör sen 2 år som tingsnotarie",
-            "en": "Lawyer. Many then spend 2 years as a court clerk"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Komvux: höj ett betyg eller läs in en kurs",
-            "en": "Komvux: raise a grade or take a missing course"
-          }
-        },
-        {"y": 1, "gate": "b", "l": {"sv": "Juristprogrammet", "en": "Law programme"}},
-        {"y": 5.5, "l": {"sv": "Jurist", "en": "Lawyer"}}
+        {"y": 0, "ty": "study", "l": {"sv": "Juristprogrammet (4,5 år, t.ex. Göteborgs universitet)", "en": "Law programme (4.5 years, e.g. University of Gothenburg)"}},
+        {"y": 4.5, "l": {"sv": "Jurist. Många gör sen 2 år som tingsnotarie", "en": "Lawyer. Many then spend 2 years as a court clerk"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {"y": 0, "l": {"sv": "YH: juridisk assistent (ca 2 år)", "en": "YH: legal assistant (about 2 years)"}},
-        {"y": 2, "l": {"sv": "Jobba på advokatbyrå eller myndighet", "en": "Work at a law firm or agency"}},
-        {
-          "y": 4,
-          "sc": 1,
-          "gate": 1,
-          "l": {
-            "sv": "Juristprogrammet, med erfarenhet i bagaget",
-            "en": "Law programme, with experience behind you"
-          }
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "YH: juridisk assistent (ca 2 år)", "en": "YH: legal assistant (about 2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Jobba på advokatbyrå eller myndighet", "en": "Work at a law firm or agency"}},
+        {"y": 4, "ty": "study", "l": {"sv": "Juristprogrammet, med erfarenhet i bagaget", "en": "Law programme, with experience behind you"}},
         {"y": 8.5, "l": {"sv": "Jurist", "en": "Lawyer"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Plugga något annat, t.ex. statsvetenskap (3 år)",
-            "en": "Study something else, e.g. political science (3 years)"
-          }
-        },
-        {
-          "y": 3,
-          "sc": 1,
-          "gate": 1,
-          "l": {
-            "sv": "Byt till juristprogrammet, en del poäng kan räknas",
-            "en": "Switch to law: some credits may count"
-          }
-        },
-        {"y": 7, "l": {"sv": "Jurist", "en": "Lawyer"}}
       ]
     }
   ],

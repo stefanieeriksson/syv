@@ -28,69 +28,18 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {"sv": "Socionomprogrammet (3,5 år)", "en": "Social work programme (3.5 years)"}
-        },
-        {
-          "y": 3.5,
-          "l": {
-            "sv": "Jobb i socialtjänst, skola eller vård",
-            "en": "Jobs in social services, schools or healthcare"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Jobba som t.ex. fritidsledare eller undersköterska",
-            "en": "Work as e.g. youth leader or assistant nurse"
-          }
-        },
-        {
-          "y": 2,
-          "sc": 1,
-          "gate": 1,
-          "l": {
-            "sv": "Socionomprogrammet, med erfarenhet i bagaget",
-            "en": "Social work programme, with experience behind you"
-          }
-        },
-        {"y": 5.5, "l": {"sv": "Socionom", "en": "Social worker"}}
-      ]
-    },
-    {
-      "k": "folk",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Folkhögskola: bli behörig i lugnare takt",
-            "en": "Folkhögskola: get eligible at a calmer pace"
-          }
-        },
-        {"y": 2, "gate": 1, "l": {"sv": "Socionomprogrammet", "en": "Social work programme"}},
-        {"y": 5.5, "l": {"sv": "Socionom", "en": "Social worker"}}
+        {"y": 0, "ty": "study", "l": {"sv": "Socionomprogrammet (3,5 år)", "en": "Social work programme (3.5 years)"}},
+        {"y": 3.5, "l": {"sv": "Jobb i socialtjänst, skola eller vård", "en": "Jobs in social services, schools or healthcare"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {"y": 0, "l": {"sv": "YH: behandlingspedagog (2 år)", "en": "YH: treatment worker (2 years)"}},
-        {"y": 2, "l": {"sv": "Jobba nära människor direkt", "en": "Work with people straight away"}},
-        {
-          "y": 4,
-          "sc": 1,
-          "l": {"sv": "Bygg på till socionom om du vill", "en": "Top up to social worker if you want"}
-        }
-      ],
-      "endB": {"y": 7.5, "l": {"sv": "Socionom", "en": "Social worker"}}
+        {"y": 0, "ty": "study", "l": {"sv": "YH: behandlingspedagog (2 år)", "en": "YH: treatment worker (2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Jobba nära människor direkt", "en": "Work with people straight away"}},
+        {"y": 4, "ty": "study", "l": {"sv": "Bygg på till socionom om du vill", "en": "Top up to social worker if you want"}},
+        {"y": 7.5, "l": {"sv": "Socionom", "en": "Social worker"}}
+      ]
     }
   ],
   "nb": ["kurator", "behandl", "falt", "bistand"],

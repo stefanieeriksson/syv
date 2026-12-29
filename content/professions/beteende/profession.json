@@ -27,74 +27,17 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {"sv": "Beteendevetenskapligt program (3 år)", "en": "Behavioural science programme (3 years)"}
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Kommun, region, myndighet eller techbolag",
-            "en": "Municipality, region, agency or tech company"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Beteendevetenskapligt program (3 år)", "en": "Behavioural science programme (3 years)"}},
+        {"y": 3, "l": {"sv": "Kommun, region, myndighet eller techbolag", "en": "Municipality, region, agency or tech company"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Beteende- eller kognitionsvetenskap (3 år)",
-            "en": "Behavioural or cognitive science (3 years)"
-          }
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master i t.ex. UX eller folkhälsa (2 år)",
-            "en": "Master in e.g. UX or public health (2 years)"
-          }
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "Beteende- eller kognitionsvetenskap (3 år)", "en": "Behavioural or cognitive science (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master i t.ex. UX eller folkhälsa (2 år)", "en": "Master in e.g. UX or public health (2 years)"}},
         {"y": 5, "l": {"sv": "Specialistroller", "en": "Specialist roles"}}
       ]
-    },
-    {
-      "k": "folk",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Folkhögskola: behörighet och självförtroende",
-            "en": "Folkhögskola: eligibility and confidence"
-          }
-        },
-        {
-          "y": 2,
-          "gate": 1,
-          "l": {"sv": "Beteendevetenskapligt program", "en": "Behavioural science programme"}
-        },
-        {"y": 5, "l": {"sv": "Beteendevetare", "en": "Behavioural scientist"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Jobba i vården, i butik eller med unga",
-            "en": "Work in care, retail or with young people"
-          }
-        },
-        {"y": 2, "l": {"sv": "Lägg märke till hur folk funkar", "en": "Notice how people work"}},
-        {"y": 3, "sc": 1, "gate": 1, "l": {"sv": "Plugga det", "en": "Study it"}}
-      ],
-      "endB": {"y": 6, "l": {"sv": "Beteendevetare", "en": "Behavioural scientist"}}
     }
   ],
   "nb": ["ux", "utredare", "folkh", "psykolog"],

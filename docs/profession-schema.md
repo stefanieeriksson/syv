@@ -61,18 +61,19 @@ uses the engine to see its settings.
 |---|---|
 | `gear` | What the gull wears on this job's day, from `content/world/gear.json` (`hardhat`, `stetho`, `gavel` …). |
 | `pay`, `hours`, `req` | Pay (placeholder), working hours, entry requirements. Texts. |
-| `routes` | Ways in, drawn like a journey planner. See below. |
+| `routes` | Ways in: university and / or vocational. See below. |
 | `nb` | Neighbour jobs shown on the page: profession ids. In the maps in Utforska a neighbour counts both ways, so write it on one of the two jobs, or on both if both pages should show it. |
 | `cut` | An example admission cut-off for the grade calculator (placeholder): `{"n": {"sv": "Ämneslärare (exempel)", "en": "…"}, "v": 15.5}`, or `null` if there isn't one. |
 | `nocalc` | `1` hides the grade calculator (for jobs you don't get into with grades). Optional. |
 | `piv` | "Same training, other doors". See below. |
 | `grow`, `perk`, `branchNote` | Optional extra boxes on the page; copy the shape from `projled` (`grow`), `inkop` (`perk`) or `ingenjor` (`branchNote`). |
 
-**`routes`** is a list of ways in. Each is `{"k": route type, "stops": [stop, …]}`; the route types are in
-`content/world/routeTypes.json` (`uni`, `uni2`, `bas`, `yh`, `voc`, `folk`, `komvux`, `abroad`, `switch`). A stop is
-`{"y": years after upper secondary (0, 0.5, 3 …), "l": label text}` plus, where it applies, `"gate"`: how you get in at
-that stop (`1` grades or the Swedish SAT, `"b"` grades only, `"pol"` the police's own tests), and `"ty": "work"` to
-force a stop to be drawn as work. A route may end with `"endB"`, a last stop shown after the others.
+**`routes`** is a list of ways in, only university and / or vocational (no komvux, foundation years, abroad or "work first":
+players can add that time themselves). Each is `{"k": route type, "stops": [stop, …]}`; the route types are in
+`content/world/routeTypes.json`: `uni` and `uni2` (a second university way), `yh` (yrkeshögskola), `voc` (a vocational programme
+at upper secondary). A stop is `{"y": years since you started (0, 0.5, 3 …), "ty": "study" or "work", "l": label text}`. The last
+stop is where you end up and has no `ty`. Work after the education is fine when the job needs it. `"note": "pol"` on a route shows
+the line about the police's own admission.
 
 **`piv`** is `{"edu": the training, as text, "p": [door, …]}`. A door is
 `{"to": profession id or null, "t": title text when it isn't a profession in the game, "e": how much extra (0 nothing,

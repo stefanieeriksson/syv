@@ -43,110 +43,16 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Arkitektur, kandidat (3 år, t.ex. Chalmers, LTH eller KTH)",
-            "en": "Architecture, bachelor's (3 years, e.g. Chalmers, LTH or KTH)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master i arkitektur (2 år)",
-            "en": "Master's in architecture (2 years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Arkitekt",
-            "en": "Architect"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Arkitektur, kandidat (3 år, t.ex. Chalmers, LTH eller KTH)", "en": "Architecture, bachelor's (3 years, e.g. Chalmers, LTH or KTH)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master i arkitektur (2 år)", "en": "Master's in architecture (2 years)"}},
+        {"y": 5, "l": {"sv": "Arkitekt", "en": "Architect"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Civilingenjör, arkitektur och teknik (5 år, Chalmers)",
-            "en": "MSc Eng, architecture and engineering (5 years, Chalmers)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Arkitekt med ingenjörskoll",
-            "en": "An architect with engineering know-how"
-          }
-        }
-      ]
-    },
-    {
-      "k": "folk",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Folkhögskola med konst- eller arkitekturlinje",
-            "en": "Folk high school with an art or architecture course"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Bygg en portfolio inför arbetsprovet",
-            "en": "Build a portfolio for the work test"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Arkitektutbildningen",
-            "en": "Architecture school"
-          },
-          "gate": 1
-        },
-        {
-          "y": 7,
-          "l": {
-            "sv": "Arkitekt",
-            "en": "Architect"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Högskoleingenjör i byggteknik (3 år)",
-            "en": "BSc Eng in building engineering (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Jobba på ett konsultföretag",
-            "en": "Work at a consultancy"
-          },
-          "ty": "work"
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Byggnadsingenjör nära arkitekterna, eller plugga vidare",
-            "en": "A building engineer close to the architects, or study on"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Civilingenjör, arkitektur och teknik (5 år, Chalmers)", "en": "MSc Eng, architecture and engineering (5 years, Chalmers)"}},
+        {"y": 5, "l": {"sv": "Arkitekt med ingenjörskoll", "en": "An architect with engineering know-how"}}
       ]
     }
   ],

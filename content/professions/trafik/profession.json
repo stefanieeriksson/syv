@@ -43,68 +43,15 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Samhällsplanering eller bygg- och samhällsplanering (3 år, t.ex. Stockholm, Karlstad eller Borlänge)",
-            "en": "Urban planning, or building and urban planning (3 years, e.g. Stockholm, Karlstad or Borlänge)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Trafikplanerare på kommun eller konsultbolag",
-            "en": "Traffic planner at a council or consultancy"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Samhällsplanering eller bygg- och samhällsplanering (3 år, t.ex. Stockholm, Karlstad eller Borlänge)", "en": "Urban planning, or building and urban planning (3 years, e.g. Stockholm, Karlstad or Borlänge)"}},
+        {"y": 3, "l": {"sv": "Trafikplanerare på kommun eller konsultbolag", "en": "Traffic planner at a council or consultancy"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Civilingenjör i väg- och vattenbyggnad (5 år, t.ex. Chalmers)",
-            "en": "MSc in civil engineering (5 years, e.g. Chalmers)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Trafikingenjör: signaler, kapacitet och säkerhet",
-            "en": "Traffic engineer: signals, capacity and safety"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Kulturgeografi eller statsvetenskap (3 år)",
-            "en": "Human geography or political science (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Jobba med kollektivtrafik på region eller Västtrafik",
-            "en": "Work with public transport at the region or Västtrafik"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Trafikplanerare",
-            "en": "Traffic planner"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Civilingenjör i väg- och vattenbyggnad (5 år, t.ex. Chalmers)", "en": "MSc in civil engineering (5 years, e.g. Chalmers)"}},
+        {"y": 5, "l": {"sv": "Trafikingenjör: signaler, kapacitet och säkerhet", "en": "Traffic engineer: signals, capacity and safety"}}
       ]
     }
   ],

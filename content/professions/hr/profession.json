@@ -28,22 +28,14 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {"sv": "Personalvetarprogrammet (3,5 år)", "en": "Human resources programme (3.5 years)"}
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "Personalvetarprogrammet (3,5 år)", "en": "Human resources programme (3.5 years)"}},
         {"y": 3.5, "l": {"sv": "HR-specialist eller rekryterare", "en": "HR specialist or recruiter"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {"sv": "Beteendevetare, jurist eller ekonom", "en": "Behavioural science, law or business"}
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "Beteendevetare, jurist eller ekonom", "en": "Behavioural science, law or business"}},
         {"y": 3, "ty": "work", "l": {"sv": "Jobba nära HR", "en": "Work close to HR"}},
         {"y": 4, "l": {"sv": "HR-specialist", "en": "HR specialist"}}
       ]
@@ -51,35 +43,9 @@
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: HR-assistent eller lönespecialist (1,5 år)",
-            "en": "YH: HR assistant or payroll specialist (1.5 years)"
-          }
-        },
-        {"y": 1.5, "l": {"sv": "HR-assistent", "en": "HR assistant"}},
-        {
-          "y": 4,
-          "sc": 1,
-          "l": {"sv": "Väx in i HR-specialistrollen", "en": "Grow into the HR specialist role"}
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {"sv": "Jobba i butik och bli skiftledare", "en": "Work in a shop and become shift lead"}
-        },
-        {
-          "y": 3,
-          "sc": 1,
-          "l": {"sv": "Kurser i arbetsrätt och ledarskap", "en": "Courses in employment law and leadership"}
-        },
-        {"y": 5, "l": {"sv": "HR-specialist", "en": "HR specialist"}}
+        {"y": 0, "ty": "study", "l": {"sv": "YH: HR-assistent eller lönespecialist (1,5 år)", "en": "YH: HR assistant or payroll specialist (1.5 years)"}},
+        {"y": 1.5, "ty": "work", "l": {"sv": "HR-assistent", "en": "HR assistant"}},
+        {"y": 4, "l": {"sv": "Väx in i HR-specialistrollen", "en": "Grow into the HR specialist role"}}
       ]
     }
   ],

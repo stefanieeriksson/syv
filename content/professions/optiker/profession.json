@@ -42,75 +42,8 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Optikerprogrammet (3 år, Göteborg, Kalmar eller Solna)",
-            "en": "The optometry programme (3 years, Gothenburg, Kalmar or Solna)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Legitimerad optiker",
-            "en": "Licensed optician"
-          }
-        }
-      ]
-    },
-    {
-      "k": "uni2",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Optikerprogrammet (3 år)",
-            "en": "The optometry programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Jobba några år",
-            "en": "Work a few years"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Vidareutbildning: kontaktlinser för svåra ögon eller syn hos barn",
-            "en": "Further training: specialist contact lenses or children's vision"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Komvux: läs in Fysik 1 och Matematik 3",
-            "en": "Adult education: take Physics 1 and Mathematics 3"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Optikerprogrammet (3 år)",
-            "en": "The optometry programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Optiker",
-            "en": "Optician"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Optikerprogrammet (3 år, Göteborg, Kalmar eller Solna)", "en": "The optometry programme (3 years, Gothenburg, Kalmar or Solna)"}},
+        {"y": 3, "l": {"sv": "Legitimerad optiker", "en": "Licensed optician"}}
       ]
     }
   ],

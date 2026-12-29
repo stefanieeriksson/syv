@@ -43,68 +43,8 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Studie- och yrkesvägledarprogrammet (3 år, Stockholm, Malmö eller Umeå, även på distans)",
-            "en": "The careers guidance programme (3 years, Stockholm, Malmö or Umeå, also as distance learning)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Studie- och yrkesvägledare på en skola",
-            "en": "Careers counsellor at a school"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Bli lärare eller socionom och jobba några år",
-            "en": "Become a teacher or social worker and work a few years"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Läs vägledning på distans",
-            "en": "Study careers guidance by distance learning"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Studie- och yrkesvägledare med erfarenhet av livet utanför skolan",
-            "en": "A careers counsellor with experience of life outside school"
-          }
-        }
-      ]
-    },
-    {
-      "k": "uni2",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Studie- och yrkesvägledarprogrammet (3 år)",
-            "en": "The careers guidance programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Vägledare på Arbetsförmedlingen, komvux eller ett universitet",
-            "en": "Counsellor at the employment service, adult education or a university"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Studie- och yrkesvägledarprogrammet (3 år, Stockholm, Malmö eller Umeå, även på distans)", "en": "The careers guidance programme (3 years, Stockholm, Malmö or Umeå, also as distance learning)"}},
+        {"y": 3, "l": {"sv": "Studie- och yrkesvägledare på en skola", "en": "Careers counsellor at a school"}}
       ]
     }
   ],

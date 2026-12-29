@@ -47,74 +47,24 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Interaktionsdesign eller digital design (3 år)",
-            "en": "Interaction design or digital design (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "UX-designer eller UX-researcher",
-            "en": "UX designer or UX researcher"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Interaktionsdesign eller digital design (3 år)", "en": "Interaction design or digital design (3 years)"}},
+        {"y": 3, "l": {"sv": "UX-designer eller UX-researcher", "en": "UX designer or UX researcher"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Beteendevetenskap eller kognitionsvetenskap (3 år)",
-            "en": "Behavioural science or cognitive science (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Master i människa–dator-interaktion (2 år)",
-            "en": "Master's in human–computer interaction (2 years)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "UX-researcher",
-            "en": "UX researcher"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Beteendevetenskap eller kognitionsvetenskap (3 år)", "en": "Behavioural science or cognitive science (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Master i människa–dator-interaktion (2 år)", "en": "Master's in human–computer interaction (2 years)"}},
+        {"y": 5, "l": {"sv": "UX-researcher", "en": "UX researcher"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: UX-design (2 år, med praktik)",
-            "en": "Vocational: UX design (2 years, with placements)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "UX-designer",
-            "en": "UX designer"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Specialisera dig på research",
-            "en": "Specialise in research"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: UX-design (2 år, med praktik)", "en": "Vocational: UX design (2 years, with placements)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "UX-designer", "en": "UX designer"}},
+        {"y": 4, "l": {"sv": "Specialisera dig på research", "en": "Specialise in research"}}
       ]
     }
   ],

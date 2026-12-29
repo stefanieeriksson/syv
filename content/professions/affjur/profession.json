@@ -42,68 +42,15 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Affärsjuridiska programmet, kandidat (3 år, t.ex. Linköping, Jönköping eller Södertörn)",
-            "en": "Business law, bachelor's (3 years, e.g. Linköping, Jönköping or Södertörn)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Affärsjurist på ett företag, en bank eller en byrå",
-            "en": "Business lawyer at a company, a bank or a firm"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Affärsjuridiska programmet, kandidat (3 år, t.ex. Linköping, Jönköping eller Södertörn)", "en": "Business law, bachelor's (3 years, e.g. Linköping, Jönköping or Södertörn)"}},
+        {"y": 3, "l": {"sv": "Affärsjurist på ett företag, en bank eller en byrå", "en": "Business lawyer at a company, a bank or a firm"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Ekonomprogrammet med inriktning affärsrätt (3 år)",
-            "en": "Economics with a business law track (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Avtal och regler på en bank eller ett försäkringsbolag",
-            "en": "Contracts and compliance at a bank or insurer"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Affärsjuridik, kandidat (3 år)",
-            "en": "Business law, bachelor's (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Juristprogrammet ovanpå (ca 3 år till)",
-            "en": "The law programme on top (about 3 more years)"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Jurist: domstol eller advokatbyrå blir möjligt",
-            "en": "Lawyer: courts or law firms become possible"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Ekonomprogrammet med inriktning affärsrätt (3 år)", "en": "Economics with a business law track (3 years)"}},
+        {"y": 3, "l": {"sv": "Avtal och regler på en bank eller ett försäkringsbolag", "en": "Contracts and compliance at a bank or insurer"}}
       ]
     }
   ],

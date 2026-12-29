@@ -42,81 +42,17 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Journalistprogrammet (3 år, t.ex. Göteborg, Stockholm eller Södertörn)",
-            "en": "Journalism programme (3 years, e.g. Gothenburg, Stockholm or Södertörn)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Vikariat på en lokaltidning eller radio",
-            "en": "Temp job at a local paper or radio station"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Reporter",
-            "en": "Reporter"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Journalistprogrammet (3 år, t.ex. Göteborg, Stockholm eller Södertörn)", "en": "Journalism programme (3 years, e.g. Gothenburg, Stockholm or Södertörn)"}},
+        {"y": 3, "ty": "work", "l": {"sv": "Vikariat på en lokaltidning eller radio", "en": "Temp job at a local paper or radio station"}},
+        {"y": 4, "l": {"sv": "Reporter", "en": "Reporter"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Plugga något annat: statsvetenskap, ekonomi eller biologi (3 år)",
-            "en": "Study something else: politics, economics or biology (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Journalistik, påbyggnad (1 år)",
-            "en": "Journalism, top-up course (1 year)"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Reporter som kan ett ämne på djupet",
-            "en": "A reporter with deep knowledge of one subject"
-          }
-        }
-      ]
-    },
-    {
-      "k": "folk",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Folkhögskolans journalistkurs (1–2 år)",
-            "en": "A folk high school journalism course (1–2 years)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Praktik och frilansjobb",
-            "en": "Internships and freelance work"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Reporter",
-            "en": "Reporter"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Plugga något annat: statsvetenskap, ekonomi eller biologi (3 år)", "en": "Study something else: politics, economics or biology (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Journalistik, påbyggnad (1 år)", "en": "Journalism, top-up course (1 year)"}},
+        {"y": 4, "l": {"sv": "Reporter som kan ett ämne på djupet", "en": "A reporter with deep knowledge of one subject"}}
       ]
     }
   ],

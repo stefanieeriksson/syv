@@ -42,75 +42,8 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Tandhygienistprogrammet (3 år, t.ex. Göteborg, Jönköping, Karlstad eller Huddinge)",
-            "en": "The dental hygiene programme (3 years, e.g. Gothenburg, Jönköping, Karlstad or Huddinge)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Legitimerad tandhygienist",
-            "en": "Licensed dental hygienist"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: tandsköterska (1,5 år) och jobba några år",
-            "en": "Vocational: dental nurse (1.5 years) and work a few years"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Tandhygienistprogrammet (3 år)",
-            "en": "The dental hygiene programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 7,
-          "l": {
-            "sv": "Tandhygienist som kan kliniken utan och innan",
-            "en": "A dental hygienist who knows the clinic inside out"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Komvux: läs Naturkunskap 2",
-            "en": "Adult education: take Natural Science 2"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Tandhygienistprogrammet (3 år)",
-            "en": "The dental hygiene programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Tandhygienist",
-            "en": "Dental hygienist"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Tandhygienistprogrammet (3 år, t.ex. Göteborg, Jönköping, Karlstad eller Huddinge)", "en": "The dental hygiene programme (3 years, e.g. Gothenburg, Jönköping, Karlstad or Huddinge)"}},
+        {"y": 3, "l": {"sv": "Legitimerad tandhygienist", "en": "Licensed dental hygienist"}}
       ]
     }
   ],

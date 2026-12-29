@@ -41,61 +41,15 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Ekonomprogrammet med redovisning och skatterätt (3 år)",
-            "en": "Economics with accounting and tax law (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Skatterådgivare på en redovisnings- eller revisionsbyrå",
-            "en": "Tax adviser at an accounting or audit firm"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Ekonomprogrammet med redovisning och skatterätt (3 år)", "en": "Economics with accounting and tax law (3 years)"}},
+        {"y": 3, "l": {"sv": "Skatterådgivare på en redovisnings- eller revisionsbyrå", "en": "Tax adviser at an accounting or audit firm"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Affärsjuridiska programmet (3 år)",
-            "en": "Business law (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Skattejurist på en byrå eller ett företag",
-            "en": "Tax specialist at a firm or company"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Ekonom eller jurist, några år på Skatteverket",
-            "en": "An economist or lawyer, a few years at the Tax Agency"
-          },
-          "gate": 1
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Byt sida: hjälp företagen i stället för att granska dem",
-            "en": "Switch sides: help companies instead of auditing them"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Affärsjuridiska programmet (3 år)", "en": "Business law (3 years)"}},
+        {"y": 3, "l": {"sv": "Skattejurist på en byrå eller ett företag", "en": "Tax specialist at a firm or company"}}
       ]
     }
   ],

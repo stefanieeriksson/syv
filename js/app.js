@@ -45,7 +45,7 @@ const UI = {
  'nu.sc':['Hur tänker du?','How you think'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
  'nu.hob':['Fritiden','Free time'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
  'nu.fut':['Sen då?','Later on'],'nu.futL':['Inga måsten. Men det hjälper oss att visa rätt saker i Vägen dit.','No musts. But it helps us show the right things in The way there.'],
- 'nu.next':['Klart: till översikten','Done: to your overview'],'j.peekGo':['Spela hela dagen','Play the whole day'],'j.foldRoutes':['Vägar in','Ways in'],'j.foldPiv':['Samma utbildning, andra dörrar','Same training, other doors'],'set.jobv':['Yrkessidan','Job page'],'jv.a':['Original','Original'],'jv.b':['Kompakt','Compact'],'jv.c':['Berättelse','Story'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: nyfiken på','Next: curious about'],'nu.next3':['Nästa: sen då','Next: later on'],'nu.lt':['Nyfiken på','Curious about'],'nu.ltL':['Vad gillar du att lära dig om? Välj allt som lockar, även sånt som inte är ett skolämne.','What do you like learning about? Pick everything that tempts you, even things that are not a school subject.'],'nu.none':['Inget av det här','None of these'],'s.prev':['Föregående','Previous'],'s.back':['Tillbaka till där jag var','Back to where I was'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
+ 'nu.next':['Klart: till översikten','Done: to your overview'],'nu.next1':['Nästa: fritiden','Next: free time'],'nu.next2':['Nästa: nyfiken på','Next: curious about'],'nu.next3':['Nästa: sen då','Next: later on'],'nu.lt':['Nyfiken på','Curious about'],'nu.ltL':['Vad gillar du att lära dig om? Välj allt som lockar, även sånt som inte är ett skolämne.','What do you like learning about? Pick everything that tempts you, even things that are not a school subject.'],'nu.none':['Inget av det här','None of these'],'s.prev':['Föregående','Previous'],'s.back':['Tillbaka till där jag var','Back to where I was'],'nu.hobN':['{0} valda','{0} picked'],'nu.so':['Det här ser vi hittills','What we see so far'],'nu.soN':['Svara på några frågor så börjar din bild synas här.','Answer a few questions and your picture starts to show here.'],'nu.jobs':['Yrken som passar','Jobs that fit'],'nu.all':['Se hela matchningen','See your full match'],
  'f.home':['Var bor du nu?','Where do you live now?'],
  'f.move':['Kan du tänka dig att flytta för att plugga?','Could you move to study?'],'f.move0':['Nej, helst inte','No, rather not'],'f.move1':['Kanske, inte för långt','Maybe, not too far'],'f.move2':['Ja, gärna!','Yes, happily!'],
  'f.study':['Hur länge orkar du plugga efter gymnasiet?','How long could you study after school?'],'f.study0':['Helst inte alls','Rather not at all'],'f.study1':['Upp till 2 år','Up to 2 years'],'f.study2':['3–4 år','3–4 years'],'f.study3':['5 år eller mer','5 years or more'],
@@ -58,25 +58,24 @@ const UI = {
  'prof':['Profil','Profile'],'prof.lang':['Språk','Language'],'prof.name':['Din trut heter','Your gull is called'],'prof.rename':['Byt namn','Rename'],'prof.reset':['Börja om från noll','Start over from scratch'],'prof.sure':['Tryck igen för att radera allt','Tap again to erase everything'],'prof.badges':['Klistermärken','Stickers'],'prof.see':['Se truten','See your gull'],
  
  
- 
  'back.map':['Utforska','Explore'],
  'j.play':['Spelbar dag','Playable day'],'j.gem':['Dold pärla','Hidden gem'],'j.exL':['Hållplatsen är bara ett exempel. Jobbet finns på många ställen:','The stop is just an example. This job is in many places:'],
  'j.pay':['Lön (ungefär)','Pay (approx.)'],'j.hours':['Arbetstider','Hours'],'j.way':['Vägen in','Way in'],'j.close':['Granne till','Next door to'],'j.closeP':['som du kan spela','which you can play'],
- 'j.start':['Spela en dag som {0}','Play a day as {0}'],'j.cont':['Fortsätt dagen','Continue the day'],'j.ticket':['Se din biljett','See your ticket'],'j.showMap':['Visa på kartan','Show on the map'],
- 'j.need':['Du behöver','You need'],'j.sc':['Andra chans','Second chance'],
- 'j.dG':['Betyg','Grades'],'j.dP':['Polisens tester','Police tests'],'j.pol':['Polisutbildningen har egen antagning. Betygen gör dig behörig, sen avgör tester och intervjuer.','Police education has its own admission. Grades make you eligible; then tests and interviews decide.'],
+ 'j.start':['Spela en dag som {0}','Play a day as {0}'],'j.cont':['Fortsätt dagen','Continue the day'],'j.ticket':['Hur var din dag?','How was your day?'],'j.showMap':['Visa på kartan','Show on the map'],
+ 'j.need':['Du behöver','You need'],
+ 'j.pol':['Polisutbildningen har egen antagning. Betygen gör dig behörig, sen avgör tester och intervjuer.','Police education has its own admission. Grades make you eligible; then tests and interviews decide.'],
  'j.grades':['Betygskoll (demo)','Grades check (demo)'],'j.mv':['Ditt meritvärde','Your merit value'],'j.mvN':['Max är 22,5 (20 från betygen plus upp till 2,5 meritpoäng). Gränserna är påhittade exempel, inte riktiga siffror. Riktiga finns på antagning.se.','Max is 22.5 (20 from grades plus up to 2.5 merit points). The cut-offs are made-up examples, not real figures. Real ones are on antagning.se.'],
  'j.in':['In','In'],'j.polCut':['Polis: antagningen avgörs av tester och intervjuer, inte bara betyg.','Police: admission is decided by tests and interviews, not only grades.'],'j.below':['Under strecket? Kolla de gula andra-chans-hållplatserna: komvux, basår, högskoleprovet eller en annan linje in.','Below the line? Look at the yellow second-chance stops: komvux, a foundation year, the aptitude test or another line in.'],
- 'j.nb':['Grannar till {0}','Next door to {0}'],'j.nbL':['Samma sorts jobb, fast färre har hört talas om dem.','Same kind of work, but fewer people have heard of them.'],
+ 'j.nb':['Grannar till {0}','Next door to {0}'],'j.nbL':['Liknande jobb.','Similar kind of work.'],
  'j.fcN':['Jobbutsikter för hela Sverige från Arbetsförmedlingens Yrkesbarometer, {0}. Saknas utsikten har de ingen bedömning för yrket.','Job outlooks for all of Sweden from Arbetsförmedlingen\'s Yrkesbarometer, {0}. Where there is none, they have no rating for the job.'],'j.out':['Jobbutsikter','Job outlook'],'j.outS':['Källa: Arbetsförmedlingens Yrkesbarometer, {0}, hela Sverige. Yrkesgrupp: {1}.','Source: Arbetsförmedlingen\'s Yrkesbarometer, {0}, all of Sweden. Occupation: {1}.'],'j.outNo':['Arbetsförmedlingen har ingen bedömning för det här yrket.','Arbetsförmedlingen has no rating for this job.'],'j.f.öka':['Om fem år: fler väntas behövas.','In five years: more are expected to be needed.'],'j.f.vara oförändrad':['Om fem år: ungefär lika många väntas behövas.','In five years: about as many are expected to be needed.'],'j.f.minska':['Om fem år: färre väntas behövas.','In five years: fewer are expected to be needed.'],'m.1':['juni','June'],'m.2':['december','December'],
  'j.payN':['Avrundad lön per månad före skatt, ungefär. Riktiga siffror finns hos SCB.','Rounded monthly pay before tax, approximate. Real figures are at Statistics Sweden (SCB).'],
  'fc.stora':['Stora möjligheter till jobb','Good job prospects'],'fc.medelstora':['Medelstora möjligheter till jobb','Fair job prospects'],'fc.små':['Små möjligheter till jobb','Poor job prospects'],
  'd.as':['En dag som {0}','A day as {0}'],'d.p':['Människor','People'],'d.h':['Händer','Hands'],'d.s':['Skärm','Screen'],'d.e':['Energi','Energy'],'d.next':['Vidare','Next'],'d.end':['Avsluta dagen','End the day'],
  'd.try':['Testa jobbet','Try the job'],'d.drag':['Du kan också dra och släppa.','You can also drag and drop.'],'d.tap':['På mobilen trycker du bara.','On your phone, just tap.'],'d.youDo':['Du gör redan det här när du','You already do this when you'],'d.go':['Kör!','Let\'s go!'],'d.pro':['Så tänker ett proffs','How a pro thinks'],'d.feel':['Hur kändes det?','How did that feel?'],'d.f0':['Inte min grej','Not my thing'],'d.f1':['Helt okej','It was okay'],'d.f2':['Det här var kul','That was fun'],'d.noScore':['Inga poäng. Det här är bara för dig.','No score. This is just for you.'],
  'd.rateQ':['Skulle du vilja jobba som {0}?','Would you want to work as {0}?'],'d.r1':['Nej tack','No thanks'],'d.r2':['Tveksamt','Doubtful'],'d.r3':['Kanske','Maybe'],'d.r4':['Gärna','Sure'],'d.r5':['Ja, direkt!','Yes, right now!'],'d.over':['Dagen är slut!','That\'s the day!'],
- 'd.tk':['Enkelbiljett','Single ticket'],'d.tkSub':['En dag som {0}','A day as {0}'],'d.made':['Dagen var gjord av','The day was made of'],'d.eLeft':['Energi kvar','Energy left'],'d.tst':['Test: {0}','Taster: {0}'],'d.lines':['Linjer in','Lines in'],'d.out':['Utsikter (demo)','Outlook (demo)'],'d.gear':['Ny grej till truten','New gear for the gull'],'d.rating':['Ditt betyg','Your rating'],
+ 'd.tk':['Enkelbiljett','Single ticket'],'d.tkSub':['En dag som {0}','A day as {0}'],'d.made':['Dagen var gjord av','The day was made of'],'d.eLeft':['Energi kvar','Energy left'],'d.tst':['Test: {0}','Taster: {0}'],'d.lines':['Vägar in','Ways in'],'d.out':['Utsikter (demo)','Outlook (demo)'],'d.gear':['Ny grej till truten','New gear for the gull'],'d.rating':['Ditt betyg','Your rating'],
  'd.l2':['Du gillade de flesta testerna. Värt att lägga märke till.','You enjoyed most of the tasters. Worth noticing.'],'d.l1':['Ett test klickade. Kolla grannjobben, de använder samma sorts tänkande.','One taster clicked. Look at the jobs next door: they use the same kind of thinking.'],'d.l0':['Inte din grej? Bra att veta. Grannjobben funkar ganska annorlunda.','Not your thing? Useful to know. The jobs next door work quite differently.'],
- 'd.seeLines':['Linjer in och grannjobb','Lines in and jobs next door'],'d.again':['Spela igen','Play again'],'d.stamp':['GODKÄND','VALID'],
+ 'd.seeLines':['Vägar in och grannjobb','Ways in and jobs next door'],'d.again':['Spela igen','Play again'],'d.stamp':['GODKÄND','VALID'],
  'sw.t':['Svep din framtid','Swipe your future'],'sw.l':['{0} jobb, ca fem minuter. Höger = kanske jag, vänster = nej tack.','{0} jobs, about five minutes. Right = maybe me, left = no thanks.'],
  'sw.c':['{0} av {1} svepta','{0} of {1} swiped'],'sw.k':['Piltangenterna funkar också.','Arrow keys work too.'],'sw.y':['Japp','Into it'],'sw.n':['Nej','Nope'],'sw.done':['Leken är slut!','Deck done!'],'sw.doneT':['Kartan lyser nu där du kanske passar. Dina bästa matchningar:','The map now lights up where you might fit. Your top matches:'],'sw.map':['Se yrkesfamiljerna','See the job families'],'sw.again':['Svep igen','Swipe again'],
  'sw.p1':['Du väljer hela tiden jobb med {0}','You keep picking jobs with {0}'],'sw.p2':[', och skippar de som handlar om {0}',', and skipping ones built around {0}'],'sw.p3':[' På väg som kanske passar: {0}.',' Coming up that might fit: {0}.'],'and':[' och ',' and '],
@@ -99,15 +98,12 @@ const UI = {
  
  
  
- 
  'loading':['Laddar kartan...','Loading the map...'],
- 'j.ticketS':['klar','done'],'j.contS':['fortsätt','continue'],'j.dHs':['Högskole\u00adprov','Aptitude test'],
- 'rp.t':['Vägar in','Ways in'],'rp.l':['Som en reseplanerare: välj var du står, se hur lång resan är och var du kan byta. Tryck på en resa för alla hållplatser. År 0 är när du tar studenten.','Like a journey planner: pick where you are now, see how long the trip takes and where you can change. Tap a trip for every stop. Year 0 is when you finish upper secondary.'],
- 'rp.doors':['Två dörrar in till högskolan, alltid.','Two doors into university, always.'],'rp.doorsT':['Du kommer in med betygen eller med högskoleprovet. Du kan söka med båda samtidigt, och provet kan du skriva flera gånger.','You get in with your grades or with the aptitude test (högskoleprovet). You can apply with both at once, and you can take the test several times.'],
- 'rp.from':['Jag...','I...'],'rp.s_have':['har rätt kurser','have the right courses'],'rp.s_miss':['saknar några kurser','am missing some courses'],'rp.s_work':['vill jobba först','want to work first'],
- 'rp.y0':['Studenten','Graduation'],'rp.yr':['år {0}','year {0}'],'rp.ca':['ca {0} år','about {0} yrs'],'rp.byten':['{0} byten','{0} changes'],'rp.byte1':['1 byte','1 change'],
- 'rp.common':['Vanligast','Most common'],'rp.fast':['Snabbast','Fastest'],'rp.twoD':['betyg eller högskoleprov','grades or aptitude test'],
- 'rp.ty_study':['Plugga','Study'],'rp.ty_work':['Jobba','Work'],'rp.ty_prep':['Komvux/basår','Komvux/foundation'],'rp.ty_abroad':['Utomlands','Abroad'],
+ 'j.ticketS':['klar','done'],'j.contS':['fortsätt','continue'],
+ 'rp.t':['Vägar in','Ways in'],'rp.from':['Tiden räknas från när du börjar, efter gymnasiet.','The time counts from when you start, after upper secondary.'],'lk.are':['Passar dig som är','Suits you if you are'],'lk.like':['och gillar','and like'],'lk.you':['stämmer på dig','matches you'],'lk.go':['Gör Kompassen och se vad som stämmer på dig','Do the Compass and see what matches you'],
+ 
+ 'rp.ca':['ca {0} år','about {0} yrs'],
+ 'rp.ty_study':['Plugga','Study'],'rp.ty_work':['Jobba','Work'],
  'pv.t':['Samma utbildning, andra dörrar','Same training, other doors'],'pv.l':['En bonus: om du pluggar {0} kan du också bli...','A bonus: if you study {0}, you could also become...'],'pv.e0':['Inget extra','Nothing extra'],'pv.e1':['Lite extra','A little extra'],'pv.e2':['Påbyggnad','Further study'],
  'br.t':['Olika sorters ingenjörer','Different kinds of engineer'],'br.l':['Ingenjör är inte ett jobb utan många. Samma start (matte och fysik) men väldigt olika vardagar. Tre av dem kan du spela.','Engineer isn\'t one job but many. The same start (maths and physics), but very different days. You can play three of them.'],'br.play':['Spela en dag','Play a day'],'br.read':['Läs mer','Read more'],
 };
@@ -243,12 +239,21 @@ function route(e){
   if(window.pageView) window.pageView(V, arg || '');
 }
 
+/* Who the job suits, as one line of pills: its interests (RIASEC) and its work style. A pill turns green when it is a strong
+   side of yours: one of your three highest interests and at least 60 % of the highest; or a style you said yes to at least
+   three times when swiping, and clearly more often than no. */
+function likes(j){
+  const ev = evidence() >= 4, top = Object.keys(S.r).sort((a, b) => S.r[b] - S.r[a]).slice(0, 3), mx = Math.max(...Object.values(S.r));
+  const strong = L => ev && top.includes(L) && S.r[L] > 0 && S.r[L] >= mx * .6, liked = k => { const y = S.lk[k] || 0, n = S.nk[k] || 0; return y >= 3 && y >= n * 1.5; };
+  const pill = (txt, on, tip) => '<span class="lkp' + (on ? ' on' : '') + '"' + (tip ? ' title="' + esc(tip) + '"' : '') + '>' + (on ? ic('check') : '') + esc(txt) + (on ? '<span class="sr"> (' + t('lk.you') + ')</span>' : '') + '</span>';
+  const rs = [...(j.r || '')].map(L => [strong(L), pill(tx(N.riasec[L].n).toLowerCase(), strong(L), tx(N.riasec[L].d))]), ss = (j.s || []).map(k => [liked(k), pill(tx(N.styleNames[k]), liked(k))]), any = rs.concat(ss).some(x => x[0]);
+  return '<div class="lks"><span>' + t('lk.are') + '</span>' + rs.map(x => x[1]).join('') + '<span>' + t('lk.like') + '</span>' + ss.map(x => x[1]).join('') + (any ? '<small><i></i>' + t('lk.you') + '</small>' : ev ? '' : '<a href="#nu">' + t('lk.go') + '</a>') + '</div>';
+}
 /* job */
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
-  // The page is built in parts, so we can try other orders and layouts (LK.shownJobv(): a original, b compact, c story; the 1 2 3 in the hero).
   let back = '<a class="back" href="' + FAMAT + '">' + ic('back') + t('back.map') + '</a>', hero = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
-  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + altDots('jv', 'jvdots') + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(tx(j.t)) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
+  hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(tx(j.t)) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : tx(dj.t)) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
     else { const d = S.days[id]; hero += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(asJob(j)))) + '</a></div>'; } }
@@ -266,62 +271,20 @@ function vJob(id){
     nbs = '<section class="sec"><h2 class="h2">' + t('j.nb', esc(tx(j.t))) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN', outWhen()) + '</p></section>';
   }
   const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
-  const v = LK.shownJobv ? LK.shownJobv() : 'a';
-  if(v === 'b') return back + hero + '<div class="jcols"><div class="jmain">' + extra + routes + piv + nbs + note + '</div><aside class="jside">' + facts + getin + '</aside></div>';
-  if(v === 'c'){
-    const day = anchor && N.days[id], m = day && day.steps.find(x => x.x);
-    const peek = m ? '<section class="sec jpeek panel"><span class="jpt">' + esc(m.tm) + '</span><p>' + esc(tx(m.x)) + '</p><a class="btn yel" href="#day-' + id + '">' + ic('play') + t('j.peekGo') + '</a></section>' : '';
-    const fold = (title, inner) => inner ? '<details class="sec jfold"><summary class="h2">' + title + '</summary>' + inner + '</details>' : '';
-    return back + hero + peek + getin + facts + fold(t('j.foldRoutes'), routes) + fold(t('j.foldPiv'), piv) + extra + nbs + note;
-  }
-  return back + hero + facts + extra + getin + routes + piv + nbs + note;
+  return back + hero + likes(j) + facts + extra + getin + routes + piv + nbs + note;
 }
-/* ---------- ways in (routes): a journey planner ---------- */
-const SEGC = {study:'#2c62e3', work:'#14b37d', prep:'#f08a2c', abroad:'#e2558f'};
-function segType(r, i){
-  const s = r.stops[i], l = s.l.sv;
-  if(s.ty) return s.ty;
-  if(r.k === 'abroad' && i === 0) return 'abroad';
-  if(/komvux|basår|folkhögskola|yrkesvux/i.test(l)) return 'prep';
-  if(s.gate || /program|utbildning|plugga|YH|KPU|kurs|master|läs in|studera|examen|certifi|Sjöfart|bli .* först/i.test(l)) return 'study';
-  return 'work';
-}
+/* ---------- ways in (routes): university and / or vocational, one card each: how long, a bar, and the steps ---------- */
 const yrs = y => (LANG === 'sv' ? String(y).replace('.', ',') : String(y));
-function routeInfo(r){
-  const st = r.stops.slice(); if(r.endB) st.push(r.endB);
-  const R = {k:r.k, stops:st, segs:[]};
-  for(let i = 0; i < st.length - 1; i++) R.segs.push({y0:st[i].y, y1:st[i + 1].y, ty:segType({k:r.k, stops:st}, i), s:st[i]});
-  if(!R.segs.length) R.segs.push({y0:0, y1:Math.max(.5, st[0].y), ty:segType({k:r.k, stops:st}, 0), s:st[0]});
-  R.total = st[st.length - 1].y; R.byten = Math.max(0, R.segs.length - 1);
-  R.first = R.segs[0].ty; R.miss = R.segs.some(g => g.ty === 'prep') || !!st[0].sc; R.workFirst = R.first === 'work';
-  R.direct = !R.miss && !R.workFirst;
-  return R;
-}
-let RSTART = 'have';
 function routesHTML(j){
-  const list = j.routes.map(routeInfo), maxT = Math.max(...list.map(R => R.total), 3), fast = Math.min(...list.map(R => R.total));
-  const pol = j.routes.some(r => r.stops.some(x => x.gate === 'pol')), uni = j.routes.some(r => r.stops.some(x => x.gate && x.gate !== 'pol'));
-  const match = R => RSTART === 'have' ? R.direct : RSTART === 'miss' ? R.miss : R.workFirst;
-  const order = list.map((R, i) => [R, i]).sort((a, b) => (match(b[0]) - match(a[0])) || (a[1] - b[1]));
-  let h = '<section class="sec rp" id="rp"><h2 class="h2">' + t('rp.t') + '</h2><p class="muted">' + t('rp.l') + '</p>';
-  if(uni) h += '<div class="rpdoor"><span class="dd" aria-hidden="true"><i>' + t('j.dG') + '</i><i>' + t('j.dHs') + '</i></span><p><b>' + t('rp.doors') + '</b> ' + t('rp.doorsT') + '</p></div>';
-  if(pol) h += '<div class="rpdoor pol"><span class="dd" aria-hidden="true">' + ic('lock') + '</span><p><b>' + t('j.dP') + '.</b> ' + t('j.pol') + '</p></div>';
-  h += '<div class="rpstart" role="group" aria-label="' + esc(t('rp.from')) + '"><span class="lab">' + t('rp.from') + '</span><div class="chips">' + ['have', 'miss', 'work'].map(k => '<button type="button" class="chip pk' + (RSTART === k ? ' on' : '') + '" data-rs="' + k + '">' + t('rp.s_' + k) + '</button>').join('') + '</div></div>';
-  h += '<div class="rpaxis" aria-hidden="true"><span></span><div class="rpax">' + Array.from({length:Math.ceil(maxT) + 1}, (_, y) => '<i style="left:' + (y / maxT * 100) + '%">' + (y === 0 ? '0' : '+' + y) + '</i>').join('') + '</div></div><div class="rplist">';
-  h += order.map(([R, i]) => {
-    const T = N.routeTypes[R.k], m = match(R), tags = [];
-    if(i === 0) tags.push('<em class="tg c">' + t('rp.common') + '</em>'); if(R.total === fast) tags.push('<em class="tg f">' + t('rp.fast') + '</em>');
-    const bar = R.segs.map(g => '<span class="sg" style="left:' + (g.y0 / maxT * 100) + '%;width:' + (Math.max(.15, g.y1 - g.y0) / maxT * 100) + '%;--gc:' + SEGC[g.ty] + '" title="' + esc(tx(g.s.l)) + '"><b>' + esc(t('rp.ty_' + g.ty)) + '</b></span>').join('') +
-      R.stops.map(s2 => (s2.sc ? '<i class="scm" style="left:' + (s2.y / maxT * 100) + '%" title="' + esc(t('j.sc')) + '"></i>' : '') + (s2.gate && s2.gate !== 'pol' ? '<i class="gtm" style="left:' + (s2.y / maxT * 100) + '%" title="' + esc(t('rp.doors')) + '">' + ic('grid') + '</i>' : '')).join('') +
-      '<i class="dst" style="left:' + (R.total / maxT * 100) + '%"></i>';
-    const it = R.stops.map((s2, k) => { const last = k === R.stops.length - 1, ty = last ? 'dest' : R.segs[k] ? R.segs[k].ty : 'study';
-      return '<li class="' + ty + '"><span class="ry">' + (s2.y === 0 ? t('rp.y0') : t('rp.yr', yrs(s2.y))) + '</span><span class="rdot" style="--gc:' + (SEGC[ty] || 'var(--ink)') + '"></span><span class="rl">' + esc(tx(s2.l)) + (s2.sc ? ' <em class="tl">' + t('j.sc') + '</em>' : '') + (s2.gate && s2.gate !== 'pol' ? ' <em class="dr">' + ic('grid') + t('rp.twoD') + '</em>' : '') + (s2.gate === 'pol' ? ' <em class="dr">' + ic('lock') + t('j.dP') + '</em>' : '') + '</span></li>'; }).join('');
-    return '<details class="rpr' + (m ? ' m' : ' dim') + '" style="--rc:' + T.c + '"><summary><span class="rpn"><i></i><b>' + esc(tx(T.n)) + '</b>' + tags.join('') + '</span><span class="rpm"><b>' + t('rp.ca', yrs(R.total)) + '</b><small>' + (R.byten === 1 ? t('rp.byte1') : t('rp.byten', R.byten)) + '</small></span><span class="rpbar">' + bar + '</span><span class="rpx">' + ic('next') + '</span></summary><ol class="rpit">' + it + '</ol></details>';
+  const total = r => r.stops[r.stops.length - 1].y, maxT = Math.max(...j.routes.map(total), 3), used = new Set();
+  let h = '<section class="sec rp"><h2 class="h2">' + t('rp.t') + '</h2>' + (j.routes.some(r => r.note === 'pol') ? '<p class="muted">' + t('j.pol') + '</p>' : '') + '<div class="rplist">';
+  h += j.routes.map(r => {
+    const st = r.stops, end = st.length - 1;
+    const bar = st.slice(0, end).map((x, i) => { used.add(x.ty); return '<i class="' + x.ty + '" style="width:' + ((st[i + 1].y - x.y) / maxT * 100).toFixed(1) + '%"></i>'; }).join('');
+    return '<article class="rpr"><header><b>' + esc(tx(N.routeTypes[r.k].n)) + '</b><span>' + t('rp.ca', yrs(total(r))) + '</span></header><div class="rpbar" aria-hidden="true">' + bar + '</div><ol>' + st.map((x, i) => '<li class="' + (i === end ? 'dest' : x.ty) + '">' + esc(tx(x.l)) + '</li>').join('') + '</ol></article>';
   }).join('');
-  h += '</div><div class="rpleg">' + ['study', 'prep', 'work', 'abroad'].filter(k => list.some(R => R.segs.some(g => g.ty === k))).map(k => '<span><i style="background:' + SEGC[k] + '"></i>' + t('rp.ty_' + k) + '</span>').join('') + '<span><i class="scm"></i>' + t('j.sc') + '</span></div></section>';
-  return h;
+  return h + '</div><p class="rpleg">' + ['study', 'work'].filter(k => used.has(k)).map(k => '<span><i class="' + k + '"></i>' + t('rp.ty_' + k) + '</span>').join('') + '<span>' + t('rp.from') + '</span></p></section>';
 }
-document.addEventListener('click', e => { const b = e.target.closest('[data-rs]'); if(!b) return; RSTART = b.dataset.rs; const sct = $('#rp'), id = (location.hash.match(/^#job-(.+)$/) || [])[1]; if(sct && id && N.jobs[id]){ const tmp = document.createElement('div'); tmp.innerHTML = routesHTML(N.jobs[id]); sct.replaceWith(tmp.firstChild); } });
 
 /* ---------- same training, other doors ---------- */
 function pivHTML(j){
@@ -935,10 +898,10 @@ function renderChrome(){
   $('#toast').setAttribute('aria-label', t('nav.pet'));
 }
 const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
-const LK = window.LOOK || {skins:['original'], welcomes:['steg'], jobvs:['a'], alts:false, skin:'original', welcome:'steg', jobv:'a', setAlts(){}, setSkin(){}, setWelcome(){}, setJobv(){}, shownWelcome(){ return 'steg'; }, shownJobv(){ return 'a'; }};
+const LK = window.LOOK || {skins:['original'], welcomes:['steg'], alts:false, skin:'original', welcome:'steg', setAlts(){}, setSkin(){}, setWelcome(){}, shownWelcome(){ return 'steg'; }};
 /* ---------- display alternatives: small round pickers, A B C D for the look (global), 1 2 3 ... for one page (local).
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
-const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], jv:['jobvs', 'jobv', 'jv.', 'set.jobv'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], top:['topvs', 'topv', 'tv.', 'set.top'], way:['wayvs', 'wayv', 'yv.', 'set.way']};
+const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], top:['topvs', 'topv', 'tv.', 'set.top'], way:['wayvs', 'wayv', 'yv.', 'set.way']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
   return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'skin' ? 'ABCDEFGH'[i] : kind === 'wel' && LK.welLab ? LK.welLab[k] : list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
@@ -966,7 +929,6 @@ document.addEventListener('click', e => {
     const kind = alt.dataset.alt, k = alt.dataset.k;
     if(kind === 'skin'){ LK.setSkin(k); renderAlts(); }
     else if(kind === 'wel'){ LK.setWelcome(k); welcome(); }
-    else if(kind === 'jv'){ LK.setJobv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }
     else if(kind === 'nu'){ LK.setNuv(k); reNu(); }
     else if(kind === 'top'){ LK.setTopv(k); reOver(); }
     else if(kind === 'way'){ LK.setWayv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }

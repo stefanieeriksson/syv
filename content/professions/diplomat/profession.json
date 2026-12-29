@@ -39,89 +39,18 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Statsvetenskap, internationella relationer eller Europaprogrammet (3 år)",
-            "en": "Political science, international relations or the Europe programme (3 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Plugga eller jobba med ett tredje språk: franska, spanska, tyska, ryska, arabiska eller kinesiska",
-            "en": "Study or work in a third language: French, Spanish, German, Russian, Arabic or Chinese"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Diplomatprogrammet på UD",
-            "en": "The ministry's diplomat programme"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Diplomat på UD och ambassader",
-            "en": "Diplomat at the ministry and embassies"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Statsvetenskap, internationella relationer eller Europaprogrammet (3 år)", "en": "Political science, international relations or the Europe programme (3 years)"}},
+        {"y": 3, "ty": "study", "l": {"sv": "Plugga eller jobba med ett tredje språk: franska, spanska, tyska, ryska, arabiska eller kinesiska", "en": "Study or work in a third language: French, Spanish, German, Russian, Arabic or Chinese"}},
+        {"y": 4, "ty": "study", "l": {"sv": "Diplomatprogrammet på UD", "en": "The ministry's diplomat programme"}},
+        {"y": 5, "l": {"sv": "Diplomat på UD och ambassader", "en": "Diplomat at the ministry and embassies"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Juristprogrammet eller ekonomprogrammet",
-            "en": "Law or economics"
-          },
-          "gate": 1
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Diplomatprogrammet på UD",
-            "en": "The ministry's diplomat programme"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Diplomat med juridik eller handel som specialitet",
-            "en": "A diplomat specialising in law or trade"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Plugga något du gillar, jobba några år",
-            "en": "Study something you like, work a few years"
-          },
-          "gate": 1
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Sök till diplomatprogrammet med erfarenhet i bagaget",
-            "en": "Apply to the diplomat programme with experience behind you"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Diplomat",
-            "en": "Diplomat"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Juristprogrammet eller ekonomprogrammet", "en": "Law or economics"}},
+        {"y": 5, "ty": "study", "l": {"sv": "Diplomatprogrammet på UD", "en": "The ministry's diplomat programme"}},
+        {"y": 6, "l": {"sv": "Diplomat med juridik eller handel som specialitet", "en": "A diplomat specialising in law or trade"}}
       ]
     }
   ],

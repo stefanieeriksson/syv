@@ -28,63 +28,25 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Civilingenjör (5 år, t.ex. Chalmers)",
-            "en": "Master of engineering (5 years, e.g. Chalmers)"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "Jobb på Volvo, SKF, Ericsson eller konsultbolag",
-            "en": "Jobs at Volvo, SKF, Ericsson or consultancies"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Civilingenjör (5 år, t.ex. Chalmers)", "en": "Master of engineering (5 years, e.g. Chalmers)"}},
+        {"y": 5, "l": {"sv": "Jobb på Volvo, SKF, Ericsson eller konsultbolag", "en": "Jobs at Volvo, SKF, Ericsson or consultancies"}}
       ]
     },
     {
       "k": "uni2",
       "stops": [
-        {"y": 0, "gate": 1, "l": {"sv": "Högskoleingenjör (3 år)", "en": "Bachelor of engineering (3 years)"}},
-        {
-          "y": 3,
-          "l": {"sv": "Ingenjör. Kan bygga på med master senare", "en": "Engineer. Can add a master later"}
-        }
-      ]
-    },
-    {
-      "k": "bas",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Tekniskt basår: fixar matte och fysik (1 år)",
-            "en": "Technical foundation year: fixes maths and physics (1 year)"
-          }
-        },
-        {"y": 1, "gate": "b", "l": {"sv": "Valfritt ingenjörsprogram", "en": "Any engineering programme"}},
-        {"y": 4, "l": {"sv": "Ingenjör", "en": "Engineer"}}
+        {"y": 0, "ty": "study", "l": {"sv": "Högskoleingenjör (3 år)", "en": "Bachelor of engineering (3 years)"}},
+        {"y": 3, "l": {"sv": "Ingenjör. Kan bygga på med master senare", "en": "Engineer. Can add a master later"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {"sv": "YH: automation eller konstruktion (2 år)", "en": "YH: automation or design (2 years)"}
-        },
-        {"y": 2, "l": {"sv": "Tekniker på t.ex. Volvo Cars", "en": "Technician at e.g. Volvo Cars"}},
-        {
-          "y": 5,
-          "sc": 1,
-          "l": {"sv": "Plugga vidare till ingenjör om du vill", "en": "Study on to engineer if you want"}
-        }
-      ],
-      "endB": {"y": 8, "l": {"sv": "Ingenjör", "en": "Engineer"}}
+        {"y": 0, "ty": "study", "l": {"sv": "YH: automation eller konstruktion (2 år)", "en": "YH: automation or design (2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Tekniker på t.ex. Volvo Cars", "en": "Technician at e.g. Volvo Cars"}},
+        {"y": 5, "ty": "study", "l": {"sv": "Plugga vidare till ingenjör om du vill", "en": "Study on to engineer if you want"}},
+        {"y": 8, "l": {"sv": "Ingenjör", "en": "Engineer"}}
+      ]
     }
   ],
   "nb": ["automation", "kvalitet", "drift", "cad", "sjoing"],

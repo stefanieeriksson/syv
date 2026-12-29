@@ -29,65 +29,8 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Sjöingenjörsprogrammet, Chalmers (3 år inkl. sjötid)",
-            "en": "Marine engineering, Chalmers (3 years incl. sea time)"
-          }
-        },
+        {"y": 0, "ty": "study", "l": {"sv": "Sjöingenjörsprogrammet, Chalmers (3 år inkl. sjötid)", "en": "Marine engineering, Chalmers (3 years incl. sea time)"}},
         {"y": 3, "l": {"sv": "Fartygsingenjör, sen maskinchef", "en": "Ship engineer, later chief engineer"}}
-      ]
-    },
-    {
-      "k": "voc",
-      "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {
-            "sv": "Sjöfartsprogrammet: jobba som motorman",
-            "en": "Maritime programme: work as a motorman"
-          }
-        },
-        {
-          "y": 2,
-          "sc": 1,
-          "l": {"sv": "YH eller Chalmers med sjövana", "en": "YH or Chalmers with sea experience"}
-        },
-        {"y": 5, "l": {"sv": "Sjöingenjör", "en": "Marine engineer"}}
-      ]
-    },
-    {
-      "k": "bas",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Saknar Matte 3 eller Fysik? Basår eller komvux",
-            "en": "Missing Maths 3 or Physics? Foundation year or komvux"
-          }
-        },
-        {"y": 1, "gate": "b", "l": {"sv": "Sjöingenjörsprogrammet", "en": "Marine engineering"}},
-        {"y": 4, "l": {"sv": "Sjöingenjör", "en": "Marine engineer"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {"y": 0, "ty": "work", "l": {"sv": "Jobba som mekaniker på land", "en": "Work as a mechanic on land"}},
-        {
-          "y": 3,
-          "sc": 1,
-          "gate": 1,
-          "l": {
-            "sv": "Sjöingenjörsprogrammet, med verkstadsvana",
-            "en": "Marine engineering, with workshop experience"
-          }
-        },
-        {"y": 6, "l": {"sv": "Sjöingenjör", "en": "Marine engineer"}}
       ]
     }
   ],

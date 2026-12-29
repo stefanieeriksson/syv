@@ -40,75 +40,8 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Förskollärarprogrammet (3,5 år)",
-            "en": "The preschool teacher programme (3.5 years)"
-          },
-          "gate": 1
-        },
-        {
-          "y": 3.5,
-          "l": {
-            "sv": "Legitimerad förskollärare",
-            "en": "Licensed preschool teacher"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Barn- och fritidsprogrammet, jobba som barnskötare",
-            "en": "Child and recreation programme, work as a nursery assistant"
-          },
-          "ty": "work"
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "Förskollärarutbildning på deltid medan du jobbar",
-            "en": "Part-time preschool teacher training while you work"
-          }
-        },
-        {
-          "y": 6,
-          "l": {
-            "sv": "Legitimerad förskollärare",
-            "en": "Licensed preschool teacher"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "Komvux: läs Samhällskunskap 1b",
-            "en": "Komvux: take Social Studies 1b"
-          }
-        },
-        {
-          "y": 1,
-          "l": {
-            "sv": "Förskollärarprogrammet",
-            "en": "The preschool teacher programme"
-          },
-          "gate": 1
-        },
-        {
-          "y": 4.5,
-          "l": {
-            "sv": "Förskollärare",
-            "en": "Preschool teacher"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Förskollärarprogrammet (3,5 år)", "en": "The preschool teacher programme (3.5 years)"}},
+        {"y": 3.5, "l": {"sv": "Legitimerad förskollärare", "en": "Licensed preschool teacher"}}
       ]
     }
   ],

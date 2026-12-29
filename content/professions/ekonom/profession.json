@@ -28,59 +28,16 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Ekonomprogrammet / civilekonom (3–4 år)",
-            "en": "Business programme / civilekonom (3–4 years)"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "Bank, revisionsbyrå, industri eller myndighet",
-            "en": "Bank, audit firm, industry or government"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {"y": 0, "sc": 1, "l": {"sv": "Komvux: läs Matematik 3", "en": "Komvux: take Matematik 3"}},
-        {"y": 1, "gate": "b", "l": {"sv": "Ekonomprogrammet", "en": "Business programme"}},
-        {"y": 5, "l": {"sv": "Ekonom", "en": "Finance professional"}}
+        {"y": 0, "ty": "study", "l": {"sv": "Ekonomprogrammet / civilekonom (3–4 år)", "en": "Business programme / civilekonom (3–4 years)"}},
+        {"y": 4, "l": {"sv": "Bank, revisionsbyrå, industri eller myndighet", "en": "Bank, audit firm, industry or government"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {"y": 0, "l": {"sv": "YH: redovisningsekonom (2 år)", "en": "YH: accounting (2 years)"}},
-        {
-          "y": 2,
-          "l": {"sv": "Jobba med bokföring och bokslut", "en": "Work with bookkeeping and year-end accounts"}
-        },
-        {"y": 5, "sc": 1, "l": {"sv": "Väx in i controllerroller", "en": "Grow into controller roles"}}
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "l": {"sv": "Starta eget eller jobba i butik", "en": "Start a small business or work in retail"}
-        },
-        {
-          "y": 2,
-          "sc": 1,
-          "gate": 1,
-          "l": {
-            "sv": "Plugga ekonomi med koll på verkligheten",
-            "en": "Study business knowing how it really works"
-          }
-        },
-        {"y": 5, "l": {"sv": "Ekonom", "en": "Finance professional"}}
+        {"y": 0, "ty": "study", "l": {"sv": "YH: redovisningsekonom (2 år)", "en": "YH: accounting (2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Jobba med bokföring och bokslut", "en": "Work with bookkeeping and year-end accounts"}},
+        {"y": 5, "l": {"sv": "Väx in i controllerroller", "en": "Grow into controller roles"}}
       ]
     }
   ],

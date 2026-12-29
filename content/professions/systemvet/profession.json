@@ -32,105 +32,16 @@
     {
       "k": "uni",
       "stops": [
-        {
-          "y": 0,
-          "gate": 1,
-          "l": {
-            "sv": "Systemvetenskapliga programmet (3 år)",
-            "en": "Information systems programme (3 years)"
-          }
-        },
-        {
-          "y": 3,
-          "l": {
-            "sv": "IT-analytiker på IT-avdelning eller konsultbolag",
-            "en": "IT analyst at an IT department or consultancy"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "Systemvetenskapliga programmet (3 år)", "en": "Information systems programme (3 years)"}},
+        {"y": 3, "l": {"sv": "IT-analytiker på IT-avdelning eller konsultbolag", "en": "IT analyst at an IT department or consultancy"}}
       ]
     },
     {
       "k": "yh",
       "stops": [
-        {
-          "y": 0,
-          "l": {
-            "sv": "YH: systemutvecklare eller IT-projektledare (2 år)",
-            "en": "YH: systems developer or IT project lead (2 years)"
-          }
-        },
-        {
-          "y": 2,
-          "l": {
-            "sv": "Jobba i IT-team",
-            "en": "Work in an IT team"
-          }
-        },
-        {
-          "y": 4,
-          "sc": 1,
-          "l": {
-            "sv": "Väx in i rollen som IT-analytiker",
-            "en": "Grow into the systems role"
-          }
-        }
-      ]
-    },
-    {
-      "k": "komvux",
-      "stops": [
-        {
-          "y": 0,
-          "sc": 1,
-          "l": {
-            "sv": "Komvux: läs Matematik 3",
-            "en": "Komvux: take Matematik 3"
-          }
-        },
-        {
-          "y": 1,
-          "gate": "b",
-          "l": {
-            "sv": "Systemvetenskapliga programmet",
-            "en": "Information systems programme"
-          }
-        },
-        {
-          "y": 4,
-          "l": {
-            "sv": "IT-analytiker",
-            "en": "IT analyst"
-          }
-        }
-      ]
-    },
-    {
-      "k": "switch",
-      "stops": [
-        {
-          "y": 0,
-          "ty": "work",
-          "l": {
-            "sv": "Jobba i IT-support eller kundtjänst",
-            "en": "Work in IT support or customer service"
-          }
-        },
-        {
-          "y": 2,
-          "sc": 1,
-          "gate": 1,
-          "l": {
-            "sv": "Plugga med koll på hur folk faktiskt använder IT",
-            "en": "Study knowing how people really use IT"
-          }
-        },
-        {
-          "y": 5,
-          "l": {
-            "sv": "IT-analytiker",
-            "en": "IT analyst"
-          }
-        }
+        {"y": 0, "ty": "study", "l": {"sv": "YH: systemutvecklare eller IT-projektledare (2 år)", "en": "YH: systems developer or IT project lead (2 years)"}},
+        {"y": 2, "ty": "work", "l": {"sv": "Jobba i IT-team", "en": "Work in an IT team"}},
+        {"y": 4, "l": {"sv": "Väx in i rollen som IT-analytiker", "en": "Grow into the systems role"}}
       ]
     }
   ],
