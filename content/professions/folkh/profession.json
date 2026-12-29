@@ -14,6 +14,9 @@
     "sv": "Driv projekt som gör en hel stadsdel friskare: mindre rökning, mer sömn, tryggare gator.",
     "en": "Run projects that make a whole area healthier: less smoking, more sleep, safer streets."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Folkhälsovetenskapligt program", "en": "The public health programme"}}
+  ],
   "route": {
     "sv": "Folkhälsovetenskapligt program, 3 år (t.ex. Västerås, Skövde, Karlstad eller på distans)",
     "en": "A public health programme, 3 years (e.g. Västerås, Skövde, Karlstad or remote)"

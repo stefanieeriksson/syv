@@ -14,6 +14,9 @@
     "sv": "Följ gravida genom graviditeten och var med när barnen föds. Nätter ingår.",
     "en": "Follow pregnant people through pregnancy and be there when babies are born. Nights included."
   },
+  "edu": [
+    {"g": "sjuk", "n": {"sv": "Sjuksköterska, sen 1,5 år till", "en": "Nurse, then 1.5 more years"}}
+  ],
   "route": {
     "sv": "Sjuksköterska plus 1,5 år",
     "en": "Nurse plus 1.5 years"

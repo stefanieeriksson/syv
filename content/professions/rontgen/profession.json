@@ -38,6 +38,9 @@
     "sv": "Grundläggande behörighet plus Fysik 1, Kemi 1, Matematik 2 och Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Physics 1, Chemistry 1, Mathematics 2 and Social Studies 1b (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Röntgensjuksköterskeprogrammet", "en": "The radiography programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

@@ -39,6 +39,9 @@
     "sv": "Grundläggande behörighet plus Matematik 2, Naturkunskap 2 och Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Maths 2, Science 2 and Social Studies 1b (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "sjuk", "n": {"sv": "3 år, sen kan du börja jobba", "en": "3 years, then you can start working"}}
+  ],
   "routes": [
     {
       "k": "uni",

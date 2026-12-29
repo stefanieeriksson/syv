@@ -14,6 +14,9 @@
     "sv": "Lista ut varför en elev har fastnat, och ändra undervisningen så att hen inte är det längre.",
     "en": "Work out why a student is stuck, and change the teaching so they aren't."
   },
+  "edu": [
+    {"g": "larar", "n": {"sv": "Lärare några år, sen 1,5 år specialpedagogik", "en": "Teacher for a few years, then 1.5 years of special education"}}
+  ],
   "route": {
     "sv": "Lärare, några års erfarenhet, sen 1,5 år specialpedagogik",
     "en": "A teacher, a few years' experience, then 1.5 years of special education"

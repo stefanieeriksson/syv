@@ -42,6 +42,9 @@
     "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "pol", "n": {"sv": "Statsvetenskap, sociologi eller samhällsvetarprogrammet", "en": "Political science, sociology or the social science programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

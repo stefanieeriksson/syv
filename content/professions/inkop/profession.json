@@ -24,6 +24,10 @@
     "sv": "YH eller högskola inom ekonomi, logistik eller juridik.",
     "en": "YH or university in business, logistics or law."
   },
+  "edu": [
+    {"g": "yheko", "n": {"sv": "Inköpare", "en": "Purchaser"}},
+    {"g": "eko", "n": {"sv": "Ekonomi eller logistik", "en": "Business or logistics"}}
+  ],
   "routes": [
     {
       "k": "yh",

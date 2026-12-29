@@ -14,6 +14,9 @@
     "sv": "Rita parker, skolgårdar och gator som folk faktiskt vill hänga på.",
     "en": "Design parks, schoolyards and streets people actually want to hang out in."
   },
+  "edu": [
+    {"g": "ark", "n": {"sv": "Landskapsarkitektprogrammet", "en": "The landscape architecture programme"}}
+  ],
   "route": {
     "sv": "Landskapsarkitektprogrammet, 5 år (Alnarp eller Uppsala, SLU)",
     "en": "The landscape architecture programme, 5 years (Alnarp or Uppsala, SLU)"

@@ -24,6 +24,10 @@
     "sv": "Grundläggande behörighet plus samhällskunskap. Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus social studies. Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "bet", "n": {"sv": "Personalvetarprogrammet eller beteendevetenskap", "en": "The HR programme or behavioural science"}},
+    {"g": "yheko", "n": {"sv": "HR-assistent", "en": "HR assistant"}}
+  ],
   "routes": [
     {
       "k": "uni",

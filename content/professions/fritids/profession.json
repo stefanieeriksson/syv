@@ -15,6 +15,9 @@
     "sv": "Styr eftermiddagarna för 6–12-åringar: lekar, projekt, bråk och mellanmål.",
     "en": "Run the afternoons for 6–12-year-olds: games, projects, fights and snacks."
   },
+  "edu": [
+    {"g": "larar", "n": {"sv": "Grundlärarprogrammet, fritidshem", "en": "The primary teacher programme, after-school care"}}
+  ],
   "route": {
     "sv": "Grundlärarprogrammet med inriktning fritidshem, 3 år (t.ex. Göteborg, Stockholm eller Karlstad)",
     "en": "The primary teacher programme, after-school track, 3 years (e.g. Gothenburg, Stockholm or Karlstad)"

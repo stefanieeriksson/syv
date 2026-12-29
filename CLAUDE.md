@@ -137,7 +137,8 @@ old way: they stay until she drops them, don't add new ones.
   dropped: the number stays free. No sideways scrolling on phones (her wish). `/familjer` and `v1`: the graph.
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
   0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
-  headings, and stars). Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
+  headings, and stars). Education uses each job's own `edu` (groups in `content/world/educations.json`), never `piv`: that one also holds jobs that need
+  another training. Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
 - **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 5). 0: university only, as before (`js/gap.js`). 1: two tabs, University
   (0 as it is) and YH (`js/yh.js`). 2: both in one list per job with shared filters. 3: 2 with each programme's entry requirements
   (behörighet) in the row. 4: 3 with a sort for grades and one for the SweSAT instead of "easiest", YH in its own section by what

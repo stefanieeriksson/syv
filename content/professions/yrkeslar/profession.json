@@ -11,6 +11,9 @@
     "sv": "Lär blivande elektriker, kockar eller mekaniker yrket du själv jobbat i.",
     "en": "Teach electricians, chefs or mechanics the trade you used to work in."
   },
+  "edu": [
+    {"g": "larar", "n": {"sv": "Jobba i ett yrke, sen yrkeslärarutbildning", "en": "Work in a trade, then vocational teacher training"}}
+  ],
   "route": {
     "sv": "Jobba i ett yrke, sen yrkeslärarutbildning",
     "en": "Work in a trade, then vocational teacher training"

@@ -23,8 +23,8 @@ const rel = f => path.relative(ROOT, f);
 
 // Fields every profession.json must have (beyond "playable" and "workplaces"), by kind.
 const NEED = {
-  playable: ['t', 'sec', 'sub', 'r', 's', 'gear', 'does', 'pay', 'hours', 'req', 'routes', 'nb', 'cut', 'piv'],
-  neighbour: ['t', 'sec', 'sub', 'r', 's', 'does', 'route']
+  playable: ['t', 'sec', 'sub', 'r', 's', 'gear', 'does', 'pay', 'hours', 'req', 'edu', 'routes', 'nb', 'cut', 'piv'],
+  neighbour: ['t', 'sec', 'sub', 'r', 's', 'does', 'edu', 'route']
 };
 
 // ---------- part 1: the files ----------
@@ -71,6 +71,7 @@ for (const d of fs.readdirSync(PROF, { withFileTypes: true })) {
 
 const worldWP = new Set(((json['content/world/workplaces.json']) || []).map(w => w.id));
 const worldHob = new Set(((json['content/world/hobbies.json']) || []).map(h => h.id));
+const worldEdu = new Set(((json['content/world/educations.json']) || []).map(e => e.id));
 const tasterHome = {}; // taster id -> folder
 
 for (const id of ids) {
@@ -87,6 +88,11 @@ for (const id of ids) {
   (p.workplaces || []).forEach((w, i, a) => {
     if (!worldWP.has(w)) err(`${at}: workplace "${w}" does not exist in content/world/workplaces.json`);
     if (a.indexOf(w) !== i) err(`${at}: workplace "${w}" is listed twice`);
+  });
+  if (has(p, 'edu') && !(Array.isArray(p.edu) && p.edu.length)) err(`${at}: "edu" must be a list with at least one education`);
+  else (p.edu || []).forEach((x, i, l) => {
+    if (!worldEdu.has(x.g)) err(`${at}: education "${x.g}" does not exist in content/world/educations.json`);
+    if (l.findIndex(y => y.g === x.g) !== i) err(`${at}: education "${x.g}" is listed twice`);
   });
   if (p.hobbies != null && !Array.isArray(p.hobbies)) err(`${at}: "hobbies" must be a list`);
   (p.hobbies || []).forEach((h, i, a) => {

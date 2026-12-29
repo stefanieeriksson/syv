@@ -23,6 +23,11 @@
     "sv": "Ofta högskola (ingenjör, ekonom, systemvetare) plus erfarenhet. YH i projektledning finns också.",
     "en": "Often a degree (engineering, business, information systems) plus experience. YH courses in project management exist too."
   },
+  "edu": [
+    {"g": "ing", "n": {"sv": "Ingenjör, sen jobba i projekt", "en": "Engineer, then work in projects"}},
+    {"g": "yheko", "n": {"sv": "Projektledning", "en": "Project management"}},
+    {"g": "voc", "n": {"sv": "Bygg eller el, sen arbetsledare och en kurs i projektledning", "en": "Building or electrical, then site manager and a course in project management"}}
+  ],
   "routes": [
     {
       "k": "uni",

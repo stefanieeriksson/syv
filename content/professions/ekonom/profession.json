@@ -24,6 +24,10 @@
     "sv": "Grundläggande behörighet plus oftast Matematik 3 och samhällskunskap. Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus usually Matematik 3 and social studies. Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "eko", "n": {"sv": "Ekonom- eller civilekonomprogrammet", "en": "The business and economics programme"}},
+    {"g": "yheko", "n": {"sv": "Redovisningsekonom", "en": "Accounting"}}
+  ],
   "routes": [
     {
       "k": "uni",

@@ -11,6 +11,10 @@
     "sv": "Ta reda på varför en del gick sönder, och se till att det aldrig händer igen.",
     "en": "Find out why a part failed, then make sure it never happens again."
   },
+  "edu": [
+    {"g": "ing", "n": {"sv": "Högskoleingenjör", "en": "Bachelor of engineering"}},
+    {"g": "yhtek"}
+  ],
   "route": {"sv": "YH eller högskoleingenjör", "en": "YH or bachelor of engineering"},
   "workplaces": ["skf", "volvocars", "azn"],
   "hobbies": [],

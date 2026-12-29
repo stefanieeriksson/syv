@@ -10,6 +10,10 @@
     "sv": "Säkra och analysera spår på brottsplatser. Långsamt, noggrant, viktigt.",
     "en": "Collect and analyse traces at crime scenes. Slow, careful, important."
   },
+  "edu": [
+    {"g": "polis", "n": {"sv": "Polis, sen specialistutbildning", "en": "Police officer, then specialist training"}},
+    {"g": "nat", "n": {"sv": "Naturvetenskaplig examen, sen specialistutbildning", "en": "A science degree, then specialist training"}}
+  ],
   "route": {
     "sv": "Naturvetenskaplig examen eller polis plus specialistutbildning",
     "en": "Science degree or police plus specialist training"

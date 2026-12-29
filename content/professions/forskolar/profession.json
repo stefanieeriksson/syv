@@ -36,6 +36,9 @@
     "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla antagning.se.",
     "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check antagning.se."
   },
+  "edu": [
+    {"g": "larar", "n": {"sv": "Förskollärarprogrammet", "en": "The preschool teacher programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

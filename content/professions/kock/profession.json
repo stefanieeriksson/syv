@@ -12,6 +12,9 @@
     "sv": "Laga 200 portioner på en kväll med ett team som pratar i korta rop.",
     "en": "Cook 200 plates in one evening with a team that talks in short shouts."
   },
+  "edu": [
+    {"g": "voc", "n": {"sv": "Restaurang- och livsmedelsprogrammet, eller YH", "en": "The restaurant and food programme, or YH"}}
+  ],
   "route": {"sv": "Restaurang- och livsmedelsprogrammet eller YH", "en": "Restaurant programme or YH"},
   "workplaces": ["stena", "liseberg", "restaurang"],
   "hobbies": ["cook"],

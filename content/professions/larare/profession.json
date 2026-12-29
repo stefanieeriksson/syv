@@ -24,6 +24,9 @@
     "sv": "Grundläggande behörighet plus kurser som beror på vilka ämnen du vill undervisa i.",
     "en": "Basic eligibility plus courses that depend on the subjects you want to teach."
   },
+  "edu": [
+    {"g": "larar", "n": {"sv": "Ämneslärarprogrammet", "en": "The subject teacher programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

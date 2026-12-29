@@ -35,6 +35,10 @@
     "en": "A completed university degree (any subject), very good Swedish and English plus one more language the ministry needs. Then you apply to the ministry's diplomat programme. Many apply, few get in."
   },
   "nocalc": 1,
+  "edu": [
+    {"g": "int", "n": {"sv": "Statsvetenskap, internationella relationer eller Europa, sen Diplomatprogrammet", "en": "Political science, international relations or Europe, then the diplomat programme"}},
+    {"g": "jur", "n": {"sv": "Juristprogrammet, sen Diplomatprogrammet", "en": "The law programme, then the diplomat programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

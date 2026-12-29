@@ -24,6 +24,9 @@
     "sv": "Grundläggande behörighet plus vissa kurser, körkort B, simkunnighet och godkända fys- och lämplighetstester. Kolla polisen.se.",
     "en": "Basic eligibility plus some courses, a B driving licence, swimming ability and passed fitness and suitability tests. Check polisen.se."
   },
+  "edu": [
+    {"g": "polis", "n": {"sv": "2,5 år", "en": "2.5 years"}}
+  ],
   "routes": [
     {
       "k": "uni",

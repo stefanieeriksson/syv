@@ -39,6 +39,9 @@
     "sv": "Grundläggande behörighet plus oftast Matematik 3. Flera skolor har också ett arbetsprov: du skickar in skisser och modeller. Kolla antagning.se.",
     "en": "Basic eligibility plus usually Maths 3. Several schools also have a work test: you send in sketches and models. Check antagning.se."
   },
+  "edu": [
+    {"g": "ark", "n": {"sv": "Arkitektutbildning", "en": "Architecture school"}}
+  ],
   "routes": [
     {
       "k": "uni",

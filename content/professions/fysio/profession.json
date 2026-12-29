@@ -38,6 +38,9 @@
     "sv": "Grundläggande behörighet plus vissa naturvetenskapliga kurser och matte från gymnasiet. Exakt vilka står på antagning.se.",
     "en": "Basic eligibility plus some science courses and maths from upper secondary. Which ones exactly is on antagning.se."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Fysioterapeutprogrammet", "en": "The physiotherapy programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

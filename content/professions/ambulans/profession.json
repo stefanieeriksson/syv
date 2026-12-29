@@ -16,6 +16,9 @@
     "sv": "Den första vårdpersonen på plats, i ett fordon i rörelse, klockan tre på natten.",
     "en": "First medical person on the scene, in a moving vehicle, at 3 am."
   },
+  "edu": [
+    {"g": "sjuk", "n": {"sv": "Sjuksköterska, sen 1 år till", "en": "Nurse, then 1 more year"}}
+  ],
   "route": {
     "sv": "Sjuksköterska (3 år) plus 1 år specialist",
     "en": "Nurse (3 years) plus 1 year specialist"

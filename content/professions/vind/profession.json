@@ -11,6 +11,9 @@
     "sv": "Laga vindkraftverk 100 meter upp. Grym utsikt, starka ben.",
     "en": "Fix turbines 100 metres up. Great view, strong legs."
   },
+  "edu": [
+    {"g": "yhtek", "n": {"sv": "Vindkraft, ca 1–2 år", "en": "Wind power, about 1–2 years"}}
+  ],
   "route": {"sv": "YH, ca 1–2 år", "en": "YH, about 1–2 years"},
   "workplaces": ["gbgenergi", "hamn"],
   "hobbies": [],

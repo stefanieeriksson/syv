@@ -37,6 +37,10 @@
     "sv": "Grundläggande behörighet plus Matematik 3b eller 3c och Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Mathematics 3b or 3c and Social Studies 1b (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "eko", "n": {"sv": "Ekonomprogrammet med skatterätt", "en": "The business programme with tax law"}},
+    {"g": "jur", "n": {"sv": "Affärsjuridik", "en": "Business law"}}
+  ],
   "routes": [
     {
       "k": "uni",

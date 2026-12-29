@@ -11,6 +11,9 @@
     "sv": "Kolla att ett företags siffror stämmer. Typ detektiv, fast med kalkylark.",
     "en": "Check that a company's numbers are true. Basically a detective with spreadsheets."
   },
+  "edu": [
+    {"g": "eko", "n": {"sv": "Ekonom, sen några år på revisionsbyrå", "en": "Business degree, then a few years at an audit firm"}}
+  ],
   "route": {"sv": "Ekonom plus några år på revisionsbyrå", "en": "Business and economics degree plus years at an audit firm"},
   "workplaces": ["skatteverket", "bank", "revision"],
   "hobbies": ["fantasy", "debate"],

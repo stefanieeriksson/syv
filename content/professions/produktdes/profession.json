@@ -14,6 +14,9 @@
     "sv": "Skissa, bygga prototyper och testa allt från stolar och hörlurar till bilinteriörer, tills det är snyggt, går att tillverka och faktiskt funkar i handen.",
     "en": "Sketch, prototype and test everything from chairs and headphones to car interiors, until it looks good, can be manufactured and actually works in the hand."
   },
+  "edu": [
+    {"g": "design", "n": {"sv": "Industridesign eller produktdesign", "en": "Industrial or product design"}}
+  ],
   "route": {
     "sv": "Industridesign eller produktdesign, 3–5 år (t.ex. Lund, Luleå, Chalmers eller Sundsvall). Ofta med arbetsprov.",
     "en": "Industrial or product design, 3–5 years (e.g. Lund, Luleå, Chalmers or Sundsvall). Often with a work test."

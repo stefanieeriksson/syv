@@ -36,6 +36,9 @@
     "sv": "Grundläggande behörighet plus vissa kurser, oftast Matematik 2 och Samhällskunskap 1b. Det beror på inriktning. Kolla antagning.se.",
     "en": "Basic eligibility plus some courses, usually Maths 2 and Social Studies 1b. It depends on the track. Check antagning.se."
   },
+  "edu": [
+    {"g": "larar", "n": {"sv": "Grundlärarprogrammet", "en": "The primary teacher programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

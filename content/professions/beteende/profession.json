@@ -23,6 +23,9 @@
     "sv": "Grundläggande behörighet plus oftast samhällskunskap. Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus usually social studies. Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "bet", "n": {"sv": "Beteendevetenskap", "en": "Behavioural science"}}
+  ],
   "routes": [
     {
       "k": "uni",

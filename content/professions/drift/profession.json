@@ -11,6 +11,10 @@
     "sv": "Håller värme, el och ventilation igång i stora byggnader och anläggningar.",
     "en": "Keep heating, power and ventilation running in big buildings and plants."
   },
+  "edu": [
+    {"g": "yhtek", "n": {"sv": "Driftteknik, ca 2 år", "en": "Operations technology, about 2 years"}},
+    {"g": "sjo", "n": {"sv": "Sjöingenjörsprogrammet", "en": "The marine engineering programme"}}
+  ],
   "route": {"sv": "YH, ca 2 år", "en": "YH, about 2 years"},
   "workplaces": ["gbgenergi", "liseberg", "skf", "sahlgrenska", "teknikkonsult"],
   "hobbies": ["fix"],

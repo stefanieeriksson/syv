@@ -11,6 +11,9 @@
     "sv": "Jobba varje dag med unga eller vuxna på behandlingshem.",
     "en": "Work day-to-day with young people or adults in treatment homes."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "YH, ca 2 år", "en": "YH, about 2 years"}}
+  ],
   "route": {"sv": "YH, ca 2 år", "en": "YH, about 2 years"},
   "workplaces": ["kriminalvarden", "social"],
   "hobbies": ["community"],

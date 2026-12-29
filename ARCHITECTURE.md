@@ -182,6 +182,7 @@ Where each key comes from: `content/world/<key>.json`, except `jobs`, `more`, `e
 | `scenarios` | Scenarios page: `{q, ic: icon, o: [[answer, RIASEC letter, icon], …]}`. |
 | `gear`, `levels`, `badges`, `petLines` | The gull: wearable gear (`{slot, n}`), level names, badges (`{id, n, d, c}`), what it says. |
 | `regions` | The six regions for Vägen dit and "where do you live": `{id, n, cities: [city names]}`. |
+| `educations` | The educations Overview groups jobs by, in order: `{id, sec: area (the colour), n}`. Each profession's `edu` points at them. |
 | `topics` | Nyfiken på (Kompass): `{id, e: emoji, n, r: RIASEC letters (count in the match like a hobby), sec: job areas it points to}`. |
 | `workplaces` | Kept, not shown in the app (Dec 2026). Was: buildings on the map: `{id, x, y, n, ty: building type, sec, d, g: 1 if it's an example of a kind of place}`, plus `j: [job ids]` filled in from the professions' `workplaces`. This is how jobs are placed: every profession must list at least one workplace. |
 | `engBranches` | The engineer branches shown on the Ingenjör page: `{id, t, sub, sec, art, day, does, emp …}`. From `branches` in `content/professions/ingenjor/profession.json`. |

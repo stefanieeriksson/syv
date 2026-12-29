@@ -14,6 +14,9 @@
     "sv": "Lämna ut läkemedel och ge råd på apoteket, med samma koll på doser och krockar som en apotekare, efter en kortare utbildning.",
     "en": "Hand out medicines and give advice at the pharmacy, with the same eye for doses and clashes as a pharmacist, after a shorter degree."
   },
+  "edu": [
+    {"g": "farm", "n": {"sv": "Receptarieprogrammet", "en": "The prescriptionist programme"}}
+  ],
   "route": {
     "sv": "Receptarieprogrammet, 3 år (t.ex. Göteborg, Uppsala, Umeå eller Malmö)",
     "en": "The prescriptionist programme, 3 years (e.g. Gothenburg, Uppsala, Umeå or Malmö)"

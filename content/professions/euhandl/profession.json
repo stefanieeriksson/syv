@@ -38,6 +38,10 @@
     "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "int", "n": {"sv": "Europaprogrammet", "en": "The Europe programme"}},
+    {"g": "pol", "n": {"sv": "Statsvetenskap, sen praktik i Bryssel", "en": "Political science, then a traineeship in Brussels"}}
+  ],
   "routes": [
     {
       "k": "uni",

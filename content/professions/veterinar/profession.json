@@ -36,6 +36,9 @@
     "sv": "Särskild behörighet: Biologi 2, Fysik 2, Kemi 2 och Matematik 4 (eller motsvarande). Mycket hård konkurrens. Kolla programmet på antagning.se.",
     "en": "Specific requirements: Biology 2, Physics 2, Chemistry 2 and Mathematics 4 (or equivalent). Very tough competition. Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Veterinärprogrammet", "en": "The veterinary programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

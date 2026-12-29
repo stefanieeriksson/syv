@@ -24,6 +24,9 @@
     "sv": "Grundläggande behörighet plus samhällskunskap. Juristprogrammet har höga antagningspoäng, men högskoleprovet är en lika bra dörr.",
     "en": "Basic eligibility plus social studies. The law programme has high admission scores, but the aptitude test is just as good a door."
   },
+  "edu": [
+    {"g": "jur", "n": {"sv": "Juristprogrammet", "en": "The law programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

@@ -24,6 +24,9 @@
     "sv": "Grundläggande behörighet plus vissa kurser, bland annat samhällskunskap. Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus some courses, including social studies. Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "soc"}
+  ],
   "routes": [
     {
       "k": "uni",

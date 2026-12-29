@@ -15,6 +15,9 @@
     "sv": "Kör labbproverna som läkarna litar på: blod, vävnad, bakterier. Ditt svar avgör ofta behandlingen.",
     "en": "Run the lab tests doctors rely on: blood, tissue, bacteria. Your answer often decides the treatment."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Biomedicinska analytikerprogrammet", "en": "The biomedical laboratory science programme"}}
+  ],
   "route": {
     "sv": "Biomedicinska analytikerprogrammet, 3 år (t.ex. Göteborg, Umeå, Linköping eller Huddinge)",
     "en": "The biomedical laboratory science programme, 3 years (e.g. Gothenburg, Umeå, Linköping or Huddinge)"

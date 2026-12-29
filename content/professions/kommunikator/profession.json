@@ -40,6 +40,9 @@
     "sv": "Grundläggande behörighet. Vissa program kräver mer, t.ex. Samhällskunskap eller Engelska 6. Kolla antagning.se.",
     "en": "Basic eligibility. Some programmes need more, e.g. Social Studies or English 6. Check antagning.se."
   },
+  "edu": [
+    {"g": "kom", "n": {"sv": "Medie- och kommunikationsvetenskap, PR eller YH", "en": "Media and communication studies, PR or YH"}}
+  ],
   "routes": [
     {
       "k": "uni",

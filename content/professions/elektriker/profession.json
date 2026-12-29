@@ -26,6 +26,10 @@
     "en": "The electrical programme, then about 2 years as an apprentice to your trade certificate. Then authorisation if you want your own firm."
   },
   "nocalc": 1,
+  "edu": [
+    {"g": "voc", "n": {"sv": "El- och energiprogrammet", "en": "The electrical and energy programme"}},
+    {"g": "yhtek", "n": {"sv": "Elinstallation eller elkraft", "en": "Electrical installation or power"}}
+  ],
   "routes": [
     {
       "k": "voc",

@@ -38,6 +38,10 @@
     "en": "No requirements to start as a sales assistant. For university: basic eligibility plus Mathematics 2 and Social Studies 1b (or equivalent). Check antagning.se."
   },
   "nocalc": 1,
+  "edu": [
+    {"g": "eko", "n": {"sv": "Retail management eller handelsekonomi", "en": "Retail management or retail economics"}},
+    {"g": "yheko", "n": {"sv": "Butikschef eller e-handel", "en": "Store manager or e-commerce"}}
+  ],
   "routes": [
     {
       "k": "uni",

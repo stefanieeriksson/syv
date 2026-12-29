@@ -14,6 +14,9 @@
     "sv": "Hjälpa någon efter en stroke, en olycka eller med en funktionsnedsättning att klara vardagen: laga mat, klä på sig, jobba. Med träning, smarta hjälpmedel och ombyggda hem.",
     "en": "Help someone after a stroke, an accident or with a disability to manage everyday life: cooking, dressing, working. With training, clever aids and adapted homes."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Arbetsterapeutprogrammet", "en": "The occupational therapy programme"}}
+  ],
   "route": {
     "sv": "Arbetsterapeutprogrammet, 3 år (t.ex. Göteborg, Lund, Umeå eller Jönköping)",
     "en": "The occupational therapy programme, 3 years (e.g. Gothenburg, Lund, Umeå or Jönköping)"

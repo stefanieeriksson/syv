@@ -11,6 +11,9 @@
     "sv": "Rita delar i 3D på skärmen och se dem bli verkliga.",
     "en": "Design parts in 3D on screen, then see them made for real."
   },
+  "edu": [
+    {"g": "yhtek", "n": {"sv": "CAD, ca 1,5–2 år", "en": "CAD, about 1.5–2 years"}}
+  ],
   "route": {"sv": "YH, ca 1,5–2 år", "en": "YH, about 1.5–2 years"},
   "workplaces": ["volvogroup", "volvocars", "teknikkonsult"],
   "hobbies": ["draw"],

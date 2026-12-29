@@ -38,6 +38,9 @@
     "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Social Studies 1b (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "kom", "n": {"sv": "Journalistprogrammet, eller ett ämne och sen 1 år journalistik", "en": "The journalism programme, or another subject and then 1 year of journalism"}}
+  ],
   "routes": [
     {
       "k": "uni",

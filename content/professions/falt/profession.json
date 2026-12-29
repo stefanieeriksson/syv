@@ -16,6 +16,9 @@
     "sv": "Var ute där unga är på kvällarna, innan små problem växer.",
     "en": "Be out where young people are in the evenings, before small problems grow."
   },
+  "edu": [
+    {"g": "soc"}
+  ],
   "route": {"sv": "Socionom", "en": "Social work degree"},
   "workplaces": ["fritidsgard", "social"],
   "hobbies": ["discord", "friends"],

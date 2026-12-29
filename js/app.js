@@ -39,7 +39,7 @@ const UI = {
  'set.way':['Vägen dit','The way there'],'yv.0':['Bara högskolan','University only'],'yv.1':['Två flikar','Two tabs'],'yv.2':['En gemensam lista','One combined list'],'yv.3':['Gemensam lista med behörighet','Combined list with entry requirements'],'yv.4':['Som 3, sortera på betyg, högskoleprov eller krav','Like 3, sort by grades, SweSAT or requirements'],'yv.5':['Som 4, med YH-filtret hopfällt','Like 4, with the YH filter folded'],'set.top':['Översikt','Overview'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
  'nav.top':['Översikt','Overview'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
  'fam.flt':['Visar','Showing'],'fam.clear':['Visa alla','Show all'],'fam.areas':['Område','Area'],
- 't1.st':['Stjärnmärkta','Starred'],'t1.sort':['Sortera','Sort'],'t1.sFit':['Intresse','Interest'],'t1.sArea':['Område','Area'],'t1.sEdu':['Utbildning','Education'],'t1.areas':['Områden','Areas'],'t1.allA':['Alla','All'],'t1.other':['Andra vägar in','Other ways in'],'t1.pinT':['Dina stjärnor','Your stars'],'t1.pinN':['Tryck på stjärnan vid ett yrke för att spara det här uppe.','Tap the star by a job to keep it up here.'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
+ 't1.st':['Stjärnmärkta','Starred'],'t1.sort':['Sortera','Sort'],'t1.sFit':['Intresse','Interest'],'t1.sArea':['Område','Area'],'t1.sEdu':['Utbildning','Education'],'t1.areas':['Områden','Areas'],'t1.allA':['Alla','All'],'t1.eduN':['Ett jobb kan stå under flera utbildningar.','A job can be listed under several trainings.'],'t1.pinT':['Dina stjärnor','Your stars'],'t1.pinN':['Tryck på stjärnan vid ett yrke för att spara det här uppe.','Tap the star by a job to keep it up here.'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
  'nu.sum':['{0} av {1} lägen · {2} hobbys · {3} av {4} framtidsfrågor','{0} of {1} situations · {2} hobbies · {3} of {4} future questions'],
  'nu.sc':['Hur tänker du?','How you think'],'nu.scL':['Snabba lägen. Välj det som låter mest som du.','Quick situations. Pick what sounds most like you.'],
  'nu.hob':['Fritiden','Free time'],'nu.hobL':['Välj allt som stämmer. Det säger mer än du tror.','Pick everything that fits. It says more than you think.'],
@@ -803,16 +803,6 @@ document.addEventListener('click', e => {
   if(V === 'overview') reOver(); else p.outerHTML = pinBtn(id, p.classList.contains('lab'));
 });
 function reOver(){ const y = window.scrollY; $('#view').innerHTML = vOver(); window.scrollTo(0, y); }
-// The educations: each playable job's education (piv.edu) and the jobs it leads to, merged by name, in area order.
-function eduGroups(){
-  const by = {}, order = Object.keys(N.sectors);
-  Object.keys(N.jobs).forEach(id => { const j = N.jobs[id]; if(!j.piv) return; const raw = tx(j.piv.edu), label = raw.charAt(0).toUpperCase() + raw.slice(1), k = raw.toLowerCase();
-    const g = by[k] || (by[k] = {label, sec:j.sec, jobs:[], extra:[]});
-    [id].concat(j.piv.p.filter(p => p.to && ALL[p.to]).map(p => p.to)).forEach(x => { if(!g.jobs.includes(x)) g.jobs.push(x); });
-    j.piv.p.filter(p => !p.to).forEach(p => { const x = tx(p.t); if(!g.extra.includes(x)) g.extra.push(x); });
-  });
-  return Object.values(by).sort((a, b) => order.indexOf(a.sec) - order.indexOf(b.sec) || a.label.localeCompare(b.label, 'sv'));
-}
 let OF = 'all', OS = 'fit';
 let OA = [], OG = 'fit'; // version 1: picked areas (none = all) and how the list is grouped (fit, area, edu)
 function ochips(id){
@@ -833,9 +823,9 @@ function vTop1(){
   h += '<div class="t1bar"><div class="chips">' + ['all', 'st', 'ns', 'lk', 'pa', 'vi', 'nv', 'pl'].map(k => '<button type="button" class="chip pk' + (OF === k ? ' on' : '') + '" data-of="' + k + '">' + (k === 'st' ? '★ ' + t('t1.st') : t('o.' + k)) + ' <small>' + ids.filter(id => F[k](id) && inA(id)).length + '</small></button>').join('') + '</div></div>';
   h += '<div class="t1bar"><span class="lab">' + t('t1.areas') + '</span><div class="t1areas"><button type="button" data-oa=""' + (OA.length ? '' : ' aria-pressed="true"') + '>' + t('t1.allA') + '</button>' + order.map(sc => '<button type="button" data-oa="' + sc + '" aria-pressed="' + OA.includes(sc) + '" style="--sc:' + N.sectors[sc].c + '"><i></i>' + esc(tx(N.sectors[sc].n)) + '</button>').join('') + '</div></div>';
   h += '<div class="t1bar"><span class="lab">' + t('t1.sort') + '</span><div class="seg t1sort">' + [['fit', 't1.sFit'], ['area', 't1.sArea'], ['edu', 't1.sEdu']].map(x => '<button type="button" data-og="' + x[0] + '" aria-pressed="' + (OG === x[0]) + '">' + t(x[1]) + '</button>').join('') + '</div></div>';
-  const row = id => { const j = ALL[id], f = Math.round(fit(id) * 100), s = N.sectors[j.sec];
-    return '<li class="t1row" style="--sc:' + s.c + '">' + pinBtn(id) + '<a class="orow" href="#job-' + id + '">' + thumb(id, 'xs') + '<span class="ot"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small><span class="chips">' + ochips(id) + '</span></span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '</span></a></li>'; };
-  const block = (title, sc, ids2, cls) => ids2.length ? '<section class="t1grp ' + (cls || '') + '"' + (sc ? ' style="--sc:' + N.sectors[sc].c + '"' : '') + '><h3 class="h4">' + title + ' <small>' + ids2.length + '</small></h3><ul class="t1list">' + ids2.map(row).join('') + '</ul></section>' : '';
+  const row = (id, note) => { const j = ALL[id], f = Math.round(fit(id) * 100), s = N.sectors[j.sec];
+    return '<li class="t1row" style="--sc:' + s.c + '">' + pinBtn(id) + '<a class="orow" href="#job-' + id + '">' + thumb(id, 'xs') + '<span class="ot"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small>' + (note ? note(id) : '') + '<span class="chips">' + ochips(id) + '</span></span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '</span></a></li>'; };
+  const block = (title, sc, ids2, cls, note) => ids2.length ? '<section class="t1grp ' + (cls || '') + '"' + (sc ? ' style="--sc:' + N.sectors[sc].c + '"' : '') + '><h3 class="h4">' + title + ' <small>' + ids2.length + '</small></h3><ul class="t1list">' + ids2.map(id => row(id, note)).join('') + '</ul></section>' : '';
   h += '<p class="note">' + t('o.help') + '</p>';
   // your stars first (unless you are already looking at only them)
   const pins = list.filter(id => S.pin[id]);
@@ -844,9 +834,9 @@ function vTop1(){
   if(!list.length) h += '<p class="muted empty">' + t('o.empty') + '</p>';
   else if(OG === 'area') h += order.map(sc => block(esc(tx(N.sectors[sc].n)), sc, rest.filter(id => ALL[id].sec === sc))).join('');
   else if(OG === 'edu'){
-    const eg = eduGroups(), used = {};
-    h += eg.map(g => { const m = rest.filter(id => g.jobs.includes(id)); m.forEach(id => used[id] = 1); return block(esc(g.label), g.sec, m); }).join('');
-    h += block(t('t1.other'), '', rest.filter(id => !used[id]));
+    // each job names the educations that lead to it (edu in profession.json, the groups in content/world/educations.json); it can be in several
+    h += '<p class="note">' + t('t1.eduN') + '</p>' + N.educations.map(g => { const of = id => ALL[id].edu.find(x => x.g === g.id);
+      return block(esc(tx(g.n)), g.id === 'en' ? '' : g.sec, rest.filter(of), '', id => { const n = of(id).n; return n ? '<small class="t1edu">' + esc(tx(n)) + '</small>' : ''; }); }).join('');
   } else h += block(t('t1.sFit'), '', rest, 'flat');
   return h;
 }

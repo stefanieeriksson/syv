@@ -24,6 +24,9 @@
     "sv": "Grundläggande behörighet plus Biologi 2, Fysik 2, Kemi 2 och Matematik 4.",
     "en": "Basic eligibility plus Biologi 2, Fysik 2, Kemi 2 and Matematik 4."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Läkarprogrammet", "en": "The medical programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

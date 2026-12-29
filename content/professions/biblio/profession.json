@@ -15,6 +15,9 @@
     "sv": "Hjälpa folk att hitta information de kan lita på, få unga att läsa, och hålla ordning på böcker, databaser och e-resurser. På skolbibliotek, folkbibliotek, universitet och företag.",
     "en": "Help people find information they can trust, get young people reading, and keep books, databases and e-resources in order. At school libraries, public libraries, universities and companies."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Biblioteks- och informationsvetenskap", "en": "Library and information science"}}
+  ],
   "route": {
     "sv": "Biblioteks- och informationsvetenskap, 3 år (t.ex. Borås, Uppsala eller Lund)",
     "en": "Library and information science, 3 years (e.g. Borås, Uppsala or Lund)"

@@ -12,6 +12,10 @@
     "sv": "Berätta för chefer vad siffrorna betyder innan de fattar ett dåligt beslut.",
     "en": "Tell managers what the numbers mean before they make a bad decision."
   },
+  "edu": [
+    {"g": "eko", "n": {"sv": "Ekonomprogrammet", "en": "The business programme"}},
+    {"g": "yheko", "n": {"sv": "Ekonomi, sen några års erfarenhet", "en": "Finance, then a few years of experience"}}
+  ],
   "route": {"sv": "Ekonom eller YH plus erfarenhet", "en": "Business and economics degree or YH plus experience"},
   "workplaces": ["bank", "volvocars", "skf", "volvogroup", "revision"],
   "hobbies": ["discord", "fantasy", "job", "fashion"],

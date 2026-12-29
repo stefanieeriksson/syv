@@ -28,6 +28,10 @@
     "sv": "Grundläggande behörighet plus Matematik 2 eller 3, beroende på program.",
     "en": "Basic eligibility plus Matematik 2 or 3, depending on the programme."
   },
+  "edu": [
+    {"g": "data", "n": {"sv": "Systemvetenskap", "en": "Information systems"}},
+    {"g": "yhit", "n": {"sv": "Systemutvecklare eller IT-projektledare", "en": "System developer or IT project manager"}}
+  ],
   "routes": [
     {
       "k": "uni",

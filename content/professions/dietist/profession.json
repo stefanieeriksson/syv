@@ -14,6 +14,9 @@
     "sv": "Använda mat som behandling: vid diabetes, ätstörningar, cancer eller allergier. Räkna, förklara och göra planer som folk faktiskt orkar följa.",
     "en": "Use food as treatment: for diabetes, eating disorders, cancer or allergies. Calculate, explain and make plans people can actually stick to."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Dietistprogrammet", "en": "The dietitian programme"}}
+  ],
   "route": {
     "sv": "Dietistprogrammet, 3–3,5 år (Göteborg, Uppsala eller Umeå)",
     "en": "The dietitian programme, 3–3.5 years (Gothenburg, Uppsala or Umeå)"

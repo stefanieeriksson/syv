@@ -24,6 +24,11 @@
     "sv": "Ofta en högskoleexamen (samhällsvetenskap, juridik, ekonomi). Vissa myndigheter anställer direkt efter gymnasiet och utbildar själva.",
     "en": "Often a degree (social science, law, business). Some agencies hire straight after upper secondary and train you themselves."
   },
+  "edu": [
+    {"g": "pol", "n": {"sv": "Samhällsvetenskap eller offentlig förvaltning", "en": "Social science or public administration"}},
+    {"g": "jur", "n": {"sv": "Juridik", "en": "Law"}},
+    {"g": "yheko", "n": {"sv": "Ekonomi eller administration", "en": "Finance or administration"}}
+  ],
   "routes": [
     {
       "k": "uni",

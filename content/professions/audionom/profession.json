@@ -14,6 +14,9 @@
     "sv": "Testa hörsel, ställa in hörapparater och hjälpa folk att höra sina barnbarn igen.",
     "en": "Test hearing, fit hearing aids and help people hear their grandkids again."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Audionomprogrammet", "en": "The audiology programme"}}
+  ],
   "route": {
     "sv": "Audionomprogrammet, 3 år (t.ex. Göteborg, Lund, Umeå eller Huddinge)",
     "en": "The audiology programme, 3 years (e.g. Gothenburg, Lund, Umeå or Huddinge)"

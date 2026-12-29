@@ -38,6 +38,10 @@
     "sv": "Grundläggande behörighet plus Samhällskunskap 1b (eller motsvarande). Obs: advokat, domare och åklagare kräver juristexamen (4,5 år), inte affärsjuridik.",
     "en": "Basic eligibility plus Social Studies 1b (or equivalent). Note: attorneys, judges and prosecutors need the law degree (4.5 years), not business law."
   },
+  "edu": [
+    {"g": "jur", "n": {"sv": "Affärsjuridik", "en": "Business law"}},
+    {"g": "eko", "n": {"sv": "Ekonomprogrammet med affärsrätt", "en": "The business programme with business law"}}
+  ],
   "routes": [
     {
       "k": "uni",

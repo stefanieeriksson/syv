@@ -37,6 +37,9 @@
     "sv": "Grundläggande behörighet plus naturvetenskapliga kurser, bland annat Kemi 2, Biologi 2 och Matematik 4 (eller motsvarande). Kolla antagning.se.",
     "en": "Basic eligibility plus science courses, including Chemistry 2, Biology 2 and Maths 4 (or equivalent). Check antagning.se."
   },
+  "edu": [
+    {"g": "farm", "n": {"sv": "Apotekarprogrammet", "en": "The pharmacy programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

@@ -25,6 +25,9 @@
     "en": "The child and recreation programme is enough. Otherwise a childcare course at komvux or folkhögskola."
   },
   "nocalc": 1,
+  "edu": [
+    {"g": "voc", "n": {"sv": "Barn- och fritidsprogrammet", "en": "The child and recreation programme"}}
+  ],
   "routes": [
     {
       "k": "voc",

@@ -38,6 +38,9 @@
     "sv": "Gymnasieexamen räcker för YH-utbildningen. Högskoleprogrammet kräver grundläggande behörighet. Kolla yrkeshogskolan.se och antagning.se.",
     "en": "A secondary school diploma is enough for the vocational (YH) programme. The university programme needs basic eligibility. Check yrkeshogskolan.se and antagning.se."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "YH eller Vårdadministrativa programmet", "en": "YH or the healthcare administration programme"}}
+  ],
   "routes": [
     {
       "k": "yh",

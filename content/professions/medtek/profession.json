@@ -15,6 +15,9 @@
     "sv": "Håller sjukhusets maskiner vid liv: respiratorer, röntgen, pumpar.",
     "en": "Keep the hospital's machines alive: ventilators, scanners, pumps."
   },
+  "edu": [
+    {"g": "ing", "n": {"sv": "Medicinsk teknik", "en": "Medical engineering"}}
+  ],
   "route": {
     "sv": "Civilingenjör eller högskoleingenjör i medicinsk teknik, 3–5 år (t.ex. Göteborg, Linköping eller Umeå)",
     "en": "MSc or BSc in medical engineering, 3–5 years (e.g. Gothenburg, Linköping or Umeå)"

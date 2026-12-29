@@ -42,6 +42,9 @@
     "sv": "Grundläggande behörighet plus vissa kurser, oftast matte och samhällskunskap. Kolla programmet på antagning.se. Poängen är höga, men många kommer in via högskoleprovet.",
     "en": "Basic eligibility plus some courses, usually maths and social studies. Check the programme on antagning.se. The cut-offs are high, but many get in through the SweSAT."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Psykologprogrammet", "en": "The psychology programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

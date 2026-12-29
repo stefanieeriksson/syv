@@ -11,6 +11,9 @@
     "sv": "Ta hand om regnskogsdjur och hajar mitt i stan.",
     "en": "Look after rainforest animals and sharks in the middle of the city."
   },
+  "edu": [
+    {"g": "voc", "n": {"sv": "Naturbruksprogrammet, eller YH", "en": "The natural resource use programme, or YH"}}
+  ],
   "route": {"sv": "Naturbruksprogrammet eller YH", "en": "Naturbruk programme or YH"},
   "workplaces": ["universeum"],
   "hobbies": ["animals"],

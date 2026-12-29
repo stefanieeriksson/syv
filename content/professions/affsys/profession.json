@@ -38,6 +38,10 @@
     "sv": "Grundläggande behörighet plus Matematik 3b eller 3c (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Mathematics 3b or 3c (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "data", "n": {"sv": "Ekonomi och IT", "en": "Business and IT"}},
+    {"g": "yhit", "n": {"sv": "Affärssystem", "en": "Business systems"}}
+  ],
   "routes": [
     {
       "k": "uni",

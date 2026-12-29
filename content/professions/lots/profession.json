@@ -14,6 +14,9 @@
     "sv": "Kliv ombord på enorma fartyg ute till havs och styr in dem säkert i hamnen.",
     "en": "Climb aboard huge ships at sea and steer them safely into the harbour."
   },
+  "edu": [
+    {"g": "sjo", "n": {"sv": "Sjökaptensprogrammet, flera år till sjöss, sen lotsutbildning", "en": "The master mariner programme, several years at sea, then pilot training"}}
+  ],
   "route": {
     "sv": "Sjökaptensprogrammet (Göteborg eller Kalmar), flera år till sjöss, sen lotsutbildning",
     "en": "The master mariner programme (Gothenburg or Kalmar), several years at sea, then pilot training"

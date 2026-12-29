@@ -43,6 +43,11 @@
     "sv": "Grundläggande behörighet, ibland plus Matematik 2 (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility, sometimes plus Mathematics 2 (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "design", "n": {"sv": "Interaktionsdesign eller digital design", "en": "Interaction design or digital design"}},
+    {"g": "bet", "n": {"sv": "Beteende- eller kognitionsvetenskap, sen master", "en": "Behavioural or cognitive science, then a master's"}},
+    {"g": "yhit", "n": {"sv": "UX-design", "en": "UX design"}}
+  ],
   "routes": [
     {
       "k": "uni",

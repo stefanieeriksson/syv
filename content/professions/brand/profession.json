@@ -12,6 +12,9 @@
     "sv": "Bränder, ja, men mest trafikolyckor, räddningar och att lära ut brandsäkerhet.",
     "en": "Fires, yes, but mostly traffic accidents, rescues and teaching fire safety."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "SMO-utbildningen, 2 år", "en": "SMO training, 2 years"}}
+  ],
   "route": {"sv": "SMO-utbildning (2 år)", "en": "SMO training (2 years)"},
   "workplaces": ["raddning"],
   "hobbies": ["gym", "football"],

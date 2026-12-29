@@ -41,6 +41,9 @@
     "sv": "Grundläggande behörighet plus Biologi 2, Fysik 1, Kemi 2 och Matematik 4 (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Biology 2, Physics 1, Chemistry 2 and Mathematics 4 (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "nat", "n": {"sv": "Molekylärbiologi, sen master", "en": "Molecular biology, then a master's"}}
+  ],
   "routes": [
     {
       "k": "uni",

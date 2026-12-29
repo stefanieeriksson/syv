@@ -40,6 +40,10 @@
     "sv": "Grundläggande behörighet plus Matematik 2 eller 3 (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Mathematics 2 or 3 (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "data", "n": {"sv": "IT-forensik eller informationssäkerhet", "en": "Digital forensics or information security"}},
+    {"g": "yhit", "n": {"sv": "IT-säkerhet", "en": "IT security"}}
+  ],
   "routes": [
     {
       "k": "uni",

@@ -11,6 +11,9 @@
     "sv": "Se till att mässan, konserten eller konferensen för 20 000 personer händer i tid.",
     "en": "Make a fair, concert or conference for 20,000 people happen on time."
   },
+  "edu": [
+    {"g": "yheko", "n": {"sv": "Event, YH eller högskola", "en": "Events, YH or university"}}
+  ],
   "route": {"sv": "YH eller högskola", "en": "YH or university"},
   "workplaces": ["liseberg", "universeum", "stena", "restaurang"],
   "hobbies": ["tiktok", "discord", "stream", "playlist", "community", "job", "fashion", "video"],

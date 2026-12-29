@@ -11,6 +11,10 @@
     "sv": "Se till att 5 000 personer får rätt lön den 25:e.",
     "en": "Make sure 5,000 people get paid the right amount on the 25th."
   },
+  "edu": [
+    {"g": "yheko", "n": {"sv": "Lönespecialist, ca 1,5 år", "en": "Payroll specialist, about 1.5 years"}},
+    {"g": "bet", "n": {"sv": "Personalvetarprogrammet", "en": "The HR programme"}}
+  ],
   "route": {"sv": "YH, ca 1,5 år", "en": "YH, about 1.5 years"},
   "workplaces": ["bank", "skatteverket", "revision"],
   "hobbies": [],

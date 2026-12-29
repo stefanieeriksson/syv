@@ -24,6 +24,9 @@
     "sv": "Civilingenjör: grundläggande behörighet plus Fysik 2, Kemi 1 och Matematik 4.",
     "en": "Master of engineering: basic eligibility plus Fysik 2, Kemi 1 and Matematik 4."
   },
+  "edu": [
+    {"g": "ing", "n": {"sv": "Civilingenjör eller högskoleingenjör", "en": "Master's or bachelor's in engineering"}}
+  ],
   "routes": [
     {
       "k": "uni",

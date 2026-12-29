@@ -38,6 +38,9 @@
     "sv": "Grundläggande behörighet plus Naturkunskap 2 och Samhällskunskap 1b (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Basic eligibility plus Natural Science 2 and Social Studies 1b (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Tandhygienistprogrammet", "en": "The dental hygiene programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

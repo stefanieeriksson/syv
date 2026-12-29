@@ -15,6 +15,9 @@
     "sv": "Personen elever och patienter pratar med när det känns tungt.",
     "en": "The person students and patients talk to when things are heavy."
   },
+  "edu": [
+    {"g": "soc"}
+  ],
   "route": {"sv": "Socionom", "en": "Social work degree"},
   "workplaces": ["ostra", "sahlgrenska", "ungdomsmott", "vardcentral", "grundskola", "gymnasieskola"],
   "hobbies": ["friends", "siblings", "translate"],

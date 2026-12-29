@@ -38,6 +38,9 @@
     "sv": "Grundläggande behörighet, ofta plus Matematik 2 eller 3 (eller motsvarande). Kolla programmet på antagning.se. Många studior vill också se egna spel du gjort.",
     "en": "Basic eligibility, often plus Mathematics 2 or 3 (or equivalent). Check the programme on antagning.se. Many studios also want to see games you've made yourself."
   },
+  "edu": [
+    {"g": "design", "n": {"sv": "Speldesign, högskola eller YH", "en": "Game design, university or YH"}}
+  ],
   "routes": [
     {
       "k": "uni",

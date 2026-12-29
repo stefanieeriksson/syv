@@ -44,6 +44,11 @@
     "sv": "Oftast Matematik 4 (eller motsvarande), och för civilingenjör också Fysik 2 och Kemi 1. Kolla programmet på antagning.se.",
     "en": "Usually Mathematics 4 (or equivalent), and for engineering degrees also Physics 2 and Chemistry 1. Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "ing", "n": {"sv": "Datateknik, teknisk fysik eller data science", "en": "Computer engineering, engineering physics or data science"}},
+    {"g": "data", "n": {"sv": "Statistik, matematik eller datavetenskap, sen master", "en": "Statistics, maths or computer science, then a master's"}},
+    {"g": "yhit", "n": {"sv": "Dataanalys eller data engineering", "en": "Data analysis or data engineering"}}
+  ],
   "routes": [
     {
       "k": "uni",

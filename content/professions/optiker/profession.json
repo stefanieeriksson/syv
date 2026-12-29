@@ -38,6 +38,9 @@
     "sv": "Särskild behörighet: Fysik 1, Kemi 1, Matematik 3 och Biologi 1 (eller motsvarande). Kolla programmet på antagning.se.",
     "en": "Specific requirements: Physics 1, Chemistry 1, Mathematics 3 and Biology 1 (or equivalent). Check the programme on antagning.se."
   },
+  "edu": [
+    {"g": "en", "n": {"sv": "Optikerprogrammet", "en": "The optometry programme"}}
+  ],
   "routes": [
     {
       "k": "uni",

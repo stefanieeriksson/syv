@@ -25,6 +25,9 @@
     "sv": "Grundläggande behörighet plus Matematik 3 och Fysik 1. Sjötid ingår i utbildningen.",
     "en": "Basic eligibility plus Matematik 3 and Fysik 1. Sea time is part of the training."
   },
+  "edu": [
+    {"g": "sjo", "n": {"sv": "Sjöingenjörsprogrammet", "en": "The marine engineering programme"}}
+  ],
   "routes": [
     {
       "k": "uni",
