@@ -1,17 +1,16 @@
-// js/jobtop.js: window.jobVer: the middle of the job page (pay, hours, outlook, what you need, getting in, ways in) drawn other ways, each on its own address: /jobb/v2 to v6.
-/* v2 two halves (the job, the way in), v3 the way there as steps, v4 rows like "Samma utbildning, andra dörrar", v5 questions with a short answer that open,
-   v6 big figures. Every other address: the boxes in app.js (vJob), which calls view(version, id, ctx). The top, the pills, "Samma utbildning" and
-   "Grannar till" are the same in all of them. Styles: css/jobtop.css. */
+// js/jobtop.js: window.jobVer: the middle of the job page (pay, hours, outlook, what you need, getting in, ways in) drawn other ways, each on its own address: /jobb/v2 and v4.
+/* v2 two halves (the job, the way in), v4 rows like "Samma utbildning, andra dörrar". v1b, v2b and v4b are the same layouts as 1, 2 and 4 in a new
+   style (css/joblift.css). Every other address: the boxes in app.js (vJob), which calls view(version, id, ctx). The top, the pills, "Samma utbildning"
+   and "Grannar till" have the same layout in all of them. Styles: css/jobtop.css. (v3 steps, v5 questions and v6 big figures were dropped 29 Dec 2026.) */
 (function () {
   const STR = {
     job: ['Jobbet', 'The job'], way: ['Vägen in', 'The way in'], pay: ['Lön (ungefär)', 'Pay (approx.)'], hours: ['Arbetstider', 'Hours'], out: ['Jobbutsikter', 'Job outlook'], need: ['Du behöver', 'You need'], in: ['Komma in', 'Getting in'], ways: ['Vägar in', 'Ways in'],
-    month: ['kr i månaden', 'kr a month'], check: ['Kolla programmet på antagning.se', 'Check the programme on antagning.se'],
+    check: ['Kolla programmet på antagning.se', 'Check the programme on antagning.se'],
     progs: ['{0} program på {1} orter', '{0} programmes in {1} towns'], prog1: ['1 program', '1 programme'], term: ['Meritvärde som krävdes förra hösten (urval 2)', 'Merit rating needed last autumn (urval 2)'], lo: ['Lägst', 'Lowest'], mid: ['Mitten', 'Middle'], hi: ['Högst', 'Highest'], hp: ['Högskoleprovet, mitten', 'The SweSAT, middle'],
     all: ['På {0} av dem kom alla behöriga in.', 'At {0} of them, every eligible applicant got in.'], allAll: ['Alla behöriga kom in på alla program.', 'Every eligible applicant got in everywhere.'], me: ['Du', 'You'], with: ['Med {0} i meritvärde', 'With a merit rating of {0}'],
     safe: ['säker', 'safe'], edge: ['på gränsen', 'on the edge'], under: ['under', 'below'], near: ['{0} av dem ligger i {1}.', '{0} of them are in {1}.'], see: ['Se alla program', 'See every programme'], fill: ['Jämför med dina betyg', 'Compare with your grades'],
-    src: ['Om siffrorna', 'About the figures'], yr: ['år', 'years'], about: ['ca', 'about'], work: ['Jobba', 'Work'], study: ['Utbilda dig', 'Train'],
-    qPay: ['Vad tjänar man?', 'What does it pay?'], qHours: ['När jobbar man?', 'When do you work?'], qOut: ['Finns det jobb?', 'Are there jobs?'], qNeed: ['Vad krävs?', 'What do I need?'], qWays: ['Hur lång tid tar det?', 'How long does it take?'], qIn: ['Kommer jag in?', 'Can I get in?'],
-    aIn: ['Säker på {0} av {1} program', 'Safe at {0} of {1} programmes'], aMid: ['{0} program, mitten {1}', '{0} programmes, middle {1}'], route: ['Så tar du dig dit', 'How you get there'], or: ['eller', 'or']
+    src: ['Om siffrorna', 'About the figures'], 
+    route: ['Så tar du dig dit', 'How you get there']
   };
   let C;
   const s = (k, a) => { let x = STR[k][C.LANG === 'sv' ? 0 : 1]; if (a != null) [].concat(a).forEach((v, i) => { x = x.replace('{' + i + '}', v); }); return x; };
@@ -58,39 +57,23 @@
   /* ---------- v2: two halves ---------- */
   const halves = f => '<div class="j2"><div class="j2p"><h2 class="h2">' + s('job') + '</h2>' + (f.pay ? block('pay', '', payB(f)) : '') + (f.hours ? block('hours', '', two(f.hours)) : '') + block('out', '', outB(f)) + near(f) + '</div><div class="j2p way"><h2 class="h2">' + s('way') + '</h2>' + block(f.route ? 'route' : 'ways', '', waysB(f)) + (f.need ? block('need', '', needB(f)) : '') + (f.gi ? block('in', '', inB(f)) : '') + '</div></div>' + src(f);
 
-  /* ---------- v3: the way there, step by step ---------- */
-  function road(f) {
-    const st = [f.need ? ['need', needB(f)] : 0, f.gi ? ['in', inB(f)] : 0, [f.route ? 'route' : 'study', waysB(f)], ['work', (f.pay ? '<h4>' + s('pay') + '</h4>' + payB(f) : '') + (f.hours ? '<h4>' + s('hours') + '</h4>' + two(f.hours) : '') + '<h4>' + s('out') + '</h4>' + outB(f) + near(f)]].filter(Boolean);
-    return '<h2 class="h2">' + s('way') + '</h2><ol class="j3" style="--n:' + st.length + '">' + st.map((x, i) => '<li><span class="j3n">' + (i + 1) + '</span><h3>' + s(x[0]) + '</h3>' + x[1] + '</li>').join('') + '</ol>' + src(f);
-  }
-
   /* ---------- v4: rows, like "Samma utbildning, andra dörrar" ---------- */
   function rows(f) {
     const r = (k, ic, body) => '<section><header>' + C.ic(ic) + '<h3>' + s(k) + '</h3></header><div>' + body + '</div></section>';
     return '<div class="j4">' + (f.pay ? r('pay', 'chart', payB(f)) : '') + (f.hours ? r('hours', 'clock', two(f.hours)) : '') + r('out', 'user', outB(f) + near(f)) + r(f.route ? 'route' : 'ways', 'next', waysB(f)) + (f.need ? r('need', 'doc', needB(f)) : '') + (f.gi ? r('in', 'check', '<div class="j4in">' + inB(f) + '</div>') : '') + '</div>' + src(f);
   }
 
-  /* ---------- v5: questions; the short answer shows, the rest opens ---------- */
-  function asks(f) {
-    const row = (k, a) => '<b>' + s(k) + '</b><span>' + a + '</span>', rest = x => x ? '<p class="jv1">' + x + '</p>' : ''; // what opens never repeats the short answer; nothing more to say: a plain row
-    const q = (k, a, body) => !body ? '<div class="j5q flat">' + row(k, a) + '</div>' : '<details class="j5q"><summary>' + row(k, a) + C.ic('next') + '</summary><div>' + body + '</div></details>', g = f.gi, ps = f.pay && f.pay.st, ys = [...new Set(f.routes.map(total))].sort((a, b) => a - b);
-    const span = ps && ps.length ? ps[0].v.split('–')[0] + (ps.length > 1 ? '–' + ps[ps.length - 1].v.split('–').pop() : '') + ' ' + s('month') : '';
-    return '<div class="j5">' + (f.pay ? q('qPay', span || E(split(f.pay.rest)[0]), span ? payB(f) : rest(E(split(f.pay.rest)[1]))) : '') + (f.hours ? q('qHours', E(f.hours[0]), rest(E(f.hours[1]))) : '') + q('qOut', f.out ? C.sun(f.out) + C.t('fc.' + f.out.o) : C.t('j.outNo'), f.out ? rest(C.t('j.f.' + f.out.f)) : '') +
-      q(f.route ? 'route' : 'qWays', f.route ? E(split(f.route)[0]) : C.t('rp.ca', ys.length > 1 ? C.yrs(ys[0]) + '–' + C.yrs(ys[ys.length - 1]) : C.yrs(ys[0])), f.route ? rest(E(split(f.route)[1])) : waysB(f)) + (f.need ? q('qNeed', E(f.need[0]), rest(E(f.need[1])) + (f.check ? checkP() : '')) : '') +
-      (g ? q('qIn', C.S.mv ? s('aIn', [g.c.safe, g.n]) : g.mid ? s('aMid', [g.n, fmt(g.mid, 2)]) : count(g), inB(f)) : '') + '</div>' + near(f) + src(f);
+  /* ---------- v1b: the layout of the normal page (boxes, getting in, ways in) with the pieces above, only in the new style ---------- */
+  function boxes(f) {
+    const b = (k, ic, body) => '<section class="j1f"><h3>' + C.ic(ic) + s(k) + '</h3>' + body + '</section>';
+    return '<div class="j1">' + (f.pay ? b('pay', 'chart', payB(f)) : '') + (f.hours ? b('hours', 'clock', two(f.hours)) : '') + (f.need ? b('need', 'doc', needB(f)) : '') + (f.route ? b('route', 'next', waysB(f)) : '') + b('out', 'user', outB(f) + near(f)) + '</div>' +
+      (f.gi ? '<div class="j1in"><h2 class="h2">' + s('in') + '</h2>' + inB(f) + '</div>' : '') + (f.route ? '' : '<h2 class="h2 j1h">' + s('ways') + '</h2><div class="j1w">' + waysB(f) + '</div>') + src(f);
   }
 
-  /* ---------- v6: big figures ---------- */
-  function big(f) {
-    const ys = f.routes.map(total), y = ys.length ? Math.min(...ys) : null, tile = (cls, k, body) => '<section class="' + cls + '"><h3>' + s(k) + '</h3>' + body + '</section>';
-    return '<div class="j6' + (f.pay ? '' : ' few') + '">' + (f.pay ? tile('tint pay', 'pay', payB(f)) : '') + tile('sun', 'out', (f.out ? C.sun(f.out) : '') + '<p class="jv1">' + (f.out ? C.t('fc.' + f.out.o) : '') + '</p><p class="jvs">' + (f.out ? C.t('j.f.' + f.out.f) : C.t('j.outNo')) + '</p>') +
-      tile('yrs', f.route ? 'route' : 'ways', (y != null ? '<p class="j6b"><small>' + s('about') + '</small> ' + C.yrs(y) + ' <small>' + s('yr') + '</small></p>' : '') + waysB(f)) + (f.gi ? tile('in', 'in', inB(f)) : '') + (f.need ? tile('', 'need', needB(f)) : '') + (f.hours ? tile('', 'hours', two(f.hours)) : '') + '</div>' + near(f) + src(f);
-  }
-
-  const VIEW = { 2: halves, 3: road, 4: rows, 5: asks, 6: big };
-  const box = (v, id) => { const c = C.N.sectors[C.ALL[id].sec]; return '<section class="sec jv jv-' + v + '" id="jv" data-job="' + id + '" style="--sc:' + c.c + ';--sd:' + c.d + '">' + VIEW[v](facts(id)) + '</section>'; };
+  const VIEW = { '1b': boxes, 2: halves, 4: rows };
+  const box = (v, id) => { const c = C.N.sectors[C.ALL[id].sec]; return '<section class="sec jv jv-' + v + '" id="jv" data-job="' + id + '" style="--sc:' + c.c + ';--sd:' + c.d + '">' + (VIEW[v] || VIEW[parseInt(v, 10)])(facts(id)) + '</section>'; };
   window.jobVer = {
-    has: v => !!VIEW[v],
+    has: v => !!(VIEW[v] || VIEW[parseInt(v, 10)]), // 2b is 2 in the new style
     view(v, id, ctx) {
       C = ctx; const G = window.gapApi;
       if (G) { G.ctx(C); if (!G.data()) G.load(() => { const b = document.getElementById('jv'); if (b && b.dataset.job === id && G.data()) b.outerHTML = box(v, id); }); } // the admission figures come a moment later

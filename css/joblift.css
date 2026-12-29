@@ -1,0 +1,41 @@
+/* css/joblift.css: the job page's new style, tried on /jobb/v1b, v2b and v4b: the area's deep colour, a soft tint of it behind the page, yellow for what matters. Layouts: js/jobtop.js */
+.jlift{--line:color-mix(in srgb,var(--sd) 13%,#fff);--card2:color-mix(in srgb,var(--sc) 7%,#fff);--mute:color-mix(in srgb,var(--sd) 38%,#4d5478);--shade:transparent;--acc:var(--sd);--blue:var(--sd);
+  --lift:0 1px 2px color-mix(in srgb,var(--sd) 10%,transparent),0 10px 28px -10px color-mix(in srgb,var(--sd) 26%,transparent)}
+.jlift::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(color-mix(in srgb,var(--sc) 17%,#fff),color-mix(in srgb,var(--sc) 6%,#fff) 70vh)}
+.jlift .sec{margin-top:38px}.jlift .jv{margin-top:20px}.jlift .h2{color:var(--sd);font-size:clamp(25px,2.7vw,32px);letter-spacing:-.02em}
+/* the top */
+.jlift .jhero{padding:30px 32px;gap:36px;border:0;border-radius:26px;background:var(--sd);color:#fff;box-shadow:0 22px 44px -20px color-mix(in srgb,var(--sd) 75%,transparent)}
+.jlift .jhero::before{background:var(--sc)}.jlift .jart{height:170px}.jlift .jart::before{content:"";position:absolute;width:176px;height:176px;border-radius:50%;background:rgba(255,255,255,.2)}.jlift .jart svg{position:relative;width:138px;height:138px}
+.jlift .jtitle{color:#fff;font-size:clamp(38px,5vw,60px);letter-spacing:-.03em;margin-top:10px}.jlift .jsub{font-size:19px;color:var(--yel)}.jlift .jhero .lede{max-width:62ch}
+.jlift .jhero .chip.sect,.jlift .jhero .pinb{background:rgba(255,255,255,.14);border-color:transparent;color:#fff}.jlift .jhero .pinb:hover,.jlift .jhero .pinb[aria-pressed=true]{color:var(--yel)}
+.jlift .jhero .chips{align-items:center;gap:8px;margin-top:14px}.jlift .jhero .chip.fc{background:#fff;border-color:#fff;color:var(--sd);min-height:34px}.jlift .jhero .chip.gem{min-height:34px}
+.jlift .jhero .cta{margin-top:18px}.jlift .jhero .btn.yel{border-radius:999px;padding-inline:28px;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
+@media(max-width:719px){.jlift .jhero{padding:20px;gap:24px;border-radius:22px}.jlift .jhero::before{height:172px}.jlift .jart{height:140px}.jlift .jart::before{width:140px;height:140px}.jlift .jart svg{width:108px;height:108px}}
+@media(min-width:720px){.jlift .jhero{grid-template-columns:188px minmax(0,1fr);gap:0 48px;padding-left:16px}.jlift .jhero::before{width:220px}}
+.jlift .jhero .chips>.pinb{margin:0}
+/* the pills */
+.jlift .lks{margin:20px 4px 0;gap:8px}.jlift .lkp{padding:5px 13px;border-color:transparent;background:#fff}.jlift .lkp.on{background:#0c7a54;color:#fff}.jlift .lkp.on .ic{color:var(--yel)}
+/* the pieces in the middle */
+.jlift .jv h3{font-size:16px;color:var(--sd)}.jlift .jvpay dd{font-size:27px;letter-spacing:-.02em}
+.jlift .jvm{height:16px;border-radius:8px}.jlift .jvm span{border-radius:8px;background:color-mix(in srgb,var(--sd) 32%,#fff)}.jlift .jvm i{background:var(--sd)}
+.jlift .jvm.has{margin-top:42px}.jlift .jvm b{bottom:23px;padding:2px 11px;background:var(--yel);color:#2a2000;font-size:13.5px}.jlift .jvm b::after{height:23px;background:#2a2000}.jlift .jvn dd{font-size:22px}
+.jlift .jvyb{height:14px;border-radius:7px}.jlift .btn.sm{border-color:transparent;border-radius:999px;padding:8px 20px;background:var(--sd);color:#fff}.jlift .btn.sm:hover{background:color-mix(in srgb,var(--sd) 86%,#fff)}
+.jlift .jvways ol li::before{background:var(--sc)}.jlift .jvways ol .dest::before{border-color:var(--sd);background:var(--yel)}
+/* the deep surface: the pay box (v1b), "The job" (v2b); yellow figures */
+.jlift :is(.j1f:first-child,.j2p:first-child){--mute:rgba(255,255,255,.8);--line:rgba(255,255,255,.2);background:var(--sd);color:#fff}
+.jlift :is(.j1f:first-child,.j2p:first-child) :is(h2,h3,a){color:#fff}.jlift :is(.j1f:first-child,.j2p:first-child) dd{color:var(--yel)}
+/* v1b: boxes */
+.j1{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}.j1f,.j1in,.j1w>.jvways>li{padding:20px;border-radius:20px;background:#fff;box-shadow:var(--lift)}
+.j1f h3 .ic{width:20px;height:20px;padding:8px;box-sizing:content-box;border-radius:50%;background:color-mix(in srgb,var(--sc) 16%,#fff);color:var(--sd)}.j1f:first-child h3 .ic{background:var(--yel);color:#2a2000}
+.jlift .j1f h3{margin-bottom:12px}.j1 .jvpay{display:grid;gap:10px}.j1in{margin-top:14px;padding:clamp(20px,2.6vw,30px)}.j1in .h2{margin-bottom:8px}.jlift .jv>.j1h{margin:34px 0 12px}
+.j1w>.jvways{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.jlift .j1w header b{font:700 19px/1.2 'Bricolage Grotesque',sans-serif}
+/* v2b: halves */
+.jlift .j2p{border:0;border-radius:24px;box-shadow:var(--lift);padding:clamp(20px,2.6vw,30px)}
+/* v4b: rows */
+.jlift :is(.j4,.pvrows,.nxl){border:0;border-radius:22px;box-shadow:var(--lift)}
+.jlift .j4 header:has(>.ic){position:relative;padding:20px;background:var(--sd);color:#fff}.jlift .j4 header>h3{color:#fff;font-size:19px}.jlift .j4 header>.ic{color:var(--yel)}.jlift .j4>section+section header:has(>.ic)::before{content:"";position:absolute;left:20px;right:20px;top:-1.5px;height:1.5px;background:rgba(255,255,255,.22)}
+.jlift .j4>section+section{border-top:0}.jlift .j4>section+section>div{border-top:1.5px solid var(--line)}.jlift .j4>section>div{padding:20px 26px}
+/* same training, next door to */
+.jlift .pvrows header{padding:22px 20px}.jlift .pvi{padding:16px 20px}.jlift :is(.pv,.nxl a) .th{width:52px;height:52px;border-radius:15px}.jlift .pv{grid-template-columns:52px minmax(0,1fr)}.jlift .nxl a{grid-template-columns:52px minmax(170px,260px) minmax(0,1fr);padding:14px 20px}
+.jlift .nxf button{border-color:transparent}.jlift .nxf button:hover{border-color:var(--sd)}.jlift .nxf [aria-pressed=true]{background:var(--sd)}.jlift .nxc i{background:color-mix(in srgb,var(--sc) 15%,#fff);color:var(--sd)}
+@media(max-width:700px){.jlift .j4 header:has(>.ic){padding:12px 18px}.jlift .j4>section+section header:has(>.ic)::before{display:none}.jlift .j4>section>div{padding:14px 18px 20px}.jlift .pvrows header{padding:14px 18px}.jlift .pvi{padding:10px}.jlift .nxl a{grid-template-columns:52px minmax(0,1fr);padding:14px 16px}}
