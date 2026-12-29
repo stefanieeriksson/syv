@@ -52,7 +52,7 @@
       "stops": [
         {"y": 0, "ty": "study", "l": {"sv": "Djursjukskötarprogrammet (3 år)", "en": "Veterinary nursing (3 years)"}},
         {"y": 3, "ty": "work", "l": {"sv": "Jobba som djursjukskötare", "en": "Work as a veterinary nurse"}},
-        {"y": 5, "ty": "study", "l": {"sv": "Sök till veterinärprogrammet med högskoleprovet", "en": "Apply to vet school with the SweSAT"}},
+        {"y": 5, "ty": "study", "l": {"sv": "Sök till veterinärprogrammet med högskoleprovet", "en": "Apply to vet school with the entrance exam (högskoleprovet)"}},
         {"y": 11, "l": {"sv": "Veterinär", "en": "Vet"}}
       ]
     }

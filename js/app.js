@@ -21,8 +21,7 @@ const tx = v => v == null ? '' : (typeof v === 'object' && !Array.isArray(v) && 
 const asJob = j => LANG === 'en' ? (/^([AEIO]|HR)/.test(tx(j.t)) ? 'an ' : 'a ') + tx(j.t) : tx(j.t);
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
- 'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','1 2 3 ... switch a single page. Hidden keeps what you picked.'],'set.wel':['Välkomstsida','Welcome page'],
- 'wv.fragb':['En fråga: med truten','One question: with the gull'],'wv.fragc':['En fråga: kortlek','One question: a hand of cards'],'wv.fragd':['En fråga: kortlek i svart och gult','One question: a hand of cards in black and yellow'],'wv.frage':['En fråga: truten och tre rader','One question: the gull and three rows'],
+ 'set':['Inställningar','Settings'],'set.welB':['Visa välkomstskärmen','Launch welcome screen'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','1 2 3 ... switch a single page. Hidden keeps what you picked.'],
  'w.t':['Truten.nu','Truten.nu'],'w.skip':['Jag kikar runt själv','I will look around myself'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],'nav.rev':['Granska','Review'],
@@ -30,7 +29,6 @@ const UI = {
  'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.3e':['Din vägg, steg för steg','Your wall, step by step'],'nv.3f':['Din vägg som profil','Your wall as a profile'],
  'fam.tap':['Fäll ut ett eller två områden så zoomar kartan in.','Unfold one or two areas and the map zooms in.'],
  'fam.done':['Dagen är spelad','Day played'],'fam.todo':['Dag att spela','Day to play'],'fam.count':['{0} av {1} dagar spelade','{0} of {1} days played'],'fam.open':['Fäll ut alla','Unfold all'],'fam.fold':['Fäll ihop alla','Fold all'],
- 'set.way':['Vägen dit','The way there'],'yv.0':['Bara högskolan','University only'],'yv.1':['Två flikar','Two tabs'],'yv.2':['En gemensam lista','One combined list'],'yv.3':['Gemensam lista med behörighet','Combined list with entry requirements'],'yv.4':['Som 3, sortera på betyg, högskoleprov eller krav','Like 3, sort by grades, SweSAT or requirements'],'yv.5':['Som 4, med YH-filtret hopfällt','Like 4, with the YH filter folded'],
  'nav.top':['Översikt','Overview'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
  'fam.flt':['Visar','Showing'],'fam.clear':['Visa alla','Show all'],'fam.areas':['Område','Area'],
  't1.st':['Stjärnmärkta','Starred'],'t1.sort':['Sortera','Sort'],'t1.sFit':['Intresse','Interest'],'t1.sArea':['Område','Area'],'t1.sEdu':['Utbildning','Education'],'t1.areas':['Områden','Areas'],'t1.allA':['Alla','All'],'t1.eduN':['Ett jobb kan stå under flera utbildningar.','A job can be listed under several trainings.'],'t1.pinT':['Dina stjärnor','Your stars'],'t1.pinN':['Tryck på stjärnan vid ett yrke för att spara det här uppe.','Tap the star by a job to keep it up here.'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
@@ -195,17 +193,24 @@ function jcard(id){
 /* ---------- views ---------- */
 let V = 'map', TIM = [];
 function clearTimers(){ TIM.forEach(x => { clearInterval(x); clearTimeout(x); }); TIM = []; }
-let FAMAT = '#familjer'; // where in Yrkesfamiljer you were (#familjer-<area> in v5 and v6): the job page's way back
+// The way back from a job page: the page you came from (Översikt, Vägen dit, Kompass, Svep, an area in Yrkesfamiljer ...), its tab lit in the menu, at the same
+// scroll position. Going from job to job, or to a day and back, keeps it. Kept in sessionStorage, so a reload does too. Nothing known: Utforska.
+const BACKS = {overview:['nav.top', 'overview'], vagen:['nav.gap', 'vagen'], nu:['nav.nu', 'nu'], swipe:['nav.swipe', 'utforska'], pet:['nav.pet', ''], familjer:['back.map', 'utforska']};
+let BACK = {h:'#familjer', v:'familjer', y:0};
+try{ const b = JSON.parse(sessionStorage.getItem('nh.back')); if(b && BACKS[b.v]) BACK = b; }catch(e){}
+const backTo = cls => '<a class="' + cls + '" href="' + BACK.h + '">' + ic('back') + t(BACKS[BACK.v][0]) + '</a>';
 function route(){
   clearTimers();
-  { const was = LK.take ? LK.take() : ''; if(/^#familjer(-[a-z]+)?$/.test(was)) FAMAT = was; }
+  const was = LK.take ? LK.take() : '', wasV = was.slice(1).split('-')[0], wasY = window.scrollY, onJob = x => x === 'job' || x === 'day';
   { const tt = $('#toast'); if(tt) tt.classList.remove('on'); }
   const h = ((LK.hash ? LK.hash() : location.hash) || '#nu').slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
   if(v === 'yh'){ if(window.wayTab) window.wayTab('yh'); location.replace('#vagen'); return; } // the YH page became a tab in Vägen dit
   if(v === 'merit'){ location.replace('#vagen'); return; } // the calculator moved to meritvarde.nu: Vägen dit links to it
   V = v;
-  document.querySelectorAll('[data-v]').forEach(a => { const on = a.dataset.v === v || (a.dataset.v === 'utforska' && ['familjer', 'swipe', 'job', 'day'].includes(v)); if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  if(v === 'job' && BACKS[wasV]){ BACK = {h:was, v:wasV, y:wasY}; try{ sessionStorage.setItem('nh.back', JSON.stringify(BACK)); }catch(e){} }
+  const tab = onJob(v) ? BACKS[BACK.v][1] : ['familjer', 'swipe'].includes(v) ? 'utforska' : v;
+  document.querySelectorAll('[data-v]').forEach(a => { if(a.dataset.v === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const view = $('#view');
   // the map and the workplace pages are retired (the workplace data stays in content/): old links land on Yrkesfamiljer or the job
   if(v === 'map' || v === 'wp'){ location.replace(v === 'map' && arg && ALL[arg] ? '#job-' + arg : '#familjer'); return; }
@@ -227,7 +232,7 @@ function route(){
   if(V === 'familjer') bindFam();
   if(V === 'vagen' && window.bindGap) window.bindGap();
   document.body.dataset.view = V;
-  window.scrollTo(0, 0);
+  window.scrollTo(0, onJob(wasV) && '#' + h === BACK.h ? BACK.y : 0);
   if(V === 'nu' && window.nuAfter) window.nuAfter(LK.nuv || '0');
   if(window.pageView) window.pageView(V, arg || '');
 }
@@ -245,7 +250,7 @@ function likes(j){
 /* job */
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
-  let back = '<a class="back" href="' + FAMAT + '">' + ic('back') + t('back.map') + '</a>', hero = '', extra = '', piv = '', nbs = '';
+  let back = backTo('back'), hero = '', extra = '', piv = '', nbs = '';
   hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(tx(j.t)) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : tx(dj.t)) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
@@ -406,7 +411,7 @@ function ticket(id){
   h += '<div class="rline"><span>' + t('d.lines') + '</span><span>' + [...new Set(j.routes.map(r => tx(N.routeTypes[r.k].n)))].join(', ') + '</span></div>' + (j.outlook ? '<div class="rline"><span>' + t('d.out') + '</span><span>' + t('fc.' + j.outlook.o) + '</span></div>' : '') + '<div class="rline"><span>' + t('d.gear') + '</span><span>' + esc(tx(N.gear[j.gear].n)) + '</span></div>';
   h += '<div class="rline big"><span>' + t('d.rating') + '</span><span>' + (S.rate[id] ? S.rate[id] + '/5 · ' + t('d.r' + S.rate[id]) : '–') + '</span></div>';
   h += '<p class="tkmsg">' + t(liked >= 2 ? 'd.l2' : liked === 1 ? 'd.l1' : 'd.l0') + '</p>' + (j.grow ? '<p class="tkmsg grow">' + ic('next') + esc(tx(j.grow.rx)) + '</p>' : '') + '<div class="barcode"></div><span class="stamp"><b>' + t('d.stamp') + '</b><small>' + ds + '</small></span></div></div>';
-  h += '<div class="cta center"><a class="btn pri" href="#job-' + dayBase(id) + '">' + t('d.seeLines') + '</a><a class="btn" href="#familjer">' + ic('grid') + t('back.map') + '</a><button type="button" class="btn" id="again">' + ic('undo') + t('d.again') + '</button></div>';
+  h += '<div class="cta center"><a class="btn pri" href="#job-' + dayBase(id) + '">' + t('d.seeLines') + '</a>' + backTo('btn') + '<button type="button" class="btn" id="again">' + ic('undo') + t('d.again') + '</button></div>';
   return h;
 }
 function bindTicket(id){ setTimeout(() => { const a = $('#again'); if(a) a.onclick = () => { S.days[id] = {i:0, m:{p:0,h:0,s:0}, e:100, pk:{}, done:1}; delete S.rate[id]; save(); route(); }; }, 0); }
@@ -764,9 +769,9 @@ document.addEventListener('change', e => { if(V === 'familjer' && e.target.match
 /* ---------- VÄGEN DIT: grades against real admission cut-offs (js/gap.js fills this in, step 3) ---------- */
 // Vägen dit: 0 University only (js/gap.js), 1 University and YH as two tabs, 2 both in one list, 3 one list with entry requirements (js/way.js).
 function vGap(){
-  const v = LK.wayv, dots = altDots('way', 'nudots'), ctx = {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit, dots:v === '0' ? dots : ''};
+  const v = LK.wayv || '5', ctx = {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}; // /vagen/v0 to v5
   if(!window.gapView || !window.wayView) return ptitle(t('gap.t'), t('gap.l'));
-  return v === '0' ? window.gapView(ctx) : window.wayView(ctx, v, dots);
+  return v === '0' ? window.gapView(ctx) : window.wayView(ctx, v);
 }
 
 /* ---------- ÖVERSIKT / Overview (route #overview; was "Min matchning" under Utforska, then Topplistan) ---------- */
@@ -870,13 +875,13 @@ function renderChrome(){
   $('#toast').setAttribute('aria-label', t('nav.pet'));
 }
 const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
-const LK = window.LOOK || {welcomes:['fragd'], alts:false, welcome:'fragd', setAlts(){}, setWelcome(){}, shownWelcome(){ return 'fragd'; }};
+const LK = window.LOOK || {alts:false, setAlts(){}};
 /* ---------- display alternatives: small round pickers, 1 2 3 ..., for one page each.
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
-const ALTS = {wel:['welcomes', 'welcome', 'wv.', 'set.wel'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], way:['wayvs', 'wayv', 'yv.', 'set.way']};
+const ALTS = {nu:['nuvs', 'nuv', 'nv.', 'set.nu']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
-  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'wel' && LK.welLab ? LK.welLab[k] : list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
+  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
 }
 function profMenu(open){
   const m = $('#prof');
@@ -885,6 +890,7 @@ function profMenu(open){
   h += '<div class="pml"><button type="button" class="btn sm" data-rename>' + t('prof.rename') + '</button><a class="btn sm" href="#pet">' + t('prof.see') + ' · ' + S.badges.length + '/' + N.badges.length + '</a></div>';
   h += '<label class="lab">' + ic('globe') + t('prof.lang') + '</label><div class="seg lang"><button type="button" data-lang="sv" aria-pressed="' + (LANG === 'sv') + '">Svenska</button><button type="button" data-lang="en" aria-pressed="' + (LANG === 'en') + '">English</button></div>';
   h += '<label class="tmode"><input type="checkbox" data-alts' + (LK.alts ? ' checked' : '') + '><span class="sw" aria-hidden="true"></span><span><b>' + t('set.alts') + '</b><small>' + t('set.altsN') + '</small></span></label>';
+  h += '<button type="button" class="btn sm" data-welcome>' + t('set.welB') + '</button>';
   h += '<button type="button" class="btn sm danger" data-reset>' + t('prof.reset') + '</button>';
   m.innerHTML = h;
   m.hidden = false; $('#profbtn').setAttribute('aria-expanded', 'true');
@@ -898,13 +904,10 @@ document.addEventListener('click', e => {
   const alt = e.target.closest('[data-alt]');
   if(alt){
     const kind = alt.dataset.alt, k = alt.dataset.k;
-    if(kind === 'wel'){ LK.setWelcome(k); welcome(); }
-    else if(kind === 'nu'){ LK.setNuv(k); reNu(); }
-    else if(kind === 'top'){ LK.setTopv(k); reOver(); }
-    else if(kind === 'way'){ LK.setWayv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }
+    if(kind === 'nu'){ LK.setNuv(k); reNu(); }
     return;
   }
-  const sg = e.target.closest('.top .sign'); if(sg){ e.preventDefault(); profMenu(false); welcome(); return; }
+  if(e.target.closest('[data-welcome]')){ profMenu(false); welcome(); return; }
   if(!e.target.closest('#prof') && !$('#prof').hidden) profMenu(false);
   if(e.target.closest('#prof a')) profMenu(false);
   const g = e.target.closest('[data-gear]');
@@ -928,17 +931,13 @@ function nameModal(){
   m.querySelector('form').onsubmit = ev => { ev.preventDefault(); S.name = inp.value.trim().slice(0, 20) || 'Gösta'; save(); m.remove(); renderMini(); renderSide(); say(t('p.hi', S.name), 'happy'); };
 }
 
-/* ---------- welcome page (a popup on the first visit and from the wordmark): one question, three answers; the looks to try are in js/look.js ---------- */
+/* ---------- welcome page (a popup on the first visit and from Settings): the gull, one question, three answers. Styles: css/welcome.css ---------- */
 const GO = {now:'#nu', explore:'#familjer', gap:'#vagen'}; // where each answer leads
 function welcome(){
   const old = document.querySelector('.modal.wel'); if(old) old.remove();
-  const v = LK.shownWelcome(), m = document.createElement('div'); m.className = 'modal wel'; m.dataset.variant = v;
-  const Q3 = [['now', 'w.q1', 'user', '🤷'], ['explore', 'w.q2', 'grid', '💡'], ['gap', 'w.q3', 'pin', '🎯']], gull = '<div class="wgull">' + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div>';
-  const mark = (a, i) => v === 'fragb' ? a[3] : v === 'frage' ? ic(a[2]) : i + 1;
-  const cards = '<div class="wcards wc-' + v + '">' + Q3.map((a, i) => '<button type="button" class="wcard c' + i + '" data-wgo="' + a[0] + '"><span class="wci">' + mark(a, i) + '</span><b>' + t(a[1]) + '</b><span class="wct">' + t(a[1] + 't') + '</span>' + (v === 'frage' ? ic('next') : '') + '</button>').join('') + '</div>';
-  const skip = '<div class="cta center"><button type="button" class="btn sm" data-wgo="">' + t('w.skip') + '</button></div>', q = '<h2 class="h1 wqt">' + t('w.q') + '</h2>';
-  const h = v === 'fragb' ? '<div class="wg wgq">' + gull + '<div class="wbub"><p><b>' + t('w.q') + '</b></p></div></div>' + cards + skip : v === 'frage' ? gull + '<div class="wside">' + q + cards + skip + '</div>' : q + cards + skip;
-  m.innerHTML = '<div class="box" tabindex="-1" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button>' + h + altDots('wel', 'wdots') + '</div>';
+  const m = document.createElement('div'); m.className = 'modal wel';
+  const rows = [['now', 'w.q1', 'user'], ['explore', 'w.q2', 'grid'], ['gap', 'w.q3', 'pin']].map(a => '<button type="button" class="wcard" data-wgo="' + a[0] + '"><span class="wci">' + ic(a[2]) + '</span><b>' + t(a[1]) + '</b><span class="wct">' + t(a[1] + 't') + '</span>' + ic('next') + '</button>').join('');
+  m.innerHTML = '<div class="box" tabindex="-1" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button><div class="wgull">' + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div><div class="wside"><h2 class="h1">' + t('w.q') + '</h2><div class="wcards">' + rows + '</div><button type="button" class="wskip" data-wgo="">' + t('w.skip') + '</button></div></div>';
   document.body.appendChild(m);
   const close = to => { m.remove(); if(!S.wel){ S.wel = 1; save(); } if(to) location.hash = to; if(!S.name) nameModal(); };
   m.addEventListener('click', e => { const b = e.target.closest('[data-wgo]'); if(b) close(GO[b.dataset.wgo] || ''); else if(e.target === m) close(''); });

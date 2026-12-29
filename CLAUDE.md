@@ -98,9 +98,10 @@ old way: they stay until she drops them, don't add new ones.
 
 **Display alternatives** are what we are trying out, each switched by small round pickers with no label but a hover name:
 **1 2 3 …** for something on one page. There is one look (the old A, 29 Dec 2026; B, C, D and `css/themes.css` are gone, `nh.skin` is retired).
-- The **welcome page**: one question, three answers. 3b 3c 3d 3e at the bottom right of the popup (`nh.wel`: fragb, fragc, fragd, frage; the labels are `WELLAB` in
-  look.js; 1, 2, 3a and 4 were dropped). 3b the gull asks, 3c a fanned hand of cards on navy (she likes the idea best, not the colours), 3d (default) that hand in the header's
-  black, white and yellow, 3e the gull on a yellow panel with the answers as rows. It shows on a first visit and when you click the "Truten.nu" wordmark.
+- The **welcome page** has one version (the old 3e, locked in 29 Dec 2026; `nh.wel` is retired): the gull on a yellow panel, one question, three answers as rows. It shows on
+  a first visit and from Settings ("Visa välkomstskärmen"). The "Truten.nu" wordmark goes to Översikt.
+- **The way back from a job page** (`BACK` in app.js) is the page you came from: Översikt, Vägen dit, Kompass, Svep or Utforska, with that tab lit in the menu and the same scroll
+  position. From job to job, and to a day and back, it stays the same.
 - The **job page** has one look (`.jp` in `css/jobtop.css`, locked in 29 Dec 2026): white boxes on neutral grey, no outlines, the area's pure colour, black, yellow. New versions of it get an address, like Yrkesfamiljer. Under the hero:
   who it suits (`likes`: interests and work style as pills, green when it is a strong side of the player). Ways in: only university and / or
   vocational, kept simple (her wish): no komvux, foundation year, abroad or work-first routes.
@@ -140,9 +141,10 @@ old way: they stay until she drops them, don't add new ones.
   area toggles, no status tags on the cards (too cluttered, her wish) but **the stars you gave a played day stay** (`dstars`), sort by interest / area / education with group
   headings, and stars). Education uses each job's own `edu` (groups in `content/world/educations.json`), never `piv`: that one also holds jobs that need
   another training. Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
-- **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 5). 0: university only, as before (`js/gap.js`). 1: two tabs, University
+- **Vägen dit**: `/vagen/v0` to `v5`, default 5 (`DEF` in look.js; `nh.wayv` is retired). In English högskoleprovet is always "entrance exam (högskoleprovet)", never SweSAT (her wish).
+  Picking an area leaves only that area's jobs in the job list. 0: university only, as before (`js/gap.js`). 1: two tabs, University
   (0 as it is) and YH (`js/yh.js`). 2: both in one list per job with shared filters. 3: 2 with each programme's entry requirements
-  (behörighet) in the row. 4: 3 with a sort for grades and one for the SweSAT instead of "easiest", YH in its own section by what
+  (behörighet) in the row. 4: 3 with a sort for grades and one for högskoleprovet instead of "easiest", YH in its own section by what
   it asks for (five groups, `need4`) and a YH filter on those. 5: 4 with that filter folded; 2 to 5 are `js/way.js`. YH has no menu item of its own; `#yh` opens the tab, or only YH in 2 to 5. YH has no cut-offs, so
   only university programmes are compared with grades. Stars are `S.pinp` ({programme code: 1}, YH as `yh-<id>`). Figures keep
   two decimals, as UHR publishes them.

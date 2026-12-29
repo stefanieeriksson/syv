@@ -1,17 +1,17 @@
-// js/way.js: Vägen dit, versions 1 to 5 (nh.wayv). 1: two tabs, University (js/gap.js) and YH (js/yh.js) as they are.
+// js/way.js: Vägen dit, versions 1 to 5 (/vagen/v1 to v5; 5 is the default). 1: two tabs, University (js/gap.js) and YH (js/yh.js) as they are.
 // 2: both in one list per job, with the same filters. 3: 2 with what each programme asks for (behörighet) in every row;
 // the university requirements are content/admissions/req.json, made by tools/build_req.py.
-// 4: 3 with one sort for grades and one for the SweSAT, YH in its own section by what it asks for, and a filter on that. 5: 4 with that filter folded.
-// app.js calls window.wayView(ctx, version, dots) to draw the page. Version 0 is js/gap.js on its own.
+// 4: 3 with one sort for grades and one for högskoleprovet, YH in its own section by what it asks for, and a filter on that. 5: 4 with that filter folded.
+// app.js calls window.wayView(ctx, version) to draw the page. Version 0 is js/gap.js on its own.
 (function () {
-  let C = null, VER = '1', DOTS = '', TAB = 'uni', REQ = null, REQF = false, REQL = false;
+  let C = null, VER = '1', TAB = 'uni', REQ = null, REQF = false, REQL = false;
   const F = { kind: '', reg: null, sec: '', job: '', q: '', star: false, basic: false, req: [], reqOpen: false, sort: 'job', more: {} }; // reg null = from the player's answers in Kompass
   const CAP = 6, CAPS = 15; // rows shown per job, and per step when sorted by chance, before "show all"
   const STR = {
     t: ['Vägen dit', 'The way there'], l: ['Högskola och yrkeshögskola på samma ställe: vad leder till jobbet, och vad krävs?', 'University and higher vocational education in one place: what leads to the job, and what does it take?'],
     tabU: ['Högskola och universitet', 'University'], tabY: ['Yrkeshögskola (YH)', 'Vocational (YH)'],
     kind: ['Utbildning', 'Education'], kAll: ['Alla', 'All'], uni: ['Högskola', 'University'], yh: ['YH', 'YH'],
-    mv: ['Ditt meritvärde', 'Your merit rating'], hp: ['Högskoleprovet', 'The SweSAT (högskoleprovet)'], inN: ['Gäller högskolan. YH har inga antagningspoäng: där räknas behörigheten, och sen väljer skolan själv.', 'For university. YH has no cut-off scores: you need to be eligible, and then the school chooses its own way.'],
+    mv: ['Ditt meritvärde', 'Your merit rating'], hp: ['Högskoleprovet', 'Entrance exam (högskoleprovet)'], inN: ['Gäller högskolan. YH har inga antagningspoäng: där räknas behörigheten, och sen väljer skolan själv.', 'For university. YH has no cut-off scores: you need to be eligible, and then the school chooses its own way.'],
     reg: ['Var', 'Where'], all: ['Hela Sverige', 'All of Sweden'], dist: ['Distans', 'Distance'], sec: ['Område', 'Area'], job: ['Yrke', 'Job'], anyJob: ['Alla yrken', 'All jobs'], q: ['Sök utbildning, skola eller ort', 'Search programme, school or town'],
     star: ['Stjärnmärkta', 'Starred'], pin: ['Stjärnmärk', 'Star'], pinned: ['Stjärnmärkt', 'Starred'], onlyB: ['Gymnasieexamen räcker', 'A diploma is enough'],
     sortJ: ['Per yrke', 'By job'], sortC: ['Lättast att komma in', 'Easiest to get into'],
@@ -21,17 +21,17 @@
     basic: ['Gymnasieexamen räcker', 'A diploma is enough'], courses: ['Vissa kurser krävs', 'Certain courses needed'], work: ['Erfarenhet krävs', 'Experience needed'], other: ['Andra krav', 'Other requirements'],
     s0: ['Här skulle du ha kommit in förra hösten', 'You would have got in here last autumn'], s1: ['YH där gymnasieexamen räcker', 'YH where a diploma is enough'], s2: ['På gränsen', 'On the edge'], s3: ['YH som kräver vissa kurser', 'YH that needs certain courses'], s4: ['Under förra höstens gräns', 'Below last autumn\'s cut-off'], s5: ['YH som kräver erfarenhet eller annat', 'YH that needs experience or something else'], s6: ['Högskola utan siffror', 'University without figures'],
     elig: ['om du är behörig', 'if you are eligible'],
-    last: ['Förra hösten', 'Last autumn'], range: ['Lägst och högst de senaste tre höstarna', 'Lowest and highest over the last three autumns'], bi: ['Betyg (BI)', 'Grades (BI)'], hpS: ['Högskoleprovet (HP)', 'The SweSAT (HP)'],
+    last: ['Förra hösten', 'Last autumn'], range: ['Lägst och högst de senaste tre höstarna', 'Lowest and highest over the last three autumns'], bi: ['Betyg (BI)', 'Grades (BI)'], hpS: ['Högskoleprovet (HP)', 'Entrance exam (högskoleprovet, HP)'],
     needs: ['Kräver', 'Needs'], needB: ['Grundläggande behörighet, inget mer', 'Basic eligibility, nothing more'], needPlus: ['Grundläggande behörighet, och dessutom:', 'Basic eligibility, plus:'], needNo: ['Kraven saknas i den nationella databasen. Kolla skolans sida.', 'The requirements are missing in the national database. Check the school\'s page.'], needSv: ['Kraven står som skolan har skrivit dem.', 'The requirements are quoted as written, in Swedish.'],
     school: ['Till skolan', 'To the school'], find: ['Sök på antagning.se', 'Search on antagning.se'], fee: ['Kostar pengar: kolla avgiften hos skolan.', 'There is a fee: check it with the school.'], lastD: ['Sista ansökningsdag', 'Last day to apply'], lastNo: ['Sista ansökningsdag: se skolans sida.', 'Last day to apply: see the school\'s page.'], starts: ['Starter', 'Starts'],
     help: ['<b>Säker</b> = över den högsta gränsen de senaste tre höstarna. <b>På gränsen</b> = mellan den lägsta och den högsta. Saknar du kurser? Dem kan du läsa in på komvux.', '<b>Safe</b> = above the highest cut-off of the last three autumns. <b>On the edge</b> = between the lowest and the highest. Missing courses? You can take them at komvux.'],
     src: ['Källor: UHR:s antagningsstatistik ({0}, urval 2) och Skolverkets Susa-navet ({1}). Siffror och krav ändras: kolla alltid antagning.se och skolans sida innan du söker.', 'Sources: UHR admission statistics ({0}, urval 2) and Skolverket\'s Susa-navet ({1}). Figures and requirements change: always check antagning.se and the school\'s page before you apply.'],
     // version 4
-    sortB: ['Betyg', 'Grades'], sortH: ['Högskoleprovet', 'SweSAT'], sortM: ['Minst krav', 'Fewest requirements'],
+    sortB: ['Betyg', 'Grades'], sortH: ['Högskoleprovet', 'Entrance exam (högskoleprovet)'], sortM: ['Minst krav', 'Fewest requirements'],
     r0: ['Alla behöriga kom in förra hösten', 'All eligible got in last autumn'], r1: ['Här skulle du ha kommit in', 'You would have got in here'], r2: ['På gränsen', 'On the edge'], r3: ['Under gränsen', 'Below the cut-off'], r4: ['Inga siffror från förra hösten', 'No figures from last autumn'],
     n0: ['Gymnasieexamen räcker', 'A diploma is enough'], n1: ['Kurser i svenska, matte eller engelska', 'Swedish, maths or English courses'], n2: ['Ämneskurser, till exempel el, teknik eller IT', 'Subject courses, such as electricity, technology or IT'], n3: ['Arbetslivserfarenhet', 'Work experience'], n4: ['Annat: körkort, hälsokrav, prov', 'Other: driving licence, health checks, tests'],
     onlyU: ['Högskola där gymnasieexamen räcker', 'University where a diploma is enough'], left: ['{0} kvar', '{0} to go'], reqL: ['Vad krävs på YH?', 'What does YH ask for?'], reqN: ['{0} valda', '{0} picked'], toYh: ['Hoppa till YH ({0})', 'Jump to YH ({0})'],
-    hpFirst: ['Dra i reglaget för högskoleprovet först, så sorteras programmen efter ditt resultat. Inte skrivit det? Sortera på betyg.', 'Set your SweSAT score with the slider first, and the programmes are sorted by it. Haven\'t taken it? Sort by grades.'],
+    hpFirst: ['Dra i reglaget för högskoleprovet först, så sorteras programmen efter ditt resultat. Inte skrivit det? Sortera på betyg.', 'Set your entrance exam (högskoleprovet) score with the slider first, and the programmes are sorted by it. Haven\'t taken it? Sort by grades.'],
     yhT: ['YH: här finns inga antagningspoäng', 'YH: no cut-off scores here'], yhP: ['Skolan väljer själv bland dem som är behöriga. Därför är YH sorterat efter vad som krävs, inte efter hur lätt det är att komma in.', 'The school chooses among those who are eligible. So YH is sorted by what it asks for, not by how easy it is to get in.'],
     help4: ['Siffran visar hur långt du är från förra höstens gräns.', 'The number shows how far you are from last autumn\'s cut-off.'],
     helpY: ['<b>Kurser på YH:</b> oftast räcker det med godkänt (E). Började du gymnasiet 2025 eller senare heter kurserna nivåer: Svenska 2 är Svenska nivå 2, och Engelska 6 är Engelska nivå 2.', '<b>Courses for YH:</b> a pass (E) is usually enough. If you started gymnasiet in 2025 or later, courses are called levels: Svenska 2 is Svenska nivå 2, and Engelska 6 is Engelska nivå 2.'],
@@ -149,7 +149,7 @@
   const seg = (key, cur, opts) => '<div class="seg">' + opts.map(o => '<button type="button" data-' + key + '="' + o[0] + '" aria-pressed="' + (cur === o[0]) + '">' + s(o[1]) + '</button>').join('') + '</div>';
   function both() {
     const S = C.S; if (S.mv == null) S.mv = 17.5; if (S.hp == null) S.hp = 0;
-    let h = '<header class="ptitle"><h2 class="h2">' + s('t') + '</h2><p>' + s('l') + '</p>' + DOTS + '</header>';
+    let h = '<header class="ptitle"><h2 class="h2">' + s('t') + '</h2><p>' + s('l') + '</p></header>';
     if (!ready()) { const bad = G().fail() || Y().fail(); if (!bad) load(); return h + '<p class="muted gload">' + s(bad ? 'nodata' : 'loading') + '</p>'; }
     const regs = regions(), chip = (on, attr, label) => '<button type="button" class="chip pk' + (on ? ' on' : '') + '" aria-pressed="' + !!on + '" ' + attr + '>' + label + '</button>', opt = (v, cur, label) => '<option value="' + v + '"' + (cur === v ? ' selected' : '') + '>' + label + '</option>';
     h += '<div class="wytop"><span class="lab">' + s('kind') + '</span>' + seg('wkind', F.kind, [['', 'kAll'], ['uni', 'uni'], ['yh', 'yh']]) + '</div>';
@@ -161,19 +161,19 @@
       h += VER === '4' ? '<div><span class="lab">' + s('reqL') + '</span>' + chips + '</div>' : '<details class="wyfold"' + (F.reqOpen ? ' open' : '') + '><summary><span class="lab">' + s('reqL') + '</span>' + (F.req.length ? '<small>' + s('reqN', F.req.length) + '</small>' : '') + '</summary>' + chips + '</details>';
     }
     const has = new Set(); G().data().p.concat(Y().data().p).forEach(p => p.j.forEach(j => has.add(j)));
-    h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-wf="sec">' + opt('', F.sec, '–') + Object.keys(C.N.sectors).map(k => opt(k, F.sec, E(C.tx(C.N.sectors[k].n)))).join('') + '</select></label><label><span class="lab">' + s('job') + '</span><select data-wf="job">' + opt('', F.job, s('anyJob')) + Object.keys(C.ALL).filter(j => has.has(j)).map(j => opt(j, F.job, E(C.tx(C.ALL[j].t)))).join('') + '</select></label>' +
+    h += '<div class="gsel"><label><span class="lab">' + s('sec') + '</span><select data-wf="sec">' + opt('', F.sec, '–') + Object.keys(C.N.sectors).map(k => opt(k, F.sec, E(C.tx(C.N.sectors[k].n)))).join('') + '</select></label><label><span class="lab">' + s('job') + '</span><select data-wf="job">' + opt('', F.job, s('anyJob')) + Object.keys(C.ALL).filter(j => has.has(j) && (!F.sec || C.ALL[j].sec === F.sec)).map(j => opt(j, F.job, E(C.tx(C.ALL[j].t)))).join('') + '</select></label>' +
       '<label class="gq"><span class="lab">' + s('q') + '</span><input type="search" data-wf="q" value="' + E(F.q) + '"></label>' + seg('wsort', sortNow(), [['job', 'sortJ']].concat(VER < '4' ? [['chance', 'sortC']] : F.kind === 'yh' ? [['min', 'sortM']] : [['bi', 'sortB'], ['hp', 'sortH']])) + '</div></div>';
     return h + '<p class="ghelp">' + (VER < '4' ? s('help') : (F.kind === 'yh' ? '' : s('help') + ' ' + s('help4')) + (F.kind === '' ? '<br>' : '') + (F.kind === 'uni' ? '' : s('helpY'))) + '</p><div id="wlist">' + list() + '</div><p class="note">' + s('src', [G().data().latest, Y().data().fetched]) + '</p>';
   }
   function view() {
     if (VER > '1') return both();
-    return '<div class="waytabs"><div class="xtabs" role="tablist">' + [['uni', 'tabU'], ['yh', 'tabY']].map(x => '<button type="button" role="tab" data-wtab="' + x[0] + '" aria-selected="' + (TAB === x[0]) + '">' + s(x[1]) + '</button>').join('') + '</div>' + DOTS + '</div><div id="' + (TAB === 'yh' ? 'yhbox' : 'gapbox') + '">' + (TAB === 'yh' ? window.yhView(C) : window.gapView(C)) + '</div>';
+    return '<div class="waytabs"><div class="xtabs" role="tablist">' + [['uni', 'tabU'], ['yh', 'tabY']].map(x => '<button type="button" role="tab" data-wtab="' + x[0] + '" aria-selected="' + (TAB === x[0]) + '">' + s(x[1]) + '</button>').join('') + '</div></div><div id="' + (TAB === 'yh' ? 'yhbox' : 'gapbox') + '">' + (TAB === 'yh' ? window.yhView(C) : window.gapView(C)) + '</div>';
   }
   function redraw(onlyList) {
     const g = onlyList && ready() && document.getElementById('wlist'); if (g) { g.innerHTML = list(); return; }
     const v = document.getElementById('view'); if (!v || !C) return; const y = window.scrollY; v.innerHTML = view(); window.scrollTo(0, y);
   }
-  window.wayView = (ctx, ver, dots) => { C = ctx; VER = ver; DOTS = dots; G().ctx(ctx); Y().ctx(ctx); return view(); };
+  window.wayView = (ctx, ver) => { C = ctx; VER = ver; G().ctx(ctx); Y().ctx(ctx); return view(); };
   window.wayTab = t => { TAB = t; F.kind = t === 'yh' ? 'yh' : ''; }; // #yh: the YH tab, or only YH in the combined versions
   document.addEventListener('input', e => {
     if (!here() || VER < '2') return; const x = e.target, S = C.S;
@@ -181,7 +181,12 @@
     if (x.id === 'whp') { S.hp = +x.value; document.getElementById('whpv').textContent = fmt(S.hp, 2); C.save(); redraw(true); }
     if (x.matches('input[data-wf=q]')) { F.q = x.value; redraw(true); }
   });
-  document.addEventListener('change', e => { if (here() && e.target.matches('select[data-wf]')) { F[e.target.dataset.wf] = e.target.value; redraw(true); } });
+  document.addEventListener('change', e => { if (here() && e.target.matches('select[data-wf]')) {
+    const k = e.target.dataset.wf; F[k] = e.target.value;
+    if (k !== 'sec') { redraw(true); return; }
+    if (F.job && F.sec && C.ALL[F.job].sec !== F.sec) F.job = ''; // the area decides which jobs there are to pick
+    redraw(); const x = document.querySelector('select[data-wf=sec]'); if (x) x.focus({ preventScroll: true });
+  } });
   document.addEventListener('toggle', e => { if (e.target.matches && e.target.matches('.wyfold')) F.reqOpen = e.target.open; }, true);
   // A job page's "see every programme" opens the page on that job, in every version.
   document.addEventListener('click', e => { const j = e.target.closest('[data-gapjob]'); if (j) { TAB = 'uni'; Object.assign(F, { kind: '', job: j.dataset.gapjob, sec: '', q: '', reg: [], star: false, basic: false, req: [], sort: 'job' }); } }, true);

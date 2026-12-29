@@ -1,4 +1,4 @@
-/* css/welcome.css: the Settings gear and menu (show/hide display alternatives), the round 1 2 3 pickers, and the welcome popup (3b to 3e) */
+/* css/welcome.css: the Settings gear and menu (show/hide display alternatives), the round 1 2 3 pickers, and the welcome popup */
 #profbtn{padding:5px 12px}
 #profbtn .ic{width:20px;height:20px}
 .tmode{display:flex;align-items:flex-start;gap:10px;margin:14px 0 8px;padding:10px 12px;border-radius:10px;background:var(--card2);border:1.5px solid var(--line);cursor:pointer}
@@ -15,18 +15,16 @@
 .seg.grid3 button,.seg.grid2 button{font-size:14px;min-height:36px;padding:4px 6px}
 #prof{max-height:calc(100vh - 80px);overflow:auto}
 
-/* welcome popup */
-.modal.wel .box{max-width:760px;padding:28px 30px 24px;position:relative;gap:10px;text-align:left}
-.modal.wel .wx{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;border-radius:8px;background:none;font-size:26px;line-height:1;color:var(--mute)}
-.modal.wel .wx:hover{background:var(--card2)}
-.modal.wel .h1{font-size:clamp(30px,4vw,42px)}
-.modal.wel .cta{margin-top:12px}.modal.wel .box:focus{outline:0}
-/* the gull talks (3b) */
-.wg{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:center}
-.wgull{background:linear-gradient(#bfe4ff,#eaf6ff);border-radius:14px;padding:12px}.wgull svg{display:block;width:100%;animation:bob 3s ease-in-out infinite}
-.wbub{position:relative;background:var(--card2);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;font-size:17px}
-.wbub::before{content:"";position:absolute;left:-9px;top:40%;width:16px;height:16px;background:inherit;border-left:1.5px solid var(--line);border-bottom:1.5px solid var(--line);transform:rotate(45deg)}
-@media(max-width:700px){.wg{grid-template-columns:1fr}.wgull{max-width:180px;margin:0 auto}.wbub::before{display:none}}
+/* welcome popup, like the job page: the gull on a yellow panel, the question and three rows beside it */
+.modal.wel .box{position:relative;grid-template-columns:300px minmax(0,1fr);gap:0;max-width:920px;padding:0;overflow:hidden;border-radius:20px;background:#fff;color:#000;text-align:left;box-shadow:none}.modal.wel .box:focus{outline:0}
+.modal.wel .wx{position:absolute;z-index:1;top:10px;right:12px;width:36px;height:36px;border:0;border-radius:8px;background:none;font-size:26px;line-height:1;color:#000}.modal.wel .wx:hover{background:rgba(0,0,0,.08)}
+.wgull{display:grid;align-items:end;padding:26px 14px 34px;background:var(--yel)}.wgull svg{display:block;width:100%;animation:bob 3s ease-in-out infinite}
+.wside{padding:36px 34px 28px}.wside .h1{margin:0 24px 18px 0;color:#000;letter-spacing:-.02em;font-size:clamp(26px,3.1vw,36px);text-wrap:balance}
+.wcards{display:grid;gap:10px}.wcard{display:grid;grid-template-columns:44px minmax(0,1fr) 20px;align-items:center;gap:2px 16px;padding:14px 18px 14px 14px;border:0;border-radius:14px;background:#f4f4f5;color:#000;text-align:left;cursor:pointer;transition:background .12s}.wcard:hover{background:#e8e8ea}
+.wcard b{align-self:end;font:800 19px/1.2 'Bricolage Grotesque',sans-serif}.wci{grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#000;color:var(--yel)}
+.wct{grid-column:2;align-self:start;color:#55555a;font-weight:500;font-size:15px;line-height:1.4}.wcard>.ic{grid-area:1/3/3/4}
+.wskip{margin-top:16px;padding:6px 2px;border:0;background:none;color:#000;font:600 16px Figtree,sans-serif;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:700px){.modal.wel .box{grid-template-columns:1fr}.wgull{padding:12px 0 8px}.wgull svg{width:150px;margin:0 auto}.wside{padding:22px 18px 18px}}
 
 /* the display alternatives: round pickers, 1 2 3 …, on the page they change.
    Settings can hide them all (:root[data-noalts]); what is picked stays. */
@@ -38,8 +36,6 @@
 #profbtn{padding:5px 9px}
 /* more room on the right of the header, so the gear doesn't sit against the edge */
 .top .trow{padding-right:max(3vw,26px)}
-/* the welcome popup: bottom right */
-.modal.wel .wdots{justify-self:end;margin-top:6px}
 /* phones: the header gets crowded */
 @media(max-width:520px){
  .top .trow{flex-wrap:wrap;gap:4px 6px;padding:6px 10px}
@@ -48,51 +44,3 @@
  #tabs{margin-left:0}#tabs a{padding:6px 8px}
  #profbtn{margin-left:auto;padding:5px 7px}
 }
-
-/* the one question and its three answers. Same copy, four looks. */
-.wqt{margin:4px 40px 4px 0;text-wrap:balance}
-.wcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
-.wcard{position:relative;display:grid;align-content:start;gap:6px;padding:18px 16px 18px;border:0;border-radius:16px;text-align:left;cursor:pointer;transition:transform .15s,box-shadow .15s}
-.wcard b{font:800 19px/1.2 'Bricolage Grotesque',sans-serif}
-.wcard .wct{font-size:14.5px;line-height:1.4;font-weight:600}
-/* 3b: the gull asks; the answers are soft coloured cards with a big emoji */
-.wgq{grid-template-columns:150px minmax(0,1fr)}
-.wgq .wbub{font-size:20px;line-height:1.3}
-.wgq .wbub b{font-family:'Bricolage Grotesque',sans-serif}
-.wc-fragb .wcard{justify-items:start;background:var(--wc);color:#1d1b2e;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.05)}
-.wc-fragb .wci{font-size:40px;line-height:1}
-.wc-fragb .c0{--wc:#efeaff}.wc-fragb .c1{--wc:#e3eeff}.wc-fragb .c2{--wc:#dff6ec}
-.wc-fragb .wct{color:#4b4a5e}
-.wc-fragb .wcard:hover,.wc-fragb .wcard:focus-visible{transform:translateY(-3px) rotate(-1deg);box-shadow:0 12px 22px -14px rgba(20,25,40,.5)}
-/* 3c: a fanned hand of numbered cards on a dark box */
-.modal.wel[data-variant=fragc] .box{background:#1b1d36;color:#f1f0fa}
-.modal.wel[data-variant=fragc] .wx{color:#b8b5d6}
-.modal.wel[data-variant=fragc] .wx:hover{background:#2a2c4f}
-.modal.wel[data-variant=fragc] .h1{color:#fff}
-.modal.wel[data-variant=fragc] .cta .btn{background:transparent;border-color:#4a4c7a;color:#dcdaf0}
-.wc-fragc{gap:10px;padding:18px 6px 8px}
-.wc-fragc .wcard{min-height:220px;background:#fff;color:#1b1d36;box-shadow:0 16px 30px -14px rgba(0,0,0,.6)}
-.wc-fragc .c0{transform:rotate(-4deg) translateY(6px)}.wc-fragc .c2{transform:rotate(4deg) translateY(6px)}
-.wc-fragc .wci{display:grid;place-items:center;width:44px;height:44px;margin-bottom:6px;border-radius:12px;background:var(--wc);color:#fff;font:800 22px 'Bricolage Grotesque',sans-serif}
-.wc-fragc .c0{--wc:#ff4fa3}.wc-fragc .c1{--wc:#f5a300}.wc-fragc .c2{--wc:#14b37d}
-.wc-fragc .wct{color:#55577a}
-.wc-fragc .wcard:hover,.wc-fragc .wcard:focus-visible{transform:rotate(0) translateY(-10px);z-index:2}
-@media(max-width:700px){.wcards{grid-template-columns:1fr}.wc-fragc .wcard{transform:none!important;min-height:0}.wgq{grid-template-columns:1fr}}
-/* 3d: the hand of cards in the site's own colours: the header's black, white cards, yellow */
-.modal.wel[data-variant=fragd] .box{padding:34px 36px 24px;border-radius:20px;background:#121318;color:#fff;box-shadow:none}
-.modal.wel[data-variant=fragd] :is(.h1,.wx){color:#fff}.modal.wel[data-variant=fragd] .wx:hover{background:#2b2d35}.modal.wel[data-variant=fragd] .h1{letter-spacing:-.02em}
-.wc-fragd{gap:12px;padding:20px 8px 10px}.wc-fragd .wcard{min-height:224px;padding:18px;border-radius:18px;background:#fff;color:#000;box-shadow:0 14px 30px -12px #000}
-.wc-fragd .c0{transform:rotate(-4deg) translateY(6px)}.wc-fragd .c2{transform:rotate(4deg) translateY(6px)}
-.wc-fragd .wci{display:grid;place-items:center;width:52px;height:52px;margin-bottom:14px;border-radius:14px;background:var(--yel);font:800 28px/1 'Bricolage Grotesque',sans-serif;color:#000}.wc-fragd .wcard b{font-size:21px;line-height:1.15}.wc-fragd .wct{color:#55555a;font-size:15px;font-weight:500}
-.wc-fragd .wcard:hover,.wc-fragd .wcard:focus-visible{transform:rotate(0) translateY(-10px);z-index:2;background:var(--yel);outline:0}.wc-fragd .wcard:hover .wci,.wc-fragd .wcard:focus-visible .wci{background:#000;color:var(--yel)}.wc-fragd .wcard:hover .wct,.wc-fragd .wcard:focus-visible .wct{color:#000}
-.modal.wel:is([data-variant=fragd],[data-variant=frage]) .cta .btn{min-height:0;padding:6px 4px;border:0;background:none;box-shadow:none;font:600 16px Figtree,sans-serif;text-decoration:underline;text-underline-offset:4px;color:inherit}
-.modal.wel[data-variant=fragd] .dots [aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:#000}
-/* 3e: like the job page: a panel in pure colour with the gull, the question and three rows beside it */
-.modal.wel[data-variant=frage] .box{max-width:920px;padding:0;gap:0;grid-template-columns:300px minmax(0,1fr);overflow:hidden;border-radius:20px;background:#fff;color:#000;box-shadow:none}
-.modal.wel[data-variant=frage] .wgull{grid-row:1/3;display:grid;align-items:end;padding:26px 14px 34px;border-radius:0;background:var(--yel)}.modal.wel[data-variant=frage] .wx{z-index:1;color:#000}
-.wside{padding:36px 34px 18px}.wside .h1{margin:0 24px 18px 0;color:#000;letter-spacing:-.02em;font-size:clamp(27px,3.1vw,36px)}.wside .cta{justify-content:flex-start;margin-top:14px}
-.wc-frage{grid-template-columns:1fr;gap:10px;margin:0}.wc-frage .wcard{grid-template-columns:44px minmax(0,1fr) 20px;align-items:center;gap:2px 16px;padding:14px 18px 14px 14px;border-radius:14px;background:#f4f4f5;color:#000;transition:background .12s}
-.wc-frage .wci{grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#000;color:var(--yel)}.wc-frage b{align-self:end}.wc-frage .wct{grid-column:2;align-self:start;color:#55555a;font-weight:500;font-size:15px}.wc-frage .wcard>.ic{grid-area:1/3/3/4}
-.wc-frage .wcard:hover{background:#e8e8ea}.modal.wel[data-variant=frage] .wdots{grid-column:2;margin:0 24px 16px}
-@media(max-width:700px){.modal.wel[data-variant=fragd] .box{padding:26px 20px 18px}.wc-fragd{padding:6px 0 0}.wc-fragd .wcard{grid-template-columns:48px minmax(0,1fr);gap:2px 14px;min-height:0;transform:none!important}.wc-fragd .wci{grid-row:1/3;margin:0;align-self:center;width:48px;height:48px;font-size:25px}.wc-fragd .wct{grid-column:2}
- .modal.wel .h1{font-size:26px}.modal.wel[data-variant=frage] .box{grid-template-columns:1fr}.modal.wel[data-variant=frage] .wgull{grid-row:auto;max-width:none;margin:0;padding:12px 0 8px}.modal.wel[data-variant=frage] .wgull svg{width:150px;margin:0 auto}.wside{padding:22px 18px 10px}.modal.wel[data-variant=frage] .wdots{grid-column:1}}

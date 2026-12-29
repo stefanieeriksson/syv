@@ -5,7 +5,7 @@
   const STR = {
     job: ['Jobbet', 'The job'], way: ['Vägen in', 'The way in'], pay: ['Lön (ungefär)', 'Pay (approx.)'], hours: ['Arbetstider', 'Hours'], out: ['Jobbutsikter', 'Job outlook'], need: ['Du behöver', 'You need'], in: ['Komma in', 'Getting in'], ways: ['Vägar in', 'Ways in'],
     check: ['Kolla programmet på antagning.se', 'Check the programme on antagning.se'],
-    progs: ['{0} program på {1} orter', '{0} programmes in {1} towns'], prog1: ['1 program', '1 programme'], term: ['Meritvärde som krävdes förra hösten (urval 2)', 'Merit rating needed last autumn (urval 2)'], lo: ['Lägst', 'Lowest'], mid: ['Mitten', 'Middle'], hi: ['Högst', 'Highest'], hp: ['Högskoleprovet, mitten', 'The SweSAT, middle'],
+    progs: ['{0} program på {1} orter', '{0} programmes in {1} towns'], prog1: ['1 program', '1 programme'], term: ['Meritvärde som krävdes förra hösten (urval 2)', 'Merit rating needed last autumn (urval 2)'], lo: ['Lägst', 'Lowest'], mid: ['Mitten', 'Middle'], hi: ['Högst', 'Highest'], hp: ['Högskoleprovet, mitten', 'Entrance exam (högskoleprovet), middle'],
     all: ['På {0} av dem kom alla behöriga in.', 'At {0} of them, every eligible applicant got in.'], allAll: ['Alla behöriga kom in på alla program.', 'Every eligible applicant got in everywhere.'], me: ['Du', 'You'], with: ['Med {0} i meritvärde', 'With a merit rating of {0}'],
     safe: ['säker', 'safe'], edge: ['på gränsen', 'on the edge'], under: ['under', 'below'], near: ['{0} av dem ligger i {1}.', '{0} of them are in {1}.'], see: ['Se alla program', 'See every programme'], fill: ['Jämför med dina betyg', 'Compare with your grades'],
     src: ['Om siffrorna', 'About the figures'], 

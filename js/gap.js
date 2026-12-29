@@ -12,7 +12,7 @@
     l: ['Dina betyg mot förra hösten. Var kommer du in, och vad saknas?', 'Your grades against last autumn. Where do you get in, and what is missing?'],
     mv: ['Ditt meritvärde', 'Your merit rating'], mvQ: ['Vet du inte ditt meritvärde?', 'Don\'t know your merit rating?'], mvC: ['Räkna ut det på meritvarde.nu', 'Work it out at meritvarde.nu'], mvNew: ['öppnas i ny flik', 'opens in a new tab'],
     mvN: ['Max 22,5: 20 från betygen plus upp till 2,5 meritpoäng.', 'Max 22.5: 20 from your grades plus up to 2.5 merit points.'],
-    hp: ['Högskoleprovet', 'The SweSAT (högskoleprovet)'], hpN: ['0–2,0. Har du inte skrivit det? Lämna det på 0.', '0–2.0. Not taken it? Leave it at 0.'],
+    hp: ['Högskoleprovet', 'Entrance exam (högskoleprovet)'], hpN: ['0–2,0. Har du inte skrivit det? Lämna det på 0.', '0–2.0. Not taken it? Leave it at 0.'],
     reg: ['Var', 'Where'], all: ['Hela Sverige', 'All of Sweden'], dist: ['Distans', 'Distance'], sec: ['Område', 'Area'], job: ['Yrke', 'Job'], anyJob: ['Alla yrken', 'All jobs'], q: ['Sök program eller skola', 'Search programme or school'],
     sortJ: ['Per yrke', 'By job'], sortM: ['Närmast att komma in', 'Closest to getting in'], sortK: ['Karta', 'Map'],
     towns: ['Studieorter', 'Study towns'], pickT: ['Klicka på en ort på kartan eller i listan.', 'Click a town on the map or in the list.'], back: ['Alla orter', 'All towns'], prog: ['program', 'programmes'],
@@ -21,7 +21,7 @@
     harder: ['svårare', 'harder'], easier: ['lättare', 'easier'], same: ['ungefär samma', 'about the same'],
     via: ['via', 'via'], miss: ['saknar {0}', 'missing {0}'],
     help: ['<b>Säker</b> = över det högsta antagningspoänget de senaste tre höstarna. <b>På gränsen</b> = inom spannet: det kan gå, och står många på exakt samma poäng lottas platserna. <b>Under</b> = då finns andra vägar: högskoleprovet, komvux för att höja betyg, basår, eller ett liknande program någon annanstans.',
-      '<b>Safe</b> = above the highest cut-off of the last three autumns. <b>On the edge</b> = inside the range: it can work, and when many have exactly the same score the places are drawn by lot. <b>Under</b> = then there are other ways: the SweSAT, komvux to raise grades, a foundation year, or a similar programme somewhere else.'],
+      '<b>Safe</b> = above the highest cut-off of the last three autumns. <b>On the edge</b> = inside the range: it can work, and when many have exactly the same score the places are drawn by lot. <b>Under</b> = then there are other ways: the entrance exam (högskoleprovet), komvux to raise grades, a foundation year, or a similar programme somewhere else.'],
     src: ['Källa: UHR:s antagningsstatistik, urval 2, höstterminerna {0}. Siffrorna ändras varje år: kolla alltid antagning.se innan du söker.', 'Source: UHR admission statistics, urval 2, autumn terms {0}. The figures change every year: always check antagning.se before you apply.'],
     loading: ['Hämtar antagningssiffror...', 'Loading admission figures...'],
     nodata: ['Antagningssiffrorna är inte inlagda än. De kommer från UHR:s statistik och läggs in här när de är hämtade.', 'The admission figures are not in yet. They come from UHR\'s statistics and show up here once fetched.'],
@@ -140,7 +140,7 @@
     const S = C.S;
     if (S.mv == null) S.mv = 17.5;
     if (S.hp == null) S.hp = 0;
-    let h = '<header class="ptitle"><h2 class="h2">' + s('t') + '</h2><p>' + s('l') + '</p>' + (C.dots || '') + '</header>';
+    let h = '<header class="ptitle"><h2 class="h2">' + s('t') + '</h2><p>' + s('l') + '</p></header>';
     h += '<div class="gin panel"><div><label class="lab" for="gmv">' + s('mv') + '</label><div class="gbig"><output id="gmvv">' + fmt(S.mv, 1) + '</output></div><input type="range" id="gmv" min="10" max="22.5" step="0.1" value="' + S.mv + '"><p class="note">' + s('mvN') + '</p>' + mvLink() + '</div>' +
       '<div><label class="lab" for="ghp">' + s('hp') + '</label><div class="gbig"><output id="ghpv">' + fmt(S.hp, 2) + '</output></div><input type="range" id="ghp" min="0" max="2" step="0.05" value="' + S.hp + '"><p class="note">' + s('hpN') + '</p></div></div>';
     if (!DATA) { load(); return h + '<p class="muted gload">' + (FAIL ? s('nodata') : s('loading')) + '</p>'; }
