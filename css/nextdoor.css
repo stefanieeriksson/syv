@@ -1,7 +1,7 @@
-/* css/nextdoor.css: "Grannar till ..." on the job page, versions 2 to 4 (js/nextdoor.js, /jobb/v2 to v4) */
-.nx2 a,.nx3 a,.nx4 a{color:var(--ink);text-decoration:none}
+/* css/nextdoor.css: "Grannar till ..." on the job page, versions 2, 3 and 5 (js/nextdoor.js, /jobb/v2, v3, v5) */
+.nx2 a,.nx3 a{color:var(--ink);text-decoration:none}
 :is(.nx2,.nx3) b{display:block;font:700 16px/1.2 'Bricolage Grotesque',sans-serif}:is(.nx2,.nx3) small{display:block;margin-top:2px;color:var(--mute);font-size:14px;line-height:1.3;font-weight:500}
-:is(.nx2,.nx3,.nx4) a:hover b{text-decoration:underline}
+:is(.nx2,.nx3) a:hover b{text-decoration:underline}
 .nxs{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 /* v2: tiles */
 .nx2{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr));gap:8px;margin-top:12px}
@@ -17,13 +17,10 @@
 .nxc i{padding:2px 9px;border-radius:999px;font-style:normal;font-weight:600;font-size:13.5px}.nxc .b{background:var(--card2);box-shadow:inset 0 0 0 1px var(--line)}.nxc .m{background:color-mix(in srgb,var(--acc) 14%,var(--card));color:#1a3f9e}
 @media(max-width:900px){.nxc{grid-template-columns:1fr}}
 @media(max-width:700px){.nx3 a{grid-template-columns:46px minmax(0,1fr)}.nxc{grid-column:1/-1}.nxc .both{display:none}}
-/* v4: a street */
-.nx4{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));align-items:end;row-gap:26px;margin-top:18px}
-.nxh{display:grid;padding:0 5px;border-bottom:7px solid var(--ink);text-align:center}
-.nxh .roof{height:42px;background:var(--sd);clip-path:polygon(50% 0,100% 100%,0 100%)}
-.nxh .wall{display:grid;justify-items:center;align-content:start;gap:4px;min-height:142px;margin:0 7px;padding:12px 8px;background:color-mix(in srgb,var(--sc) 20%,var(--card));border:2px solid var(--sd);border-width:0 2px}
-.nxh .th{width:54px;height:54px;border-radius:10px;border:3px solid var(--card);box-shadow:0 0 0 2px var(--sd)}
-.nxh b{margin-top:4px;font:700 15px/1.15 'Bricolage Grotesque',sans-serif;overflow-wrap:break-word;hyphens:auto}.nxh small{color:var(--ink);font-size:12.5px;line-height:1.25;font-weight:600;opacity:.8}
-.nxh:nth-child(3n+2) .wall{min-height:176px}.nxh:nth-child(4n+3) .roof{height:22px;clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}.nxh:nth-child(5n+4) .roof{height:34px;clip-path:polygon(0 100%,0 40%,25% 40%,25% 0,42% 0,42% 40%,100% 40%,100% 100%)}
-.nxh.me .wall{background:var(--sc);color:#fff}.nxh.me small{color:#fff;opacity:1;padding:2px 9px;border-radius:999px;background:var(--sd)}
-a.nxh .th{transition:transform .15s}a.nxh:hover .th{transform:translateY(-4px)}
+/* v5: v3 with a filter */
+.nxf{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}.nxf span{margin-right:4px;color:var(--mute);font-weight:600;font-size:15px}
+.nxf button{min-height:36px;padding:4px 13px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 14.5px Figtree,sans-serif;cursor:pointer}
+.nxf button:hover{border-color:var(--ink)}.nxf small{margin-left:3px;color:var(--mute);font-weight:700}
+.nxf [aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}.nxf [aria-pressed=true] small{color:#fff}
+.nxf :disabled{opacity:.4;cursor:default}
+.nx5 a[hidden]{display:none}.nx5 .nxc{grid-template-columns:1fr}
