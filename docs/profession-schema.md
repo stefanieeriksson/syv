@@ -77,7 +77,7 @@ the line about the police's own admission.
 
 **`piv`** is `{"edu": the training, as text, "p": [door, …]}`. A door is
 `{"to": profession id or null, "t": title text when it isn't a profession in the game, "e": how much extra (0 nothing,
-1 a course or two, 2 a longer top-up), "x": one line explaining it}`.
+1 a course or two, 2 a longer top-up, 3 work experience first), "x": one line explaining it}`.
 
 ### Branches (only Ingenjör uses this)
 

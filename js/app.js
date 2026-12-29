@@ -103,7 +103,7 @@ const UI = {
  
  'rp.ca':['ca {0} år','about {0} yrs'],
  'rp.ty_study':['Plugga','Study'],'rp.ty_work':['Jobba','Work'],
- 'pv.t':['Samma utbildning, andra dörrar','Same training, other doors'],'pv.l':['En bonus: om du pluggar {0} kan du också bli...','A bonus: if you study {0}, you could also become...'],'pv.e0':['Inget extra','Nothing extra'],'pv.e1':['Lite extra','A little extra'],'pv.e2':['Påbyggnad','Further study'],
+ 'pv.t':['Samma utbildning, andra dörrar','Same training, other doors'],'pv.l':['En bonus: om du pluggar {0} kan du också bli...','A bonus: if you study {0}, you could also become...'],'pv.e0':['Inget extra','Nothing extra'],'pv.e1':['Lite extra','A little extra'],'pv.e2':['Påbyggnad','Further study'],'pv.e3':['Jobba först','Work first'],
  'br.t':['Olika sorters ingenjörer','Different kinds of engineer'],'br.l':['Ingenjör är inte ett jobb utan många. Samma start (matte och fysik) men väldigt olika vardagar. Tre av dem kan du spela.','Engineer isn\'t one job but many. The same start (maths and physics), but very different days. You can play three of them.'],'br.play':['Spela en dag','Play a day'],'br.read':['Läs mer','Read more'],
 };
 const t = (k, a) => { let s = (UI[k] || [k, k])[LANG === 'en' ? 1 : 0]; if(a != null) [].concat(a).forEach((v, i) => { s = s.split('{' + i + '}').join(v); }); return s; };
@@ -217,6 +217,7 @@ function route(e){
   // the map and the workplace pages are retired (the workplace data stays in content/): old links land on Yrkesfamiljer or the job
   if(v === 'map' || v === 'wp'){ location.replace(v === 'map' && arg && ALL[arg] ? '#job-' + arg : '#familjer'); return; }
   if(v === 'hobbies' || v === 'scenarios'){ location.replace('#nu'); return; }
+  if(v === 'jobb'){ location.replace('#job-sjukskot'); return; } // /jobb/v2 without a job: Sjuksköterska as the example
   if(v === 'utforska'){ location.replace('#familjer'); return; }
   if(v === 'swipe') view.innerHTML = xtabs('swipe') + vSwipe();
   else if(v === 'nu') view.innerHTML = vNu();
@@ -287,12 +288,12 @@ function routesHTML(j){
 
 /* ---------- same training, other doors ---------- */
 function pivHTML(j){
-  const P = j.piv;
-  return '<section class="sec piv"><h2 class="h2">' + t('pv.t') + '</h2><p class="muted">' + t('pv.l', esc(tx(P.edu))) + '</p>' + (j.perk ? '<p class="pvperk">' + ic('star') + '<b>' + esc(tx(j.perk.t)) + '.</b> ' + esc(tx(j.perk.x)) + '</p>' : '') + '<div class="pivg">' + P.p.map(p => {
+  const P = j.piv, v = LK.version ? LK.version('jobb') : 1;
+  return '<section class="sec piv"><h2 class="h2">' + t('pv.t') + '</h2><p class="muted">' + t('pv.l', esc(tx(P.edu))) + '</p>' + (j.perk ? '<p class="pvperk">' + ic('star') + '<b>' + esc(tx(j.perk.t)) + '.</b> ' + esc(tx(j.perk.x)) + '</p>' : '') + (window.doorVer && window.doorVer.has(v) ? window.doorVer.view(v, P.p.map(p => ({e:p.e, to:p.to && ALL[p.to] ? p.to : null, name:p.t ? tx(p.t) : tx(ALL[p.to].t), x:tx(p.x)})), {LANG, t, esc, ic, thumb, id:Object.keys(ALL).find(k => ALL[k] === j)}) + '</section>' : '<div class="pivg">' + P.p.map(p => {
     const J0 = p.to && ALL[p.to], name = p.t ? tx(p.t) : J0 ? tx(J0.t) : '';
     const inner = (J0 ? thumb(p.to, 'xs') : '<span class="th xs pvx">' + ic('star') + '</span>') + '<span class="pvt"><b>' + esc(name) + '</b><small>' + esc(tx(p.x)) + '</small></span><em class="pe e' + p.e + '">' + t('pv.e' + p.e) + '</em>';
     return J0 ? '<a class="pv" href="#job-' + p.to + '">' + inner + '</a>' : '<div class="pv">' + inner + '</div>';
-  }).join('') + '</div></section>';
+  }).join('') + '</div></section>');
 }
 function perkHTML(P){
   return '<section class="sec perk"><div class="pk1">' + ic('star') + '<div><h2 class="h3">' + esc(tx(P.t)) + '</h2><p>' + esc(tx(P.x)) + '</p></div></div><ul class="pkl">' + tx(P.list).map(x => '<li>' + ic('check') + esc(x) + '</li>').join('') + '</ul></section>';

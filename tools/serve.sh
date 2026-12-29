@@ -6,6 +6,6 @@ import re, sys
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 class H(SimpleHTTPRequestHandler):
     def translate_path(self, p):
-        return super().translate_path("/index.html" if re.match(r"/familjer(/[^.]*)?$", p.split("?")[0]) else p)
+        return super().translate_path("/index.html" if re.match(r"/(familjer|jobb)(/[^.]*)?$", p.split("?")[0]) else p)
 ThreadingHTTPServer(("", int(sys.argv[1])), H).serve_forever()
 ' "${1:-8000}"

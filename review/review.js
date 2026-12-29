@@ -15,6 +15,7 @@
     piv0: { n: 'Same training', c: 'var(--t-piv0)', say: 'With the training for {a} you can also be {b}, nothing extra' },
     piv1: { n: 'Training + a course', c: 'var(--t-piv1)', dk: 1, say: 'With the training for {a} you can be {b} after a course or two' },
     piv2: { n: 'Training + top-up', c: 'var(--t-piv2)', dk: 1, say: 'With the training for {a} you can be {b} after a longer top-up' },
+    piv3: { n: 'Training + work first', c: 'var(--t-piv3)', say: 'With the training for {a} you can be {b} after some years of work' },
     grow: { n: 'Common way here', c: 'var(--t-grow)', dk: 1, say: '{a} is a common way to become {b}' }
   };
   const SHARED = { sec: 'Same area', prog: 'Same programme', yb: 'Same occupation', r: 'Same interests', hob: 'Same hobby', wp: 'Same workplace' };
@@ -75,7 +76,7 @@
   // Which pairs get a line in the game's job graph. The same rule as famLinks() in js/app.js: change both together.
   let LINE = new Set();
   function graph() {
-    const sc = {}, pts = { nb: 4, piv0: 2, piv1: 1, piv2: 1, par: 3, grow: 0 }, nbs = new Set();
+    const sc = {}, pts = { nb: 4, piv0: 2, piv1: 1, piv2: 1, piv3: 1, par: 3, grow: 0 }, nbs = new Set();
     live().forEach(l => { const k = pk(l.from, l.to); if (!pts[l.type] || (l.type === 'nb' && nbs.has(k))) return; if (l.type === 'nb') nbs.add(k); sc[k] = (sc[k] || 0) + pts[l.type]; });
     LINE = new Set(Object.keys(sc).filter(k => sc[k] >= 3)); const has = new Set([...LINE].join('|').split('|'));
     IDS.forEach(id => { if (has.has(id)) return; const b = Object.keys(sc).filter(k => k.split('|').includes(id)).sort((x, y) => sc[y] - sc[x])[0]; if (b) LINE.add(b); });

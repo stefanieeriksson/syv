@@ -16,6 +16,10 @@
   from = "/familjer/*"
   to = "/index.html"
   status = 200
+[[redirects]]
+  from = "/jobb/*"
+  to = "/index.html"
+  status = 200
 
 # No automatic production deploys (Dec 2026, same as Språkvind): a push or merge to main is cancelled here.
 # Stefanie deploys by hand on Netlify. Branch deploys (the free "preview" branch) still build.

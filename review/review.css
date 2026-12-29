@@ -1,6 +1,6 @@
 /* review/review.css: the review page only (review/index.html). Loads none of the game's styles. */
 :root{color-scheme:light;--bg:#f3f5fa;--card:#fff;--card2:#f6f7fb;--ink:#151a3d;--mute:#5a6180;--line:#dcdfeb;--acc:#2c62e3;--yel:#ffd23f;
- --ok:#0f8a5f;--chg:#c8372d;--t-nb:#2c62e3;--t-par:#151a3d;--t-piv0:#0b7a53;--t-piv1:#43b088;--t-piv2:#a5dcc5;--t-grow:#f09a00;--fd:'Bricolage Grotesque',sans-serif}
+ --ok:#0f8a5f;--chg:#c8372d;--t-nb:#2c62e3;--t-par:#151a3d;--t-piv0:#0b7a53;--t-piv1:#43b088;--t-piv2:#a5dcc5;--t-piv3:#7b56e2;--t-grow:#f09a00;--fd:'Bricolage Grotesque',sans-serif}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html,body{height:100%;margin:0}

@@ -49,7 +49,7 @@
       {
         "to": "revisor",
         "t": null,
-        "e": 1,
+        "e": 3,
         "x": {"sv": "Några år på revisionsbyrå plus prov", "en": "A few years at an audit firm plus an exam"}
       },
       {"to": "controller", "t": null, "e": 0, "x": {"sv": "Inget extra", "en": "Nothing extra"}},
@@ -61,7 +61,7 @@
         "e": 0,
         "x": {"sv": "Inget extra", "en": "Nothing extra"}
       },
-      {"to": "projled", "t": null, "e": 1, "x": {"sv": "Erfarenhet från projekt", "en": "Project experience"}}
+      {"to": "projled", "t": null, "e": 3, "x": {"sv": "Erfarenhet från projekt", "en": "Project experience"}}
     ]
   },
   "workplaces": [
