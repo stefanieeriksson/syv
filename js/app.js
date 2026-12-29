@@ -59,9 +59,9 @@ const UI = {
  
  'back.map':['Utforska','Explore'],
  'j.play':['Spelbar dag','Playable day'],'j.gem':['Dold pärla','Hidden gem'],'j.exL':['Hållplatsen är bara ett exempel. Jobbet finns på många ställen:','The stop is just an example. This job is in many places:'],
- 'j.pay':['Lön (ungefär)','Pay (approx.)'],'j.hours':['Arbetstider','Hours'],'j.way':['Vägen in','Way in'],'j.close':['Granne till','Next door to'],'j.closeP':['som du kan spela','which you can play'],
+ 'j.pay':['Lön (ungefär)','Pay (approx.)'],'j.hours':['Arbetstider','Hours'],'j.close':['Granne till','Next door to'],'j.closeP':['som du kan spela','which you can play'],
  'j.start':['Spela en dag som {0}','Play a day as {0}'],'j.cont':['Fortsätt dagen','Continue the day'],'j.ticket':['Hur var din dag?','How was your day?'],'j.showMap':['Visa på kartan','Show on the map'],
- 'j.need':['Du behöver','You need'],
+
  'j.pol':['Polisutbildningen har egen antagning. Betygen gör dig behörig, sen avgör tester och intervjuer.','Police education has its own admission. Grades make you eligible; then tests and interviews decide.'],
  'j.grades':['Betygskoll (demo)','Grades check (demo)'],'j.mv':['Ditt meritvärde','Your merit value'],'j.mvN':['Max är 22,5 (20 från betygen plus upp till 2,5 meritpoäng). Gränserna är påhittade exempel, inte riktiga siffror. Riktiga finns på antagning.se.','Max is 22.5 (20 from grades plus up to 2.5 merit points). The cut-offs are made-up examples, not real figures. Real ones are on antagning.se.'],
  'j.in':['In','In'],'j.polCut':['Polis: antagningen avgörs av tester och intervjuer, inte bara betyg.','Police: admission is decided by tests and interviews, not only grades.'],'j.below':['Under strecket? Kolla de gula andra-chans-hållplatserna: komvux, basår, högskoleprovet eller en annan linje in.','Below the line? Look at the yellow second-chance stops: komvux, a foundation year, the aptitude test or another line in.'],
@@ -99,10 +99,10 @@ const UI = {
  
  'loading':['Laddar kartan...','Loading the map...'],
  'j.ticketS':['klar','done'],'j.contS':['fortsätt','continue'],
- 'rp.t':['Vägar in','Ways in'],'rp.from':['Tiden räknas från när du börjar, efter gymnasiet.','The time counts from when you start, after upper secondary.'],'lk.are':['Passar dig som är','Suits you if you are'],'lk.like':['och gillar','and like'],'lk.you':['stämmer på dig','matches you'],'lk.go':['Gör Kompassen och se vad som stämmer på dig','Do the Compass and see what matches you'],
+'rp.from':['Tiden räknas från när du börjar, efter gymnasiet.','The time counts from when you start, after upper secondary.'],'lk.are':['Passar dig som är','Suits you if you are'],'lk.like':['och gillar','and like'],'lk.you':['stämmer på dig','matches you'],'lk.go':['Gör Kompassen och se vad som stämmer på dig','Do the Compass and see what matches you'],
  
  'rp.ca':['ca {0} år','about {0} yrs'],
- 'rp.ty_study':['Plugga','Study'],'rp.ty_work':['Jobba','Work'],
+
  'pv.t':['Samma utbildning, andra dörrar','Same training, other doors'],'pv.l':['En bonus: om du pluggar {0} kan du också bli...','A bonus: if you study {0}, you could also become...'],'pv.e0':['Inget extra','Nothing extra'],'pv.e1':['Lite extra','A little extra'],'pv.e2':['Påbyggnad','Further study'],'pv.e3':['Jobba först','Work first'],'pv.s0':['Du kan söka direkt','You can apply right away'],'pv.s1':['En kurs, ett certifikat eller liknande','A course, a certificate or similar'],'pv.s3':['Några års erfarenhet','A few years of experience'],'pv.s2':['En utbildning till','More education'],
  'br.t':['Olika sorters ingenjörer','Different kinds of engineer'],'br.l':['Ingenjör är inte ett jobb utan många. Samma start (matte och fysik) men väldigt olika vardagar. Tre av dem kan du spela.','Engineer isn\'t one job but many. The same start (maths and physics), but very different days. You can play three of them.'],'br.play':['Spela en dag','Play a day'],'br.read':['Läs mer','Read more'],
 };
@@ -188,11 +188,10 @@ function confetti(host){
 const ic = (k, c) => A.icon(k, c);
 const sec = j => N.sectors[j.sec];
 const thumb = (id, cls) => { const j = ALL[id] || DJ(id), s = sec(j); return '<span class="th' + (cls ? ' ' + cls : '') + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + A.job(j.art, j.sec) + '</span>'; };
-// The job outlook (content/world/outlook.json): a chip, and a fact box on the job page. No rating = no chip.
+// The job outlook (content/world/outlook.json): a chip, and a box on the job page (js/jobtop.js). No rating = no chip.
 const OUTIC = {stora:'sun', medelstora:'cloud', 'små':'crowded'};
 const outWhen = () => { const r = N.outlook.round.split('-'); return t('m.' + r[1]) + ' ' + r[0]; };
 const fcChip = j => j.outlook ? '<span class="chip fc" title="' + esc(t('j.fcN', outWhen())) + '">' + A.fc[OUTIC[j.outlook.o]] + t('fc.' + j.outlook.o) + '</span>' : '';
-const outFact = j => '<div class="fact f4">' + ic('chart') + '<b>' + t('j.out') + '</b>' + (j.outlook ? t('fc.' + j.outlook.o) + '<small>' + t('j.f.' + j.outlook.f) + '</small><small>' + t('j.outS', [outWhen(), esc(j.yb.join(', '))]) + '</small>' : '<small>' + t('j.outNo') + '</small>') + '</div>';
 const gemChip = () => '<span class="chip gem">' + ic('star') + t('j.gem') + '</span>';
 function jcard(id){
   const j = ALL[id], anchor = !!N.jobs[id];
@@ -252,41 +251,23 @@ function likes(j){
 /* job */
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
-  let back = '<a class="back" href="' + FAMAT + '">' + ic('back') + t('back.map') + '</a>', hero = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
+  let back = '<a class="back" href="' + FAMAT + '">' + ic('back') + t('back.map') + '</a>', hero = '', extra = '', piv = '', nbs = '';
   hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(tx(j.t)) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : tx(dj.t)) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
     else { const d = S.days[id]; hero += '<div class="cta"><a class="btn big yel" href="#day-' + id + '">' + ic('play') + (d && d.done ? t('j.ticket') : d && d.i ? t('j.cont') : t('j.start', esc(asJob(j)))) + '</a></div>'; } }
   hero += '</div></section>';
-  facts += '<div class="facts">';
-  if(anchor) facts += '<div class="fact f1">' + ic('chart') + '<b>' + t('j.pay') + '</b>' + esc(tx(j.pay)) + '<small>' + t('j.payN') + '</small></div><div class="fact f2">' + ic('clock') + '<b>' + t('j.hours') + '</b>' + esc(tx(j.hours)) + '</div><div class="fact f3">' + ic('doc') + '<b>' + t('j.need') + '</b>' + esc(tx(j.req)) + '</div>';
-  else { facts += '<div class="fact f1">' + ic('next') + '<b>' + t('j.way') + '</b>' + esc(tx(j.route)) + '</div>'; if(j.p) facts += '<div class="fact f2">' + ic('play') + '<b>' + t('j.close') + '</b><a href="#job-' + j.p + '">' + esc(tx(N.jobs[j.p].t)) + '</a>, ' + t('j.closeP') + '</div>'; }
-  facts += outFact(j) + '</div>';
   if(anchor){
     if(j.perk) extra += perkHTML(j.perk);
     if(id === 'ingenjor') extra += branchHTML();
     if(j.grow) extra += growHTML(j.grow);
-    routes = routesHTML(j);
     if(j.piv) piv = pivHTML(j);
     nbs = nextHTML(id);
   }
-  const st = LK.style ? LK.style('jobb') : '', v = (LK.version ? LK.version('jobb') : 1) + st;
-  if(window.jobVer && window.jobVer.has(v)) return '<div' + (st ? ' class="' + (/[bd]/.test(st) ? 'jx ' : st === 'g' ? 'jx-e ' : '') + 'jx-' + st + '" data-sec="' + j.sec + '" style="--sc:' + s.c + ';--sd:' + s.d + '"' : '') + '>' + back + hero + likes(j) + window.jobVer.view(v, id, {S, N, ALL, LANG, t, tx, esc, ic, yrs, outWhen, sun: o => A.fc[OUTIC[o.o]]}) + extra + piv + nbs + note + '</div>';
-  const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
-  return back + hero + likes(j) + facts + extra + getin + routes + piv + nbs + note;
+  const mid = window.jobVer.view(LK.version ? LK.version('jobb') : 1, id, {S, N, ALL, LANG, t, tx, esc, ic, yrs, outWhen, sun: o => A.fc[OUTIC[o.o]]});
+  return '<div class="jp" data-sec="' + j.sec + '" style="--sc:' + s.c + ';--sd:' + s.d + '">' + back + hero + likes(j) + mid + extra + piv + nbs + '</div>';
 }
-/* ---------- ways in (routes): university and / or vocational, one card each: how long, a bar, and the steps ---------- */
 const yrs = y => (LANG === 'sv' ? String(y).replace('.', ',') : String(y));
-function routesHTML(j){
-  const total = r => r.stops[r.stops.length - 1].y, maxT = Math.max(...j.routes.map(total), 3), used = new Set();
-  let h = '<section class="sec rp"><h2 class="h2">' + t('rp.t') + '</h2>' + (j.routes.some(r => r.note === 'pol') ? '<p class="muted">' + t('j.pol') + '</p>' : '') + '<div class="rplist">';
-  h += j.routes.map(r => {
-    const st = r.stops, end = st.length - 1;
-    const bar = st.slice(0, end).map((x, i) => { used.add(x.ty); return '<i class="' + x.ty + '" style="width:' + ((st[i + 1].y - x.y) / maxT * 100).toFixed(1) + '%"></i>'; }).join('');
-    return '<article class="rpr"><header><b>' + esc(tx(N.routeTypes[r.k].n)) + '</b><span>' + t('rp.ca', yrs(total(r))) + '</span></header><div class="rpbar" aria-hidden="true">' + bar + '</div><ol>' + st.map((x, i) => '<li class="' + (i === end ? 'dest' : x.ty) + '">' + esc(tx(x.l)) + '</li>').join('') + '</ol></article>';
-  }).join('');
-  return h + '</div><p class="rpleg">' + ['study', 'work'].filter(k => used.has(k)).map(k => '<span><i class="' + k + '"></i>' + t('rp.ty_' + k) + '</span>').join('') + '<span>' + t('rp.from') + '</span></p></section>';
-}
 
 /* ---------- next door to: similar jobs. A neighbour counts whichever of the two it is written on (its own first, at most 8);
    a job that is already under "same training, other doors" is left out, and so is the section when nothing is left ---------- */
@@ -805,26 +786,21 @@ document.addEventListener('click', e => {
 function reOver(){ const y = window.scrollY; $('#view').innerHTML = vOver(); window.scrollTo(0, y); }
 let OF = 'all', OS = 'fit';
 let OA = [], OG = 'fit'; // version 1: picked areas (none = all) and how the list is grouped (fit, area, edu)
-function ochips(id){
-  const j = ALL[id], dn = doneOf(id), rt = rateOf(id), sw = S.sw[id];
-  return [(sw === 1 ? '<span class="chip st y">' + ic('heart') + t('o.y') + '</span>' : sw === 0 ? '<span class="chip st n">' + ic('x') + t('o.n') + '</span>' : '<span class="chip st x">' + t('o.x') + '</span>'),
-    (dn ? '<span class="chip st d">' + ic('check') + t('o.day') + (rt ? ' · ' + '<span class="stars">' + '★'.repeat(rt) + '<span>' + '★'.repeat(5 - rt) + '</span></span>' : '') + '</span>' : S.seen[id] ? '<span class="chip st v">' + ic('eye') + t('o.seen') + '</span>' : ''),
-    (N.jobs[id] && !dn ? '<span class="chip play">' + ic('play') + t('j.play') + '</span>' : ''), (j.gem ? gemChip() : '')].join('');
-}
 function vTop1(){
   const ids = Object.keys(ALL), ev = evidence() >= 4, order = Object.keys(N.sectors);
   const swN = ids.filter(id => S.sw[id] != null).length, dN = Object.keys(N.days).filter(k => S.days[k] && S.days[k].done).length, vN = ids.filter(id => S.seen[id] || doneOf(id)).length;
   const vis = id => S.seen[id] || doneOf(id);
-  const F = {all:() => true, st:id => !!S.pin[id], ns:id => S.sw[id] == null, lk:id => S.sw[id] === 1, pa:id => S.sw[id] === 0, vi:id => vis(id), nv:id => !vis(id), pl:id => !!N.jobs[id]};
+  if(OF === 'ns') OF = 'all'; // only in version 0
+  const F = {all:() => true, st:id => !!S.pin[id], lk:id => S.sw[id] === 1, pa:id => S.sw[id] === 0, vi:id => vis(id), nv:id => !vis(id), pl:id => !!N.jobs[id]};
   const inA = id => !OA.length || OA.includes(ALL[id].sec);
   const list = ids.filter(id => (F[OF] || F.all)(id) && inA(id)).sort((a, b) => fit(b) - fit(a));
   let h = ptitle(t('o.t'), t('o.l'), altDots('top', 'nudots'));
   h += '<div class="ostats">' + t('o.stats', [swN, ids.length, dN, Object.keys(N.days).length, vN]) + '</div>';
-  h += '<div class="t1bar"><div class="chips">' + ['all', 'st', 'ns', 'lk', 'pa', 'vi', 'nv', 'pl'].map(k => '<button type="button" class="chip pk' + (OF === k ? ' on' : '') + '" data-of="' + k + '">' + (k === 'st' ? '★ ' + t('t1.st') : t('o.' + k)) + ' <small>' + ids.filter(id => F[k](id) && inA(id)).length + '</small></button>').join('') + '</div></div>';
+  h += '<div class="t1bar"><div class="chips">' + ['all', 'st', 'lk', 'pa', 'vi', 'nv', 'pl'].map(k => '<button type="button" class="chip pk' + (OF === k ? ' on' : '') + '" data-of="' + k + '">' + (k === 'st' ? '★ ' + t('t1.st') : t('o.' + k)) + ' <small>' + ids.filter(id => F[k](id) && inA(id)).length + '</small></button>').join('') + '</div></div>';
   h += '<div class="t1bar"><span class="lab">' + t('t1.areas') + '</span><div class="t1areas"><button type="button" data-oa=""' + (OA.length ? '' : ' aria-pressed="true"') + '>' + t('t1.allA') + '</button>' + order.map(sc => '<button type="button" data-oa="' + sc + '" aria-pressed="' + OA.includes(sc) + '" style="--sc:' + N.sectors[sc].c + '"><i></i>' + esc(tx(N.sectors[sc].n)) + '</button>').join('') + '</div></div>';
   h += '<div class="t1bar"><span class="lab">' + t('t1.sort') + '</span><div class="seg t1sort">' + [['fit', 't1.sFit'], ['area', 't1.sArea'], ['edu', 't1.sEdu']].map(x => '<button type="button" data-og="' + x[0] + '" aria-pressed="' + (OG === x[0]) + '">' + t(x[1]) + '</button>').join('') + '</div></div>';
   const row = (id, note) => { const j = ALL[id], f = Math.round(fit(id) * 100), s = N.sectors[j.sec];
-    return '<li class="t1row" style="--sc:' + s.c + '">' + pinBtn(id) + '<a class="orow" href="#job-' + id + '">' + thumb(id, 'xs') + '<span class="ot"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small>' + (note ? note(id) : '') + '<span class="chips">' + ochips(id) + '</span></span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '</span></a></li>'; };
+    return '<li class="t1row" style="--sc:' + s.c + '">' + pinBtn(id) + '<a class="orow" href="#job-' + id + '">' + thumb(id, 'xs') + '<span class="ot"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small>' + (note ? note(id) : '') + (j.gem ? '<span class="chips">' + gemChip() + '</span>' : '') + '</span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '</span></a></li>'; };
   const block = (title, sc, ids2, cls, note) => ids2.length ? '<section class="t1grp ' + (cls || '') + '"' + (sc ? ' style="--sc:' + N.sectors[sc].c + '"' : '') + '><h3 class="h4">' + title + ' <small>' + ids2.length + '</small></h3><ul class="t1list">' + ids2.map(id => row(id, note)).join('') + '</ul></section>' : '';
   h += '<p class="note">' + t('o.help') + '</p>';
   // your stars first (unless you are already looking at only them)

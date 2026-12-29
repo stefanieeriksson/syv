@@ -102,7 +102,7 @@ old way: they stay until she drops them, don't add new ones.
   are `WELLAB` in look.js; 2, the gull talking, was dropped). 3a/3b/3c: the one question as cards (plain, with the gull,
   a fanned hand). It shows on a first visit and when you
   click the "Truten.nu" wordmark (which no longer goes to Om mig).
-- The **job page** has one layout (the old 1, 29 Dec 2026; `nh.jobv` is retired). New versions of it get an address, like Yrkesfamiljer. Under the hero:
+- The **job page** has one look (`.jp` in `css/jobtop.css`, locked in 29 Dec 2026): white boxes on neutral grey, no outlines, the area's pure colour, black, yellow. New versions of it get an address, like Yrkesfamiljer. Under the hero:
   who it suits (`likes`: interests and work style as pills, green when it is a strong side of the player). Ways in: only university and / or
   vocational, kept simple (her wish): no komvux, foundation year, abroad or work-first routes.
   "Samma utbildning, andra dörrar" (`pivHTML`) is a row per level (`e` in `piv`): 0 nothing extra, 1 a little extra, 3 work first, 2 further study; empty
@@ -110,15 +110,11 @@ old way: they stay until she drops them, don't add new ones.
   "Grannar till" (`nextHTML`): neighbours from either side, at most 8, without the jobs already in the section above. One version
   (`js/nextdoor.js`, `css/nextdoor.css`, locked in 29 Dec 2026): what the jobs share is a filter above the rows, with "Any" on from the
   start, and each row says what there is more of. Tried and dropped: cards, tiles, shared pills in the rows, a street.
-  **Being tried** (`js/jobtop.js`, `css/jobtop.css`): the middle of the page, between the pills and "Samma utbildning": `/jobb/v2` two halves (the job, the way in),
-  `v4` rows like "Samma utbildning". Styles on trial for the layouts 1, 2 and 4 (`LOOK.style()`, `css/jobstyles.css`): `v1b`, `v2b`, `v4b`
-  poster (a slab in the area's pure colour, condensed type, black rules), `d` magazine (white, thin lines; she doesn't like it but wants to be able to see it), `e` the original shapes and typefaces in b's colours, no outlines,
-  `f` one white sheet over the colour field, in the site's typefaces (she doesn't find it grown up: keep it, but take nothing from it), `g` e with the original top
-  (a white card, the sticker on a colour panel to the left; her idea). Thrown out: `c` a dark album page, e with black outlines ("Mickey Mouse": no dark lines around everything,
-  not everything a pill, not everything bold), and the first try: pastel
-  tints of the area's colour as main colours. **No pastels as main colours: polished and sharp, for teenagers, not toddlers** (her words).
-  Dropped: `v3` steps along a line (she likes the timeline idea, but it was too crammed), `v5` questions, `v6` big figures. The top, the pills, "Samma utbildning" and
-  "Grannar till" stay as they are (her wish).
+  **Three layouts being compared** (`js/jobtop.js`) for the middle of the page, between the pills and "Samma utbildning": 1 boxes (the plain address), `/jobb/v2` two halves
+  (the job, the way in; both white, a black box was too dominant), `/jobb/v4` rows like "Samma utbildning". The rest of the page is the same in all three.
+  **What she wants from a design: polished and sharp, for teenagers, not toddlers.** Thrown out: pastel tints as main colours, dark lines around everything ("Mickey Mouse"),
+  a poster with condensed type, a dark album page, a white magazine, one white sheet over a colour field. Dropped layouts: `v3` steps along a line (she likes the timeline
+  idea, but it was too crammed), `v5` questions, `v6` big figures.
 - The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
   original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
   only show when ready, picked options stay lit, the answer notes keep the colour clicked; 3f: 3e with the board as a
@@ -141,7 +137,7 @@ old way: they stay until she drops them, don't add new ones.
   place around it, `v6` the same but it starts with a map of the areas (line width: how many job pairs link them). `v3`, a sticker wall, was
   dropped: the number stays free. No sideways scrolling on phones (her wish). `/familjer` and `v1`: the graph.
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
-  0 1 by the title (`nh.topv`, default 1: status filters, area toggles, sort by interest / area / education with group
+  0 1 by the title (`nh.topv`, default 1: status filters, area toggles, no status tags on the cards (too cluttered, her wish), sort by interest / area / education with group
   headings, and stars). Education uses each job's own `edu` (groups in `content/world/educations.json`), never `piv`: that one also holds jobs that need
   another training. Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
 - **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 5). 0: university only, as before (`js/gap.js`). 1: two tabs, University

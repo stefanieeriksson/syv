@@ -1,4 +1,4 @@
-/* css/jobtop.css: the middle of the job page, versions 2 and 4 (js/jobtop.js); styles on trial: css/jobstyles.css */
+/* css/jobtop.css: the job page: its look (.jp), and the middle of it (js/jobtop.js) in three layouts */
 /* the pieces they share */
 .jv p{margin:0}.jv h3{display:flex;align-items:center;gap:8px;margin:0 0 6px;font:700 15px/1.2 'Bricolage Grotesque',sans-serif;color:var(--mute);letter-spacing:0}
 .jv .jv1{font-weight:600;font-size:16px;line-height:1.4}.jv .jvs{margin-top:4px;color:var(--mute);font-size:14.5px;line-height:1.4}
@@ -27,3 +27,29 @@
 .j4 header:has(>.ic){display:flex;align-items:flex-start;gap:10px;padding:18px;background:color-mix(in srgb,var(--sc) 12%,var(--card));color:var(--sd)}.j4 header>h3{margin:0;font-size:18px;color:inherit}.j4>section>div{padding:16px 20px}
 .j4 .jvways{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 28px}.j4in{max-width:640px}
 @media(max-width:700px){.j4>section{grid-template-columns:1fr}.j4 header:has(>.ic){padding:10px 16px}.j4>section>div{padding:12px 16px 16px}}
+
+/* ---------- the look of the whole page: white boxes on neutral grey, no outlines, the area's pure colour, black, yellow ---------- */
+.jp{--bg:#ececee;--card:#fff;--card2:#f4f4f5;--ink:#000;--mute:#55555a;--line:#e2e2e5;--shade:transparent;--acc:#000;--blue:#000;--on:#000;color:#000}
+.jp:is([data-sec=teknik],[data-sec=trygg],[data-sec=forsk]){--on:#fff}
+.jp::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--bg)}
+.jp .h2{color:#000}.jp .sec{margin-top:44px}.jp .jv{margin-top:20px}.jp .th{box-shadow:none}
+/* the top: a white card, the sticker on the area's colour to the left, the title in that colour */
+.jp .jhero{padding:0;gap:0;align-items:stretch;border:0;border-radius:18px;box-shadow:none;background:#fff;color:#000}.jp .jhero::before{display:none}
+.jp .jart{height:auto;min-height:190px;background:var(--sc)}.jp .jart svg{width:140px;height:140px;filter:none}.jp .jtxt{padding:22px 20px 24px}
+@media(min-width:720px){.jp .jhero{grid-template-columns:230px minmax(0,1fr)}.jp .jart svg{width:160px;height:160px}.jp .jtxt{padding:26px 28px 28px}}
+.jp .chip.sect{padding:5px 13px;border:0;background:var(--sc);color:var(--on);font-size:14.5px}.jp .jtitle{color:var(--sc);font-size:clamp(38px,4.8vw,56px);margin-top:8px}.jp .jsub{margin-top:6px}
+.jp .jhero .chips{align-items:center;gap:8px;margin-top:14px}.jp .jhero :is(.chip:not(.sect),.pinb){height:34px;margin:0;border:0;background:var(--card2);color:#000}.jp .jhero :is(.chip.gem,.pinb[aria-pressed=true]){background:var(--yel)}.jp .jhero .pinb:hover{background:#e4e4e7;transform:none}
+.jp .jhero .cta{margin-top:18px}.jp .jhero .btn{border:0;box-shadow:none;background:var(--card2)}.jp .jhero .btn.yel{background:var(--yel);color:#000}.jp .jhero .btn:hover{transform:none}.jp .jhero .btn.yel:hover{background:#ffd75e}
+.jp .lks{margin-top:18px;color:#000}.jp .lkp{padding:5px 12px;border:0;background:#fff}.jp .lkp.on{background:#0a7d4f;color:#fff}
+.jp :is(.j4,.pvrows,.nxl){border:0;border-radius:16px}.jp :where(.j1f,.j1in,.j1w>.jvways>li,.j2p){border:0;border-radius:16px;box-shadow:none;background:#fff}
+.jp .j1f:first-child{--ink:#fff;--mute:#c4c4c8;--line:#3a3a3d;--card:#000;background:#000;color:#fff}.jp .j1f:first-child :is(h3,a){color:#fff}
+.jp .jv h3{color:#000}.jp .jvways ol li::before{background:#000}.jp .jvways ol .dest::before{border-color:#000;background:#fff}.jp .jvpay dd{font-size:26px}
+.jp .jvm{background:#e2e2e5}.jp .jvm span{background:var(--sc)}.jp .jvm i{background:#000}.jp .jvm b{background:#000;color:#fff}.jp .jvm b::after{background:#000}.jp .btn.sm{border:0;background:#000;color:#fff;box-shadow:none}.jp .btn.sm:hover{background:#2b2b2b;transform:none}
+.jp .j1{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.jp .j1f{padding:18px 20px 20px}.jp .j1f h3 .ic{display:none}.jp .j1 .jvpay{display:grid;gap:8px}
+.jp .j1in{margin-top:12px;padding:clamp(18px,2.4vw,26px)}.jp .j1in .h2{margin-bottom:8px}.jp .jv>.j1h{margin:40px 0 12px}.jp .j1w>.jvways{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}.jp .j1w>.jvways>li{padding:18px 20px}
+.jp .j2{gap:12px}.jp .j2 .jvpay dd{font-size:30px}.jp .j4 header:has(>.ic){background:var(--card2);color:#000}.jp .j4 header>.ic{display:none}.jp .j4 header>h3{color:#000}
+.jp .pvrows header{background:var(--lc);color:#000}.jp .pvrows .pvl3 header{color:#fff}.jp .pvm{display:none}.jp .pvrows h3{margin-top:0}.jp .th.pvx{background:var(--card2);color:#000;box-shadow:none}
+.jp .nxf span{color:#000}.jp .nxf button{border:0;background:#fff}.jp .nxf button:hover{background:#dcdce0}.jp .nxf [aria-pressed=true]{background:#000}.jp .nxc i{background:var(--card2);color:#000}
+/* the extra boxes some jobs have */
+.jp .perk{border:0;border-radius:16px;background:#fff}.jp .perk .pk1>.ic{color:#000}
+.jp .pvperk{border:0;background:#fff}

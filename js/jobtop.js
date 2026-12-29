@@ -1,7 +1,6 @@
-// js/jobtop.js: window.jobVer: the middle of the job page (pay, hours, outlook, what you need, getting in, ways in) drawn other ways, each on its own address: /jobb/v2 and v4.
-/* v2 two halves (the job, the way in), v4 rows like "Samma utbildning, andra dörrar". With b, d, e, f or g after the number (v1b, v2f ...) the same layouts 1, 2 and 4 come in a
-   style on trial (css/jobstyles.css). Every other address: the boxes in app.js (vJob), which calls view(version, id, ctx). The top, the pills, "Samma utbildning"
-   and "Grannar till" have the same layout in all of them. Styles: css/jobtop.css. (v3 steps, v5 questions and v6 big figures were dropped 29 Dec 2026.) */
+// js/jobtop.js: window.jobVer: the middle of the job page: pay, hours, outlook, what you need, getting in, ways in.
+/* Three layouts: 1 boxes (the plain address), /jobb/v2 two halves (the job, the way in), /jobb/v4 rows like "Samma utbildning, andra dörrar".
+   app.js (vJob) calls view(version, id, ctx) and draws the rest. Styles: css/jobtop.css. (v3 steps, v5 questions and v6 big figures were dropped 29 Dec 2026.) */
 (function () {
   const STR = {
     job: ['Jobbet', 'The job'], way: ['Vägen in', 'The way in'], pay: ['Lön (ungefär)', 'Pay (approx.)'], hours: ['Arbetstider', 'Hours'], out: ['Jobbutsikter', 'Job outlook'], need: ['Du behöver', 'You need'], in: ['Komma in', 'Getting in'], ways: ['Vägar in', 'Ways in'],
@@ -63,17 +62,16 @@
     return '<div class="j4">' + (f.pay ? r('pay', 'chart', payB(f)) : '') + (f.hours ? r('hours', 'clock', two(f.hours)) : '') + r('out', 'user', outB(f) + near(f)) + r(f.route ? 'route' : 'ways', 'next', waysB(f)) + (f.need ? r('need', 'doc', needB(f)) : '') + (f.gi ? r('in', 'check', '<div class="j4in">' + inB(f) + '</div>') : '') + '</div>' + src(f);
   }
 
-  /* ---------- v1b, v1d, v1e, v1f, v1g: the layout of the normal page (boxes, getting in, ways in) with the pieces above, only in the styles on trial ---------- */
+  /* ---------- 1: boxes, getting in, ways in ---------- */
   function boxes(f) {
     const b = (k, ic, body) => '<section class="j1f"><h3>' + C.ic(ic) + s(k) + '</h3>' + body + '</section>';
     return '<div class="j1">' + (f.pay ? b('pay', 'chart', payB(f)) : '') + (f.hours ? b('hours', 'clock', two(f.hours)) : '') + (f.need ? b('need', 'doc', needB(f)) : '') + (f.route ? b('route', 'next', waysB(f)) : '') + b('out', 'user', outB(f) + near(f)) + '</div>' +
       (f.gi ? '<div class="j1in"><h2 class="h2">' + s('in') + '</h2>' + inB(f) + '</div>' : '') + (f.route ? '' : '<h2 class="h2 j1h">' + s('ways') + '</h2><div class="j1w">' + waysB(f) + '</div>') + src(f);
   }
 
-  const VIEW = { 2: halves, 4: rows }, view = v => VIEW[v] || VIEW[parseInt(v, 10)] || (/^1[bdefg]$/.test(v) ? boxes : null); // 2b is 2 in style b
-  const box = (v, id) => { const c = C.N.sectors[C.ALL[id].sec]; return '<section class="sec jv jv-' + v + '" id="jv" data-job="' + id + '" style="--sc:' + c.c + ';--sd:' + c.d + '">' + view(v)(facts(id)) + '</section>'; };
+  const VIEW = { 1: boxes, 2: halves, 4: rows };
+  const box = (v, id) => { const c = C.N.sectors[C.ALL[id].sec]; return '<section class="sec jv jv-' + v + '" id="jv" data-job="' + id + '" style="--sc:' + c.c + ';--sd:' + c.d + '">' + (VIEW[v] || boxes)(facts(id)) + '</section>'; };
   window.jobVer = {
-    has: v => !!view(v),
     view(v, id, ctx) {
       C = ctx; const G = window.gapApi;
       if (G) { G.ctx(C); if (!G.data()) G.load(() => { const b = document.getElementById('jv'); if (b && b.dataset.job === id && G.data()) b.outerHTML = box(v, id); }); } // the admission figures come a moment later

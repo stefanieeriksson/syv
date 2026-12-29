@@ -8,7 +8,7 @@ h1,h2,h3,h4,.h1,.h2,.h3,.h4,.disp{font-weight:700;letter-spacing:-.02em;line-hei
 .h1{font-size:clamp(30px,3.6vw,40px)}.h2{font-size:clamp(22px,2.4vw,28px)}.h3{font-size:20px}.h4{font-size:17px}
 .btn{font-weight:600;border-width:1.5px;min-height:44px}.btn.big{font-size:17px;min-height:50px}
 .chip,.pill{border-width:1px}
-.panel,.jc,.stc,.fact,.meter,.ch .fr,.rate,.mapwrap,.jhero,.kidc,.clue,.opt,.q,.tk,.hchip,.orow{border-width:1.5px}
+.panel,.jc,.stc,.meter,.ch .fr,.rate,.mapwrap,.jhero,.kidc,.clue,.opt,.q,.tk,.hchip,.orow{border-width:1.5px}
 /* header: gull, name, tabs, profile in one slim row */
 .top{background:var(--hb);border-bottom:3px solid var(--yel)}
 .trow{max-width:1440px;padding:6px 24px;gap:14px}
