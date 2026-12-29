@@ -214,7 +214,7 @@
   }).join('');
   const status = id => { const e = st.types[id]; if (!e || !e.on) return 'Each page as it is'; if (e.on === 'me') return 'Unified on Design me'; const x = varOf(id, e.on); return 'Unified on ' + (x ? x.page : e.on); };
 
-  const colourRow = (t, k) => '<div class="b-crow" data-k="' + k + '"><span>' + esc(lab(t, k)) + '</span><input class="bx" type="color" aria-label="' + esc(lab(t, k)) + '"><button type="button" class="b-t" data-none aria-pressed="false">None</button>' + (t.area && /^(pbg|pbd|bg|bd)$/.test(k) ? '<button type="button" class="b-t" data-area="area" aria-pressed="false">Area colour</button><button type="button" class="b-t" data-area="tint" aria-pressed="false">Light area</button>' : '') + '</div>';
+  const colourRow = (t, k) => '<div class="b-crow" data-k="' + k + '"><span>' + esc(lab(t, k)) + '</span><input class="bx" type="color" aria-label="' + esc(lab(t, k)) + '"><input class="bx b-hex" type="text" maxlength="7" spellcheck="false" autocomplete="off" aria-label="' + esc(lab(t, k)) + ', hex"><button type="button" class="b-t" data-none aria-pressed="false">None</button>' + (t.area && /^(pbg|pbd|bg|bd)$/.test(k) ? '<button type="button" class="b-t" data-area="area" aria-pressed="false">Area colour</button><button type="button" class="b-t" data-area="tint" aria-pressed="false">Light area</button>' : '') + '</div>';
   const numRow = (t, k) => '<div class="b-nrow" data-k="' + k + '"><span>' + esc(lab(t, k)) + '</span><input class="bx" type="range" min="0" max="' + (k === 'r' ? 24 : 6) + '" step="' + (k === 'r' ? 1 : 0.5) + '" aria-label="' + esc(lab(t, k)) + '"><output></output>' + (k === 'r' ? '<button type="button" class="b-t" data-round aria-pressed="false">Round</button>' : '') + '</div>';
 
   const fold = t => {
@@ -255,7 +255,10 @@
     const me = e.me || {};
     $$('.b-crow', f).forEach(row => {
       const k = row.dataset.k, v = me[k];
-      const inp = $('input', row); if (/^#[0-9a-f]{6}$/i.test(v || '')) inp.value = v;
+      const inp = $('input[type=color]', row), hx = $('.b-hex', row), isHex = /^#[0-9a-f]{6}$/i.test(v || '');
+      if (isHex) inp.value = v;
+      if (hx !== document.activeElement) { hx.value = isHex ? v : ''; hx.placeholder = v === 'transparent' ? 'none' : v === 'area' ? 'area' : v === 'tint' ? 'light area' : ''; }
+      hx.classList.remove('bad');
       row.classList.toggle('off', v === 'transparent' || v === 'area' || v === 'tint');
       $('[data-none]', row).setAttribute('aria-pressed', String(v === 'transparent'));
       $$('[data-area]', row).forEach(b => b.setAttribute('aria-pressed', String(v === b.dataset.area)));
@@ -329,8 +332,8 @@
     const row = ev.target.closest('.b-crow, .b-nrow');
     if (row && f) {
       const k = row.dataset.k, cur = (ent(id).me || {})[k];
-      if (ev.target.closest('[data-none]')) setMe(id, k, cur === 'transparent' ? ($('input', row).value || '#ffffff') : 'transparent');
-      else if (ev.target.closest('[data-area]')) { const a = ev.target.closest('[data-area]').dataset.area; setMe(id, k, cur === a ? ($('input', row).value || '#ffffff') : a); }
+      if (ev.target.closest('[data-none]')) setMe(id, k, cur === 'transparent' ? ($('input[type=color]', row).value || '#ffffff') : 'transparent');
+      else if (ev.target.closest('[data-area]')) { const a = ev.target.closest('[data-area]').dataset.area; setMe(id, k, cur === a ? ($('input[type=color]', row).value || '#ffffff') : a); }
       else if (ev.target.closest('[data-round]')) setMe(id, k, cur >= 999 ? 12 : 999);
       return;
     }
@@ -349,8 +352,16 @@
     if (!row || !f) return;
     const k = row.dataset.k;
     if (row.classList.contains('b-nrow')) setMe(f.dataset.t, k, +ev.target.value);
+    else if (ev.target.classList.contains('b-hex')) {
+      // Typed or pasted hex: #rgb or #rrggbb, with or without the #. Saved as soon as it is a whole colour.
+      const m = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(ev.target.value.trim());
+      ev.target.classList.toggle('bad', !m && ev.target.value.trim() !== '');
+      if (m) setMe(f.dataset.t, k, '#' + (m[1].length === 3 ? m[1].split('').map(c => c + c).join('') : m[1]).toLowerCase());
+    }
     else setMe(f.dataset.t, k, ev.target.value);
   });
+  document.addEventListener('focusout', ev => { if (ev.target.classList && ev.target.classList.contains('b-hex')) { const f = ev.target.closest('.b-f'); if (f) setTimeout(() => paintFold(f.dataset.t)); } });
+  document.addEventListener('focusin', ev => { if (ev.target.classList && ev.target.classList.contains('b-hex')) ev.target.select(); });
   $('#ifile').addEventListener('change', ev => { const file = ev.target.files[0]; if (!file) return; file.text().then(s => { $('#ijson').value = s; }); });
 
   const exportJSON = () => {

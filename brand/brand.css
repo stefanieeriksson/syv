@@ -93,6 +93,8 @@ body.brand{--k:#000;--m:#55555a;--g:#ececee;--g2:#f4f4f5;--y:#f5c842;margin:0;ba
 .b-crow input[type=color]::-webkit-color-swatch-wrapper{padding:0}.b-crow input[type=color]::-webkit-color-swatch{border:0;border-radius:6px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
 .b-crow input[type=color]::-moz-color-swatch{border:0;border-radius:6px}
 .b-crow.off input[type=color]{opacity:.3}
+.b-hex{width:86px;height:30px;padding:0 8px;border:0;border-radius:6px;background:#fff;color:var(--k);font:600 13.5px ui-monospace,Menlo,monospace;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.b-hex.bad{box-shadow:inset 0 0 0 2px #c62828}.b-crow.off .b-hex{opacity:.6}
 .b-nrow input[type=range]{flex:1;min-width:110px;height:30px;margin:0;accent-color:var(--k)}
 .b-nrow output{min-width:48px;font-weight:700;font-size:13.5px}
 .b-go{justify-self:start;margin-top:6px;min-height:40px;padding:7px 16px;border:0;border-radius:8px;background:var(--k);color:#fff;font:700 14.5px Figtree,sans-serif;cursor:pointer}
