@@ -25,7 +25,7 @@ css/                    Loaded in this order; later files win when two rules are
   overrides.css         Older overrides that must load last: what phase 2 could not merge into the files above
                         without changing how something looks (see its header). Phase 4 places them by hand.
   explore.css           The revamp's pages (and the job page's "getting in" box, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph with its areas.
-  nextdoor.css          The job page's neighbours, versions 2, 3 and 5 (js/nextdoor.js).
+  nextdoor.css          The job page's neighbours: the filter and the list (js/nextdoor.js).
   families.css          Yrkesfamiljer for phones, versions 2, 4, 5 and 6 (js/families.js).
   yh.css                The YH page (js/yh.js).
   welcome.css           The Settings menu (show/hide display alternatives), the round 1 2 3 pickers, and the welcome popup (four variants).
@@ -81,7 +81,7 @@ js/
                         3e step by step, 3f with the board as a profile). app.js draws 0 and hands over a ctx; the variants reuse app.js's buttons
                         (data-sc, data-h, data-fut, data-nus, #rescen), so saving and matching are the same in all of them.
                         nuAfter and nuSay are no-ops kept as hooks (the chat and the character card used them).
-  nextdoor.js           window.nextVer: the job page's "Grannar till", versions on their own address: /jobb/v2 tiles, v3 the same and more of, v5 the same as a filter.
+  nextdoor.js           window.nextDoor: the job page's "Grannar till": what the jobs share as a filter ("Any" clears it), rows with what there is more of.
   families.js           window.famVer: Yrkesfamiljer for phones, versions on their own address: /familjer/v2 areas that unfold,
                         v4 one job at a time, v5 a list of areas and a map of the one you pick, v6 the same with a map of the areas first. app.js hands over a ctx (famCtx) and draws the graph for v1.
   gap.js                window.gapView: Vägen dit: meritvärde and högskoleprov (saved in S.mv, S.hp) against real

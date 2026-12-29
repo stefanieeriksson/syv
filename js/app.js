@@ -289,10 +289,10 @@ function routesHTML(j){
 /* ---------- next door to: similar jobs. A neighbour counts whichever of the two it is written on (its own first, at most 8);
    a job that is already under "same training, other doors" is left out, and so is the section when nothing is left ---------- */
 function nextHTML(id){
-  const j = ALL[id], doors = new Set(j.piv ? j.piv.p.map(p => p.to) : []), v = LK.version ? LK.version('jobb') : 1;
+  const j = ALL[id], doors = new Set(j.piv ? j.piv.p.map(p => p.to) : []);
   const ids = [...new Set((j.nb || []).concat(Object.keys(ALL).filter(k => (ALL[k].nb || []).includes(id))))].filter(k => ALL[k] && !doors.has(k)).slice(0, 8);
   if(!ids.length) return '';
-  return '<section class="sec next"><h2 class="h2">' + t('j.nb', esc(tx(j.t))) + '</h2><p class="muted">' + t('j.nbL') + '</p>' + (window.nextVer && window.nextVer.has(v) ? window.nextVer.view(v, id, ids, {N, ALL, LANG, tx, esc, ic, thumb}) : '<div class="grid">' + ids.map(jcard).join('') + '</div><p class="note">' + t('j.fcN', outWhen()) + '</p>') + '</section>';
+  return '<section class="sec next"><h2 class="h2">' + t('j.nb', esc(tx(j.t))) + '</h2><p class="muted">' + t('j.nbL') + '</p>' + window.nextDoor(id, ids, {N, ALL, LANG, tx, esc, thumb}) + '</section>';
 }
 /* ---------- same training, other doors: a row per level, least extra first; levels without a job are left out ---------- */
 const PVL = [0, 1, 3, 2]; // 0 nothing extra, 1 a little extra, 3 work first, 2 further study
