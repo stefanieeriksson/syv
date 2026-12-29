@@ -1,12 +1,11 @@
 // js/nu.js: Kompass (route #nu) drawn as "your wall": answer on the left, a board on the right with a profile of you so far.
-// Versions by address: /nu/v3 the wall we had (was 3f), and three new stylings of it with the same layout and theme:
-// 3a a yellow board and the profession page's boxes, 3b a real notice board (green felt, paper, pins) in full colours,
-// 3c the page takes the colour of your strongest interest, as a profession page takes its area's colour.
-// 0 (the original) is in app.js, 0a 0b 0c are in js/nu0.js. Dropped: 1 Wrapped, 2 chat, 3a to 3e walls (the old ones), 4 characters.
-// app.js calls window.nuView(version, ctx) to draw it and window.nuAfter(version) when it is on the page. Every version uses the same
-// state and buttons as the original (data-sc answers the open situation, data-scq opens an earlier one, data-h toggles a hobby, data-lt a
-// topic, data-none says "none of these", data-fut / data-fv answer a "later on" question, data-nus opens a step, #rescen starts the
-// situations over), so app.js does all the saving and matching. window.nuKit: the helpers js/nu0.js shares.
+// Versions by address: /nu/v3 the wall (was 3f), and the same wall restyled, layout untouched (css/nu3.css): 3a the profession page's pinboard,
+// 3b black ink and a yellow highlighter, 3c the cork wall without the pastels. The restyles show line icons where 3 has emoji.
+// /nu/v999: an old try (the page in the colour of your strongest interest, css/nu999.css), kept only as a reference.
+// 0, 0a, 0b, 0c are drawn by app.js. app.js calls window.nuView(version, ctx) and window.nuAfter(version) when it is on the page.
+// Every version uses the same state and buttons as the original (data-sc answers the open situation, data-scq opens an earlier one, data-h toggles
+// a hobby, data-lt a topic, data-none says "none of these", data-fut / data-fv answer a "later on" question, data-nus opens a step, #rescen starts
+// the situations over), so app.js does all the saving and matching.
 (function () {
   const STR = {
     done: ['Klart! Det här är du:', 'Done! This is you:'],
@@ -71,7 +70,7 @@
   const chosenRows = () => futQs().map((q, k) => [k, futChosen(q)]).filter(x => x[1].length);
 
   /* ---------- 3: the wall we had ---------- */
-  function board3() {
+  function board3(re) {
     const { P, tot, any, order, mx } = profile();
     let h = '<h2>' + s('p_t') + '</h2>';
     if (!any) h += '<p class="v3pnone">' + s('p_start') + '</p>';
@@ -81,12 +80,12 @@
         + '<div class="v3leg">' + [0, 1, 2].map(j => '<span><i class="s' + j + '"></i>' + s('p_s' + j) + '</span>').join('') + '</div></div>';
     }
     const cur = topics().filter(x => (C.S.learn || []).includes(x.id)), rows = chosenRows();
-    if (cur.length) h += '<div class="v3pcard"><h3>' + s('w_cur') + '</h3><div class="v3cur">' + cur.map(x => '<span>' + x.e + ' ' + e(C.tx(x.n)) + '</span>').join('') + '</div></div>';
-    if (rows.length) h += '<div class="v3pcard"><h3>' + s('p_matter') + '</h3><ul class="v3matter">' + rows.map(x => '<li><span>' + FE[x[0]] + '</span><b>' + s(MK[x[0]]) + ':</b> ' + x[1].map(e).join(', ') + '</li>').join('') + '</ul></div>';
+    if (cur.length) h += '<div class="v3pcard"><h3>' + s('w_cur') + '</h3><div class="v3cur">' + cur.map(x => '<span>' + (re ? '' : x.e + ' ') + e(C.tx(x.n)) + '</span>').join('') + '</div></div>';
+    if (rows.length) h += '<div class="v3pcard"><h3>' + s('p_matter') + '</h3><ul class="v3matter">' + rows.map(x => '<li><span>' + (re ? C.ic(FI[x[0]]) : FE[x[0]]) + '</span><b>' + s(MK[x[0]]) + ':</b> ' + x[1].map(e).join(', ') + '</li>').join('') + '</ul></div>';
     return h;
   }
-  function wall3() {
-    const { S, N, all } = C, i = C.NUS, cur = C.cur;
+  function wall3(v) {
+    const { S, N, all } = C, i = C.NUS, cur = C.cur, re = v !== '3';
     const tabs = '<div class="v3tabs">' + C.steps.map((st, k) => reach(k) ? '<button type="button" data-nus="' + k + '"' + (k === i ? ' aria-current="step"' : '') + '><b>' + (k + 1) + '</b> ' + C.t(st[0]) + (st[2] ? ' ✓' : '') + '</button>' : '').join('') + '</div>';
     const GE = { screen: '📱', body: '⚽', people: '🤝', make: '🛠️', misc: '✨' };
     let work = '';
@@ -98,14 +97,15 @@
       } else work += '<div class="v3card"><span class="pin"></span><p>' + s('done') + '</p><button type="button" class="v3link" id="rescen">' + C.t('s.redo') + '</button></div>';
       work += '<div class="v3back">' + C.scBack('v3link') + '</div>';
     } else if (i === 1 || i === 2) {
-      const list = i === 1 ? groups().map(g => [GE[g.id] + ' ' + g.n, g.items]) : [[null, topics()]], P = picked(i), attr = i === 1 ? 'data-h' : 'data-lt';
+      const list = i === 1 ? groups().map(g => [(re ? '' : GE[g.id] + ' ') + g.n, g.items]) : [[null, topics()]], P = picked(i), attr = i === 1 ? 'data-h' : 'data-lt';
       work = '<p class="v3hint">' + s('w_pick') + '</p>' + (i === 2 ? '<p class="v3sub">' + C.t('nu.ltL') + '</p>' : '') + list.map(g => (g[0] ? '<h3 class="v3gh">' + e(g[0]) + '</h3>' : '') + '<div class="v3tray">' + g[1].map(x => '<button type="button" class="v3stk" ' + attr + '="' + x.id + '" aria-pressed="' + P.includes(x.id) + '">' + e(C.tx(x.n)) + '</button>').join('') + '</div>').join('');
       if (!P.length && !(S.none || {})[i === 1 ? 'hob' : 'learn']) work += '<div class="v3none"><button type="button" class="v3link" data-none="' + (i === 1 ? 'hob' : 'learn') + '">' + C.t('nu.none') + '</button></div>';
-    } else work = '<div class="v3cards">' + futQs().map((q, k) => '<div class="v3post p' + k + '"><span class="stamp">' + FE[k] + '</span><h3>' + e(q[1]) + '</h3><div class="v3opts">' + futOpts(q) + '</div></div>').join('') + '</div>';
-    return C.ptitle(C.t('nu.t'), C.t('nu.l')) + '<div class="nuv3">' + tabs + '<div class="v3grid"><section class="v3work">' + work + '<div class="v3nav">' + stepNav('v3btn', true) + '</div></section><section class="v3board">' + board3() + '</section></div></div>';
+    } else work = '<div class="v3cards">' + futQs().map((q, k) => '<div class="v3post p' + k + '"><span class="stamp">' + (re ? C.ic(FI[k]) : FE[k]) + '</span><h3>' + e(q[1]) + '</h3><div class="v3opts">' + futOpts(q) + '</div></div>').join('') + '</div>';
+    const page = C.ptitle(C.t('nu.t'), C.t('nu.l')) + '<div class="nuv3">' + tabs + '<div class="v3grid"><section class="v3work">' + work + '<div class="v3nav">' + stepNav('v3btn', true) + '</div></section><section class="v3board">' + board3(re) + '</section></div></div>';
+    return re ? '<div class="w3 w' + v + '">' + page + '</div>' : page;
   }
 
-  /* ---------- 3a 3b 3c: the same layout and theme, new styling (css/nu3.css) ---------- */
+  /* ---------- 999: an old try, kept as a reference (css/nu999.css) ---------- */
   const toggle = (attr, x, isOn, cls) => '<button type="button" class="' + cls + '" ' + attr + '="' + x.id + '" aria-pressed="' + isOn + '">' + C.ic(isOn ? 'check' : 'plus') + '<span>' + e(C.tx(x.n)) + '</span></button>';
   function boardK(v) {
     const { P, tot, any, order, mx } = profile(), a = order[0], b = order[1];
@@ -151,10 +151,9 @@
     return TG.map((g, i) => [g[0][L], g[1].map(id => T.find(x => x.id === id)).filter(Boolean).concat(i === TG.length - 1 ? T.filter(x => !known.includes(x.id)) : [])]);
   }
 
-  window.nuKit = { s, e, cap, tname, col, on, groups, topicGroups, picked, futQs, futOn, futChosen, stepNav, toggle, TYPES, FI };
   window.nuView = function (v, ctx) {
     C = ctx; L = ctx.LANG === 'en' ? 1 : 0;
-    return v[0] === '0' ? window.nu0View(v, ctx) : v === '3' ? wall3() : wallK(v);
+    return v === '999' ? wallK('3c') : wall3(v);
   };
 
   // The page is drawn again after each answer. So bars and switches still move: an element with data-an and --v starts from the value it had

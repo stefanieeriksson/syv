@@ -118,10 +118,14 @@ old way: they stay until she drops them, don't add new ones.
   a poster with condensed type, a dark album page, a white magazine, one white sheet over a colour field. Dropped layouts: `v3` steps along a line (she likes the timeline
   idea, but it was too crammed), `v5` questions, `v6` big figures.
 - The **Kompass page** (route `#nu`, was "Om mig") has versions by address, with letters (29 Dec 2026; `nh.nuv` is retired, no picker any more): `/nu/v0` (**the default**, also on the live
-  site) the step-by-step original in `app.js`; `/nu/v3` your wall with a board as a profile of you so far (the old 3f; `js/nu.js`, `css/nu.css`). **Being compared:**
-  the same wall and layout in three stylings (`js/nu.js`, `css/nu3.css`): `v3a` yellow board and flat colours, `v3b` a real notice board (green felt, pins, paper), `v3c` the page takes the colour
-  of the player's strongest interest; and new takes on 0 (`js/nu0.js`, `css/nu0.css`): `v0a` a profession page (hero with the gull, rows with coloured labels), `v0b` one question at a time on a full
-  colour stage, `v0c` a control panel (corners, switches, sliders, the mix as bars that move). **No checkboxes, no pastels** (her words: she hates checkboxes; 0 was bland and 3 too pastel).
+  site) the step-by-step original in `app.js`; `/nu/v3` your wall with a board as a profile of you so far (the old 3f; `js/nu.js`, `css/nu.css`). **Being compared** (redone 29 Dec 2026 after she rejected the first round; she judges them with
+  Gemini on: brand and feeling, taste and colour balance, cohesion, interaction, did what was asked, craft and details, real choice): `v3a` `v3b` `v3c` are 3's own
+  markup restyled, **layout untouched** (`.w3 .w3a` … in `css/nu3.css`): 3a the profession page's pinboard (grey pegboard, white cards, black pins, a thin coloured edge
+  on the notes), 3b black ink and a yellow highlighter (grey cork, yellow only on the step, headings and picks, interest colours only as dots), 3c 3 without the pastels
+  (the same cork and frame, everything pastel turned white, colour only in pins and bars). `v0a` `v0b` `v0c` are 0's own markup restyled (`.n0v .n0a` … in `css/nu0.css`):
+  only the pickers change, a picked option fills completely: 0a the profession page's sibling (grey pills, picked black, step colours only in the number squares), 0b calm and clear
+  (one white sheet, rows with thin lines, picked fills yellow), 0c soft and easy to press (big round options, picked fills the brand blue). `/nu/v999` is the first round's 3c, kept
+  only as a reference (`css/nu999.css`); she did not like it. **No checkboxes, no switches, no pastels; strong colour only as accents; neither garish nor drab** (her words).
   In the bars, where the points come from shows as solid / slanted / upright lines, not as lighter shades. Dropped, the numbers stay free: 1, 2, 3d, 3e, 4 (an unknown letter
   falls back to its number). Finishing Kompass goes to Översikt.
   **Every version** has four steps: Hur tänker du? / Fritiden / **Nyfiken på** (topics the player likes learning about,

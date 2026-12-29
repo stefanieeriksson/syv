@@ -572,11 +572,11 @@ function vNu(){
   const ready = [n === all, S.hob.length > 0 || !!S.none.hob, S.learn.length > 0 || !!S.none.learn, true];
   if(NUS == null) NUS = !ready[0] ? 0 : !ready[1] ? 1 : !ready[2] ? 2 : 3;
   const steps = [['nu.sc', t('s.of', [n, all]), n === all], ['nu.hob', t('nu.hobN', S.hob.length), S.hob.length > 0], ['nu.lt', t('nu.hobN', S.learn.length), S.learn.length > 0], ['nu.fut', t('s.of', [fn, 5]), fn === 5]];
-  // Versions by address (/nu/v0, v0a, v0b, v0c, v3, v3a, v3b, v3c): 0 is the page below, the others are drawn by js/nu.js and js/nu0.js from the same state
-  // and the same buttons (data-sc, data-scq, data-h, data-lt, data-none, data-fut, data-nus), so answers and matching work
+  // Versions by address: /nu/v0 is the page below; v0a, v0b, v0c are the same page restyled (css/nu0.css, a wrapper class only); v3, v3a, v3b, v3c and v999
+  // are drawn by js/nu.js from the same state and the same buttons (data-sc, data-scq, data-h, data-lt, data-none, data-fut, data-nus), so answers and matching work
   // the same in every version.
   const nv = LK.nuv || '0';
-  if(nv !== '0' && window.nuView) return window.nuView(nv, {ptitle, S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, ready, n, all, W3, cur:curSc(), scDots, scBack, re:reNu, go:i => { NUS = i; reNu(); }});
+  if(nv[0] !== '0' && window.nuView) return window.nuView(nv, {ptitle, S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, ready, n, all, W3, cur:curSc(), scDots, scBack, re:reNu, go:i => { NUS = i; reNu(); }});
   let h = ptitle(t('nu.t'), t('nu.l'));
   h += '<ol class="nusteps">' + steps.map((x, i) => '<li><button type="button" data-nus="' + i + '"' + (NUS === i ? ' aria-current="step"' : '') + (x[2] ? ' class="done"' : '') + '><span class="nn">' + (x[2] ? ic('check') : i + 1) + '</span><span class="nt"><b>' + t(x[0]) + '</b><small>' + x[1] + '</small></span></button></li>').join('') + '</ol>';
   let main = '';
@@ -586,7 +586,7 @@ function vNu(){
   else main = '<p class="nul">' + t('nu.futL') + '</p><div class="nufut">' + futHTML() + '</div>';
   main += '<div class="nunav">' + (NUS > 0 ? '<button type="button" class="btn" data-nus="' + (NUS - 1) + '">' + ic('back') + t(steps[NUS - 1][0]) + '</button>' : '<span></span>') + (NUS < 3 ? '<button type="button" class="btn pri" data-nus="' + (NUS + 1) + '">' + t('nu.next' + (NUS + 1)) + '</button>' : '<a class="btn pri" href="#overview">' + t('nu.next') + '</a>') + '</div>';
   h += '<div class="nugrid"><section class="numain panel">' + main + '</section><aside class="nuside">' + nuSide() + '</aside></div>';
-  return h;
+  return nv === '0' ? h : '<div class="n0v n' + nv + '">' + h + '</div>';
 }
 // The side column: what the answers so far say (interest mix and the jobs it points to).
 function nuSide(){

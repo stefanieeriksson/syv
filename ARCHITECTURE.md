@@ -32,8 +32,9 @@ css/                    Loaded in this order; later files win when two rules are
   yh.css                The YH page (js/yh.js).
   welcome.css           The Settings menu (show/hide display alternatives), the round 1 2 3 pickers, and the welcome popup.
   nu.css                Kompass version 3 (/nu/v3, js/nu.js): your wall.
-  nu3.css               Kompass versions 3a, 3b, 3c (js/nu.js): the same wall in three new stylings.
-  nu0.css               Kompass versions 0a, 0b, 0c (js/nu0.js).
+  nu3.css               Kompass versions 3a, 3b, 3c: 3's wall restyled under a wrapper class, layout untouched.
+  nu0.css               Kompass versions 0a, 0b, 0c: 0 (app.js) restyled under a wrapper class; only the pickers change.
+  nu999.css             Kompass /nu/v999: an old try, kept only as a reference.
 review/                 The review page (/review): for us, laptop only, on the preview and locally, never in the live build (netlify.toml).
   index.html            Its shell. Loads js/content.js and none of the game's other scripts or styles.
   review.css            Its styles.
@@ -81,10 +82,9 @@ js/
     more.js             Seventeen more engines (check, body, rehab, floorplan, data, post, treaty, booking, teeth, threshold, gel, signal, curve, lens, source, ecg, register), added to window.GAMES (Dec 2026).
     games.js            window.GAMES: the original taster engines, their strings (STR) and helpers; GAMES._S is the string
                         lookup; drag and drop at the end.
-  nu.js                 window.nuView / nuAfter: Kompass (#nu) as your wall: versions 3, 3a, 3b, 3c by address. app.js draws 0 and hands over a ctx; every
-                        version reuses app.js's buttons (data-sc, data-h, data-fut, data-nus, #rescen), so saving and matching are the same.
-                        nuAfter lets bars and switches move from their old value; window.nuKit: helpers shared with nu0.js.
-  nu0.js                window.nu0View: Kompass versions 0a (a profession page), 0b (one question at a time, full colour), 0c (a control panel).
+  nu.js                 window.nuView / nuAfter: Kompass (#nu) as your wall: versions 3, 3a, 3b, 3c (3 restyled, icons instead of emoji) and 999 (an old try,
+                        kept as a reference). app.js draws 0, 0a, 0b, 0c and hands over a ctx; every version reuses app.js's buttons (data-sc, data-h, data-fut,
+                        data-nus, #rescen), so saving and matching are the same. nuAfter lets bars move from their old value.
   jobtop.js             window.jobVer: the middle of the job page (pay, hours, outlook, need, getting in, ways in) in three layouts: 4 rows (default), /jobb/v1 boxes, /jobb/v2 halves.
   summary.js            window.overSum: "Du, så här långt" at the top of Översikt 2 (/overview/v2): what the game knows about the player.
   nextdoor.js           window.nextDoor: the job page's "Grannar till": what the jobs share as a filter ("Any" clears it), rows with what there is more of.
