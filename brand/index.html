@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!-- brand/index.html: the brand board (/brand): one look per kind of element across the game, picked per browser. For us, not for players: only on the preview and locally. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand board · Truten.nu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!-- the game's own styles, in the game's order, so the samples look exactly as on the pages -->
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/header.css">
+<link rel="stylesheet" href="/css/shared.css">
+<link rel="stylesheet" href="/css/job.css">
+<link rel="stylesheet" href="/css/day.css">
+<link rel="stylesheet" href="/css/games.css">
+<link rel="stylesheet" href="/css/games2.css">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="stylesheet" href="/css/overrides.css">
+<link rel="stylesheet" href="/css/explore.css">
+<link rel="stylesheet" href="/css/nextdoor.css">
+<link rel="stylesheet" href="/css/jobtop.css">
+<link rel="stylesheet" href="/css/summary.css">
+<link rel="stylesheet" href="/css/families.css">
+<link rel="stylesheet" href="/css/yh.css">
+<link rel="stylesheet" href="/css/welcome.css">
+<link rel="stylesheet" href="/css/nu.css">
+<link rel="stylesheet" href="/css/nu3.css">
+<link rel="stylesheet" href="/css/nu0.css">
+<link rel="stylesheet" href="/css/nu999.css">
+<link rel="stylesheet" href="/css/nu0d.css">
+<link rel="stylesheet" href="/css/nu3d.css">
+<link rel="stylesheet" href="/brand/brand.css">
+<script src="/js/unify.js"></script>
+</head>
+<body class="brand">
+<header class="b-top">
+  <a class="b-sign" href="/overview/v1">Truten.nu</a>
+  <span class="b-name">Brand board</span>
+  <span class="b-count" id="count"></span>
+  <div class="b-act">
+    <button type="button" class="b-b" id="imp">Import JSON</button>
+    <button type="button" class="b-b" id="exp">Export JSON</button>
+    <button type="button" class="b-b" id="reset">Reset all</button>
+  </div>
+</header>
+<main class="b-main">
+  <section class="b-intro">
+    <h1>One look per element</h1>
+    <p>The same kind of element is drawn differently on different pages. Pick one look for it and the whole game uses that look: in this browser, on the preview, for you only. Sizes and text stay as each page has them.</p>
+    <p class="b-open">See it in the game: <a href="/overview/v1">Översikt</a> <a href="/nu/v0">Kompass 0</a> <a href="/nu/v3">Kompass 3</a> <a href="/familjer/v1">Job families</a> <a href="/#swipe">Swipe</a> <a href="/#job-sjukskot">Job page</a> <a href="/#day-sjukskot">Day</a> <a href="/vagen/v5">Vägen dit</a> <a href="/#pet">Your gull</a></p>
+    <p class="b-live" id="live" hidden>This is the live site: nothing picked here is used. Open the board on the preview.</p>
+  </section>
+  <div id="fmt"></div>
+  <div class="b-tools"><button type="button" class="b-l" id="all">Unfold all</button></div>
+  <div id="list"></div>
+</main>
+<dialog id="dlg" aria-labelledby="dlgh">
+  <h2 id="dlgh">Import JSON</h2>
+  <p>Paste the JSON, or choose a file. What it sets replaces what is set now; types it leaves out stay as they are.</p>
+  <textarea id="ijson" spellcheck="false" placeholder='{ "format": "truten-brand/1", "types": { ... } }'></textarea>
+  <input type="file" id="ifile" accept=".json,application/json">
+  <p id="imsg" role="status"></p>
+  <div class="b-dact"><button type="button" class="b-b" id="iclose">Cancel</button><button type="button" class="b-b go" id="igo">Import</button></div>
+</dialog>
+<div id="btoast" role="status" hidden></div>
+<style id="bme"></style>
+<script src="/brand/brand.js"></script>
+</body>
+</html>

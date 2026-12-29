@@ -37,6 +37,11 @@ css/                    Loaded in this order; later files win when two rules are
   nu999.css             Kompass /nu/v999: an old try, kept only as a reference.
   nu0d.css              Kompass 0d, 0e, 0f (js/nu0.js): the compass hexagon, the gull, and the three layouts (all scoped under .k0).
   nu3d.css              Kompass 3d, 3e, 3f: 3's wall restyled with the gull sticker and the compass; gallery, concrete and tape, felt.
+brand/                  The brand board (/brand): for us, on the preview and locally, never in the live build (netlify.toml). English only.
+  index.html            Its shell. Links the game's style files in the game's order (the samples are the game's own markup) and js/unify.js.
+  brand.css             Its own look: neutral grey, white panels, black text, yellow for what is unified.
+  brand.js              Every element type with each page's version as a sample (V), Design me (presets, corners, border, colours),
+                        unify on a page's look / Design me / none, Export and Import JSON (format shown on the page). Reads the looks from the samples.
 review/                 The review page (/review): for us, laptop only, on the preview and locally, never in the live build (netlify.toml).
   index.html            Its shell. Loads js/content.js and none of the game's other scripts or styles.
   review.css            Its styles.
@@ -69,6 +74,9 @@ content/                The game's content, as files anyone can edit (see docs/a
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
+  unify.js              window.UNIFY: the brand board's choices (nh.brand), one look per element type across the game, as generated CSS
+                        (TYPES: each type's selectors on every page). Preview and local only. Loaded in the <head> of index.html (not by boot.js)
+                        so a unified look is there from the first paint; updates live when /brand changes in another tab.
   look.js               window.LOOK: which version of a page the address asks for (/nu/v3a), the welcome screen's background (nh.wbg),
                         and whether their pickers show (nh.alts). Loaded first by boot.js so hidden pickers never flash.
   boot.js               Has js/look.js run, then js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
@@ -164,7 +172,7 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.wbg` (display alternatives, js/look.js; `nh.test`, `nh.nuv`, `nh.famv`, `nh.jobv`, `nh.skin`, `nh.topv`, `nh.wel` and `nh.wayv` are retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
+- **Settings:** `nh.lang` (sv/en); `nh.brand` (the brand board's choices, js/unify.js, preview only); `nh.alts`, `nh.wbg` (display alternatives, js/look.js; `nh.test`, `nh.nuv`, `nh.famv`, `nh.jobv`, `nh.skin`, `nh.topv`, `nh.wel` and `nh.wayv` are retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 
