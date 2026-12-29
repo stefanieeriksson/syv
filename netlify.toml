@@ -17,6 +17,10 @@
   to = "/index.html"
   status = 200
 [[redirects]]
+  from = "/nu/*"
+  to = "/index.html"
+  status = 200
+[[redirects]]
   from = "/vagen/*"
   to = "/index.html"
   status = 200

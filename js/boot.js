@@ -13,7 +13,8 @@
     'gap.js', // window.gapView: Vägen dit (grades against real admission cut-offs); app.js draws it
     'yh.js', // window.yhView: the YH programmes, a tab in Vägen dit (version 1)
     'way.js', // window.wayView: Vägen dit versions 1 to 3 (tabs, one list, entry requirements); app.js draws it
-    'nu.js', // window.nuView: the Kompass page's display alternatives 1–4 (Wrapped, chat, wall, character); app.js draws 0
+    'nu.js', // window.nuView: Kompass versions 3, 3a, 3b, 3c (your wall), and window.nuKit, helpers for nu0.js; app.js draws 0
+    'nu0.js', // window.nu0View: Kompass versions 0a, 0b, 0c (/nu/v0a ...); called by nu.js
     'summary.js', // window.overSum: "Du, så här långt" at the top of Översikt 2; app.js draws it
     'jobtop.js', // window.jobVer: the middle of the job page, three layouts (/jobb/v1, v2, v4; 4 is the default); app.js draws it
     'nextdoor.js', // window.nextDoor: the job page's neighbours, a filter and a list; app.js draws it

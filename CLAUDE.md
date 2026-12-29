@@ -92,16 +92,16 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 **New versions of a page get their own address, no picker** (her new way of working, 29 Dec 2026): `/<page>/v<number>`, for example
 `/familjer/v2`. `LOOK.version(page)` in `js/look.js` reads it (on the plain address and always on the live site: 1, or what `DEF` says), and
 `netlify.toml` sends the address to `index.html` (add a `[[redirects]]` for a new page, and the page in `tools/serve.sh`). **The address in the browser always names the page you are on and
-its version** (`/overview/v1`, `/familjer/v2`, `/jobb/v4`, `/vagen/v5`), never a #, also after clicking a link, so she only changes the digit (her wish; preview only, the live site keeps #). Read the place
-with `LOOK.hash()`, never `location.hash`. Each page remembers its version in the tab (`nh.ver`), and `/jobb/v2` typed over `/jobb/v4` shows the same job (`nh.at`). A new page with versions also goes in `pageOf` in look.js. Asset paths start with `/` because of this. The pickers below are the
+its version** (`/nu/v0`, `/overview/v1`, `/familjer/v2`, `/jobb/v4`, `/vagen/v5`), never a #, also after clicking a link, so she only changes the digit (her wish; preview only, the live site keeps #). Read the place
+with `LOOK.hash()`, never `location.hash`. Each page remembers its version in the tab (`nh.ver`), and `/jobb/v2` typed over `/jobb/v4` shows the same job (`nh.at`). A new page with versions also goes in `pageOf` in look.js. Kompass is the start page, so its address still gets the welcome screen on a first visit. Asset paths start with `/` because of this. The pickers below are the
 old way: they stay until she drops them, don't add new ones.
 
 **Display alternatives** are what we are trying out, each switched by small round pickers with no label but a hover name:
 **1 2 3 …** for something on one page. There is one look (the old A, 29 Dec 2026; B, C, D and `css/themes.css` are gone, `nh.skin` is retired).
 - The **welcome page** has one version (the old 3e, locked in 29 Dec 2026; `nh.wel` is retired): the gull on a yellow panel, one question, three answers as rows. It shows on
   a first visit and from Settings ("Visa välkomstskärmen"). The "Truten.nu" wordmark goes to Översikt.
-  **Being tried:** the colour behind the gull, 0 1 2 3 on the yellow panel itself (`nh.wbg`; she asked for a picker here because the welcome screen has no address):
-  0 yellow (default), 1 blue, 2 green, 3 blue with a yellow floor. It must work for the white grown gull and the brown young one, which first-time players see.
+  **Being tried:** the colour behind the gull, 0 to 6 on the panel itself (`nh.wbg`; she asked for a picker here because the welcome screen has no address):
+  0 yellow (default), 1 blue, 2 green, 3 blue with a yellow floor, 4 night, 5 night with a sand floor, 6 a bluer night with a blue floor. It must work for the white grown gull and the brown young one, which first-time players see.
 - **The way back from a job page** (`BACK` in app.js) is the page you came from: Översikt, Vägen dit, Kompass, Svep or Utforska, with that tab lit in the menu and the same scroll
   position. From job to job, and to a day and back, it stays the same.
 - The **job page** has one look (`.jp` in `css/jobtop.css`, locked in 29 Dec 2026): white boxes on neutral grey, no outlines, the area's pure colour, black, yellow. New versions of it get an address, like Yrkesfamiljer. Under the hero:
@@ -117,12 +117,13 @@ old way: they stay until she drops them, don't add new ones.
   **What she wants from a design: polished and sharp, for teenagers, not toddlers.** Thrown out: pastel tints as main colours, dark lines around everything ("Mickey Mouse"),
   a poster with condensed type, a dark album page, a white magazine, one white sheet over a colour field. Dropped layouts: `v3` steps along a line (she likes the timeline
   idea, but it was too crammed), `v5` questions, `v6` big figures.
-- The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
-  original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
-  only show when ready, picked options stay lit, the answer notes keep the colour clicked; 3f: 3e with the board as a
-  profile of you so far: the interest mix split by step, curious about, what matters, no jobs). A list whose first id is '0'
-  shows the ids themselves; a dropped version leaves a gap and nothing is renumbered (dropped: 1, 2, 3a–3c, 4a–4d; a saved
-  dropped one falls back, see `NUOLD` in look.js). Finishing Kompass goes to Översikt.
+- The **Kompass page** (route `#nu`, was "Om mig") has versions by address, with letters (29 Dec 2026; `nh.nuv` is retired, no picker any more): `/nu/v0` (**the default**, also on the live
+  site) the step-by-step original in `app.js`; `/nu/v3` your wall with a board as a profile of you so far (the old 3f; `js/nu.js`, `css/nu.css`). **Being compared:**
+  the same wall and layout in three stylings (`js/nu.js`, `css/nu3.css`): `v3a` yellow board and flat colours, `v3b` a real notice board (green felt, pins, paper), `v3c` the page takes the colour
+  of the player's strongest interest; and new takes on 0 (`js/nu0.js`, `css/nu0.css`): `v0a` a profession page (hero with the gull, rows with coloured labels), `v0b` one question at a time on a full
+  colour stage, `v0c` a control panel (corners, switches, sliders, the mix as bars that move). **No checkboxes, no pastels** (her words: she hates checkboxes; 0 was bland and 3 too pastel).
+  In the bars, where the points come from shows as solid / slanted / upright lines, not as lighter shades. Dropped, the numbers stay free: 1, 2, 3d, 3e, 4 (an unknown letter
+  falls back to its number). Finishing Kompass goes to Översikt.
   **Every version** has four steps: Hur tänker du? / Fritiden / **Nyfiken på** (topics the player likes learning about,
   `content/world/topics.json`, saved in `S.learn`; each topic has RIASEC letters that count in the match like hobbies,
   and `sec`, the job areas it points to, for Vägen dit later) / Sen då?. A step is ready with one pick or after "Inget av

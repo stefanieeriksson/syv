@@ -22,12 +22,12 @@ const asJob = j => LANG === 'en' ? (/^([AEIO]|HR)/.test(tx(j.t)) ? 'an ' : 'a ')
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
  'set':['Inställningar','Settings'],'set.welB':['Visa välkomstskärmen','Launch welcome screen'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','1 2 3 ... switch a single page. Hidden keeps what you picked.'],
- 'set.wbg':['Bakgrund bakom truten','Background behind the gull'],'wb.0':['Gul','Yellow'],'wb.1':['Blå','Blue'],'wb.2':['Grön','Green'],'wb.3':['Blå med gult golv','Blue with a yellow floor'],
+ 'set.wbg':['Bakgrund bakom truten','Background behind the gull'],'wb.0':['Gul','Yellow'],'wb.1':['Blå','Blue'],'wb.2':['Grön','Green'],'wb.3':['Blå med gult golv','Blue with a yellow floor'],'wb.4':['Natt','Night'],'wb.5':['Natt med sandgolv','Night with a sand floor'],'wb.6':['Blå natt med blått golv','Blue night with a blue floor'],
  'w.t':['Truten.nu','Truten.nu'],'w.skip':['Jag kikar runt själv','I will look around myself'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
  'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],'nav.rev':['Granska','Review'],
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep (Ja eller nej)','Swipe (Yes or no)'],'x.match':['Min matchning','My match'],
- 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.3e':['Din vägg, steg för steg','Your wall, step by step'],'nv.3f':['Din vägg som profil','Your wall as a profile'],
+ 'nu.t':['Kompass: du, just nu','Compass: you, right now'],
  'fam.tap':['Fäll ut ett eller två områden så zoomar kartan in.','Unfold one or two areas and the map zooms in.'],
  'fam.done':['Dagen är spelad','Day played'],'fam.todo':['Dag att spela','Day to play'],'fam.count':['{0} av {1} dagar spelade','{0} of {1} days played'],'fam.open':['Fäll ut alla','Unfold all'],'fam.fold':['Fäll ihop alla','Fold all'],
  'nav.top':['Översikt','Overview'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
@@ -572,13 +572,12 @@ function vNu(){
   const ready = [n === all, S.hob.length > 0 || !!S.none.hob, S.learn.length > 0 || !!S.none.learn, true];
   if(NUS == null) NUS = !ready[0] ? 0 : !ready[1] ? 1 : !ready[2] ? 2 : 3;
   const steps = [['nu.sc', t('s.of', [n, all]), n === all], ['nu.hob', t('nu.hobN', S.hob.length), S.hob.length > 0], ['nu.lt', t('nu.hobN', S.learn.length), S.learn.length > 0], ['nu.fut', t('s.of', [fn, 5]), fn === 5]];
-  const dots = altDots('nu', 'nudots');
-  // Display alternative (0 3d 3e 3f by the title): 0 is the page below, the walls are drawn by js/nu.js from the same state
+  // Versions by address (/nu/v0, v0a, v0b, v0c, v3, v3a, v3b, v3c): 0 is the page below, the others are drawn by js/nu.js and js/nu0.js from the same state
   // and the same buttons (data-sc, data-scq, data-h, data-lt, data-none, data-fut, data-nus), so answers and matching work
   // the same in every version.
   const nv = LK.nuv || '0';
-  if(nv !== '0' && window.nuView) return ptitle(t('nu.t'), t('nu.l'), dots) + window.nuView(nv, {S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, ready, n, all, W3, cur:curSc(), scDots, scBack, re:reNu, go:i => { NUS = i; reNu(); }});
-  let h = ptitle(t('nu.t'), t('nu.l'), dots);
+  if(nv !== '0' && window.nuView) return window.nuView(nv, {ptitle, S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, ready, n, all, W3, cur:curSc(), scDots, scBack, re:reNu, go:i => { NUS = i; reNu(); }});
+  let h = ptitle(t('nu.t'), t('nu.l'));
   h += '<ol class="nusteps">' + steps.map((x, i) => '<li><button type="button" data-nus="' + i + '"' + (NUS === i ? ' aria-current="step"' : '') + (x[2] ? ' class="done"' : '') + '><span class="nn">' + (x[2] ? ic('check') : i + 1) + '</span><span class="nt"><b>' + t(x[0]) + '</b><small>' + x[1] + '</small></span></button></li>').join('') + '</ol>';
   let main = '';
   if(NUS === 0) main = '<p class="nul">' + t('nu.scL') + '</p>' + vScen(true);
@@ -879,7 +878,7 @@ const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentCol
 const LK = window.LOOK || {alts:false, setAlts(){}};
 /* ---------- display alternatives: small round pickers, 1 2 3 ..., for one page each.
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
-const ALTS = {nu:['nuvs', 'nuv', 'nv.', 'set.nu'], wbg:['wbgs', 'wbg', 'wb.', 'set.wbg']};
+const ALTS = {wbg:['wbgs', 'wbg', 'wb.', 'set.wbg']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
   return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
@@ -905,7 +904,6 @@ document.addEventListener('click', e => {
   const alt = e.target.closest('[data-alt]');
   if(alt){
     const kind = alt.dataset.alt, k = alt.dataset.k;
-    if(kind === 'nu'){ LK.setNuv(k); reNu(); }
     if(kind === 'wbg'){ LK.setWbg(k); alt.closest('.modal').dataset.wbg = k; alt.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === alt)); }
     return;
   }
@@ -953,7 +951,7 @@ function start(d){
   renderChrome();
   if(LK.onMove) LK.onMove(route); else window.addEventListener('hashchange', route);
   renderMini(); renderSide(); route();
-  if(LK.page){ /* a version's own address: straight to the page */ } else if(!S.wel) welcome(); else if(!S.name) nameModal();
+  if(LK.page && LK.page !== 'nu'){ /* a version's own address: straight to the page (Kompass is the start page, so a first visit still gets the welcome screen) */ } else if(!S.wel) welcome(); else if(!S.name) nameModal();
   try{ window.claude?.hot?.snapshot?.(() => ({S})); }catch(e){}
 }
 if(window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data ?? {});
