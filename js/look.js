@@ -22,7 +22,7 @@
   };
   const PREVIEW = /^(preview--|localhost$|127\.0\.0\.1$)/.test(location.hostname); // the preview site or a local copy, not the live site
   // A version of a page has its own address, /<page>/v<number> (/familjer/v2). Only on the preview and locally: the live site shows version 1.
-  const AT = PREVIEW && /^\/([a-z]+)(?:\/v(\d+)(b)?)?\/?$/.exec(location.pathname);
+  const AT = PREVIEW && /^\/([a-z]+)(?:\/v(\d+)([bcd])?)?\/?$/.exec(location.pathname);
   // On a version's address the # never shows (/jobb/v2, not /jobb/v2#job-lakare), so the number is quick to change. Links still use #:
   // take() moves it into the history entry, where back, forward and reload find it. The last job opened is kept too (nh.at),
   // so /jobb/v3 typed over /jobb/v2 shows the same job. Everywhere else the # stays in the address as usual.
@@ -40,7 +40,7 @@
     onBack(fn) { if (AT) window.addEventListener('popstate', () => { if (!location.hash) fn(); }); }, // back and forward give no hashchange when the # is hidden
     preview: PREVIEW,
     page: AT ? AT[1] : '', // the page the address names; opened when there is no #
-    lift(page) { return !!(AT && AT[1] === page && AT[3]); }, // /jobb/v2b: version 2 in the new style
+    style(page) { return AT && AT[1] === page && AT[3] || ''; }, // /jobb/v2b: version 2 in style b
     version(page) { return AT && AT[1] === page ? +(AT[2] || 1) : 1; },
     welcomes: WELCOMES,
     welLab: WELLAB,
@@ -60,5 +60,8 @@
     shownWelcome() { return L.welcome; }
   };
   window.LOOK = L;
+  // a style on trial brings its own stylesheet and typeface, only on its own address
+  const FONT = { b: 'Archivo:wdth,wght@62..125,400..900', c: 'Familjen+Grotesk:wght@400..700', d: 'Schibsted+Grotesk:wght@400..900' }, st = L.style('jobb');
+  if (st) ['/css/jobstyles.css', 'https://fonts.googleapis.com/css2?family=' + FONT[st] + '&display=swap'].forEach(h => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = h; document.head.append(l); });
   apply();
 })();

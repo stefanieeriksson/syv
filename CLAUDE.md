@@ -111,7 +111,9 @@ old way: they stay until she drops them, don't add new ones.
   (`js/nextdoor.js`, `css/nextdoor.css`, locked in 29 Dec 2026): what the jobs share is a filter above the rows, with "Any" on from the
   start, and each row says what there is more of. Tried and dropped: cards, tiles, shared pills in the rows, a street.
   **Being tried** (`js/jobtop.js`, `css/jobtop.css`): the middle of the page, between the pills and "Samma utbildning": `/jobb/v2` two halves (the job, the way in),
-  `v4` rows like "Samma utbildning". `v1b`, `v2b`, `v4b` (`LOOK.lift()`, `css/joblift.css`): the same layouts as 1, 2 and 4 in a new style, one style for all three.
+  `v4` rows like "Samma utbildning". Styles on trial for the layouts 1, 2 and 4 (`LOOK.style()`, `css/jobstyles.css`): `v1b`, `v2b`, `v4b`
+  poster (a slab in the area's pure colour, condensed type, black rules), `c` album page (dark), `d` magazine (white, thin lines). She threw out the first try: pastel
+  tints of the area's colour as main colours. **No pastels as main colours: polished and sharp, for teenagers, not toddlers** (her words).
   Dropped: `v3` steps along a line (she likes the timeline idea, but it was too crammed), `v5` questions, `v6` big figures. The top, the pills, "Samma utbildning" and
   "Grannar till" stay as they are (her wish).
 - The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step

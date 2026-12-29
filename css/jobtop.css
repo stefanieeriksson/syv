@@ -1,4 +1,4 @@
-/* css/jobtop.css: the middle of the job page, versions 2 and 4 (js/jobtop.js); their new style: css/joblift.css */
+/* css/jobtop.css: the middle of the job page, versions 2 and 4 (js/jobtop.js); styles on trial: css/jobstyles.css */
 /* the pieces they share */
 .jv p{margin:0}.jv h3{display:flex;align-items:center;gap:8px;margin:0 0 6px;font:700 15px/1.2 'Bricolage Grotesque',sans-serif;color:var(--mute);letter-spacing:0}
 .jv .jv1{font-weight:600;font-size:16px;line-height:1.4}.jv .jvs{margin-top:4px;color:var(--mute);font-size:14.5px;line-height:1.4}
