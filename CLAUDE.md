@@ -104,8 +104,9 @@ old way: they stay until she drops them, don't add new ones.
 - The **job page** has one layout (the old 1, 29 Dec 2026; `nh.jobv` is retired). New versions of it get an address, like Yrkesfamiljer. Under the hero:
   who it suits (`likes`: interests and work style as pills, green when it is a strong side of the player). Ways in: only university and / or
   vocational, kept simple (her wish): no komvux, foundation year, abroad or work-first routes.
-  **Being tried** for "Samma utbildning, andra dörrar" (`js/doors.js`, `css/doors.css`): `/jobb/v2#job-<id>` a row per level, `v3` rings, `v4` doors
-  that are more or less open. Levels (`e` in `piv`): 0 nothing extra, 1 a little extra, 3 work first, 2 further study.
+  "Samma utbildning, andra dörrar" (`pivHTML`) is a row per level (`e` in `piv`): 0 nothing extra, 1 a little extra, 3 work first, 2 further study; empty
+  levels are left out. The address for new versions of the job page is `/jobb/v<number>#job-<id>` (v2 to v4 were tried for this section: the rows won,
+  rings and doors were dropped, so the next one is v5).
 - The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
   original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
   only show when ready, picked options stay lit, the answer notes keep the colour clicked; 3f: 3e with the board as a
