@@ -1,0 +1,1337 @@
+{
+ "kind": "truten-review",
+ "version": 1,
+ "exported": "2026-12-29T00:02:28.000Z",
+ "jobs": {
+  "larare": {
+   "name": "Teacher",
+   "status": "todo",
+   "comment": "",
+   "at": "2026-12-28T23:15:56.292Z"
+  }
+ },
+ "pairs": {
+  "hr|larare": {
+   "name": "HR specialist + Teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "larare|spec": {
+   "name": "Teacher + Special needs educator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:19.145Z"
+  },
+  "larare|yrkeslar": {
+   "name": "Teacher + Vocational teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:19.986Z"
+  },
+  "larare|syv": {
+   "name": "Teacher + Career counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:21.169Z"
+  },
+  "fritids|larare": {
+   "name": "After-school teacher + Teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:22.801Z"
+  },
+  "larare|utredare": {
+   "name": "Teacher + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:28.369Z"
+  },
+  "ingenjor|larare": {
+   "name": "Engineer + Teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:36.186Z"
+  },
+  "barnskot|larare": {
+   "name": "Childcare worker + Teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:37.585Z"
+  },
+  "grundlar|larare": {
+   "name": "Primary school teacher + Teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:38.117Z"
+  },
+  "affjur|jurist": {
+   "name": "Business lawyer + Lawyer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:46.170Z"
+  },
+  "affjur|skatt": {
+   "name": "Business lawyer + Tax adviser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:46.950Z"
+  },
+  "affjur|inkop": {
+   "name": "Business lawyer + Purchaser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:52.634Z"
+  },
+  "affjur|ekonom": {
+   "name": "Business lawyer + Finance professional",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:54.399Z"
+  },
+  "affjur|revisor": {
+   "name": "Business lawyer + Accountant",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:17:56.082Z"
+  },
+  "affsys|systemvet": {
+   "name": "Business systems consultant + Systems analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:21.950Z"
+  },
+  "affsys|ekonom": {
+   "name": "Business systems consultant + Finance professional",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:23.315Z"
+  },
+  "affsys|inkop": {
+   "name": "Business systems consultant + Purchaser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:24.449Z"
+  },
+  "affsys|projled": {
+   "name": "Business systems consultant + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:26.454Z"
+  },
+  "affsys|controller": {
+   "name": "Business systems consultant + Business controller",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:29.432Z"
+  },
+  "affsys|datasci": {
+   "name": "Business systems consultant + Data scientist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:33.564Z"
+  },
+  "affsys|butikschef": {
+   "name": "Business systems consultant + Store manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "ambulans|lakare": {
+   "name": "Ambulance nurse + Doctor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:51.813Z"
+  },
+  "ambulans|rontgen": {
+   "name": "Ambulance nurse + Radiography nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:52.295Z"
+  },
+  "ambulans|sjukskot": {
+   "name": "Ambulance nurse + Nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:18:52.778Z"
+  },
+  "ambulans|barnmorska": {
+   "name": "Ambulance nurse + Midwife",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "apotekare|molbio": {
+   "name": "Pharmacist + Molecular biologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:19:27.427Z"
+  },
+  "apotekare|receptarie": {
+   "name": "Pharmacist + Dispensing pharmacist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:19:29.143Z"
+  },
+  "apotekare|lakare": {
+   "name": "Pharmacist + Doctor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:19:30.544Z"
+  },
+  "apotekare|sjukskot": {
+   "name": "Pharmacist + Nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:19:35.242Z"
+  },
+  "apotekare|bma": {
+   "name": "Pharmacist + Biomedical lab scientist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:19:36.593Z"
+  },
+  "apotekare|tandlak": {
+   "name": "Pharmacist + Dentist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:19:38.159Z"
+  },
+  "apotekare|veterinar": {
+   "name": "Pharmacist + Vet",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:19:38.844Z"
+  },
+  "apotekare|optiker": {
+   "name": "Pharmacist + Optician",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:19:39.843Z"
+  },
+  "arbter|fysio": {
+   "name": "Occupational therapist + Physiotherapist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:20:11.780Z"
+  },
+  "arbter|sjukskot": {
+   "name": "Occupational therapist + Nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:20:12.323Z"
+  },
+  "arkitekt|trafik": {
+   "name": "Architect + Transport planner",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "arkitekt|ingenjor": {
+   "name": "Architect + Engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:00.015Z"
+  },
+  "arkitekt|landskap": {
+   "name": "Architect + Landscape architect",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:00.437Z"
+  },
+  "arkitekt|produktdes": {
+   "name": "Architect + Product designer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:01.853Z"
+  },
+  "arkitekt|lantmatare": {
+   "name": "Architect + Land surveyor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:02.318Z"
+  },
+  "audionom|lakare": {
+   "name": "Audiologist + Doctor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:09.820Z"
+  },
+  "audionom|optiker": {
+   "name": "Audiologist + Optician",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:11.551Z"
+  },
+  "automation|ingenjor": {
+   "name": "Automation technician + Engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:40.687Z"
+  },
+  "automation|elektriker": {
+   "name": "Automation technician + Electrician",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:41.532Z"
+  },
+  "barnmorska|sjukskot": {
+   "name": "Midwife + Nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:52.433Z"
+  },
+  "barnskot|fritids": {
+   "name": "Childcare worker + After-school teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:21:58.567Z"
+  },
+  "barnskot|spec": {
+   "name": "Childcare worker + Special needs educator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:02.082Z"
+  },
+  "barnskot|behandl": {
+   "name": "Childcare worker + Treatment worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:09.430Z"
+  },
+  "barnskot|forskolar": {
+   "name": "Childcare worker + Preschool teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:11.797Z"
+  },
+  "behandl|socionom": {
+   "name": "Treatment worker + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:17.630Z"
+  },
+  "beteende|ux": {
+   "name": "Behavioural scientist + UX researcher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:22.047Z"
+  },
+  "beteende|utredare": {
+   "name": "Behavioural scientist + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:25.529Z"
+  },
+  "beteende|folkh": {
+   "name": "Behavioural scientist + Public health specialist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:31.829Z"
+  },
+  "beteende|psykolog": {
+   "name": "Behavioural scientist + Psychologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:35.012Z"
+  },
+  "beteende|hr": {
+   "name": "Behavioural scientist + HR specialist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:38.628Z"
+  },
+  "beteende|syv": {
+   "name": "Behavioural scientist + Career counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:45.895Z"
+  },
+  "biblio|journalist": {
+   "name": "Librarian + Journalist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:51.499Z"
+  },
+  "biblio|grundlar": {
+   "name": "Librarian + Primary school teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:52.580Z"
+  },
+  "bma|lakare": {
+   "name": "Biomedical lab scientist + Doctor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:22:58.961Z"
+  },
+  "bma|rontgen": {
+   "name": "Biomedical lab scientist + Radiography nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:23:00.627Z"
+  },
+  "bma|molbio": {
+   "name": "Biomedical lab scientist + Molecular biologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:23:03.643Z"
+  },
+  "bma|vardadm": {
+   "name": "Biomedical lab scientist + Healthcare administrator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:23:07.378Z"
+  },
+  "bistand|socionom": {
+   "name": "Care needs assessor + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:23:11.594Z"
+  },
+  "bistand|handlagg": {
+   "name": "Care needs assessor + Case officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:23:13.193Z"
+  },
+  "bistand|kurator": {
+   "name": "Care needs assessor + School or hospital counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "bistand|falt": {
+   "name": "Care needs assessor + Street-level youth worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "brand|polis": {
+   "name": "Firefighter + Police officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "butikschef|inkop": {
+   "name": "Store manager + Purchaser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:23:59.090Z"
+  },
+  "butikschef|ekonom": {
+   "name": "Store manager + Finance professional",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:24:00.059Z"
+  },
+  "butikschef|kommunikator": {
+   "name": "Store manager + Communications officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "butikschef|hr": {
+   "name": "Store manager + HR specialist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "cad|ingenjor": {
+   "name": "CAD designer + Engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:25:21.634Z"
+  },
+  "controller|ekonom": {
+   "name": "Business controller + Finance professional",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:25:25.483Z"
+  },
+  "controller|projled": {
+   "name": "Business controller + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:25:29.398Z"
+  },
+  "controller|inkop": {
+   "name": "Business controller + Purchaser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:25:31.281Z"
+  },
+  "controller|skatt": {
+   "name": "Business controller + Tax adviser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:25:33.438Z"
+  },
+  "controller|revisor": {
+   "name": "Business controller + Accountant",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "datasci|ingenjor": {
+   "name": "Data scientist + Engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:26:14.651Z"
+  },
+  "datasci|systemvet": {
+   "name": "Data scientist + Systems analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:26:15.694Z"
+  },
+  "datasci|itforens": {
+   "name": "Data scientist + Digital forensics analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:26:19.528Z"
+  },
+  "datasci|ux": {
+   "name": "Data scientist + UX researcher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:26:20.195Z"
+  },
+  "datasci|utredare": {
+   "name": "Data scientist + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:26:34.180Z"
+  },
+  "datasci|trafik": {
+   "name": "Data scientist + Transport planner",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:26:35.262Z"
+  },
+  "datasci|kriminolog": {
+   "name": "Data scientist + Criminologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "datasci|molbio": {
+   "name": "Data scientist + Molecular biologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "datasci|speldes": {
+   "name": "Data scientist + Game designer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:05.955Z"
+  },
+  "dietist|tand": {
+   "name": "Dietitian + Dental hygienist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:11.959Z"
+  },
+  "dietist|fysio": {
+   "name": "Dietitian + Physiotherapist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:12.506Z"
+  },
+  "diplomat|journalist": {
+   "name": "Diplomat + Journalist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:15.426Z"
+  },
+  "diplomat|euhandl": {
+   "name": "Diplomat + EU project officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:16.190Z"
+  },
+  "diplomat|utredare": {
+   "name": "Diplomat + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:18.874Z"
+  },
+  "diplomat|sida": {
+   "name": "Diplomat + Aid programme officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:19.822Z"
+  },
+  "diplomat|jurist": {
+   "name": "Diplomat + Lawyer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:21.960Z"
+  },
+  "diplomat|tolk": {
+   "name": "Diplomat + Interpreter",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:22.472Z"
+  },
+  "djur|veterinar": {
+   "name": "Animal keeper + Vet",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:30.658Z"
+  },
+  "drift|ingenjor": {
+   "name": "Operations technician + Engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:35.523Z"
+  },
+  "drift|sjoing": {
+   "name": "Operations technician + Marine engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:36.188Z"
+  },
+  "drift|elektriker": {
+   "name": "Operations technician + Electrician",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:36.841Z"
+  },
+  "ekonom|revisor": {
+   "name": "Finance professional + Accountant",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:41.592Z"
+  },
+  "ekonom|inkop": {
+   "name": "Finance professional + Purchaser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:43.939Z"
+  },
+  "ekonom|lon": {
+   "name": "Finance professional + Payroll specialist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:44.789Z"
+  },
+  "ekonom|handlagg": {
+   "name": "Finance professional + Case officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:48.606Z"
+  },
+  "ekonom|projled": {
+   "name": "Finance professional + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:53.571Z"
+  },
+  "ekonom|skatt": {
+   "name": "Finance professional + Tax adviser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:27:55.287Z"
+  },
+  "elektriker|vind": {
+   "name": "Electrician + Wind turbine technician",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:28:04.022Z"
+  },
+  "elektriker|ingenjor": {
+   "name": "Electrician + Engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:28:05.953Z"
+  },
+  "elektriker|yrkeslar": {
+   "name": "Electrician + Vocational teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:28:06.886Z"
+  },
+  "elektriker|projled": {
+   "name": "Electrician + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "euhandl|utredare": {
+   "name": "EU project officer + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:28:27.519Z"
+  },
+  "euhandl|sida": {
+   "name": "EU project officer + Aid programme officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:28:29.471Z"
+  },
+  "euhandl|handlagg": {
+   "name": "EU project officer + Case officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:28:30.336Z"
+  },
+  "euhandl|projled": {
+   "name": "EU project officer + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "event|projled": {
+   "name": "Event coordinator + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:28:49.700Z"
+  },
+  "event|kommunikator": {
+   "name": "Event coordinator + Communications officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:28:50.698Z"
+  },
+  "folkh|tand": {
+   "name": "Public health specialist + Dental hygienist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "folkh|sida": {
+   "name": "Public health specialist + Aid programme officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:29:22.960Z"
+  },
+  "fysio|tand": {
+   "name": "Physiotherapist + Dental hygienist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:29:34.914Z"
+  },
+  "fysio|lakare": {
+   "name": "Physiotherapist + Doctor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:29:36.798Z"
+  },
+  "fysio|sjukskot": {
+   "name": "Physiotherapist + Nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:29:37.531Z"
+  },
+  "fysio|tandlak": {
+   "name": "Physiotherapist + Dentist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:29:40.014Z"
+  },
+  "falt|socionom": {
+   "name": "Street-level youth worker + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:29:43.031Z"
+  },
+  "falt|kurator": {
+   "name": "Street-level youth worker + School or hospital counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "forskolar|grundlar": {
+   "name": "Preschool teacher + Primary school teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:12.728Z"
+  },
+  "forskolar|fritids": {
+   "name": "Preschool teacher + After-school teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:17.261Z"
+  },
+  "forskolar|spec": {
+   "name": "Preschool teacher + Special needs educator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:18.327Z"
+  },
+  "fritids|grundlar": {
+   "name": "After-school teacher + Primary school teacher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:22.645Z"
+  },
+  "grundlar|spec": {
+   "name": "Primary school teacher + Special needs educator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:26.061Z"
+  },
+  "grundlar|syv": {
+   "name": "Primary school teacher + Career counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:28.559Z"
+  },
+  "handlagg|jurist": {
+   "name": "Case officer + Lawyer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:35.680Z"
+  },
+  "handlagg|utredare": {
+   "name": "Case officer + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:38.291Z"
+  },
+  "handlagg|socionom": {
+   "name": "Case officer + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:42.025Z"
+  },
+  "handlagg|hr": {
+   "name": "Case officer + HR specialist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:52.742Z"
+  },
+  "handlagg|vardadm": {
+   "name": "Case officer + Healthcare administrator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:30:55.374Z"
+  },
+  "handlagg|sida": {
+   "name": "Case officer + Aid programme officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "hr|socionom": {
+   "name": "HR specialist + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "hr|jurist": {
+   "name": "HR specialist + Lawyer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:31:35.413Z"
+  },
+  "hr|lon": {
+   "name": "HR specialist + Payroll specialist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:31:39.521Z"
+  },
+  "hr|psykolog": {
+   "name": "HR specialist + Psychologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:31:41.855Z"
+  },
+  "hr|utredare": {
+   "name": "HR specialist + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:31:45.171Z"
+  },
+  "hr|syv": {
+   "name": "HR specialist + Career counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:31:50.587Z"
+  },
+  "hr|kommunikator": {
+   "name": "HR specialist + Communications officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:31:55.953Z"
+  },
+  "ingenjor|kvalitet": {
+   "name": "Engineer + Quality technician",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:32:01.004Z"
+  },
+  "ingenjor|sjoing": {
+   "name": "Engineer + Marine engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:32:05.270Z"
+  },
+  "ingenjor|projled": {
+   "name": "Engineer + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:32:06.054Z"
+  },
+  "ingenjor|inkop": {
+   "name": "Engineer + Purchaser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:32:10.570Z"
+  },
+  "ingenjor|trafik": {
+   "name": "Engineer + Transport planner",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:32:15.018Z"
+  },
+  "ingenjor|systemvet": {
+   "name": "Engineer + Systems analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:32:15.617Z"
+  },
+  "ingenjor|molbio": {
+   "name": "Engineer + Molecular biologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:32:19.301Z"
+  },
+  "ingenjor|lantmatare": {
+   "name": "Engineer + Land surveyor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:32:21.969Z"
+  },
+  "ingenjor|medtek": {
+   "name": "Engineer + Medical device engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "ingenjor|produktdes": {
+   "name": "Engineer + Product designer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "ingenjor|itforens": {
+   "name": "Engineer + Digital forensics analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "ingenjor|speldes": {
+   "name": "Engineer + Game designer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "inkop|jurist": {
+   "name": "Purchaser + Lawyer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:33:05.582Z"
+  },
+  "inkop|projled": {
+   "name": "Purchaser + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:33:09.331Z"
+  },
+  "systemvet|ux": {
+   "name": "Systems analyst + UX researcher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:33:17.397Z"
+  },
+  "itforens|systemvet": {
+   "name": "Digital forensics analyst + Systems analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:33:19.346Z"
+  },
+  "projled|systemvet": {
+   "name": "Project manager + Systems analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:33:26.014Z"
+  },
+  "systemvet|vardadm": {
+   "name": "Systems analyst + Healthcare administrator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "speldes|systemvet": {
+   "name": "Game designer + Systems analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:33:54.339Z"
+  },
+  "itforens|polis": {
+   "name": "Digital forensics analyst + Police officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:33:57.828Z"
+  },
+  "itforens|kriminolog": {
+   "name": "Digital forensics analyst + Criminologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:33:59.912Z"
+  },
+  "itforens|jurist": {
+   "name": "Digital forensics analyst + Lawyer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:34:01.295Z"
+  },
+  "journalist|kommunikator": {
+   "name": "Journalist + Communications officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:34:06.910Z"
+  },
+  "journalist|utredare": {
+   "name": "Journalist + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:34:08.794Z"
+  },
+  "journalist|kriminolog": {
+   "name": "Journalist + Criminologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:34:32.624Z"
+  },
+  "jurist|tolk": {
+   "name": "Lawyer + Interpreter",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:34:37.627Z"
+  },
+  "jurist|utredare": {
+   "name": "Lawyer + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:34:38.525Z"
+  },
+  "event|kock": {
+   "name": "Event coordinator + Chef",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "kommunikator|ux": {
+   "name": "Communications officer + UX researcher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:32.526Z"
+  },
+  "kommunikator|projled": {
+   "name": "Communications officer + Project manager",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:36.135Z"
+  },
+  "kommunikator|speldes": {
+   "name": "Communications officer + Game designer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:38.619Z"
+  },
+  "kriminaltek|polis": {
+   "name": "Crime scene investigator + Police officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:47.554Z"
+  },
+  "kriminaltek|kriminolog": {
+   "name": "Crime scene investigator + Criminologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:48.235Z"
+  },
+  "kriminalvard|socionom": {
+   "name": "Prison and probation officer + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:51.752Z"
+  },
+  "kriminalvard|polis": {
+   "name": "Prison and probation officer + Police officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:52.099Z"
+  },
+  "kriminalvard|kriminolog": {
+   "name": "Prison and probation officer + Criminologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:53.002Z"
+  },
+  "kriminolog|utredare": {
+   "name": "Criminologist + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:35:57.036Z"
+  },
+  "kriminolog|polis": {
+   "name": "Criminologist + Police officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:00.534Z"
+  },
+  "kriminolog|socionom": {
+   "name": "Criminologist + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:02.083Z"
+  },
+  "kurator|socionom": {
+   "name": "School or hospital counsellor + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:06.353Z"
+  },
+  "kurator|syv": {
+   "name": "School or hospital counsellor + Career counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:10.233Z"
+  },
+  "kurator|psykolog": {
+   "name": "School or hospital counsellor + Psychologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:13.099Z"
+  },
+  "landskap|trafik": {
+   "name": "Landscape architect + Transport planner",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:17.201Z"
+  },
+  "lantmatare|trafik": {
+   "name": "Land surveyor + Transport planner",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:20.300Z"
+  },
+  "lots|sjoing": {
+   "name": "Maritime pilot + Marine engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:25.332Z"
+  },
+  "lakare|rontgen": {
+   "name": "Doctor + Radiography nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:31.485Z"
+  },
+  "lakare|medtek": {
+   "name": "Doctor + Medical device engineer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "lakare|molbio": {
+   "name": "Doctor + Molecular biologist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:36:59.574Z"
+  },
+  "lakare|sjukskot": {
+   "name": "Doctor + Nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "lakare|tandlak": {
+   "name": "Doctor + Dentist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:37:13.987Z"
+  },
+  "lakare|veterinar": {
+   "name": "Doctor + Vet",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:37:14.628Z"
+  },
+  "lakare|vardadm": {
+   "name": "Doctor + Healthcare administrator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:37:17.594Z"
+  },
+  "lakare|optiker": {
+   "name": "Doctor + Optician",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "lon|skatt": {
+   "name": "Payroll specialist + Tax adviser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:37:38.766Z"
+  },
+  "medtek|rontgen": {
+   "name": "Medical device engineer + Radiography nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:37:43.495Z"
+  },
+  "molbio|veterinar": {
+   "name": "Molecular biologist + Vet",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "optiker|tandlak": {
+   "name": "Optician + Dentist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:38:07.710Z"
+  },
+  "optiker|sjukskot": {
+   "name": "Optician + Nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:38:09.341Z"
+  },
+  "polis|tull": {
+   "name": "Police officer + Customs officer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "polis|utredare": {
+   "name": "Police officer + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:38:30.233Z"
+  },
+  "sida|socionom": {
+   "name": "Aid programme officer + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:38:43.073Z"
+  },
+  "sida|utredare": {
+   "name": "Aid programme officer + Policy analyst",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:38:43.803Z"
+  },
+  "projled|trafik": {
+   "name": "Project manager + Transport planner",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:38:51.589Z"
+  },
+  "psykolog|syv": {
+   "name": "Psychologist + Career counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:38:58.025Z"
+  },
+  "psykolog|socionom": {
+   "name": "Psychologist + Social worker",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:38:58.722Z"
+  },
+  "revisor|skatt": {
+   "name": "Accountant + Tax adviser",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:02.088Z"
+  },
+  "rontgen|sjukskot": {
+   "name": "Radiography nurse + Nurse",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:06.390Z"
+  },
+  "rontgen|tandlak": {
+   "name": "Radiography nurse + Dentist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:09.153Z"
+  },
+  "sjukskot|tand": {
+   "name": "Nurse + Dental hygienist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:14.170Z"
+  },
+  "sjukskot|vardadm": {
+   "name": "Nurse + Healthcare administrator",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:22.469Z"
+  },
+  "sjoing|vind": {
+   "name": "Marine engineer + Wind turbine technician",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:25.253Z"
+  },
+  "socionom|syv": {
+   "name": "Social worker + Career counsellor",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:40.168Z"
+  },
+  "speldes|ux": {
+   "name": "Game designer + UX researcher",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:44.267Z"
+  },
+  "speldes|spelljud": {
+   "name": "Game designer + Game sound designer",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:45.999Z"
+  },
+  "tand|tandlak": {
+   "name": "Dental hygienist + Dentist",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:53.585Z"
+  },
+  "tandlak|veterinar": {
+   "name": "Dentist + Vet",
+   "status": "ok",
+   "comment": "",
+   "at": "2026-12-28T23:39:59.299Z"
+  }
+ },
+ "links": {
+  "nb:brand>polis": {
+   "name": "Firefighter > Police officer",
+   "action": "keep",
+   "type": "nb",
+   "from": "brand",
+   "to": "polis",
+   "note": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  },
+  "nb:kock>event": {
+   "name": "Chef > Event coordinator",
+   "action": "keep",
+   "type": "nb",
+   "from": "kock",
+   "to": "event",
+   "note": "",
+   "at": "2026-12-29T00:02:28.000Z"
+  }
+ }
+}

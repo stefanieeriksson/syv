@@ -1,6 +1,7 @@
 // review/review.js: the review page (/review): every profession with its facts, and every relation between them, with a status and a comment on each.
 /* Reads the same content/ files as the game (js/content.js) and changes none of them. What you write is saved in this
-   browser (nh.review) and moves between people as one JSON file (Export / Import). The file holds only what was touched:
+   browser (nh.review) and moves between people as one JSON file (Export / Import). review/reviewed.json is the review so far, in
+   the same format: it comes with the site and is combined with the browser's on every visit, the newest entry wins. The file holds only what was touched:
      jobs:  {jobId: {status, comment, at}}
      pairs: {"idA|idB": {status, comment, at}}            two linked jobs, ids in alphabetical order
      links: {key: {action, type, from, to, note, at}}     action: add, remove, change, or keep (an edit that was undone)
@@ -351,13 +352,18 @@
   }
   const size = r => Object.keys(r.jobs).length + Object.keys(r.pairs).length + Object.keys(r.links).length;
   const same = (a, b) => ['status', 'comment', 'action', 'type', 'from', 'to', 'note'].every(k => (a[k] || '') === (b[k] || ''));
+  // puts another review into this one: the newest entry stays; returns how many differed
+  function combine(o) {
+    let diff = 0;
+    ['jobs', 'pairs', 'links'].forEach(s => Object.keys(o[s]).forEach(k => { const m = R[s][k], y = o[s][k]; if (m && !same(m, y)) diff++; if (!m || y.at > m.at) R[s][k] = y; }));
+    return diff;
+  }
   function importText(txt) {
     let x; try { x = JSON.parse(txt); } catch (e) { toast('That file is not JSON. Nothing was imported.'); return; }
     if (!x || x.kind !== KIND) { toast('That file was not exported from this page. Nothing was imported.'); return; }
     const c = clean(x), take = how => {
-      store.set(KEY + '.prev', R); let diff = 0;
-      if (how === 'replace') R = c.o;
-      else ['jobs', 'pairs', 'links'].forEach(s => Object.keys(c.o[s]).forEach(k => { const m = R[s][k], y = c.o[s][k]; if (m && !same(m, y)) diff++; if (!m || y.at > m.at) R[s][k] = y; }));
+      store.set(KEY + '.prev', JSON.parse(JSON.stringify(R))); let diff = 0;
+      if (how === 'replace') R = c.o; else diff = combine(c.o);
       save(); derive(); draw(true);
       toast('Imported ' + size(c.o) + ' entries.' + (diff ? ' You both had ' + diff + ' of them, with different answers: the newest was kept.' : '') + (c.skipped ? ' ' + c.skipped + ' could not be read and were skipped.' : ''), true);
     };
@@ -367,8 +373,10 @@
 
   /* ---------- start ---------- */
   const read = p => fetch('/content/' + p).then(r => { if (!r.ok) throw new Error('content/' + p + ': ' + r.status); return p.endsWith('.json') ? r.json() : r.text(); });
-  Promise.all([window.NH_CONTENT.build(read), read('admissions/programs.json'), read('admissions/yh.json')]).then(r => {
+  Promise.all([window.NH_CONTENT.build(read), read('admissions/programs.json'), read('admissions/yh.json'),
+    fetch('/review/reviewed.json').then(r => { if (!r.ok) throw new Error('reviewed.json: ' + r.status); return r.json(); })]).then(r => {
     N = r[0].NS; ST = r[0].stickers; R = Object.assign(empty(), store.get(KEY, empty()));
-    P.cols = P.cols.filter(c => COLS[c]); build(r[1].p, r[2].p); draw();
+    P.cols = P.cols.filter(c => COLS[c]); build(r[1].p, r[2].p);
+    combine(clean(r[3]).o); save(); derive(); draw(); // what is reviewed and done so far comes with the site; anything newer in this browser stays
   }).catch(e => { console.error(e); $('#view').innerHTML = '<p class="load">Could not load the content: ' + esc(e.message) + '</p>'; });
 })();

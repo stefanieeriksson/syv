@@ -33,6 +33,7 @@ css/                    Loaded in this order; later files win when two rules are
 review/                 The review page (/review): for us, laptop only, on the preview and locally, never in the live build (netlify.toml).
   index.html            Its shell. Loads js/content.js and none of the game's other scripts or styles.
   review.css            Its styles.
+  reviewed.json         The review so far (same format as an export). Update it when her changes have been made.
   review.js             Filters are toggles, several at a time, never dropdowns. Professions with their facts, and their relations by job, as a table and as a matrix; a status and
                         a comment on each; relations can be added, changed and removed. Changes no content: it is saved in
                         the browser (nh.review, view settings in nh.review.view) and exported / imported as one JSON file. graph() repeats
