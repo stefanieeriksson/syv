@@ -4,9 +4,9 @@
 // nh.wbg (the colour behind the gull on the welcome screen). What is picked always applies; hiding the pickers keeps it.
 // (nh.test, the old Test mode switch, nh.famv, the Yrkesfamiljer version, nh.jobv, the job page layout, nh.topv, the Översikt version, nh.wel, the welcome page, nh.wayv, the Vägen dit version, nh.nuv, the Kompass version, and nh.skin, the look, are retired: nothing reads them.)
 (function () {
-  // Kompass (/nu): 0 the step-by-step original, 3 your wall with a profile; 0a 0b 0c restyle 0, 3a 3b 3c restyle 3; 999 an old try, kept only as a reference.
-  // Dropped, the numbers stay free: 1, 2, 3d, 3e, 4.
-  const NUVS = ['0', '0a', '0b', '0c', '3', '3a', '3b', '3c', '999'];
+  // Kompass (/nu): 0 the step-by-step original, 3 your wall with a profile; 0a 0b 0c restyle 0, 0d 0e 0f new takes on 0 (js/nu0.js), 3a to 3f restyle 3; 999 an old try, kept only as a reference.
+  // Dropped, the numbers stay free: 1, 2, 4.
+  const NUVS = ['0', '0a', '0b', '0c', '0d', '0e', '0f', '3', '3a', '3b', '3c', '3d', '3e', '3f', '999'];
   // behind the gull on the welcome screen (css/welcome.css): 0 yellow, 3 blue with a yellow floor, 4 night, 5 blue night with a sand floor, 6 blue night with a blue floor. Dropped, the numbers stay free: 1, 2
   const WBGS = ['0', '3', '4', '5', '6'];
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };

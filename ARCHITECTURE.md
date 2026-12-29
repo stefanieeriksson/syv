@@ -35,6 +35,8 @@ css/                    Loaded in this order; later files win when two rules are
   nu3.css               Kompass versions 3a, 3b, 3c: 3's wall restyled under a wrapper class, layout untouched.
   nu0.css               Kompass versions 0a, 0b, 0c: 0 (app.js) restyled under a wrapper class; only the pickers change.
   nu999.css             Kompass /nu/v999: an old try, kept only as a reference.
+  nu0d.css              Kompass 0d, 0e, 0f (js/nu0.js): the compass hexagon, the gull, and the three layouts (all scoped under .k0).
+  nu3d.css              Kompass 3d, 3e, 3f: 3's wall restyled with the gull sticker and the compass; gallery, concrete and tape, felt.
 review/                 The review page (/review): for us, laptop only, on the preview and locally, never in the live build (netlify.toml).
   index.html            Its shell. Loads js/content.js and none of the game's other scripts or styles.
   review.css            Its styles.
@@ -85,6 +87,7 @@ js/
   nu.js                 window.nuView / nuAfter: Kompass (#nu) as your wall: versions 3, 3a, 3b, 3c (3 restyled, icons instead of emoji) and 999 (an old try,
                         kept as a reference). app.js draws 0, 0a, 0b, 0c and hands over a ctx; every version reuses app.js's buttons (data-sc, data-h, data-fut,
                         data-nus, #rescen), so saving and matching are the same. nuAfter lets bars move from their old value.
+  nu0.js                window.nu0View / nu0Hex: Kompass 0d, 0e, 0f, new takes on 0 with the compass hexagon and the gull; nu0Hex draws the compass for 3d to 3f.
   jobtop.js             window.jobVer: the middle of the job page (pay, hours, outlook, need, getting in, ways in) in three layouts: 4 rows (default), /jobb/v1 boxes, /jobb/v2 halves.
   summary.js            window.overSum: "Du, så här långt" at the top of Översikt 2 (/overview/v2): what the game knows about the player.
   nextdoor.js           window.nextDoor: the job page's "Grannar till": what the jobs share as a filter ("Any" clears it), rows with what there is more of.

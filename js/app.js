@@ -572,11 +572,11 @@ function vNu(){
   const ready = [n === all, S.hob.length > 0 || !!S.none.hob, S.learn.length > 0 || !!S.none.learn, true];
   if(NUS == null) NUS = !ready[0] ? 0 : !ready[1] ? 1 : !ready[2] ? 2 : 3;
   const steps = [['nu.sc', t('s.of', [n, all]), n === all], ['nu.hob', t('nu.hobN', S.hob.length), S.hob.length > 0], ['nu.lt', t('nu.hobN', S.learn.length), S.learn.length > 0], ['nu.fut', t('s.of', [fn, 5]), fn === 5]];
-  // Versions by address: /nu/v0 is the page below; v0a, v0b, v0c are the same page restyled (css/nu0.css, a wrapper class only); v3, v3a, v3b, v3c and v999
+  // Versions by address: /nu/v0 is the page below; v0a, v0b, v0c are the same page restyled (css/nu0.css, a wrapper class only); v0d, v0e, v0f are new takes (js/nu0.js); v3, v3a, v3b, v3c and v999
   // are drawn by js/nu.js from the same state and the same buttons (data-sc, data-scq, data-h, data-lt, data-none, data-fut, data-nus), so answers and matching work
   // the same in every version.
   const nv = LK.nuv || '0';
-  if(nv[0] !== '0' && window.nuView) return window.nuView(nv, {ptitle, S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, ready, n, all, W3, cur:curSc(), scDots, scBack, re:reNu, go:i => { NUS = i; reNu(); }});
+  if((nv[0] !== '0' || /^0[d-f]$/.test(nv)) && window.nuView) return window.nuView(nv, {ptitle, S, N, t, tx, esc, ic, thumb, ALL, fit, topJobs, evidence, futN, FUT, gullSVG, lvl, LANG, NUS, steps, ready, n, all, W3, cur:curSc(), scDots, scBack, re:reNu, go:i => { NUS = i; reNu(); }});
   let h = ptitle(t('nu.t'), t('nu.l'));
   h += '<ol class="nusteps">' + steps.map((x, i) => '<li><button type="button" data-nus="' + i + '"' + (NUS === i ? ' aria-current="step"' : '') + (x[2] ? ' class="done"' : '') + '><span class="nn">' + (x[2] ? ic('check') : i + 1) + '</span><span class="nt"><b>' + t(x[0]) + '</b><small>' + x[1] + '</small></span></button></li>').join('') + '</ol>';
   let main = '';

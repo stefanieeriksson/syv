@@ -1,8 +1,9 @@
 // js/nu.js: Kompass (route #nu) drawn as "your wall": answer on the left, a board on the right with a profile of you so far.
 // Versions by address: /nu/v3 the wall (was 3f), and the same wall restyled, layout untouched (css/nu3.css): 3a the profession page's pinboard,
-// 3b black ink and a yellow highlighter, 3c the cork wall without the pastels. The restyles show line icons where 3 has emoji.
+// 3b black ink and a yellow highlighter, 3c the cork wall without the pastels; 3d a gallery wall, 3e concrete and tape, 3f acoustic felt (css/nu3d.css),
+// these three with the brand signature: the gull as a sticker on the board and the compass hexagon by the interest mix. The restyles show line icons where 3 has emoji.
 // /nu/v999: an old try (the page in the colour of your strongest interest, css/nu999.css), kept only as a reference.
-// 0, 0a, 0b, 0c are drawn by app.js. app.js calls window.nuView(version, ctx) and window.nuAfter(version) when it is on the page.
+// 0, 0a, 0b, 0c are drawn by app.js; 0d, 0e, 0f by js/nu0.js (through window.nuView). app.js calls window.nuView(version, ctx) and window.nuAfter(version) when it is on the page.
 // Every version uses the same state and buttons as the original (data-sc answers the open situation, data-scq opens an earlier one, data-h toggles
 // a hobby, data-lt a topic, data-none says "none of these", data-fut / data-fv answer a "later on" question, data-nus opens a step, #rescen starts
 // the situations over), so app.js does all the saving and matching.
@@ -70,12 +71,12 @@
   const chosenRows = () => futQs().map((q, k) => [k, futChosen(q)]).filter(x => x[1].length);
 
   /* ---------- 3: the wall we had ---------- */
-  function board3(re) {
+  function board3(re, sig) {
     const { P, tot, any, order, mx } = profile();
-    let h = '<h2>' + s('p_t') + '</h2>';
+    let h = (sig ? '<div class="v3gull">' + C.gullSVG(any ? 'happy' : 'think') + '</div>' : '') + '<h2>' + s('p_t') + '</h2>';
     if (!any) h += '<p class="v3pnone">' + s('p_start') + '</p>';
     else {
-      h += '<div class="v3pcard"><h3>' + s('p_mix') + '</h3><p class="v3most">' + s('p_most', [tname(order[0]).toLowerCase(), tname(order[1]).toLowerCase()]) + ' ' + e(cap(C.tx(C.N.riasec[order[0]].d))) + '</p>'
+      h += '<div class="v3pcard">' + (sig && window.nu0Hex ? window.nu0Hex('mini', C) : '') + '<h3>' + s('p_mix') + '</h3><p class="v3most">' + s('p_most', [tname(order[0]).toLowerCase(), tname(order[1]).toLowerCase()]) + ' ' + e(cap(C.tx(C.N.riasec[order[0]].d))) + '</p>'
         + '<ul class="v3mix">' + order.map(k => '<li style="--c:' + col(k) + '"><span class="nm">' + tname(k) + '</span><span class="tr">' + [0, 1, 2].map(j => P[j][k] > 0 ? '<i class="s' + j + '" style="width:' + (P[j][k] / mx * 100).toFixed(1) + '%"></i>' : '').join('') + '</span><b>' + Math.round(tot(k)) + '</b></li>').join('') + '</ul>'
         + '<div class="v3leg">' + [0, 1, 2].map(j => '<span><i class="s' + j + '"></i>' + s('p_s' + j) + '</span>').join('') + '</div></div>';
     }
@@ -85,7 +86,7 @@
     return h;
   }
   function wall3(v) {
-    const { S, N, all } = C, i = C.NUS, cur = C.cur, re = v !== '3';
+    const { S, N, all } = C, i = C.NUS, cur = C.cur, re = v !== '3', sig = /^3[d-f]$/.test(v);
     const tabs = '<div class="v3tabs">' + C.steps.map((st, k) => reach(k) ? '<button type="button" data-nus="' + k + '"' + (k === i ? ' aria-current="step"' : '') + '><b>' + (k + 1) + '</b> ' + C.t(st[0]) + (st[2] ? ' ✓' : '') + '</button>' : '').join('') + '</div>';
     const GE = { screen: '📱', body: '⚽', people: '🤝', make: '🛠️', misc: '✨' };
     let work = '';
@@ -101,8 +102,8 @@
       work = '<p class="v3hint">' + s('w_pick') + '</p>' + (i === 2 ? '<p class="v3sub">' + C.t('nu.ltL') + '</p>' : '') + list.map(g => (g[0] ? '<h3 class="v3gh">' + e(g[0]) + '</h3>' : '') + '<div class="v3tray">' + g[1].map(x => '<button type="button" class="v3stk" ' + attr + '="' + x.id + '" aria-pressed="' + P.includes(x.id) + '">' + e(C.tx(x.n)) + '</button>').join('') + '</div>').join('');
       if (!P.length && !(S.none || {})[i === 1 ? 'hob' : 'learn']) work += '<div class="v3none"><button type="button" class="v3link" data-none="' + (i === 1 ? 'hob' : 'learn') + '">' + C.t('nu.none') + '</button></div>';
     } else work = '<div class="v3cards">' + futQs().map((q, k) => '<div class="v3post p' + k + '"><span class="stamp">' + (re ? C.ic(FI[k]) : FE[k]) + '</span><h3>' + e(q[1]) + '</h3><div class="v3opts">' + futOpts(q) + '</div></div>').join('') + '</div>';
-    const page = C.ptitle(C.t('nu.t'), C.t('nu.l')) + '<div class="nuv3">' + tabs + '<div class="v3grid"><section class="v3work">' + work + '<div class="v3nav">' + stepNav('v3btn', true) + '</div></section><section class="v3board">' + board3(re) + '</section></div></div>';
-    return re ? '<div class="w3 w' + v + '">' + page + '</div>' : page;
+    const page = C.ptitle(C.t('nu.t'), C.t('nu.l')) + '<div class="nuv3">' + tabs + '<div class="v3grid"><section class="v3work">' + work + '<div class="v3nav">' + stepNav('v3btn', true) + '</div></section><section class="v3board">' + board3(re, sig) + '</section></div></div>';
+    return re ? '<div class="w3 w' + v + (sig ? ' w3x' : '') + '">' + page + '</div>' : page;
   }
 
   /* ---------- 999: an old try, kept as a reference (css/nu999.css) ---------- */
@@ -153,7 +154,7 @@
 
   window.nuView = function (v, ctx) {
     C = ctx; L = ctx.LANG === 'en' ? 1 : 0;
-    return v === '999' ? wallK('3c') : wall3(v);
+    return v === '999' ? wallK('3c') : v[0] === '0' ? window.nu0View(v, ctx) : wall3(v);
   };
 
   // The page is drawn again after each answer. So bars and switches still move: an element with data-an and --v starts from the value it had
@@ -165,8 +166,8 @@
   }, true);
   window.nuAfter = function (v) {
     const view = document.getElementById('view'), now = {}, move = [];
-    view.querySelectorAll('[data-an]').forEach(x => { const k = x.dataset.an, n = x.style.getPropertyValue('--v'); now[k] = n; if (was[k] != null && was[k] !== n) { x.style.setProperty('--v', was[k]); move.push([x, n]); } });
-    if (move.length) { void view.offsetWidth; move.forEach(m => m[0].style.setProperty('--v', m[1])); }
+    view.querySelectorAll('[data-an]').forEach(x => { const k = x.dataset.an, n = x.getAttribute('style') || ''; now[k] = n; if (was[k] != null && was[k] !== n) { x.setAttribute('style', was[k]); move.push([x, n]); } });
+    if (move.length) { void view.offsetWidth; requestAnimationFrame(() => move.forEach(m => m[0].setAttribute('style', m[1]))); }
     was = now;
     const f = used && document.activeElement === document.body && view.querySelector(used); if (f) f.focus({ preventScroll: true }); used = '';
     const box = view.firstElementChild;

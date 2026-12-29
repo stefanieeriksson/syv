@@ -125,7 +125,11 @@ old way: they stay until she drops them, don't add new ones.
   (the same cork and frame, everything pastel turned white, colour only in pins and bars). `v0a` `v0b` `v0c` are 0's own markup restyled (`.n0v .n0a` … in `css/nu0.css`):
   only the pickers change, a picked option fills completely: 0a the profession page's sibling (grey pills, picked black, step colours only in the number squares), 0b calm and clear
   (one white sheet, rows with thin lines, picked fills yellow), 0c soft and easy to press (big round options, picked fills the brand blue). `/nu/v999` is the first round's 3c, kept
-  only as a reference (`css/nu999.css`); she did not like it. **No checkboxes, no switches, no pastels; strong colour only as accents; neither garish nor drab** (her words).
+  only as a reference (`css/nu999.css`); she did not like it. **Brand round** (29 Dec 2026, her bar: brand and feeling 9 of 10, "the Apple of this space", not literal):
+  `v0d` `v0e` `v0f` (`js/nu0.js`, `css/nu0d.css`, new takes on 0) and `v3d` `v3e` `v3f` (3's markup, `css/nu3d.css`, layout untouched) share the brand signature: **the compass**, your six
+  interests as a hexagon (RIASEC order, clockwise from the top) whose yellow shape moves when you answer (`@property --k0..5`), and **the gull** reacting with a line. 0d answers left and
+  your compass right, 0e one calm column with the compass in the top bar, 0f your card (gull, compass, best jobs) beside the questions. 3d a gallery wall, 3e concrete and tape,
+  3f acoustic felt with yellow pins; the gull as a die-cut sticker on the board, the small compass by the interest mix, bars as solid segments with small gaps (never lighter shades). **No checkboxes, no switches, no pastels; strong colour only as accents; neither garish nor drab** (her words).
   In the bars, where the points come from shows as solid / slanted / upright lines, not as lighter shades. Dropped, the numbers stay free: 1, 2, 3d, 3e, 4 (an unknown letter
   falls back to its number). Finishing Kompass goes to Översikt.
   **Every version** has four steps: Hur tänker du? / Fritiden / **Nyfiken på** (topics the player likes learning about,

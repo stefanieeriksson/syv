@@ -1,0 +1,87 @@
+/* css/nu3d.css: Kompass 3d, 3e, 3f (/nu/v3d ..., js/nu.js): 3's wall restyled with the brand signature (the gull as a sticker, the compass by the mix), layout untouched. 3d a gallery wall, 3e concrete and tape, 3f acoustic felt */
+
+/* ---------- shared by the three ---------- */
+.k0.khexw::before{display:none}
+.w3x .v3tabs button{min-height:46px;padding:9px 18px;border-radius:14px;font-size:16px}
+.w3x .v3tabs [aria-current]{background:#000;color:#fff}.w3x .v3tabs [aria-current] b{color:var(--yel)}
+.w3x .v3grid{gap:18px}
+.w3x .v3work{padding:clamp(24px,3vw,40px);border-radius:24px}
+.w3x .v3card{padding:0;border:0;background:none;transform:none;box-shadow:none}
+.w3x .v3card .pin{display:none}
+.w3x .v3card small{font-size:15px}
+.w3x .v3card p{max-width:22ch;font-size:clamp(28px,3vw,40px);line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+.w3x .v3notes{gap:14px;margin-top:28px}
+.w3x .v3note{min-height:132px;padding:20px;border-radius:14px;font-size:19px;font-weight:700;line-height:1.2;letter-spacing:-.005em}
+.w3x .v3note:is(.picked,.was){background:#000;color:#fff}
+.w3x .v3note.picked{transform:scale(.97)}
+.w3x .v3hint{font-size:17px}
+.w3x .v3gh{font-size:18px}
+.w3x .v3stk{min-height:44px;padding:10px 18px;border:0;border-radius:999px;background:var(--soft);box-shadow:none;font-size:16px}
+.w3x .v3stk:hover{background:#e6e6e9}.w3x .v3stk:active{transform:scale(.96)}
+.w3x .v3stk[aria-pressed=true]{background:#000;color:#fff}
+.w3x .v3post{border:0;border-radius:16px;background:var(--soft);box-shadow:none;transform:none}
+.w3x .v3post .stamp{border:0;border-radius:10px;background:#000;color:var(--yel)}
+.w3x .v3opts button{min-height:40px;border-radius:999px;background:#fff}.w3x .v3opts button:hover{background:#e6e6e9}
+.w3x .v3opts button[aria-pressed=true]{background:#000;color:#fff}
+.w3x .v3btn{min-height:52px;padding:12px 26px;border-radius:14px;font-size:18px}
+.w3x .v3board{position:relative;padding:28px 26px 30px;overflow:visible}
+#view .w3x .v3board h2{margin-bottom:4px;padding:0;background:none;color:#000;font-size:clamp(24px,2.4vw,30px);font-weight:700;letter-spacing:-.025em;transform:none;box-shadow:none}
+/* the gull: a die-cut sticker on the board */
+.v3gull{position:absolute;z-index:2;top:-26px;right:22px;width:104px;transform:rotate(6deg);filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff) drop-shadow(0 8px 10px rgba(0,0,0,.2))}
+.v3gull svg{display:block;width:100%;height:auto}
+.w3x .v3pcard{margin-top:20px;padding:20px 22px 22px}
+.w3x .v3pcard .khexw{position:absolute;top:16px;right:18px}
+.w3x .v3pcard .khexw .khex.mini{width:60px;margin:0}
+.w3x .v3pcard .v3most{padding-right:70px}
+#view .w3x .v3pcard h3{font-size:17px}
+.w3x .v3mix li{font-size:15.5px}
+@media(max-width:560px){.v3gull{width:78px;top:-18px;right:14px}.w3x .v3note{min-height:112px;padding:16px;font-size:17px}.w3x .v3card p{font-size:clamp(26px,7.5vw,32px)}}
+
+/* ---------- 3d: a gallery wall. Soft light, white prints with real shadows, small black magnets ---------- */
+.w3d .v3work{background:#fff}
+.w3d .v3note{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 14px 26px -16px rgba(0,0,0,.3);transform:none}
+.w3d .v3note:hover{transform:translateY(-3px);box-shadow:0 1px 2px rgba(0,0,0,.06),0 20px 32px -18px rgba(0,0,0,.34)}
+.w3d .v3board{border:0;border-radius:24px;background:linear-gradient(180deg,#fcfcfc,#f1f1f3);box-shadow:none}
+.w3d .v3pcard{border-radius:10px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 18px 30px -18px rgba(0,0,0,.32)}
+.w3d .v3pcard::before{content:"";position:absolute;top:-7px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#6b6b70,#111 55%);box-shadow:0 3px 4px rgba(0,0,0,.3)}
+.w3d .v3cur span{border-radius:999px;background:var(--soft)}
+.w3d .v3matter li span{background:#000;color:var(--yel)}
+
+/* ---------- 3e: concrete and tape. A cool concrete wall, white paper held up by strips of masking tape ---------- */
+.w3e .v3work{background:#fff}
+.w3e .v3note{position:relative;padding-top:26px;border-radius:4px;background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.05),0 10px 18px -12px rgba(0,0,0,.35);transform:rotate(-.6deg)}
+.w3e .v3note:nth-child(2n){transform:rotate(.7deg)}
+.w3e .v3note::before,.w3e .v3pcard::before{content:"";position:absolute;top:-10px;left:50%;width:74px;height:22px;margin-left:-37px;background:rgba(246,244,236,.86);box-shadow:0 1px 2px rgba(0,0,0,.12);transform:rotate(-3deg)}
+.w3e .v3note:is(.picked,.was){background:#000}
+.w3e .v3board{border:0;border-radius:20px;background-color:#bfc1c5;background-image:radial-gradient(circle at 18% 22%,rgba(255,255,255,.22),transparent 38%),radial-gradient(circle at 82% 78%,rgba(0,0,0,.06),transparent 42%),radial-gradient(rgba(0,0,0,.07) 1px,transparent 1.3px),radial-gradient(rgba(255,255,255,.28) 1px,transparent 1.4px);background-size:auto,auto,5px 5px,7px 7px;background-position:0 0,0 0,0 0,2px 3px;box-shadow:inset 0 0 40px rgba(0,0,0,.06)}
+#view .w3e .v3board h2{display:table;padding:6px 16px;background:rgba(250,249,244,.94);box-shadow:0 1px 2px rgba(0,0,0,.12);transform:rotate(-1.5deg)}
+.w3e .v3pcard{border-radius:3px;box-shadow:0 1px 1px rgba(0,0,0,.05),0 12px 22px -14px rgba(0,0,0,.4)}
+.w3e .v3pcard:nth-of-type(2n){transform:rotate(.5deg)}.w3e .v3pcard:nth-of-type(2n+1){transform:rotate(-.4deg)}
+.w3e .v3cur span{border-radius:999px;background:var(--soft)}
+.w3e .v3matter li span{background:var(--soft);color:#000}
+
+/* ---------- 3f: acoustic felt. Soft felt panels with fine grooves, white cards held by yellow pins ---------- */
+.w3f .v3work{background:#fff}
+.w3f .v3note{position:relative;padding-top:26px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 12px 22px -14px rgba(0,0,0,.3);transform:none}
+.w3f .v3note::before,.w3f .v3pcard::before{content:"";position:absolute;top:-8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff1b8 0 14%,var(--yel) 45%,#c99400);box-shadow:0 3px 4px rgba(0,0,0,.28)}
+.w3f .v3note:hover{transform:translateY(-3px)}
+.w3f .v3board{border:0;border-radius:22px;background-color:#dbd6cc;background-image:repeating-linear-gradient(90deg,transparent 0 58px,rgba(0,0,0,.05) 58px 60px),radial-gradient(rgba(0,0,0,.05) .8px,transparent 1.1px),radial-gradient(rgba(255,255,255,.35) .8px,transparent 1.2px);background-size:auto,4px 4px,6px 6px;background-position:0 0,0 0,1px 2px}
+#view .w3f .v3board h2{display:table;padding:6px 16px;border-radius:8px;background:#fff}
+.w3f .v3pcard{border-radius:12px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 14px 26px -16px rgba(0,0,0,.3)}
+.w3f .v3cur span{border-radius:999px;background:var(--soft)}
+.w3f .v3matter li span{background:var(--yel);color:#000}
+
+/* contrast and calm: notes on soft grey so they stand out from the white paper; bars as solid segments in shades of one colour (no stripes) */
+.w3x .v3note{background:var(--soft)}
+.w3x .v3note:hover{background:#fff}
+.w3x .v3note:is(.picked,.was){background:#000;color:#fff}
+.w3x .v3mix .tr{gap:2px;height:12px;border-radius:6px;background:#eeeef0}
+.w3x .v3mix .tr i{border-radius:3px}
+.w3x .v3mix .tr i{background:var(--c)!important}
+/* the legend: the three parts in the order they sit in each bar */
+.w3x .v3leg{gap:4px 14px}.w3x .v3leg i{width:16px;height:10px;border-radius:3px;background:#000!important}
+.w3x .v3leg span:nth-child(2) i{box-shadow:-19px 0 0 -0px #000;margin-left:19px}.w3x .v3leg span:nth-child(3) i{box-shadow:-19px 0 0 #000,-38px 0 0 #000;margin-left:38px}
+.w3d .v3board{background:radial-gradient(ellipse 75% 50% at 50% -10%,rgba(255,255,255,.85) 0,rgba(255,255,255,0) 70%),linear-gradient(180deg,#ececee,#e0e0e3)}
+.w3d .v3note{box-shadow:none}.w3d .v3note:hover{box-shadow:0 1px 2px rgba(0,0,0,.06),0 16px 28px -16px rgba(0,0,0,.3)}
+.w3e .v3note{box-shadow:0 1px 1px rgba(0,0,0,.04)}
+.w3f .v3note{box-shadow:0 1px 1px rgba(0,0,0,.04)}
