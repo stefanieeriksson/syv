@@ -1,4 +1,4 @@
-/* css/jobstyles.css: the job page's styles on trial: b poster, d magazine, e the original shapes in b's colours without outlines, f one white sheet over the colour field. Loaded by js/look.js only on /jobb/v1b, v2f ... Layouts: js/jobtop.js */
+/* css/jobstyles.css: the job page's styles on trial: b poster, d magazine, e the original shapes in b's colours without outlines, f one white sheet over the colour field, g is e with the original top (a white card). Loaded by js/look.js only on /jobb/v1b, v2f ... Layouts: js/jobtop.js */
 /* what b and d share (.jx): no boxes from the old look, one typeface each (--f), its own page colour */
 .jx{--shade:transparent;color:var(--ink)}
 .jx *{font-family:var(--f)!important}
@@ -128,3 +128,11 @@
 .jx-f .nxf{gap:8px;margin:16px 0}.jx-f .nxf span{font-weight:500;font-size:16px}.jx-f .nxf button{border:0;border-radius:9px;background:#fff;font:600 15.5px Figtree,sans-serif}.jx-f .nxf button:hover{background:#e4e7f0}.jx-f .nxf [aria-pressed=true]{background:var(--ink)}
 .jx-f .nxl a{padding:14px clamp(16px,3vw,32px);gap:8px 16px}.jx-f .nxl a+a{border-top:1px solid var(--line)}.jx-f .nxl a:hover{background:#f8f9fc}.jx-f .nxl a:hover b{text-decoration:none}.jx-f .nxc u{font-size:15px;font-weight:500}.jx-f .nxc i{padding:0;background:none;color:var(--ink);font-size:15.5px}.jx-f .nxc i:not(:last-child)::after{content:","}
 @media(max-width:700px){.jx-f :is(.j4>section,.pvrows section){grid-template-columns:1fr}.jx-f .j4 header:has(>.ic){padding:20px 0 0}.jx-f .j4>section>div{padding:4px 0 20px}.jx-f .pvrows header{padding:20px 0 2px}.jx-f .pvrows h3{margin:0}.jx-f .pvi{padding:6px 0 14px}.jx-f .sec{margin-top:48px}.jx-f .jv{margin-top:-58px}}
+
+/* ---------- g: e with the original top: a white card, the sticker on the area's colour to the left, the title in that colour, a yellow button. The element has both classes, jx-e and jx-g ---------- */
+.jx-g .jhero{padding:0;gap:0;align-items:stretch;border-radius:18px;background:#fff;color:#000}
+.jx-g .jart{height:auto;min-height:190px;background:var(--sc)}.jx-g .jart svg{width:140px;height:140px}.jx-g .jtxt{padding:22px 20px 24px}
+@media(min-width:720px){.jx-g .jhero{grid-template-columns:230px minmax(0,1fr)}.jx-g .jart svg{width:160px;height:160px}.jx-g .jtxt{padding:26px 28px 28px}}
+.jx-g .chip.sect{padding:5px 13px;background:var(--sc);color:var(--on);font-size:14.5px}.jx-g .jtitle{color:var(--sc);font-size:clamp(38px,4.8vw,56px);margin-top:8px}
+.jx-g .jhero :is(.chip:not(.sect),.pinb){background:var(--card2)}.jx-g .jhero :is(.chip.gem,.pinb[aria-pressed=true]){background:var(--yel)}.jx-g .jhero .pinb:hover{background:#e4e4e7;transform:none}
+.jx-g .jhero .btn.yel{background:var(--yel);color:#000}.jx-g .jhero .btn.yel .ic{color:#000}.jx-g .jhero .btn.yel:hover{background:#ffd75e}

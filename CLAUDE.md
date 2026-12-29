@@ -113,7 +113,8 @@ old way: they stay until she drops them, don't add new ones.
   **Being tried** (`js/jobtop.js`, `css/jobtop.css`): the middle of the page, between the pills and "Samma utbildning": `/jobb/v2` two halves (the job, the way in),
   `v4` rows like "Samma utbildning". Styles on trial for the layouts 1, 2 and 4 (`LOOK.style()`, `css/jobstyles.css`): `v1b`, `v2b`, `v4b`
   poster (a slab in the area's pure colour, condensed type, black rules), `d` magazine (white, thin lines; she doesn't like it but wants to be able to see it), `e` the original shapes and typefaces in b's colours, no outlines,
-  `f` one white sheet over the colour field, in the site's typefaces. Thrown out: `c` a dark album page, e with black outlines ("Mickey Mouse": no dark lines around everything,
+  `f` one white sheet over the colour field, in the site's typefaces (she doesn't find it grown up: keep it, but take nothing from it), `g` e with the original top
+  (a white card, the sticker on a colour panel to the left; her idea). Thrown out: `c` a dark album page, e with black outlines ("Mickey Mouse": no dark lines around everything,
   not everything a pill, not everything bold), and the first try: pastel
   tints of the area's colour as main colours. **No pastels as main colours: polished and sharp, for teenagers, not toddlers** (her words).
   Dropped: `v3` steps along a line (she likes the timeline idea, but it was too crammed), `v5` questions, `v6` big figures. The top, the pills, "Samma utbildning" and

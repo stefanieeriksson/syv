@@ -22,7 +22,7 @@
   };
   const PREVIEW = /^(preview--|localhost$|127\.0\.0\.1$)/.test(location.hostname); // the preview site or a local copy, not the live site
   // A version of a page has its own address, /<page>/v<number> (/familjer/v2). Only on the preview and locally: the live site shows version 1.
-  const AT = PREVIEW && /^\/([a-z]+)(?:\/v(\d+)([bdef])?)?\/?$/.exec(location.pathname);
+  const AT = PREVIEW && /^\/([a-z]+)(?:\/v(\d+)([bdefg])?)?\/?$/.exec(location.pathname);
   // On a version's address the # never shows (/jobb/v2, not /jobb/v2#job-lakare), so the number is quick to change. Links still use #:
   // take() moves it into the history entry, where back, forward and reload find it. The last job opened is kept too (nh.at),
   // so /jobb/v3 typed over /jobb/v2 shows the same job. Everywhere else the # stays in the address as usual.
