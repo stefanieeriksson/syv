@@ -90,7 +90,7 @@ The header has a Settings gear, icon only (it replaced "Profil"): the gull's nam
 alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing reads it, don't reuse the name).
 
 **New versions of a page get their own address, no picker** (her new way of working, 29 Dec 2026): `/<page>/v<number>`, for example
-`/familjer/v2`. `LOOK.version(page)` in `js/look.js` reads it (1 on the plain address and always on the live site), and
+`/familjer/v2`. `LOOK.version(page)` in `js/look.js` reads it (on the plain address and always on the live site: 1, or what `DEF` says), and
 `netlify.toml` sends the address to `index.html` (add a `[[redirects]]` for a new page, and the page in `tools/serve.sh`). The # never shows on such an address (her wish, `LOOK.hash()` / `take()`: read the place with
 `LOOK.hash()`, never `location.hash`), and `/jobb/v3` typed over `/jobb/v2` shows the same job (`nh.at`). The whole app works under
 the address, so a version stays on while you click around. Asset paths start with `/` because of this. The pickers below are the
@@ -98,10 +98,9 @@ old way: they stay until she drops them, don't add new ones.
 
 **Display alternatives** are what we are trying out, each switched by small round pickers with no label but a hover name:
 **1 2 3 …** for something on one page. There is one look (the old A, 29 Dec 2026; B, C, D and `css/themes.css` are gone, `nh.skin` is retired).
-- The **welcome page**: 1 3a 3b 3c 4 at the bottom right of the popup (`nh.wel`: steg, fraga, fragb, fragc, bro; the labels
-  are `WELLAB` in look.js; 2, the gull talking, was dropped). 3a/3b/3c: the one question as cards (plain, with the gull,
-  a fanned hand). It shows on a first visit and when you
-  click the "Truten.nu" wordmark (which no longer goes to Om mig).
+- The **welcome page**: one question, three answers. 3b 3c 3d 3e at the bottom right of the popup (`nh.wel`: fragb, fragc, fragd, frage; the labels are `WELLAB` in
+  look.js; 1, 2, 3a and 4 were dropped). 3b the gull asks, 3c a fanned hand of cards on navy (she likes the idea best, not the colours), 3d (default) that hand in the header's
+  black, white and yellow, 3e the gull on a yellow panel with the answers as rows. It shows on a first visit and when you click the "Truten.nu" wordmark.
 - The **job page** has one look (`.jp` in `css/jobtop.css`, locked in 29 Dec 2026): white boxes on neutral grey, no outlines, the area's pure colour, black, yellow. New versions of it get an address, like Yrkesfamiljer. Under the hero:
   who it suits (`likes`: interests and work style as pills, green when it is a strong side of the player). Ways in: only university and / or
   vocational, kept simple (her wish): no komvux, foundation year, abroad or work-first routes.
@@ -110,8 +109,8 @@ old way: they stay until she drops them, don't add new ones.
   "Grannar till" (`nextHTML`): neighbours from either side, at most 8, without the jobs already in the section above. One version
   (`js/nextdoor.js`, `css/nextdoor.css`, locked in 29 Dec 2026): what the jobs share is a filter above the rows, with "Any" on from the
   start, and each row says what there is more of. Tried and dropped: cards, tiles, shared pills in the rows, a street.
-  **Three layouts being compared** (`js/jobtop.js`) for the middle of the page, between the pills and "Samma utbildning": 1 boxes (the plain address), `/jobb/v2` two halves
-  (the job, the way in; both white, a black box was too dominant), `/jobb/v4` rows like "Samma utbildning". The rest of the page is the same in all three.
+  **Three layouts being compared** (`js/jobtop.js`) for the middle of the page, between the pills and "Samma utbildning": `/jobb/v4` rows like "Samma utbildning"
+  (**the default**, also on the plain address and the live site: `DEF` in look.js), `/jobb/v1` boxes, `/jobb/v2` two halves (the job, the way in; both white, a black box was too dominant). The rest of the page is the same in all three.
   **What she wants from a design: polished and sharp, for teenagers, not toddlers.** Thrown out: pastel tints as main colours, dark lines around everything ("Mickey Mouse"),
   a poster with condensed type, a dark album page, a white magazine, one white sheet over a colour field. Dropped layouts: `v3` steps along a line (she likes the timeline
   idea, but it was too crammed), `v5` questions, `v6` big figures.
@@ -137,7 +136,8 @@ old way: they stay until she drops them, don't add new ones.
   place around it, `v6` the same but it starts with a map of the areas (line width: how many job pairs link them). `v3`, a sticker wall, was
   dropped: the number stays free. No sideways scrolling on phones (her wish). `/familjer` and `v1`: the graph.
 - **Översikt / Overview** (route `#overview`; was "Min matchning" under Utforska, then Topplistan; its own menu item):
-  0 1 by the title (`nh.topv`, default 1: status filters, area toggles, no status tags on the cards (too cluttered, her wish), sort by interest / area / education with group
+  `/overview/v0` the old list, `v1` (default), `v2` v1 with a summary of the player on top (`js/summary.js`, `css/summary.css`). `nh.topv` is retired. v1 and v2 have status filters,
+  area toggles, no status tags on the cards (too cluttered, her wish) but **the stars you gave a played day stay** (`dstars`), sort by interest / area / education with group
   headings, and stars). Education uses each job's own `edu` (groups in `content/world/educations.json`), never `piv`: that one also holds jobs that need
   another training. Stars are `S.pin` ({jobId: 1}), also set from the job page hero.
 - **Vägen dit**: 0 1 2 3 4 5 by the title (`nh.wayv`, default 5). 0: university only, as before (`js/gap.js`). 1: two tabs, University

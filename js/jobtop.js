@@ -1,5 +1,5 @@
 // js/jobtop.js: window.jobVer: the middle of the job page: pay, hours, outlook, what you need, getting in, ways in.
-/* Three layouts: 1 boxes (the plain address), /jobb/v2 two halves (the job, the way in), /jobb/v4 rows like "Samma utbildning, andra dörrar".
+/* Three layouts: 4 rows like "Samma utbildning, andra dörrar" (the default), /jobb/v1 boxes, /jobb/v2 two halves (the job, the way in).
    app.js (vJob) calls view(version, id, ctx) and draws the rest. Styles: css/jobtop.css. (v3 steps, v5 questions and v6 big figures were dropped 29 Dec 2026.) */
 (function () {
   const STR = {
@@ -70,7 +70,7 @@
   }
 
   const VIEW = { 1: boxes, 2: halves, 4: rows };
-  const box = (v, id) => { const c = C.N.sectors[C.ALL[id].sec]; return '<section class="sec jv jv-' + v + '" id="jv" data-job="' + id + '" style="--sc:' + c.c + ';--sd:' + c.d + '">' + (VIEW[v] || boxes)(facts(id)) + '</section>'; };
+  const box = (v, id) => { const c = C.N.sectors[C.ALL[id].sec]; return '<section class="sec jv jv-' + v + '" id="jv" data-job="' + id + '" style="--sc:' + c.c + ';--sd:' + c.d + '">' + (VIEW[v] || rows)(facts(id)) + '</section>'; };
   window.jobVer = {
     view(v, id, ctx) {
       C = ctx; const G = window.gapApi;

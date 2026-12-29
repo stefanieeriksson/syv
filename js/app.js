@@ -22,21 +22,15 @@ const asJob = j => LANG === 'en' ? (/^([AEIO]|HR)/.test(tx(j.t)) ? 'an ' : 'a ')
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
  'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','1 2 3 ... switch a single page. Hidden keeps what you picked.'],'set.wel':['Välkomstsida','Welcome page'],
- 'wv.steg':['Tre steg','Three steps'],'wv.fraga':['En fråga: kort','One question: cards'],'wv.fragb':['En fråga: med truten','One question: with the gull'],'wv.fragc':['En fråga: kortlek','One question: a hand of cards'],'wv.bro':['Bron','The bridge'],
- 'w.t':['Truten.nu','Truten.nu'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
- 'w.now':['Kompass','Compass'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
- 'w.exp':['Utforska','Explore'],'w.expT':['Yrken som hänger ihop, svep, och spela en dag på jobbet.','Jobs that hang together, swiping, and playing a day at work.'],
- 'w.gap':['Vägen dit','The way there'],'w.gapT':['Dina betyg mot förra årets antagning. Var kommer du in, och vad saknas?','Your grades against last year\'s admissions. Where do you get in, and what is missing?'],
- 'w.go':['Börja med Kompass','Start with Compass'],'w.skip':['Jag kikar runt själv','I will look around myself'],'w.soon':['snart','soon'],
- 'w.g1':['Hej! Jag är {0}, en trut. Jag har sett många jobb uppifrån.','Hi! I am {0}, a gull. I have seen a lot of jobs from above.'],'w.g2':['Ingen här kommer att säga åt dig vad du ska bli. Men vi kan ta reda på vad du verkar gilla, och hur du tar dig dit.','Nobody here will tell you what to become. But we can find out what you seem to like, and how to get there.'],'w.g3':['Börjar vi med dig?','Shall we start with you?'],'w.gGo':['Kör!','Let\'s go!'],
+ 'wv.fragb':['En fråga: med truten','One question: with the gull'],'wv.fragc':['En fråga: kortlek','One question: a hand of cards'],'wv.fragd':['En fråga: kortlek i svart och gult','One question: a hand of cards in black and yellow'],'wv.frage':['En fråga: truten och tre rader','One question: the gull and three rows'],
+ 'w.t':['Truten.nu','Truten.nu'],'w.skip':['Jag kikar runt själv','I will look around myself'],
  'w.q':['Hur säker är du på vad du vill göra efter gymnasiet?','How sure are you about what you want to do after upper secondary school?'],'w.q1':['Ingen aning, ärligt talat','No idea, honestly'],'w.q1t':['Vi börjar med dig: vad du gillar och vad du är bra på.','We start with you: what you like and what you are good at.'],'w.q2':['Jag har några idéer','I have a few ideas'],'w.q2t':['Kolla yrken som hänger ihop med dem, och spela en dag.','Look at jobs that hang together with them, and play a day.'],'w.q3':['Jag vet typ, men kommer jag in?','I sort of know, but will I get in?'],'w.q3t':['Lägg in dina betyg och se var du kommer in.','Enter your grades and see where you get in.'],
- 'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
  'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],'nav.rev':['Granska','Review'],
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep (Ja eller nej)','Swipe (Yes or no)'],'x.match':['Min matchning','My match'],
  'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.3e':['Din vägg, steg för steg','Your wall, step by step'],'nv.3f':['Din vägg som profil','Your wall as a profile'],
  'fam.tap':['Fäll ut ett eller två områden så zoomar kartan in.','Unfold one or two areas and the map zooms in.'],
  'fam.done':['Dagen är spelad','Day played'],'fam.todo':['Dag att spela','Day to play'],'fam.count':['{0} av {1} dagar spelade','{0} of {1} days played'],'fam.open':['Fäll ut alla','Unfold all'],'fam.fold':['Fäll ihop alla','Fold all'],
- 'set.way':['Vägen dit','The way there'],'yv.0':['Bara högskolan','University only'],'yv.1':['Två flikar','Two tabs'],'yv.2':['En gemensam lista','One combined list'],'yv.3':['Gemensam lista med behörighet','Combined list with entry requirements'],'yv.4':['Som 3, sortera på betyg, högskoleprov eller krav','Like 3, sort by grades, SweSAT or requirements'],'yv.5':['Som 4, med YH-filtret hopfällt','Like 4, with the YH filter folded'],'set.top':['Översikt','Overview'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
+ 'set.way':['Vägen dit','The way there'],'yv.0':['Bara högskolan','University only'],'yv.1':['Två flikar','Two tabs'],'yv.2':['En gemensam lista','One combined list'],'yv.3':['Gemensam lista med behörighet','Combined list with entry requirements'],'yv.4':['Som 3, sortera på betyg, högskoleprov eller krav','Like 3, sort by grades, SweSAT or requirements'],'yv.5':['Som 4, med YH-filtret hopfällt','Like 4, with the YH filter folded'],
  'nav.top':['Översikt','Overview'],'pin':['Stjärnmärk','Star it'],'pinned':['Stjärnmärkt','Starred'],
  'fam.flt':['Visar','Showing'],'fam.clear':['Visa alla','Show all'],'fam.areas':['Område','Area'],
  't1.st':['Stjärnmärkta','Starred'],'t1.sort':['Sortera','Sort'],'t1.sFit':['Intresse','Interest'],'t1.sArea':['Område','Area'],'t1.sEdu':['Utbildning','Education'],'t1.areas':['Områden','Areas'],'t1.allA':['Alla','All'],'t1.eduN':['Ett jobb kan stå under flera utbildningar.','A job can be listed under several trainings.'],'t1.pinT':['Dina stjärnor','Your stars'],'t1.pinN':['Tryck på stjärnan vid ett yrke för att spara det här uppe.','Tap the star by a job to keep it up here.'],'nu.l':['Din startpunkt. Inga rätt eller fel, bara du.','Your starting point. No right or wrong, just you.'],
@@ -786,7 +780,8 @@ document.addEventListener('click', e => {
 function reOver(){ const y = window.scrollY; $('#view').innerHTML = vOver(); window.scrollTo(0, y); }
 let OF = 'all', OS = 'fit';
 let OA = [], OG = 'fit'; // version 1: picked areas (none = all) and how the list is grouped (fit, area, edu)
-function vTop1(){
+const dstars = id => { const r = rateOf(id); return r ? '<span class="dstars" title="' + t('d.rating') + ': ' + r + '/5" aria-label="' + t('d.rating') + ': ' + r + '/5">' + '★'.repeat(r) + '<span>' + '★'.repeat(5 - r) + '</span></span>' : ''; }; // your stars for a played day
+function vTop1(sum){
   const ids = Object.keys(ALL), ev = evidence() >= 4, order = Object.keys(N.sectors);
   const swN = ids.filter(id => S.sw[id] != null).length, dN = Object.keys(N.days).filter(k => S.days[k] && S.days[k].done).length, vN = ids.filter(id => S.seen[id] || doneOf(id)).length;
   const vis = id => S.seen[id] || doneOf(id);
@@ -794,13 +789,14 @@ function vTop1(){
   const F = {all:() => true, st:id => !!S.pin[id], lk:id => S.sw[id] === 1, pa:id => S.sw[id] === 0, vi:id => vis(id), nv:id => !vis(id), pl:id => !!N.jobs[id]};
   const inA = id => !OA.length || OA.includes(ALL[id].sec);
   const list = ids.filter(id => (F[OF] || F.all)(id) && inA(id)).sort((a, b) => fit(b) - fit(a));
-  let h = ptitle(t('o.t'), t('o.l'), altDots('top', 'nudots'));
+  let h = ptitle(t('o.t'), t('o.l'));
+  if(sum && window.overSum) h += window.overSum({S, N, ALL, LANG, t, tx, esc, rateOf, doneOf, stars:dstars, enough:ev, next:Object.keys(N.jobs).sort((a, b) => fit(b) - fit(a))[0]});
   h += '<div class="ostats">' + t('o.stats', [swN, ids.length, dN, Object.keys(N.days).length, vN]) + '</div>';
   h += '<div class="t1bar"><div class="chips">' + ['all', 'st', 'lk', 'pa', 'vi', 'nv', 'pl'].map(k => '<button type="button" class="chip pk' + (OF === k ? ' on' : '') + '" data-of="' + k + '">' + (k === 'st' ? '★ ' + t('t1.st') : t('o.' + k)) + ' <small>' + ids.filter(id => F[k](id) && inA(id)).length + '</small></button>').join('') + '</div></div>';
   h += '<div class="t1bar"><span class="lab">' + t('t1.areas') + '</span><div class="t1areas"><button type="button" data-oa=""' + (OA.length ? '' : ' aria-pressed="true"') + '>' + t('t1.allA') + '</button>' + order.map(sc => '<button type="button" data-oa="' + sc + '" aria-pressed="' + OA.includes(sc) + '" style="--sc:' + N.sectors[sc].c + '"><i></i>' + esc(tx(N.sectors[sc].n)) + '</button>').join('') + '</div></div>';
   h += '<div class="t1bar"><span class="lab">' + t('t1.sort') + '</span><div class="seg t1sort">' + [['fit', 't1.sFit'], ['area', 't1.sArea'], ['edu', 't1.sEdu']].map(x => '<button type="button" data-og="' + x[0] + '" aria-pressed="' + (OG === x[0]) + '">' + t(x[1]) + '</button>').join('') + '</div></div>';
   const row = (id, note) => { const j = ALL[id], f = Math.round(fit(id) * 100), s = N.sectors[j.sec];
-    return '<li class="t1row" style="--sc:' + s.c + '">' + pinBtn(id) + '<a class="orow" href="#job-' + id + '">' + thumb(id, 'xs') + '<span class="ot"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small>' + (note ? note(id) : '') + (j.gem ? '<span class="chips">' + gemChip() + '</span>' : '') + '</span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '</span></a></li>'; };
+    return '<li class="t1row" style="--sc:' + s.c + '">' + pinBtn(id) + '<a class="orow" href="#job-' + id + '">' + thumb(id, 'xs') + '<span class="ot"><b>' + esc(tx(j.t)) + '</b><small>' + esc(tx(j.sub)) + '</small>' + (note ? note(id) : '') + dstars(id) + (j.gem ? '<span class="chips">' + gemChip() + '</span>' : '') + '</span><span class="ofit">' + (ev ? '<b>' + f + '%</b><span class="tr"><i style="width:' + f + '%"></i></span>' : '<small>' + t('o.little') + '</small>') + '</span></a></li>'; };
   const block = (title, sc, ids2, cls, note) => ids2.length ? '<section class="t1grp ' + (cls || '') + '"' + (sc ? ' style="--sc:' + N.sectors[sc].c + '"' : '') + '><h3 class="h4">' + title + ' <small>' + ids2.length + '</small></h3><ul class="t1list">' + ids2.map(id => row(id, note)).join('') + '</ul></section>' : '';
   h += '<p class="note">' + t('o.help') + '</p>';
   // your stars first (unless you are already looking at only them)
@@ -822,14 +818,15 @@ document.addEventListener('click', e => {
   const g = e.target.closest('[data-og]'); if(g){ OG = g.dataset.og; reOver(); }
 });
 function vOver(){
-  if(LK.topv === '1') return vTop1();
+  const ver = LK.version ? LK.version('overview') : 1; // /overview/v0 the old list, v1 grouped, v2 with the summary on top
+  if(ver) return vTop1(ver === 2);
   const ids = Object.keys(ALL), ev = evidence() >= 4;
   const swN = ids.filter(id => S.sw[id] != null).length, dN = Object.keys(N.days).filter(k => S.days[k] && S.days[k].done).length, vN = ids.filter(id => S.seen[id] || doneOf(id)).length;
   const vis = id => S.seen[id] || doneOf(id);
   const F = {all:() => true, ns:id => S.sw[id] == null, lk:id => S.sw[id] === 1, pa:id => S.sw[id] === 0, vi:id => vis(id), nv:id => !vis(id), pl:id => !!N.jobs[id]};
   let list = ids.filter(F[OF] || F.all);
   list.sort(OS === 'az' ? (a, b) => tx(ALL[a].t).localeCompare(tx(ALL[b].t), LANG) : (a, b) => fit(b) - fit(a));
-  let h = ptitle(t('o.t'), t('o.l'), altDots('top', 'nudots'));
+  let h = ptitle(t('o.t'), t('o.l'));
   h += '<div class="ostats">' + t('o.stats', [swN, ids.length, dN, Object.keys(N.days).length, vN]) + '</div>';
   h += '<div class="ofilt"><div class="chips scr">' + ['all', 'ns', 'lk', 'pa', 'vi', 'nv', 'pl'].map(k => '<button type="button" class="chip pk' + (OF === k ? ' on' : '') + '" data-of="' + k + '">' + t('o.' + k) + ' <small>' + ids.filter(F[k]).length + '</small></button>').join('') + '</div><label class="osort"><span>' + t('o.sort') + '</span><select id="osort"><option value="fit"' + (OS === 'fit' ? ' selected' : '') + '>' + t('o.sFit') + '</option><option value="az"' + (OS === 'az' ? ' selected' : '') + '>' + t('o.sAz') + '</option></select></label></div>';
   h += '<p class="note">' + t('o.help') + '</p><ul class="olist">' + (list.length ? list.map(id => { const j = ALL[id], f = Math.round(fit(id) * 100), dn = doneOf(id), rt = rateOf(id), sw = S.sw[id];
@@ -873,10 +870,10 @@ function renderChrome(){
   $('#toast').setAttribute('aria-label', t('nav.pet'));
 }
 const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
-const LK = window.LOOK || {welcomes:['steg'], alts:false, welcome:'steg', setAlts(){}, setWelcome(){}, shownWelcome(){ return 'steg'; }};
+const LK = window.LOOK || {welcomes:['fragd'], alts:false, welcome:'fragd', setAlts(){}, setWelcome(){}, shownWelcome(){ return 'fragd'; }};
 /* ---------- display alternatives: small round pickers, 1 2 3 ..., for one page each.
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
-const ALTS = {wel:['welcomes', 'welcome', 'wv.', 'set.wel'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], top:['topvs', 'topv', 'tv.', 'set.top'], way:['wayvs', 'wayv', 'yv.', 'set.way']};
+const ALTS = {wel:['welcomes', 'welcome', 'wv.', 'set.wel'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], way:['wayvs', 'wayv', 'yv.', 'set.way']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
   return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'wel' && LK.welLab ? LK.welLab[k] : list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
@@ -931,32 +928,22 @@ function nameModal(){
   m.querySelector('form').onsubmit = ev => { ev.preventDefault(); S.name = inp.value.trim().slice(0, 20) || 'Gösta'; save(); m.remove(); renderMini(); renderSide(); say(t('p.hi', S.name), 'happy'); };
 }
 
-/* ---------- welcome page (a popup on the first visit; four variants to try, see js/look.js) ---------- */
-// Where each step leads. Step 2 of the revamp points these at the new pages.
-const GO = {now:'#nu', explore:'#familjer', gap:'#vagen'};
+/* ---------- welcome page (a popup on the first visit and from the wordmark): one question, three answers; the looks to try are in js/look.js ---------- */
+const GO = {now:'#nu', explore:'#familjer', gap:'#vagen'}; // where each answer leads
 function welcome(){
   const old = document.querySelector('.modal.wel'); if(old) old.remove();
   const v = LK.shownWelcome(), m = document.createElement('div'); m.className = 'modal wel'; m.dataset.variant = v;
-  const step = (k, icn, n) => '<button type="button" class="wstep" data-wgo="' + k + '"' + (GO[k] ? '' : ' disabled') + '><span class="wn">' + n + '</span><span class="wic">' + ic(icn) + '</span><b>' + t('w.' + k.replace('explore', 'exp')) + (GO[k] ? '' : ' <small class="pill">' + t('w.soon') + '</small>') + '</b><span>' + t('w.' + k.replace('explore', 'exp') + 'T') + '</span></button>';
-  let h = '';
-  // 3a / 3b / 3c: the one question as three cards (the same copy, three looks): plain cards with an icon, the gull asking
-  // with cards to answer, and a fanned hand of numbered cards.
-  const Q3 = [['now', 'w.q1', 'user', '🤷'], ['explore', 'w.q2', 'grid', '💡'], ['gap', 'w.q3', 'pin', '🎯']];
-  if(v === 'fraga' || v === 'fragb' || v === 'fragc'){
-    const cards = '<div class="wcards wc-' + v + '">' + Q3.map((a, i) => '<button type="button" class="wcard c' + i + '" data-wgo="' + a[0] + '"><span class="wci">' + (v === 'fragb' ? a[3] : v === 'fragc' ? i + 1 : ic(a[2])) + '</span><b>' + t(a[1]) + '</b><span class="wct">' + t(a[1] + 't') + '</span></button>').join('') + '</div>';
-    h = (v === 'fragb' ? '<div class="wg wgq"><div class="wgull">' + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div><div class="wbub"><p><b>' + t('w.q') + '</b></p></div></div>' : '<h2 class="h1 wqt">' + t('w.q') + '</h2>')
-      + cards + '<div class="cta center"><button type="button" class="btn sm" data-wgo="">' + t('w.skip') + '</button></div>';
-  } else if(v === 'bro'){
-    h = '<h2 class="h2">' + t('w.t') + '</h2><div class="wbro"><div class="wb1"><span class="wbk">' + t('w.bNow') + '</span><p>' + t('w.bNowT') + '</p></div><div class="wbm"><svg viewBox="0 0 200 60" aria-hidden="true"><path d="M4 50 Q100 -10 196 50" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M4 50H196" stroke="currentColor" stroke-width="4"/>' + [40, 70, 100, 130, 160].map(x => '<path d="M' + x + ' 50V' + (50 - 46 * (1 - Math.pow((x - 100) / 96, 2)) + 4) + '" stroke="currentColor" stroke-width="3"/>').join('') + '</svg><b>' + t('w.bMid') + '</b></div><div class="wb2"><span class="wbk">' + t('w.bLater') + '</span><p>' + t('w.bLaterT') + '</p></div></div><div class="cta center"><button type="button" class="btn pri big" data-wgo="now">' + t('w.bGo') + '</button><button type="button" class="btn" data-wgo="">' + t('w.skip') + '</button></div>';
-  } else {
-    h = '<h2 class="h1">' + t('w.t') + '</h2><p class="lede">' + t('w.l') + '</p><div class="wsteps">' + step('now', 'user', 1) + step('explore', 'grid', 2) + step('gap', 'pin', 3) + '</div><div class="cta center"><button type="button" class="btn pri big" data-wgo="now">' + t('w.go') + '</button><button type="button" class="btn" data-wgo="">' + t('w.skip') + '</button></div>';
-  }
-  m.innerHTML = '<div class="box" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button>' + h + altDots('wel', 'wdots') + '</div>';
+  const Q3 = [['now', 'w.q1', 'user', '🤷'], ['explore', 'w.q2', 'grid', '💡'], ['gap', 'w.q3', 'pin', '🎯']], gull = '<div class="wgull">' + A.gull({adult:lvl() >= 2, eq:S.eq, mood:'happy'}) + '</div>';
+  const mark = (a, i) => v === 'fragb' ? a[3] : v === 'frage' ? ic(a[2]) : i + 1;
+  const cards = '<div class="wcards wc-' + v + '">' + Q3.map((a, i) => '<button type="button" class="wcard c' + i + '" data-wgo="' + a[0] + '"><span class="wci">' + mark(a, i) + '</span><b>' + t(a[1]) + '</b><span class="wct">' + t(a[1] + 't') + '</span>' + (v === 'frage' ? ic('next') : '') + '</button>').join('') + '</div>';
+  const skip = '<div class="cta center"><button type="button" class="btn sm" data-wgo="">' + t('w.skip') + '</button></div>', q = '<h2 class="h1 wqt">' + t('w.q') + '</h2>';
+  const h = v === 'fragb' ? '<div class="wg wgq">' + gull + '<div class="wbub"><p><b>' + t('w.q') + '</b></p></div></div>' + cards + skip : v === 'frage' ? gull + '<div class="wside">' + q + cards + skip + '</div>' : q + cards + skip;
+  m.innerHTML = '<div class="box" tabindex="-1" role="dialog" aria-modal="true" aria-label="' + esc(t('w.t')) + '"><button type="button" class="wx" data-wgo="" aria-label="' + esc(t('w.skip')) + '">×</button>' + h + altDots('wel', 'wdots') + '</div>';
   document.body.appendChild(m);
   const close = to => { m.remove(); if(!S.wel){ S.wel = 1; save(); } if(to) location.hash = to; if(!S.name) nameModal(); };
   m.addEventListener('click', e => { const b = e.target.closest('[data-wgo]'); if(b) close(GO[b.dataset.wgo] || ''); else if(e.target === m) close(''); });
   const k = e => { if(e.key === 'Escape'){ document.removeEventListener('keydown', k); if(m.isConnected) close(''); } }; document.addEventListener('keydown', k);
-  const f = m.querySelector('.btn.pri,.wcard'); if(f) f.focus();
+  m.querySelector('.box').focus(); // the box, so no answer looks picked from the start
 }
 
 /* ---------- boot ---------- */
