@@ -39,7 +39,7 @@
     const v = document.getElementById('view');
     if (v) v.textContent = 'Could not load the content: ' + e.message;
   };
-  add('/js/look.js'); // window.LOOK: the display alternatives (look, welcome page, job page layout); first, so the skin is on from the start
+  add('/js/look.js'); // window.LOOK: the display alternatives and the versions by address; first, so hidden pickers never flash
   add('/js/content.js', () => {
     window.NH_CONTENT.build(read).then(c => {
       window.NS = c.NS;

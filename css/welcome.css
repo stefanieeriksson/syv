@@ -1,11 +1,11 @@
-/* css/welcome.css: the Settings gear and menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup's four variants */
+/* css/welcome.css: the Settings gear and menu (show/hide display alternatives), the round 1 2 3 pickers, and the welcome popup's four variants */
 #profbtn{padding:5px 12px}
 #profbtn .ic{width:20px;height:20px}
 .tmode{display:flex;align-items:flex-start;gap:10px;margin:14px 0 8px;padding:10px 12px;border-radius:10px;background:var(--card2);border:1.5px solid var(--line);cursor:pointer}
 .tmode input{position:absolute;opacity:0;pointer-events:none}
 .tmode .sw{flex:none;position:relative;width:38px;height:22px;border-radius:999px;background:var(--line);margin-top:2px;transition:background .15s}
 .tmode .sw::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
-.tmode input:checked+.sw{background:var(--acc,#2c62e3)}
+.tmode input:checked+.sw{background:var(--acc)}
 .tmode input:checked+.sw::after{transform:translateX(16px)}
 .tmode input:focus-visible+.sw{outline:3px solid var(--yel);outline-offset:2px}
 .tmode b{display:block}.tmode small{display:block;color:var(--mute);font-size:13px;line-height:1.3}
@@ -24,10 +24,10 @@
 /* variant 1: three steps */
 .wsteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
 .wstep{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink)}
-.wstep:not([disabled]):hover{border-color:var(--acc,#2c62e3);transform:translateY(-2px)}
+.wstep:not([disabled]):hover{border-color:var(--acc);transform:translateY(-2px)}
 .wstep[disabled]{opacity:.7;cursor:default}
 .wstep .wn{position:absolute;top:12px;right:14px;font:800 30px/1 'Bricolage Grotesque',sans-serif;color:var(--line)}
-.wstep .wic{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--acc,#2c62e3);color:#fff}
+.wstep .wic{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--acc);color:#fff}
 .wstep b{font:700 20px/1.1 'Bricolage Grotesque',sans-serif}.wstep span:last-child{font-size:14.5px;color:var(--mute);font-weight:600;line-height:1.35}
 .wstep .pill{font-size:11px;padding:1px 7px;vertical-align:middle}
 /* variant 2: the gull talks */
@@ -39,66 +39,54 @@
 .wq{display:grid;gap:10px;margin-top:12px}
 .wqa{display:grid;gap:2px;text-align:left;padding:14px 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink)}
 .wqa b{font:700 19px/1.2 'Bricolage Grotesque',sans-serif}.wqa span{color:var(--mute);font-weight:600;font-size:14.5px}
-.wqa:not([disabled]):hover,.wqa:focus-visible{border-color:var(--acc,#2c62e3);background:color-mix(in srgb,var(--acc,#2c62e3) 8%,var(--card))}
+.wqa:not([disabled]):hover,.wqa:focus-visible{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,var(--card))}
 .wqa[disabled]{opacity:.55;cursor:default}
 /* variant 4: the bridge */
 .wbro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:10px;align-items:end;margin-top:14px}
 .wb1,.wb2{padding:16px;border-radius:12px;background:var(--card2);border:1.5px solid var(--line);min-height:150px}
-.wb2{background:color-mix(in srgb,var(--acc,#2c62e3) 10%,var(--card));border-color:color-mix(in srgb,var(--acc,#2c62e3) 35%,var(--line))}
+.wb2{background:color-mix(in srgb,var(--acc) 10%,var(--card));border-color:color-mix(in srgb,var(--acc) 35%,var(--line))}
 .wbk{display:block;font:800 28px/1 'Bricolage Grotesque',sans-serif;margin-bottom:8px}
-.wbm{display:grid;justify-items:center;gap:6px;text-align:center;color:var(--acc,#2c62e3);padding-bottom:20px}.wbm svg{width:100%}.wbm b{color:var(--ink);font-size:15px}
+.wbm{display:grid;justify-items:center;gap:6px;text-align:center;color:var(--acc);padding-bottom:20px}.wbm svg{width:100%}.wbm b{color:var(--ink);font-size:15px}
 @media(max-width:700px){.wsteps,.wbro{grid-template-columns:1fr}.wg{grid-template-columns:1fr}.wgull{max-width:180px;margin:0 auto}.wbub::before{display:none}}
 
-/* the display alternatives: round pickers. A B C D (the look) in the header, 1 2 3 … (one page) on the page itself.
+/* the display alternatives: round pickers, 1 2 3 …, on the page they change.
    Settings can hide them all (:root[data-noalts]); what is picked stays. */
 :root[data-noalts] .alt{display:none!important}
 .dots{display:flex;gap:5px;align-items:center}
 .dots button{flex:none;display:grid;place-items:center;width:28px;height:28px;padding:0;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--mute);font:700 13px/1 'Figtree',sans-serif;cursor:pointer;transition:border-color .12s,background .12s,color .12s}
 .dots button:hover{border-color:var(--ink);color:var(--ink)}
 .dots button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--card)}
-/* in the header, just left of the gear: follows the header's colours */
-#profbtn{padding:5px 9px;margin-left:0}
-#altlook{flex:none;margin-left:auto}
-#altlook button{background:transparent;border-color:rgba(255,255,255,.3);color:#e9ecf3}
-#altlook button:hover{border-color:#fff;color:#fff}
-#altlook button[aria-pressed=true]{background:#fff;border-color:#fff;color:#1a45c9}
-:root[data-skin] #altlook button{border-color:var(--tabbd);color:var(--tab);border-width:1px}
-:root[data-skin] #altlook button:hover{border-color:var(--tabh);color:var(--tabh)}
-:root[data-skin] #altlook button[aria-pressed=true]{background:var(--taba);border-color:var(--taba);color:var(--tabat)}
-:root[data-skin=tidtabell] #altlook button[aria-pressed=true]{background:#ffcc00;border-color:#ffcc00;color:var(--hdr)}
+#profbtn{padding:5px 9px}
 /* more room on the right of the header, so the gear doesn't sit against the edge */
 .top .trow{padding-right:max(3vw,26px)}
 /* the welcome popup: bottom right */
 .modal.wel .wdots{justify-self:end;margin-top:6px}
-/* the job page hero: top right, above the coloured block on phones too */
-/* phones: the header gets crowded, so the look picker drops to its own line on the right */
+/* phones: the header gets crowded */
 @media(max-width:520px){
  .top .trow{flex-wrap:wrap;gap:4px 6px;padding:6px 10px}
  #mini,.ring{width:42px;height:42px}.ring .gull{width:35px;height:35px}
  .sign{font-size:18px;padding:4px 2px}
  #tabs{margin-left:0}#tabs a{padding:6px 8px}
- #altlook{order:9;width:100%;justify-content:flex-end;margin:0 0 2px}
  #profbtn{margin-left:auto;padding:5px 7px}
- #altlook button{width:26px;height:26px;font-size:12px}
 }
 
 /* welcome 3a / 3b / 3c: the one question as three cards. Same copy, three looks. */
 .wqt{margin:4px 40px 4px 0;text-wrap:balance}
 .wcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
 .wcard{position:relative;display:grid;align-content:start;gap:6px;padding:18px 16px 18px;border:0;border-radius:16px;text-align:left;cursor:pointer;transition:transform .15s,box-shadow .15s}
-.wcard b{font:800 19px/1.2 var(--fd,'Bricolage Grotesque'),sans-serif}
+.wcard b{font:800 19px/1.2 'Bricolage Grotesque',sans-serif}
 .wcard .wct{font-size:14.5px;line-height:1.4;font-weight:600}
 /* 3a: white cards with a coloured top and a big icon */
 .wc-fraga .wcard{padding-top:0;overflow:hidden;background:var(--card);border:1.5px solid var(--line);color:var(--ink);box-shadow:0 10px 22px -16px rgba(20,25,40,.5)}
 .wc-fraga .wci{display:grid;place-items:center;height:86px;margin:0 -16px 8px;background:var(--wc);color:#fff}
 .wc-fraga .wci .ic{width:38px;height:38px}
-.wc-fraga .c0{--wc:#7c5cff}.wc-fraga .c1{--wc:var(--acc,#2c62e3)}.wc-fraga .c2{--wc:#14b37d}
+.wc-fraga .c0{--wc:#7c5cff}.wc-fraga .c1{--wc:var(--acc)}.wc-fraga .c2{--wc:#14b37d}
 .wc-fraga .wct{color:var(--mute)}
 .wc-fraga .wcard:hover,.wc-fraga .wcard:focus-visible{transform:translateY(-4px);border-color:var(--wc);box-shadow:0 16px 26px -16px rgba(20,25,40,.55)}
 /* 3b: the gull asks; the answers are soft coloured cards with a big emoji */
 .wgq{grid-template-columns:150px minmax(0,1fr)}
 .wgq .wbub{font-size:20px;line-height:1.3}
-.wgq .wbub b{font-family:var(--fd,'Bricolage Grotesque'),sans-serif}
+.wgq .wbub b{font-family:'Bricolage Grotesque',sans-serif}
 .wc-fragb .wcard{justify-items:start;background:var(--wc);color:#1d1b2e;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.05)}
 .wc-fragb .wci{font-size:40px;line-height:1}
 .wc-fragb .c0{--wc:#efeaff}.wc-fragb .c1{--wc:#e3eeff}.wc-fragb .c2{--wc:#dff6ec}
@@ -113,7 +101,7 @@
 .wc-fragc{gap:10px;padding:18px 6px 8px}
 .wc-fragc .wcard{min-height:220px;background:#fff;color:#1b1d36;box-shadow:0 16px 30px -14px rgba(0,0,0,.6)}
 .wc-fragc .c0{transform:rotate(-4deg) translateY(6px)}.wc-fragc .c2{transform:rotate(4deg) translateY(6px)}
-.wc-fragc .wci{display:grid;place-items:center;width:44px;height:44px;margin-bottom:6px;border-radius:12px;background:var(--wc);color:#fff;font:800 22px var(--fd,'Bricolage Grotesque'),sans-serif}
+.wc-fragc .wci{display:grid;place-items:center;width:44px;height:44px;margin-bottom:6px;border-radius:12px;background:var(--wc);color:#fff;font:800 22px 'Bricolage Grotesque',sans-serif}
 .wc-fragc .c0{--wc:#ff4fa3}.wc-fragc .c1{--wc:#f5a300}.wc-fragc .c2{--wc:#14b37d}
 .wc-fragc .wct{color:#55577a}
 .wc-fragc .wcard:hover,.wc-fragc .wcard:focus-visible{transform:rotate(0) translateY(-10px);z-index:2}

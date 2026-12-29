@@ -1,10 +1,10 @@
 /* css/nu.css: the Kompass page's display alternatives (js/nu.js): your wall, 3d / 3e / 3f */
-/* Loaded just before themes.css. Each variant borrows the look's colour tokens (--ink, --card, --line, --acc …) where it
+/* Each variant borrows the colour tokens (--ink, --card, --line, --acc …) where it
    can and brings its own shapes. Font rules that must beat the looks' calm base start with #view. */
 .ptitle .nudots{margin-left:auto;align-self:center}
 
 /* ---------- Your wall (3d base styles, shared by 3e and 3f): answer on the left, a board on the right that fills up ---------- */
-#view .nuv3 :is(.v3tabs button,.v3note,.v3pol,.v3ans span,.v3dream,.v3board h2,.v3h,.v3post h3,.v3btn,.v3link,.v3card small,.v3gh){font-family:var(--fd,'Bricolage Grotesque'),sans-serif}
+#view .nuv3 :is(.v3tabs button,.v3note,.v3pol,.v3ans span,.v3dream,.v3board h2,.v3h,.v3post h3,.v3btn,.v3link,.v3card small,.v3gh){font-family:'Bricolage Grotesque',sans-serif}
 .v3tabs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
 .v3tabs button{padding:8px 18px;border:0;background:rgba(243,226,160,.9);color:#3a2f1a;font-size:17px;font-weight:700;transform:rotate(-1deg);box-shadow:0 2px 3px rgba(0,0,0,.12);cursor:pointer}
 .v3tabs button:nth-child(2){transform:rotate(.8deg)}
@@ -14,7 +14,7 @@
 .v3work{padding:22px;border-radius:8px;background:#fffdf6 repeating-linear-gradient(transparent 0 31px,#e3ebf8 31px 32px);box-shadow:0 12px 26px -14px rgba(0,0,0,.35);color:#2b2410}
 .v3card{position:relative;padding:22px 20px 18px;border:1px solid #e6dfcc;background:#fff;transform:rotate(-1deg);box-shadow:0 8px 18px -10px rgba(0,0,0,.4)}
 .v3card small{color:#b03a2e;font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
-.v3card p{margin:6px 0 0;font:700 20px/1.3 var(--fd,'Bricolage Grotesque'),sans-serif}
+.v3card p{margin:6px 0 0;font:700 20px/1.3 'Bricolage Grotesque',sans-serif}
 .nuv3 .pin{position:absolute;top:-8px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff8080,#c62828);box-shadow:0 3px 4px rgba(0,0,0,.35)}
 .v3notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
 .v3note{min-height:104px;padding:14px;border:0;background:#fff27a;color:#2b2410;text-align:left;font-size:17px;font-weight:700;line-height:1.25;box-shadow:0 10px 14px -10px rgba(0,0,0,.45);transform:rotate(-2deg);cursor:pointer;transition:transform .15s}
@@ -50,7 +50,7 @@
 #view .v3post h3{margin:0 48px 10px 0;color:#2b2410;font-size:17px;font-weight:800;line-height:1.25}
 .v3post .stamp{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:40px;height:46px;border:2px dashed #d0a35a;background:#fff;font-size:22px}
 .v3opts{display:flex;flex-wrap:wrap;gap:6px}
-.v3opts button{padding:6px 11px;border:1.5px solid #d9ccae;border-radius:10px;background:#fff;color:#3a2f1a;font:700 14.5px var(--fb,'Figtree'),sans-serif;cursor:pointer}
+.v3opts button{padding:6px 11px;border:1.5px solid #d9ccae;border-radius:10px;background:#fff;color:#3a2f1a;font:700 14.5px Figtree,sans-serif;cursor:pointer}
 .v3opts button:hover{border-color:#b02a1e}
 .v3opts button[aria-pressed=true]{border-color:#e0392b;background:#fff0ee;color:#b02a1e;box-shadow:0 0 0 2px #e0392b}
 .v3nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
@@ -72,32 +72,32 @@
 .w3d .v3card{border-color:#e6e9ef}
 .w3d .v3gh{color:#2b2410}
 .w3d .v3stk{padding:8px 13px;border:1.5px solid #d9cfba;border-radius:10px;background:#fff;color:#2b2410;font-size:14.5px;box-shadow:0 2px 0 #ece4d2}
-.w3d .v3stk:hover{transform:translateY(-1px);border-color:var(--acc,#2c62e3);color:var(--acc,#2c62e3)}
+.w3d .v3stk:hover{transform:translateY(-1px);border-color:var(--acc);color:var(--acc)}
 .w3d .v3post{border:1px solid #e7dfcd;background:#fff;box-shadow:0 10px 20px -14px rgba(60,40,10,.45)}
 #view .w3d .v3post h3{color:#2b2410}
 .w3d .v3opts button{border:1.5px solid #d9cfba;background:#fff;color:#2b2410}
-.w3d .v3opts button:hover{border-color:var(--acc,#2c62e3)}
-.w3d .v3opts button[aria-pressed=true]{border-color:var(--acc,#2c62e3);background:var(--acc,#2c62e3);color:#fff;box-shadow:none}
-.w3d .v3btn{border-color:var(--acc,#2c62e3);background:var(--acc,#2c62e3)}
-.w3d .v3btn.bk{background:#fff;color:var(--acc,#2c62e3)}
+.w3d .v3opts button:hover{border-color:var(--acc)}
+.w3d .v3opts button[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:#fff;box-shadow:none}
+.w3d .v3btn{border-color:var(--acc);background:var(--acc)}
+.w3d .v3btn.bk{background:#fff;color:var(--acc)}
 @media(max-width:899px){.w3d .v3work,.w3d .v3board{min-height:0}}
 
 /* every wall: the situation dots, going back, the earlier answer marked */
 .v3dots{margin:0 0 14px}
-.v3note.was{outline:3px solid var(--acc,#2c62e3);outline-offset:2px}
+.v3note.was{outline:3px solid var(--acc);outline-offset:2px}
 .v3back,.v3none{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px}
 .v3sub{margin:0 0 10px;color:#5a4a2a;font-size:14.5px}
 .v3cur{display:flex;flex-wrap:wrap;gap:8px}
 .v3cur span{padding:6px 12px;border-radius:999px;background:#fff;color:#222;font-weight:700;font-size:14px;box-shadow:0 4px 8px -6px rgba(0,0,0,.5)}
 /* 3e / 3f: picked free-time and curious-about options stay and light up; the answer notes keep the colour clicked; smaller emoji on the board */
-.w3e .v3stk[aria-pressed=true]{border-color:var(--acc,#2c62e3);background:var(--acc,#2c62e3);color:#fff;box-shadow:none}
+.w3e .v3stk[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:#fff;box-shadow:none}
 .w3e .v3ans span.c0{background:#fff27a}.w3e .v3ans span.c1{background:#ffb8d4}.w3e .v3ans span.c2{background:#aee6ff}.w3e .v3ans span.c3{background:#bdf3ab}
 .w3e .v3pol{width:92px;font-size:12.5px}
 .w3e .v3pol span{font-size:30px}
 /* 3f: the board is a profile of you so far: interest mix split by step, curious about, what matters (no jobs) */
 .v3pnone{display:table;margin:0;padding:8px 12px;background:rgba(255,255,255,.85);color:#3b2a14;font-weight:700}
 .v3pcard{margin-top:14px;padding:14px 16px;border-radius:6px;background:#fff;color:#1f2330;box-shadow:0 8px 16px -10px rgba(0,0,0,.5)}
-#view .v3pcard h3{margin:0 0 8px;font:800 16px var(--fd,'Bricolage Grotesque'),sans-serif}
+#view .v3pcard h3{margin:0 0 8px;font:800 16px 'Bricolage Grotesque',sans-serif}
 .v3most{margin:0 0 10px;color:#4a4d5e;font-size:14.5px;line-height:1.4}
 .v3mix{display:grid;gap:7px;margin:0;padding:0;list-style:none}
 .v3mix li{display:grid;grid-template-columns:110px minmax(0,1fr) 28px;align-items:center;gap:10px;font-size:14px}

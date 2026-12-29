@@ -12,7 +12,7 @@ order. Their top-level names are shared through `window`: the art file fills `wi
 
 ```
 index.html              The page shell: header (gull button, wordmark, tabs, profile), #view, #toast.
-                        Links the 15 style files in order and loads js/boot.js. No game code in here.
+                        Links the 14 style files in order and loads js/boot.js. No game code in here.
 css/                    Loaded in this order; later files win when two rules are equally specific.
   base.css              The design brief (voice, idea, picture) as a comment, colour tokens, base page styles.
   header.css            Top bar: gull, destination-sign wordmark, nav, profile menu.
@@ -27,9 +27,8 @@ css/                    Loaded in this order; later files win when two rules are
   explore.css           The revamp's pages (and the job page's "getting in" box, Översikt 1, the star buttons, Vägen dit's programme stars): Nu (about me), the Utforska tabs, the job-family graph with its areas.
   families.css          Yrkesfamiljer for phones, versions 2, 4, 5 and 6 (js/families.js).
   yh.css                The YH page (js/yh.js).
-  welcome.css           The Settings menu (show/hide display alternatives), the round A B C D / 1 2 3 pickers, and the welcome popup (four variants).
-  nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f. Before themes.css.
-  themes.css            The looks we are trying (A B C D: original, Tidtabell, Nord, Kväll) on a shared calm base (data-skin on <html>), and light-only. Loaded last.
+  welcome.css           The Settings menu (show/hide display alternatives), the round 1 2 3 pickers, and the welcome popup (four variants).
+  nu.css                The Kompass page's display alternatives (js/nu.js): your wall 3d / 3e / 3f.
 review/                 The review page (/review): for us, laptop only, on the preview and locally, never in the live build (netlify.toml).
   index.html            Its shell. Loads js/content.js and none of the game's other scripts or styles.
   review.css            Its styles.
@@ -62,8 +61,8 @@ content/                The game's content, as files anyone can edit (see docs/a
   world/<key>.json      One file per NS key: sectors, stations, lines, routeTypes, styleNames, riasec,
                         hobbyGroups, hobbies, topics, scenarios, gear, levels, badges, petLines, workplaces, regions.
 js/
-  look.js               window.LOOK: the display alternatives: the skin (nh.skin), the welcome variant (nh.wel), the Kompass page variant (nh.nuv), and Topplistan (nh.topv)
-                        and whether their pickers show (nh.alts). Loaded first by boot.js so the skin is on from the start.
+  look.js               window.LOOK: the display alternatives: the welcome variant (nh.wel), the Kompass page variant (nh.nuv), and Topplistan (nh.topv)
+                        and whether their pickers show (nh.alts). Loaded first by boot.js so hidden pickers never flash.
   boot.js               Has js/look.js run, then js/content.js read content/, then loads the scripts below, in order (SCRIPTS).
   content.js            The content loader (browser and node): reads the files, builds window.NS in the shape the
                         app uses and window.STICKERS (sticker id -> SVG); fills in the reverse links.
@@ -154,7 +153,7 @@ order.
   `window.pageView`, which sends a page view with a made-up path per activity: `/map`, `/swipe`, `/hobbies`,
   `/scenarios`, `/overview`, `/gull`, `/job/<id>`, `/day/<id>`, `/taster/<id>`. The address bar is
   not changed. The smoke test checks with a stand-in gtag that every view, day and taster sends one.
-- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.skin`, `nh.wel`, `nh.nuv`, `nh.topv` (display alternatives, js/look.js; `nh.test`, `nh.famv` and `nh.jobv` are retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
+- **Settings:** `nh.lang` (sv/en); `nh.alts`, `nh.wel`, `nh.nuv`, `nh.topv` (display alternatives, js/look.js; `nh.test`, `nh.famv`, `nh.jobv` and `nh.skin` are retired). `S.learn` = Nyfiken på topics (ids), `S.none` = steps answered with "none of these" ({hob, learn}). `S.pin` = starred jobs ({jobId: 1}), `S.pinp` = starred programmes in Vägen dit ({programme code: 1}). `S.wel` = the welcome popup
   has been seen. `nh.map` and `nh.routes` are retired (they chose between two versions of the map
   and the routes; only one of each is left). Old browsers may still have them; nothing reads them.
 

@@ -21,8 +21,7 @@ const tx = v => v == null ? '' : (typeof v === 'object' && !Array.isArray(v) && 
 const asJob = j => LANG === 'en' ? (/^([AEIO]|HR)/.test(tx(j.t)) ? 'an ' : 'a ') + tx(j.t) : tx(j.t);
 const UI = {
  'nav.map':['Kartan','The map'],'nav.swipe':['Svep','Swipe'],'nav.hob':['Hobbys','Hobbies'],'nav.scen':['Scenarier','Scenarios'],'nav.over':['Översikt','Overview'],'nav.pet':['Din trut','Your gull'],
- 'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['A B C D byter utseende på allt, 1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','A B C D switch the look of everything, 1 2 3 ... switch a single page. Hidden keeps what you picked.'],'set.look':['Utseende','Look'],'set.wel':['Välkomstsida','Welcome page'],
- 'sk.original':['Original','Original'],'sk.tidtabell':['Tidtabell','Timetable'],'sk.nord':['Nord','Nord'],'sk.kvall':['Kväll','Evening'],
+ 'set':['Inställningar','Settings'],'set.alts':['Visa visningsalternativ','Show display alternatives'],'set.altsN':['1 2 3 ... byter en enskild sida. Dolt behåller det du valt.','1 2 3 ... switch a single page. Hidden keeps what you picked.'],'set.wel':['Välkomstsida','Welcome page'],
  'wv.steg':['Tre steg','Three steps'],'wv.fraga':['En fråga: kort','One question: cards'],'wv.fragb':['En fråga: med truten','One question: with the gull'],'wv.fragc':['En fråga: kortlek','One question: a hand of cards'],'wv.bro':['Bron','The bridge'],
  'w.t':['Truten.nu','Truten.nu'],'w.l':['Från där du är nu till ett jobb du faktiskt gillar. Tre steg, i din takt.','From where you are now to a job you actually like. Three steps, at your own pace.'],
  'w.now':['Kompass','Compass'],'w.nowT':['Vem är du just nu? Några snabba frågor om vad du gillar och vad du är bra på.','Who are you right now? A few quick questions about what you like and what you are good at.'],
@@ -894,19 +893,17 @@ function renderChrome(){
   $('#profbtn').innerHTML = GEAR;
   $('#profbtn').setAttribute('aria-label', t('set'));
   $('#profbtn').title = t('set');
-  renderAlts();
   $('#toast').setAttribute('aria-label', t('nav.pet'));
 }
 const GEAR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
-const LK = window.LOOK || {skins:['original'], welcomes:['steg'], alts:false, skin:'original', welcome:'steg', setAlts(){}, setSkin(){}, setWelcome(){}, shownWelcome(){ return 'steg'; }};
-/* ---------- display alternatives: small round pickers, A B C D for the look (global), 1 2 3 ... for one page (local).
+const LK = window.LOOK || {welcomes:['steg'], alts:false, welcome:'steg', setAlts(){}, setWelcome(){}, shownWelcome(){ return 'steg'; }};
+/* ---------- display alternatives: small round pickers, 1 2 3 ..., for one page each.
    Hidden from Settings with :root[data-noalts] (css/welcome.css); what is picked stays. ---------- */
-const ALTS = {skin:['skins', 'skin', 'sk.', 'set.look'], wel:['welcomes', 'welcome', 'wv.', 'set.wel'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], top:['topvs', 'topv', 'tv.', 'set.top'], way:['wayvs', 'wayv', 'yv.', 'set.way']};
+const ALTS = {wel:['welcomes', 'welcome', 'wv.', 'set.wel'], nu:['nuvs', 'nuv', 'nv.', 'set.nu'], top:['topvs', 'topv', 'tv.', 'set.top'], way:['wayvs', 'wayv', 'yv.', 'set.way']};
 function altDots(kind, cls){
   const a = ALTS[kind], list = LK[a[0]] || [], cur = LK[a[1]];
-  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'skin' ? 'ABCDEFGH'[i] : kind === 'wel' && LK.welLab ? LK.welLab[k] : list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
+  return '<div class="alt dots ' + (cls || '') + '" role="group" aria-label="' + esc(t(a[3])) + '">' + list.map((k, i) => '<button type="button" data-alt="' + kind + '" data-k="' + k + '" aria-pressed="' + (k === cur) + '" title="' + esc(t(a[2] + k)) + '">' + (kind === 'wel' && LK.welLab ? LK.welLab[k] : list[0] === '0' ? k : i + 1) + '</button>').join('') + '</div>';
 }
-function renderAlts(){ const el = $('#altlook'); if(el) el.outerHTML = altDots('skin', '').replace('class="alt dots "', 'id="altlook" class="alt dots"'); }
 function profMenu(open){
   const m = $('#prof');
   if(!open){ m.hidden = true; $('#profbtn').setAttribute('aria-expanded', 'false'); return; }
@@ -927,8 +924,7 @@ document.addEventListener('click', e => {
   const alt = e.target.closest('[data-alt]');
   if(alt){
     const kind = alt.dataset.alt, k = alt.dataset.k;
-    if(kind === 'skin'){ LK.setSkin(k); renderAlts(); }
-    else if(kind === 'wel'){ LK.setWelcome(k); welcome(); }
+    if(kind === 'wel'){ LK.setWelcome(k); welcome(); }
     else if(kind === 'nu'){ LK.setNuv(k); reNu(); }
     else if(kind === 'top'){ LK.setTopv(k); reOver(); }
     else if(kind === 'way'){ LK.setWayv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }

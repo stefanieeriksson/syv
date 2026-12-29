@@ -8,7 +8,7 @@
   Layout, theme, colours, design, texts and docs: no tests at all, she looks at them on the preview.
   `python3 tests/smoke.py` **never runs without her permission**, not parts of it either. `node tools/check.js` only when
   content files changed. A quick `node --check` of a changed script is fine.
-- **Never write a test for a display alternative** (the A B C D / 1 2 3 pickers, see below): we are still working out
+- **Never write a test for a display alternative** (the 1 2 3 pickers, see below): we are still working out
   how they should behave. Tests come when one is locked in.
 - **Don't lie:** never say something is pushed, merged or on `main` without checking (`git fetch`, look at the remote).
   Show the push output.
@@ -96,9 +96,7 @@ the address, so a version stays on while you click around. Asset paths start wit
 old way: they stay until she drops them, don't add new ones.
 
 **Display alternatives** are what we are trying out, each switched by small round pickers with no label but a hover name:
-**A B C D** for something global, **1 2 3 …** for something on one page.
-- The **look**: A B C D to the right of the gear (`nh.skin`: A original, B Tidtabell, C Nord, D Kväll in `css/themes.css`,
-  set as `data-skin` on `<html>` by `js/look.js`).
+**1 2 3 …** for something on one page. There is one look (the old A, 29 Dec 2026; B, C, D and `css/themes.css` are gone, `nh.skin` is retired).
 - The **welcome page**: 1 3a 3b 3c 4 at the bottom right of the popup (`nh.wel`: steg, fraga, fragb, fragc, bro; the labels
   are `WELLAB` in look.js; 2, the gull talking, was dropped). 3a/3b/3c: the one question as cards (plain, with the gull,
   a fanned hand). It shows on a first visit and when you
@@ -141,8 +139,7 @@ old way: they stay until she drops them, don't add new ones.
 - Settings → "Visa visningsalternativ" (`nh.alts`, '1' shown, '0' hidden; not set: shown on the preview and locally, hidden on the live site) hides every picker
   (`:root[data-noalts] .alt`); what is picked still applies, so you can see it as if locked in. A new picker is
   `altDots(kind, class)` in `app.js` with its list in `ALTS`. The game is light only
-(`color-scheme: light`); a skin may be darkish in places by redefining the colour tokens on a block.
-Hardcoded brand blue in the CSS is written `var(--acc,#2c62e3)` so a skin can change it.
+(`color-scheme: light` in `css/base.css`). The brand blue is `var(--acc)`.
 
 ## The review page (Dec 2026)
 

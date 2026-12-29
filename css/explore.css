@@ -3,7 +3,7 @@
 .nusteps{list-style:none;margin:4px 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid var(--line)}
 .nusteps button{display:flex;align-items:center;gap:12px;width:100%;padding:12px 4px 14px;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;text-align:left;color:var(--mute)}
 .nusteps button:hover{color:var(--ink)}
-.nusteps button[aria-current=step]{color:var(--ink);border-bottom-color:var(--acc,#2c62e3)}
+.nusteps button[aria-current=step]{color:var(--ink);border-bottom-color:var(--acc)}
 .nusteps .nn{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid currentColor;font-weight:800;font-size:14px}
 .nusteps .nn .ic{width:16px;height:16px}
 .nusteps button.done .nn{background:var(--mint);border-color:var(--mint);color:#fff}
@@ -37,21 +37,21 @@
 .nuhob .hchip{display:flex;align-items:center;gap:9px;width:100%;padding:6px 8px;border:0;border-radius:8px;background:none;box-shadow:none;text-align:left;font-weight:600;font-size:15px;color:var(--ink)}
 .nuhob .hchip:hover{background:var(--card2)}
 .nuhob .hchip .ic{width:18px;height:18px;padding:2px;border-radius:5px;border:1.5px solid var(--line);color:transparent}
-.nuhob .hchip[aria-pressed=true] .ic{background:var(--acc,#2c62e3);border-color:var(--acc,#2c62e3);color:#fff}
+.nuhob .hchip[aria-pressed=true] .ic{background:var(--acc);border-color:var(--acc);color:#fff}
 .nuhob .hchip small{color:var(--mute);font-weight:500}
 /* later on: a form, question left and answers right */
 .nufut .futq{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:8px 20px;align-items:start;padding:14px 0;margin:0;border-top:1px solid var(--line)}
 .nufut .futq:first-child{border-top:0;padding-top:0}
 .nufut .futq .lab{margin:6px 0 0;font-size:15px}
 .chip.pk{cursor:pointer}
-.chip.pk.on{background:var(--acc,#2c62e3);border-color:var(--acc,#2c62e3);color:#fff}
+.chip.pk.on{background:var(--acc);border-color:var(--acc);color:#fff}
 @media(max-width:1000px){.nugrid{grid-template-columns:1fr}.nuside{position:static}.nufut .futq{grid-template-columns:1fr}}
 @media(max-width:640px){.nusteps .nt small{display:none}.nusteps .nt b{font-size:14px}}
 /* UTFORSKA tabs */
 .xtabs{display:flex;gap:4px;margin:0 0 16px;border-bottom:2px solid var(--line)}
 .xtabs a{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;margin-bottom:-2px;border-bottom:3px solid transparent;color:var(--mute);text-decoration:none;font:700 16px/1 'Bricolage Grotesque',sans-serif}
 .xtabs a:hover{color:var(--ink)}
-.xtabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc,#2c62e3)}
+.xtabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
 /* YRKESFAMILJER: the graph with the areas beside it, as a legend that unfolds into jobs */
 .fwrap{padding:8px}
 .fgraph{display:block;width:100%;height:auto}
@@ -69,7 +69,7 @@
 .famgrid .fwrap{margin:0}
 .famside{display:flex;flex-direction:column;min-width:0}
 .famleg{display:grid;gap:2px;align-content:start}
-.farea button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:6px 10px;border:0;border-radius:10px;background:none;color:var(--ink);font:700 15px/1.2 var(--fb,'Figtree'),sans-serif;text-align:left;cursor:pointer}
+.farea button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:6px 10px;border:0;border-radius:10px;background:none;color:var(--ink);font:700 15px/1.2 Figtree,sans-serif;text-align:left;cursor:pointer}
 .farea button i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--sc)}.farea button b{flex:1;font-weight:700}.farea button small{color:var(--mute);font-weight:700;font-size:13px}
 .farea button:hover{background:var(--card2)}.farea.on button{background:color-mix(in srgb,var(--sc) 16%,var(--card))}
 .farea ul{list-style:none;margin:2px 0 8px 16px;padding:0 0 0 8px;border-left:3px solid var(--sc)}
@@ -78,7 +78,7 @@
 .famside em{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;color:var(--mute);border:1.5px solid var(--line);font-style:normal}.famside em .ic{width:11px;height:11px}
 .famside em.dn{background:#0f8a5f;border-color:#0f8a5f;color:#fff}.famside em.dn .ic{width:14px;height:14px}
 .famside .sr,.mvlink .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.famall{align-self:start;margin:8px 0 6px 10px;padding:4px 0;border:0;background:none;color:var(--acc,#2c62e3);font:700 14px var(--fb,'Figtree'),sans-serif;text-decoration:underline;cursor:pointer}
+.famall{align-self:start;margin:8px 0 6px 10px;padding:4px 0;border:0;background:none;color:var(--acc);font:700 14px Figtree,sans-serif;text-decoration:underline;cursor:pointer}
 .famkey{display:flex;align-items:center;gap:9px;margin:4px 0 0 8px;font-size:13px;font-weight:600;color:var(--mute)}
 .famkey .fbig{flex:none;width:12px;height:12px;margin:3px;border-radius:50%;background:var(--mute);box-shadow:0 0 0 3px var(--yel)}
 @media(min-width:861px){.famside{position:relative;height:0;min-height:100%}.famleg{flex:0 1 auto;min-height:0;overflow-y:auto}}
@@ -94,13 +94,13 @@
 .jl{display:flex;flex-wrap:wrap;gap:6px}
 .jl a{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 3px;border-radius:999px;background:var(--card2);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
 .jl a .th.xs{width:24px;height:24px;border-radius:50%}
-.gapnote{display:flex;align-items:center;gap:8px;margin-top:22px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--acc,#2c62e3) 8%,var(--card));border:1.5px solid color-mix(in srgb,var(--acc,#2c62e3) 30%,var(--line));font-weight:600}
+.gapnote{display:flex;align-items:center;gap:8px;margin-top:22px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--acc) 8%,var(--card));border:1.5px solid color-mix(in srgb,var(--acc) 30%,var(--line));font-weight:600}
 /* VÄGEN DIT */
 .gin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.gbig output{font:800 clamp(40px,5vw,58px)/1 'Bricolage Grotesque',sans-serif;color:var(--acc,#2c62e3);font-variant-numeric:tabular-nums}
+.gbig output{font:800 clamp(40px,5vw,58px)/1 'Bricolage Grotesque',sans-serif;color:var(--acc);font-variant-numeric:tabular-nums}
 .mvlink{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding:12px 16px;text-align:left;white-space:normal;text-decoration:none}
 .mvlink small{display:block;font-size:14px;font-weight:600}.mvlink b{display:block;font-size:19px;line-height:1.2}.mvlink .ic{flex:none;width:24px;height:24px}
-.gin input[type=range]{accent-color:var(--acc,#2c62e3)}
+.gin input[type=range]{accent-color:var(--acc)}
 .gfil{display:grid;gap:10px;margin:16px 0 6px}
 .gfil .lab{margin:0 0 4px}
 .gsel{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 14px}
@@ -114,7 +114,7 @@
 .gpn b{display:block;font-size:15.5px;line-height:1.25}.gpn small{color:var(--mute);font-weight:600}
 .gpf{display:grid;gap:2px;font-size:14px;font-variant-numeric:tabular-nums}.gpf small{color:var(--mute)}
 .gpt{display:grid;gap:2px;justify-items:start}.gpt small{color:var(--mute);font-weight:700;font-size:12px}
-.gsp{width:74px;height:26px}.gsp polyline{fill:none;stroke:var(--ink);stroke-width:1.6}.gsp circle{fill:var(--ink)}.gsp .me{stroke:var(--acc,#2c62e3);stroke-dasharray:3 3;stroke-width:1.2}
+.gsp{width:74px;height:26px}.gsp polyline{fill:none;stroke:var(--ink);stroke-width:1.6}.gsp circle{fill:var(--ink)}.gsp .me{stroke:var(--acc);stroke-dasharray:3 3;stroke-width:1.2}
 .gst{justify-self:end;display:inline-grid;gap:1px;padding:5px 11px;border-radius:9px;font-weight:800;font-size:14px;text-align:right}
 .gst small{font-weight:600;font-size:11.5px;opacity:.85}
 .gst.safe,.gst.allIn{background:color-mix(in srgb,var(--mint) 18%,var(--card));color:#06613f}
@@ -153,8 +153,8 @@
 /* JOB PAGE: the "getting in" box with real cut-offs */
 .gjsum .h2{margin-bottom:6px}
 .gjsc{position:relative;height:34px;margin:14px 8px 18px;border-radius:6px;background:var(--card2);border:1px solid var(--line)}
-.gjsc .band{position:absolute;top:6px;bottom:6px;border-radius:4px;background:color-mix(in srgb,var(--acc,#2c62e3) 30%,var(--card))}
-.gjsc .md{position:absolute;top:2px;bottom:2px;width:3px;margin-left:-1px;background:var(--acc,#2c62e3);border-radius:2px}
+.gjsc .band{position:absolute;top:6px;bottom:6px;border-radius:4px;background:color-mix(in srgb,var(--acc) 30%,var(--card))}
+.gjsc .md{position:absolute;top:2px;bottom:2px;width:3px;margin-left:-1px;background:var(--acc);border-radius:2px}
 .gjsc .me{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;padding:1px 7px;border-radius:999px;background:var(--ink);color:var(--bg)}
 .gjsc .me::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:26px;margin-left:-1px;background:var(--ink)}
 .gjsc small{position:absolute;top:100%;transform:translateX(-50%);font-size:11px;font-weight:700;color:var(--mute);margin-top:2px}
@@ -165,7 +165,7 @@
 .t1bar .lab{margin:0;min-width:70px}
 .t1bar .chips{display:flex;flex-wrap:wrap;gap:6px}
 .t1areas{display:flex;flex-wrap:wrap;gap:6px}
-.t1areas button{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:4px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 14px var(--fb,'Figtree'),sans-serif;cursor:pointer}
+.t1areas button{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:4px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 14px Figtree,sans-serif;cursor:pointer}
 .t1areas button i{width:12px;height:12px;border-radius:50%;background:var(--sc)}
 .t1areas button[aria-pressed=true]{background:var(--sc,var(--ink));border-color:var(--sc,var(--ink));color:#fff}
 .t1areas button[aria-pressed=true] i{background:#fff}
@@ -186,7 +186,7 @@
 .pinb:hover{color:#e0a100;border-color:#e0a100;transform:scale(1.08)}
 .pinb[aria-pressed=true]{color:#e0a100;border-color:#f5c542;background:#fff6d6}
 .pinb.lab{display:inline-flex;gap:6px;width:auto;height:34px;padding:0 12px;border-radius:999px;font-size:17px}
-.pinb.lab span{font:700 14px var(--fb,'Figtree'),sans-serif}
+.pinb.lab span{font:700 14px Figtree,sans-serif}
 
 
 /* VÄGEN DIT: a star in front of every programme (S.pinp) and a "starred" filter */
@@ -201,17 +201,17 @@
 .scdots{display:flex}
 .numain .scdots{display:flex}
 .scdots button{flex:1;height:10px;padding:0;border:0;border-radius:5px;background:var(--line);cursor:pointer;transition:background .3s}
-.scdots button.d{background:var(--acc,#2c62e3)}
+.scdots button.d{background:var(--acc)}
 .scdots button.c{background:var(--yel);box-shadow:0 0 0 3px color-mix(in srgb,var(--yel) 35%,transparent)}
-.scdots button:hover{box-shadow:0 0 0 2px var(--acc,#2c62e3)}
+.scdots button:hover{box-shadow:0 0 0 2px var(--acc)}
 .scdots i{flex:1;height:10px;border-radius:5px;background:var(--line)}
 .scback{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.ch.was .fr{outline:3px solid var(--acc,#2c62e3);outline-offset:-3px}
+.ch.was .fr{outline:3px solid var(--acc);outline-offset:-3px}
 
 /* YRKESFAMILJER: "Bara de du kan spela" as a toggle switch instead of a checkbox */
 .fpl{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14.5px;cursor:pointer}
 .fpl input[type=checkbox]{appearance:none;-webkit-appearance:none;position:relative;flex:none;width:46px;height:26px;margin:0;border-radius:13px;background:var(--line);cursor:pointer;transition:background .15s}
 .fpl input[type=checkbox]::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
-.fpl input[type=checkbox]:checked{background:var(--acc,#2c62e3)}
+.fpl input[type=checkbox]:checked{background:var(--acc)}
 .fpl input[type=checkbox]:checked::after{transform:translateX(20px)}
-.fpl input[type=checkbox]:focus-visible{outline:2px solid var(--acc,#2c62e3);outline-offset:2px}
+.fpl input[type=checkbox]:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
