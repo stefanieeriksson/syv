@@ -271,7 +271,7 @@ function vJob(id){
     nbs = nextHTML(id);
   }
   const st = LK.style ? LK.style('jobb') : '', v = (LK.version ? LK.version('jobb') : 1) + st;
-  if(window.jobVer && window.jobVer.has(v)) return '<div' + (st ? ' class="jx-' + st + '" data-sec="' + j.sec + '" style="--sc:' + s.c + ';--sd:' + s.d + '"' : '') + '>' + back + hero + likes(j) + window.jobVer.view(v, id, {S, N, ALL, LANG, t, tx, esc, ic, yrs, outWhen, sun: o => A.fc[OUTIC[o.o]]}) + extra + piv + nbs + note + '</div>';
+  if(window.jobVer && window.jobVer.has(v)) return '<div' + (st ? ' class="' + (/[bd]/.test(st) ? 'jx ' : '') + 'jx-' + st + '" data-sec="' + j.sec + '" style="--sc:' + s.c + ';--sd:' + s.d + '"' : '') + '>' + back + hero + likes(j) + window.jobVer.view(v, id, {S, N, ALL, LANG, t, tx, esc, ic, yrs, outWhen, sun: o => A.fc[OUTIC[o.o]]}) + extra + piv + nbs + note + '</div>';
   const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
   return back + hero + likes(j) + facts + extra + getin + routes + piv + nbs + note;
 }
