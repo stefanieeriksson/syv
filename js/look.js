@@ -6,8 +6,8 @@
 (function () {
   // Kompass (/nu): 0 the step-by-step original, 3 your wall with a profile; 0a 0b 0c and 3a 3b 3c new takes on them. Dropped, the numbers stay free: 1, 2, 3d, 3e, 4.
   const NUVS = ['0', '0a', '0b', '0c', '3', '3a', '3b', '3c'];
-  // behind the gull on the welcome screen (css/welcome.css): 0 yellow, 1 blue, 2 green, 3 blue with a yellow floor, 4 night, 5 night with a sand floor, 6 bluer night with a blue floor
-  const WBGS = ['0', '1', '2', '3', '4', '5', '6'];
+  // behind the gull on the welcome screen (css/welcome.css): 0 yellow, 3 blue with a yellow floor, 4 night, 5 blue night with a sand floor, 6 blue night with a blue floor. Dropped, the numbers stay free: 1, 2
+  const WBGS = ['0', '3', '4', '5', '6'];
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   const put = (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} };
   const apply = () => {

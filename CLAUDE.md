@@ -100,8 +100,8 @@ old way: they stay until she drops them, don't add new ones.
 **1 2 3 …** for something on one page. There is one look (the old A, 29 Dec 2026; B, C, D and `css/themes.css` are gone, `nh.skin` is retired).
 - The **welcome page** has one version (the old 3e, locked in 29 Dec 2026; `nh.wel` is retired): the gull on a yellow panel, one question, three answers as rows. It shows on
   a first visit and from Settings ("Visa välkomstskärmen"). The "Truten.nu" wordmark goes to Översikt.
-  **Being tried:** the colour behind the gull, 0 to 6 on the panel itself (`nh.wbg`; she asked for a picker here because the welcome screen has no address):
-  0 yellow (default), 1 blue, 2 green, 3 blue with a yellow floor, 4 night, 5 night with a sand floor, 6 a bluer night with a blue floor. It must work for the white grown gull and the brown young one, which first-time players see.
+  **Being tried:** the colour behind the gull, 0 3 4 5 6 on the panel itself (`nh.wbg`; she asked for a picker here because the welcome screen has no address):
+  0 yellow (default), 3 blue with a yellow floor, 4 night, 5 blue night with a sand floor (never a sky that looks black, her words), 6 the same night with a blue floor. Dropped: 1 blue, 2 green. It must work for the white grown gull and the brown young one, which first-time players see.
 - **The way back from a job page** (`BACK` in app.js) is the page you came from: Översikt, Vägen dit, Kompass, Svep or Utforska, with that tab lit in the menu and the same scroll
   position. From job to job, and to a day and back, it stays the same.
 - The **job page** has one look (`.jp` in `css/jobtop.css`, locked in 29 Dec 2026): white boxes on neutral grey, no outlines, the area's pure colour, black, yellow. New versions of it get an address, like Yrkesfamiljer. Under the hero:
