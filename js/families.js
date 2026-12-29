@@ -2,7 +2,7 @@
 /* v2 areas that unfold; v4 one job at a time with its closest jobs around it; v5 a list of areas, then a small map of the
    one you pick; v6 the same maps, but it starts with a map of the areas. (v3, a sticker wall, was dropped 29 Dec 2026.)
    /familjer (and v1) is the graph in app.js. app.js calls view(version, ctx) for the HTML and bind(version, ctx, redraw) after it
-   is on the page. Links to a job (#job-<id>) open app.js's pop-up. The area shown in v5 and v6 is in the address
+   is on the page. Links to a job (#job-<id>) open the job page. The area shown in v5 and v6 is in the address
    (#familjer-<area>), so the phone's back button goes back to the areas. Styles: css/families.css. */
 (function () {
   const STR = {

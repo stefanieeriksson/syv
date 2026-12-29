@@ -34,7 +34,7 @@ const UI = {
  'w.bNow':['Nu','Now'],'w.bNowT':['Gymnasiet. Dina betyg. Det du gillar och det du är bra på.','Upper secondary. Your grades. What you like and what you are good at.'],'w.bLater':['Sen','Later'],'w.bLaterT':['Ett jobb du gillar. Egna pengar. Ett eget liv, var du vill.','A job you like. Your own money. Your own life, wherever you want.'],'w.bMid':['Vi hjälper dig bygga bron','We help you build the bridge'],'w.bGo':['Bygg bron','Build the bridge'],
  'nav.nu':['Kompass','Compass'],'nav.exp':['Utforska','Explore'],'nav.gap':['Vägen dit','The way there'],'nav.rev':['Granska','Review'],
  'x.fam':['Yrkesfamiljer','Job families'],'x.swipe':['Svep (Ja eller nej)','Swipe (Yes or no)'],'x.match':['Min matchning','My match'],
- 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.3e':['Din vägg, steg för steg','Your wall, step by step'],'nv.3f':['Din vägg som profil','Your wall as a profile'],'fam.close':['Stäng','Close'],
+ 'nu.t':['Kompass: du, just nu','Compass: you, right now'],'set.nu':['Kompass-sidan','Compass page'],'nv.0':['Steg för steg','Step by step'],'nv.3d':['Din vägg, putsad','Your wall, polished'],'nv.3e':['Din vägg, steg för steg','Your wall, step by step'],'nv.3f':['Din vägg som profil','Your wall as a profile'],
  'fam.tap':['Fäll ut ett eller två områden så zoomar kartan in.','Unfold one or two areas and the map zooms in.'],
  'fam.done':['Dagen är spelad','Day played'],'fam.todo':['Dag att spela','Day to play'],'fam.count':['{0} av {1} dagar spelade','{0} of {1} days played'],'fam.open':['Fäll ut alla','Unfold all'],'fam.fold':['Fäll ihop alla','Fold all'],
  'set.way':['Vägen dit','The way there'],'yv.0':['Bara högskolan','University only'],'yv.1':['Två flikar','Two tabs'],'yv.2':['En gemensam lista','One combined list'],'yv.3':['Gemensam lista med behörighet','Combined list with entry requirements'],'yv.4':['Som 3, sortera på betyg, högskoleprov eller krav','Like 3, sort by grades, SweSAT or requirements'],'yv.5':['Som 4, med YH-filtret hopfällt','Like 4, with the YH filter folded'],'set.top':['Översikt','Overview'],'tv.0':['Som förut','As before'],'tv.1':['Grupperad, med stjärnor','Grouped, with stars'],
@@ -207,8 +207,10 @@ function jcard(id){
 /* ---------- views ---------- */
 let V = 'map', TIM = [];
 function clearTimers(){ TIM.forEach(x => { clearInterval(x); clearTimeout(x); }); TIM = []; }
-function route(){
-  clearTimers(); closeJobModal();
+let FAMAT = '#familjer'; // where in Yrkesfamiljer you were (#familjer-<area> in v5 and v6): the job page's way back
+function route(e){
+  clearTimers();
+  { const m = e && e.oldURL && /#familjer(-[a-z]+)?$/.exec(e.oldURL); if(m) FAMAT = m[0]; }
   { const tt = $('#toast'); if(tt) tt.classList.remove('on'); }
   const h = (location.hash || '#' + (LK.page || 'nu')).slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
@@ -245,7 +247,7 @@ function route(){
 function vJob(id){
   const j = ALL[id], anchor = N.jobs[id], s = sec(j);
   // The page is built in parts, so we can try other orders and layouts (LK.shownJobv(): a original, b compact, c story; the 1 2 3 in the hero).
-  let back = '<a class="back" href="#familjer">' + ic('back') + t('back.map') + '</a>', hero = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
+  let back = '<a class="back" href="' + FAMAT + '">' + ic('back') + t('back.map') + '</a>', hero = '', facts = '', extra = '', routes = '', piv = '', nbs = '', note = '';
   hero += '<section class="jhero" style="--sc:' + s.c + ';--sd:' + s.d + '">' + altDots('jv', 'jvdots') + '<div class="jart">' + A.job(j.art, j.sec) + '</div><div class="jtxt"><span class="chip sect">' + esc(tx(s.n)) + '</span><h2 class="jtitle">' + esc(tx(j.t)) + '</h2><div class="jsub">' + esc(tx(j.sub)) + '</div><p class="lede">' + esc(tx(j.does)) + '</p><div class="chips">' + fcChip(j) + (j.gem ? gemChip() : '') + pinBtn(id, true) + '</div>';
   if(anchor){ const ds = daysOf(id);
     if(ds.length > 1) hero += '<p class="small bnote">' + esc(tx(j.branchNote)) + '</p><div class="cta brpick">' + ds.map(d => { const dj = DJ(d), st = S.days[d], br = (N.engBranches || []).find(b => b.day === d); return '<a class="btn' + (d === id ? ' big yel' : ' big') + '" href="#day-' + d + '">' + ic(st && st.done ? 'check' : 'play') + '<span>' + esc(br ? tx(br.t) : tx(dj.t)) + (st && st.done ? ' · ' + t('j.ticketS') : st && st.i ? ' · ' + t('j.contS') : '') + '</span></a>'; }).join('') + '</div>';
@@ -808,23 +810,6 @@ document.addEventListener('click', e => {
   reFam(); if($('.famleg')) $('.famleg').scrollTop = top;
   if(a){ const b = document.querySelector('[data-farea="' + a.dataset.farea + '"]'); if(b) b.focus({preventScroll:true}); }
 });
-// The job page in a pop-up (a job clicked in Yrkesfamiljer): × or Escape or a click outside closes it; going to another page closes it too.
-function jobModal(id){
-  if(!ALL[id]) return;
-  closeJobModal(); S.seen[id] = 1; save();
-  const m = document.createElement('div'); m.className = 'modal jobm'; m.dataset.id = id;
-  m.innerHTML = '<div class="box jobbox" role="dialog" aria-modal="true" aria-label="' + esc(tx(ALL[id].t)) + '"><button type="button" class="jobx" data-jobx aria-label="' + esc(t('fam.close')) + '">×</button>' + vJob(id) + '</div>';
-  document.body.appendChild(m); document.body.classList.add('noscroll'); bindCalc();
-  m.querySelector('.jobx').focus();
-}
-function closeJobModal(){ document.querySelectorAll('.modal.jobm').forEach(m => m.remove()); document.body.classList.remove('noscroll'); }
-document.addEventListener('click', e => {
-  const jm = document.querySelector('.modal.jobm');
-  if(jm && (e.target === jm || e.target.closest('[data-jobx]'))){ closeJobModal(); return; }
-  if(V !== 'familjer') return;
-  const a = e.target.closest('a[href^="#job-"]'); if(a && !e.ctrlKey && !e.metaKey){ e.preventDefault(); jobModal(a.getAttribute('href').slice(5)); return; }
-});
-document.addEventListener('keydown', e => { if(e.key === 'Escape' && document.querySelector('.modal.jobm')) closeJobModal(); });
 function reFam(){ const y = window.scrollY; $('#view').innerHTML = xtabs('familjer') + vFam(); bindFam(); window.scrollTo(0, y); }
 document.addEventListener('change', e => { if(V === 'familjer' && e.target.matches('[data-fp]')){ FP = e.target.checked; reFam(); } });
 
@@ -981,7 +966,7 @@ document.addEventListener('click', e => {
     const kind = alt.dataset.alt, k = alt.dataset.k;
     if(kind === 'skin'){ LK.setSkin(k); renderAlts(); }
     else if(kind === 'wel'){ LK.setWelcome(k); welcome(); }
-    else if(kind === 'jv'){ LK.setJobv(k); const jm = document.querySelector('.modal.jobm'); if(jm) jobModal(jm.dataset.id); else { const y = window.scrollY; route(); window.scrollTo(0, y); } }
+    else if(kind === 'jv'){ LK.setJobv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }
     else if(kind === 'nu'){ LK.setNuv(k); reNu(); }
     else if(kind === 'top'){ LK.setTopv(k); reOver(); }
     else if(kind === 'way'){ LK.setWayv(k); const y = window.scrollY; route(); window.scrollTo(0, y); }
