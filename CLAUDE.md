@@ -91,7 +91,8 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 
 **New versions of a page get their own address, no picker** (her new way of working, 29 Dec 2026): `/<page>/v<number>`, for example
 `/familjer/v2`. `LOOK.version(page)` in `js/look.js` reads it (1 on the plain address and always on the live site), and
-`netlify.toml` sends the address to `index.html` (add a `[[redirects]]` for a new page, and the page in `tools/serve.sh`). The whole app works under
+`netlify.toml` sends the address to `index.html` (add a `[[redirects]]` for a new page, and the page in `tools/serve.sh`). The # never shows on such an address (her wish, `LOOK.hash()` / `take()`: read the place with
+`LOOK.hash()`, never `location.hash`), and `/jobb/v3` typed over `/jobb/v2` shows the same job (`nh.at`). The whole app works under
 the address, so a version stays on while you click around. Asset paths start with `/` because of this. The pickers below are the
 old way: they stay until she drops them, don't add new ones.
 

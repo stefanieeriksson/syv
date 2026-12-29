@@ -41,7 +41,7 @@
   const s = (k, a) => { let x = (STR[k] || [k, k])[L()]; if (a != null) [].concat(a).forEach((v, i) => { x = x.split('{' + i + '}').join(v); }); return x; };
   const fmt = (v, d) => v == null ? '–' : L() ? v.toFixed(d) : v.toFixed(d).replace('.', ',');
   const G = () => window.gapApi, Y = () => window.yhApi, ready = () => G().data() && Y().data() && (VER < '3' || REQ || REQF);
-  const here = () => C && location.hash === '#vagen';
+  const here = () => C && window.LOOK.hash() === '#vagen';
 
   function load() {
     G().load(ready2); Y().load(ready2);

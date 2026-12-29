@@ -203,11 +203,11 @@ function jcard(id){
 let V = 'map', TIM = [];
 function clearTimers(){ TIM.forEach(x => { clearInterval(x); clearTimeout(x); }); TIM = []; }
 let FAMAT = '#familjer'; // where in Yrkesfamiljer you were (#familjer-<area> in v5 and v6): the job page's way back
-function route(e){
+function route(){
   clearTimers();
-  { const m = e && e.oldURL && /#familjer(-[a-z]+)?$/.exec(e.oldURL); if(m) FAMAT = m[0]; }
+  { const was = LK.take ? LK.take() : ''; if(/^#familjer(-[a-z]+)?$/.test(was)) FAMAT = was; }
   { const tt = $('#toast'); if(tt) tt.classList.remove('on'); }
-  const h = (location.hash || '#' + (LK.page || 'nu')).slice(1);
+  const h = ((LK.hash ? LK.hash() : location.hash) || '#nu').slice(1);
   const [v, ...rest] = h.split('-'); const arg = rest.join('-');
   if(v === 'yh'){ if(window.wayTab) window.wayTab('yh'); location.replace('#vagen'); return; } // the YH page became a tab in Vägen dit
   if(v === 'merit'){ location.replace('#vagen'); return; } // the calculator moved to meritvarde.nu: Vägen dit links to it
@@ -997,7 +997,7 @@ function welcome(){
 function start(d){
   load(d);
   renderChrome();
-  window.addEventListener('hashchange', route);
+  window.addEventListener('hashchange', route); if(LK.onBack) LK.onBack(route);
   renderMini(); renderSide(); route();
   if(LK.page){ /* a version's own address: straight to the page */ } else if(!S.wel) welcome(); else if(!S.name) nameModal();
   try{ window.claude?.hot?.snapshot?.(() => ({S})); }catch(e){}

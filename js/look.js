@@ -23,7 +23,21 @@
   const PREVIEW = /^(preview--|localhost$|127\.0\.0\.1$)/.test(location.hostname); // the preview site or a local copy, not the live site
   // A version of a page has its own address, /<page>/v<number> (/familjer/v2). Only on the preview and locally: the live site shows version 1.
   const AT = PREVIEW && /^\/([a-z]+)(?:\/v(\d+))?\/?$/.exec(location.pathname);
+  // On a version's address the # never shows (/jobb/v2, not /jobb/v2#job-lakare), so the number is quick to change. Links still use #:
+  // take() moves it into the history entry, where back, forward and reload find it. The last job opened is kept too (nh.at),
+  // so /jobb/v3 typed over /jobb/v2 shows the same job. Everywhere else the # stays in the address as usual.
+  let cur = '';
+  const hash = () => location.hash || (AT && ((history.state && history.state.h) || (AT[1] === 'jobb' && get('nh.at', '')) || '#' + AT[1])) || '';
   const L = {
+    hash,
+    take() { // called first in route(): hides the # and returns the one before
+      const was = cur; cur = hash();
+      if (AT && (location.hash || !history.state || !history.state.h)) history.replaceState({ h: cur }, '', location.pathname);
+      if (PREVIEW && /^#job-/.test(cur)) put('nh.at', cur);
+      return was;
+    },
+    setHash(push, state, h) { cur = h; history[push ? 'pushState' : 'replaceState'](AT ? Object.assign({}, state, { h }) : state, '', AT ? location.pathname : h); }, // a new place without drawing the page again
+    onBack(fn) { if (AT) window.addEventListener('popstate', () => { if (!location.hash) fn(); }); }, // back and forward give no hashchange when the # is hidden
     preview: PREVIEW,
     page: AT ? AT[1] : '', // the page the address names; opened when there is no #
     version(page) { return AT && AT[1] === page ? +(AT[2] || 1) : 1; },

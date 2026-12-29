@@ -164,7 +164,7 @@
   }
   // The page is on screen: on its own (version 0) or in the University tab (version 1, js/way.js draws the box around it).
   const box = () => document.getElementById('gapbox') || (document.getElementById('gmv') || document.querySelector('.gload') ? document.getElementById('view') : null);
-  const here = () => window.location.hash === '#vagen' && !!box() && !(window.LOOK && window.LOOK.wayv > '1') && !document.getElementById('yhbox');
+  const here = () => window.LOOK.hash() === '#vagen' && !!box() && !(window.LOOK && window.LOOK.wayv > '1') && !document.getElementById('yhbox');
   function redraw(keepList) {
     const v = box(); if (!v || !C) return;
     if (keepList && DATA) { const g = document.getElementById('glist'); if (g) { g.innerHTML = list(); return; } }

@@ -24,7 +24,7 @@
   const secs = () => Object.keys(C.N.sectors).filter(sc => inA(sc).length);
   const inA = sc => Object.keys(C.ALL).filter(id => C.ALL[id].sec === sc && (!C.only || C.N.jobs[id]));
   const badge = id => !C.N.jobs[id] ? '' : C.doneOf(id) ? '<em class="fvb dn">' + C.ic('check') + '<span class="sr">' + s('done') + '</span></em>' : '<em class="fvb">' + C.ic('play') + '<span class="sr">' + s('play') + '</span></em>';
-  const area = () => { const m = /^#familjer-([a-z]+)$/.exec(location.hash); return m && C.N.sectors[m[1]] ? m[1] : null; }; // v5, v6: the area shown
+  const area = () => { const m = /^#familjer-([a-z]+)$/.exec(window.LOOK.hash()); return m && C.N.sectors[m[1]] ? m[1] : null; }; // v5, v6: the area shown
   const aname = sc => C.esc(C.tx(C.N.sectors[sc].n));
   const row = (sc, attr) => '<button type="button" class="fvrow" ' + attr + '><span class="fvpeek">' + inA(sc).slice(0, 3).map(id => C.thumb(id, 'xs')).join('') + '</span><span class="fvn"><b>' + aname(sc) + '</b><small>' + s('jobs', inA(sc).length) + '</small></span><i class="fvar" aria-hidden="true"></i></button>';
   const key = () => '<p class="fvkey"><span><em class="fvb">' + C.ic('play') + '</em>' + s('play') + '</span><span><em class="fvb dn">' + C.ic('check') + '</em>' + s('done') + '</span></p>';
@@ -128,7 +128,7 @@
     bind(v, ctx, redraw) {
       C = ctx; const root = document.querySelector('.fvw'); if (!root) return;
       // v5, v6: only this part changes, not the whole page. From the areas to a map is a step you can go back from; from map to map is not.
-      const go = (sc, from) => { const first = !area(); history[first ? 'pushState' : 'replaceState'](first ? { fv: 1 } : history.state, '', '#familjer' + (sc ? '-' + sc : '')); root.innerHTML = inner(v); if (first || !sc) window.scrollTo(0, 0); grow(root, from); const n = root.querySelector(sc ? '[aria-current]' : '.fv button'); if (n) n.focus({ preventScroll: true }); };
+      const go = (sc, from) => { const first = !area(); window.LOOK.setHash(first, first ? { fv: 1 } : history.state, '#familjer' + (sc ? '-' + sc : '')); root.innerHTML = inner(v); if (first || !sc) window.scrollTo(0, 0); grow(root, from); const n = root.querySelector(sc ? '[aria-current]' : '.fv button'); if (n) n.focus({ preventScroll: true }); };
       root.addEventListener('click', e => {
         const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
         if (d.fvo) { const on = OPENA.includes(d.fvo); OPENA = on ? OPENA.filter(x => x !== d.fvo) : OPENA.concat(d.fvo); redraw(); const n = document.querySelector('[data-fvo="' + d.fvo + '"]'); if (n) n.focus({ preventScroll: true }); }
