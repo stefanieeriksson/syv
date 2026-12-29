@@ -112,7 +112,7 @@ old way: they stay until she drops them, don't add new ones.
   start, and each row says what there is more of. Tried and dropped: cards, tiles, shared pills in the rows, a street.
   **Being tried** (`js/jobtop.js`, `css/jobtop.css`): the middle of the page, between the pills and "Samma utbildning": `/jobb/v2` two halves (the job, the way in),
   `v4` rows like "Samma utbildning". Styles on trial for the layouts 1, 2 and 4 (`LOOK.style()`, `css/jobstyles.css`): `v1b`, `v2b`, `v4b`
-  poster (a slab in the area's pure colour, condensed type, black rules), `c` album page (dark), `d` magazine (white, thin lines). She threw out the first try: pastel
+  poster (a slab in the area's pure colour, condensed type, black rules), `d` the original shapes and typefaces in b's colours (her idea). Thrown out: `c` a dark album page, a white magazine, and the first try: pastel
   tints of the area's colour as main colours. **No pastels as main colours: polished and sharp, for teenagers, not toddlers** (her words).
   Dropped: `v3` steps along a line (she likes the timeline idea, but it was too crammed), `v5` questions, `v6` big figures. The top, the pills, "Samma utbildning" and
   "Grannar till" stay as they are (her wish).
