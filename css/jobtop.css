@@ -1,0 +1,49 @@
+/* css/jobtop.css: the middle of the job page, versions 2 to 6 (js/jobtop.js, /jobb/v2 to v6) */
+/* the pieces they share */
+.jv p{margin:0}.jv h3{display:flex;align-items:center;gap:8px;margin:0 0 6px;font:700 15px/1.2 'Bricolage Grotesque',sans-serif;color:var(--mute);letter-spacing:0}
+.jv .jv1{font-weight:600;font-size:16px;line-height:1.4}.jv .jvs{margin-top:4px;color:var(--mute);font-size:14.5px;line-height:1.4}
+.jvpay{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0}.jvpay dt{color:var(--mute);font-size:14px;font-weight:600;line-height:1.3}.jvpay dd{margin:0;font:700 22px/1.2 'Bricolage Grotesque',sans-serif;white-space:nowrap}.jvpay small{font-size:.65em;font-weight:600}
+.jvout{display:flex;align-items:center;gap:8px}.jvout svg{width:24px;height:24px;flex:none}
+.jvways{list-style:none;margin:0;padding:0;display:grid;gap:14px}.jvways header{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-bottom:6px}.jvways header b{font-size:16px}.jvways header span{color:var(--mute);font-weight:600;font-size:14.5px}
+.jvways ol{list-style:none;margin:0;padding:0;display:grid;gap:7px}.jvways ol li{position:relative;padding-left:22px;font-size:15px;line-height:1.35}
+.jvways ol li::before{content:"";position:absolute;left:2px;top:5px;width:10px;height:10px;border-radius:50%;background:#2c62e3}.jvways ol .work::before{background:#14b37d}.jvways ol .dest{font-weight:700}.jvways ol .dest::before{left:0;top:3px;width:8px;height:8px;border:3px solid var(--ink);background:var(--card)}
+.jvways ol li:not(:last-child)::after{content:"";position:absolute;left:6px;top:18px;bottom:-9px;width:2px;background:var(--line)}
+.jvm{position:relative;height:12px;margin:14px 0 8px;border-radius:6px;background:color-mix(in srgb,var(--ink) 9%,var(--card))}.jvm.has{margin-top:36px}
+.jvm span{position:absolute;top:0;bottom:0;border-radius:6px;background:color-mix(in srgb,var(--acc) 45%,var(--card))}.jvm i{position:absolute;top:-3px;bottom:-3px;width:4px;margin-left:-2px;border-radius:2px;background:var(--acc)}
+.jvm b{position:absolute;bottom:18px;transform:translateX(-50%);padding:1px 8px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.4}.jvm b::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:18px;margin-left:-1px;background:var(--ink)}
+.jvn{display:flex;gap:22px;margin:0 0 10px}.jvn dt{color:var(--mute);font-size:13.5px;font-weight:600}.jvn dd{margin:0;font:700 18px/1.2 'Bricolage Grotesque',sans-serif;font-variant-numeric:tabular-nums}
+.jvy{margin:12px 0}.jvy p{font-size:15px;font-weight:600}.jvyb{display:flex;gap:2px;height:10px;margin:6px 0;border-radius:5px;overflow:hidden}.jvyb i{min-width:4px}
+.jvy .safe{background:var(--gv-safe)}.jvy .edge{background:var(--gv-edge)}.jvy .under{background:var(--gv-under)}
+.jvyl{display:flex;flex-wrap:wrap;gap:2px 16px}.jvyl span{display:inline-flex;align-items:center;gap:5px;font-weight:500}.jvyl i{width:10px;height:10px;border-radius:50%}
+.jv .btn.sm{margin-top:12px}
+.jvsrc{margin-top:10px;color:var(--mute);font-size:13.5px}.jvsrc summary{display:inline-block;cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px}.jvsrc p{margin-top:5px;max-width:75ch}
+/* v2: two halves */
+.j2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px;align-items:start}
+.j2p{padding:clamp(16px,2.4vw,24px);border:2px solid var(--line);border-radius:16px;background:var(--card);box-shadow:0 3px 0 var(--shade)}.j2 .h2{margin-bottom:4px}
+.j2 .jvb{padding:16px 0}.j2 .jvb+.jvb{border-top:1.5px solid var(--line)}.j2 .jvb:last-child{padding-bottom:0}
+@media(max-width:800px){.j2{grid-template-columns:1fr}}
+/* v3: the way there as steps */
+.j3{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 28px}
+.j3>li{position:relative;padding-top:50px}.j3>li::before{content:"";position:absolute;left:0;right:-28px;top:16px;height:4px;background:var(--sc);opacity:.35}.j3>li:last-child::before{right:0;background:linear-gradient(90deg,var(--sc),transparent)}
+.j3n{position:absolute;left:0;top:0;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--sd);color:#fff;font:700 18px 'Bricolage Grotesque',sans-serif}
+.j3 h3{font-size:20px;color:var(--ink)}.j3 h4{margin:14px 0 2px;font:700 14px 'Bricolage Grotesque',sans-serif;color:var(--mute)}.j3 h3+h4{margin-top:0}.j3 .jvpay{display:grid;gap:6px}
+@media(max-width:900px){.j3{grid-template-columns:1fr}.j3>li{padding:4px 0 26px 54px}.j3>li::before,.j3>li:last-child::before{left:16px;right:auto;top:0;bottom:0;width:4px;height:auto}.j3>li:last-child::before{background:linear-gradient(var(--sc),transparent)}}
+/* v4: rows */
+.j4{border:1.5px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}.j4>section{display:grid;grid-template-columns:210px minmax(0,1fr)}.j4>section+section{border-top:1.5px solid var(--line)}
+.j4 header:has(>.ic){display:flex;align-items:flex-start;gap:10px;padding:18px;background:color-mix(in srgb,var(--sc) 12%,var(--card));color:var(--sd)}.j4 header>h3{margin:0;font-size:18px;color:inherit}.j4>section>div{padding:16px 20px}
+.j4 .jvways{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 28px}.j4in{max-width:640px}
+@media(max-width:700px){.j4>section{grid-template-columns:1fr}.j4 header:has(>.ic){padding:10px 16px}.j4>section>div{padding:12px 16px 16px}}
+/* v5: questions */
+.j5{border:1.5px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}.j5q+.j5q{border-top:1.5px solid var(--line)}
+.j5q summary,.j5q.flat{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) 20px;gap:4px 18px;align-items:center;padding:15px 18px;list-style:none}.j5q summary{cursor:pointer}.j5q summary::-webkit-details-marker{display:none}.j5q summary:hover{background:var(--card2)}
+:is(.j5q summary,.flat)>b{font:700 18px/1.2 'Bricolage Grotesque',sans-serif}:is(.j5q summary,.flat)>span{display:flex;align-items:center;gap:8px;font-weight:600;line-height:1.35}:is(.j5q summary,.flat)>span svg{width:22px;height:22px;flex:none}
+.j5q summary>.ic{color:var(--mute);transform:rotate(90deg);transition:transform .15s}.j5q[open] summary>.ic{transform:rotate(-90deg)}
+.j5q>div{max-width:680px;margin-left:268px;padding:2px 18px 20px}
+@media(max-width:700px){.j5q summary,.j5q.flat{grid-template-columns:minmax(0,1fr) 20px;padding:13px 16px}:is(.j5q summary,.flat)>span{grid-area:2/1;color:var(--mute);font-size:15px}.j5q summary>.ic{grid-area:1/2/3/3}.j5q>div{margin:0;padding:2px 16px 18px}}
+/* v6: big figures */
+.j6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.j6>section{grid-column:span 3;padding:18px 20px;border-radius:16px;background:var(--card);border:1.5px solid var(--line)}
+.j6 .pay{grid-column:span 4}.j6 .sun{grid-column:span 2}.j6 .yrs{grid-column:span 2}.j6 .in{grid-column:span 4}.j6 .yrs:not(:has(+.in)){grid-column:1/-1}.j6.few>section{grid-column:1/-1}
+.j6 .tint{border-color:transparent;background:color-mix(in srgb,var(--sc) 16%,var(--card))}.j6 .tint h3,.j6 .tint dt,.j6 .tint .jvs{color:var(--sd)}.j6 .pay dd{font-size:clamp(28px,3.6vw,42px);color:var(--sd)}
+.j6 .sun>svg{width:58px;height:58px;margin:2px 0 6px}.j6 .j6b{margin:0 0 12px;font:700 clamp(34px,4vw,46px)/1 'Bricolage Grotesque',sans-serif}.j6b small{font-size:.42em;color:var(--mute)}
+.j6 .jvways>li:only-child header span{display:none}.j6 .yrs:not(:has(+.in)) .jvways{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+@media(max-width:800px){.j6>section,.j6 .pay,.j6 .sun,.j6 .yrs,.j6 .in{grid-column:1/-1}}

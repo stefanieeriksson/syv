@@ -270,6 +270,8 @@ function vJob(id){
     if(j.piv) piv = pivHTML(j);
     nbs = nextHTML(id);
   }
+  const v = LK.version ? LK.version('jobb') : 1;
+  if(window.jobVer && window.jobVer.has(v)) return back + hero + likes(j) + window.jobVer.view(v, id, {S, N, ALL, LANG, t, tx, esc, ic, yrs, outWhen, sun: o => A.fc[OUTIC[o.o]]}) + extra + piv + nbs + note;
   const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
   return back + hero + likes(j) + facts + extra + getin + routes + piv + nbs + note;
 }

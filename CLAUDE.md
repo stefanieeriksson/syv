@@ -108,7 +108,10 @@ old way: they stay until she drops them, don't add new ones.
   levels are left out. Rings and doors were tried and dropped.
   "Grannar till" (`nextHTML`): neighbours from either side, at most 8, without the jobs already in the section above. One version
   (`js/nextdoor.js`, `css/nextdoor.css`, locked in 29 Dec 2026): what the jobs share is a filter above the rows, with "Any" on from the
-  start, and each row says what there is more of. Tried and dropped: cards, tiles, shared pills in the rows, a street. `/jobb/v2` to `v5` are used up.
+  start, and each row says what there is more of. Tried and dropped: cards, tiles, shared pills in the rows, a street.
+  **Being tried** (`js/jobtop.js`, `css/jobtop.css`): the middle of the page, between the pills and "Samma utbildning": `/jobb/v2` two halves (the job, the way in),
+  `v3` the way there as steps, `v4` rows like "Samma utbildning", `v5` questions that open, `v6` big figures. The top, the pills, "Samma utbildning" and
+  "Grannar till" stay as they are (her wish).
 - The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
   original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
   only show when ready, picked options stay lit, the answer notes keep the colour clicked; 3f: 3e with the board as a

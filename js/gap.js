@@ -194,8 +194,16 @@
     if (reg) h += '<p class="muted">' + s('jNear', [ps.filter(p => p.r === home).length, C.esc(C.tx(reg.n))]) + '</p>';
     return h + '<a class="btn sm" href="#vagen" data-gapjob="' + id + '">' + s('jSee') + '</a>';
   }
+  // the same figures for the job page's other versions (js/jobtop.js): null when no programme leads to the job
+  function jobNums(id) {
+    const ps = DATA.p.filter(p => (p.j || []).includes(id)), L = DATA.latest; if (!ps.length) return null;
+    const of = g => ps.map(p => p.k[L] && p.k[L][g]).filter(v => typeof v === 'number').sort((a, b) => a - b), bi = of('BI'), hp = of('HP'), med = a => a.length ? a[Math.floor(a.length / 2)] : null;
+    const c = { safe: 0, edge: 0, under: 0 }; ps.forEach(p => { const v = best(p).top; if (v) { const k = v.st === 'allIn' ? 'safe' : v.st; if (k in c) c[k]++; } });
+    const home = C.S.fut && C.S.fut.home, reg = home && (C.N.regions || []).find(r => r.id === home);
+    return { n: ps.length, towns: new Set(ps.map(p => p.o)).size, lo: bi[0] || null, mid: med(bi), hi: bi[bi.length - 1] || null, hp: med(hp), aa: ps.filter(p => p.k[L] && ALLIN(p.k[L].BI)).length, c, near: reg ? [ps.filter(p => p.r === home).length, C.tx(reg.n)] : null };
+  }
   window.gapJob = (id, ctx) => { C = ctx; if (DATA) return '<section class="sec gjsum panel">' + jobBox(id) + '</section>'; load(); return '<section class="sec gjsum panel" id="gjsum" data-job="' + id + '"><p class="muted">' + s('loading') + '</p></section>'; };
-  window.gapApi = { mvLink, data: () => DATA, fail: () => FAIL, load, best, spark, ctx: c => { C = c; } };
+  window.gapApi = { mvLink, data: () => DATA, fail: () => FAIL, load, best, spark, job: jobNums, ctx: c => { C = c; } };
   window.gapView = ctx => { C = ctx; return view(); };
   window.bindGap = () => {};
   document.addEventListener('input', e => {
