@@ -949,7 +949,7 @@ function welcome(){
 function start(d){
   load(d);
   renderChrome();
-  window.addEventListener('hashchange', route); if(LK.onBack) LK.onBack(route);
+  if(LK.onMove) LK.onMove(route); else window.addEventListener('hashchange', route);
   renderMini(); renderSide(); route();
   if(LK.page){ /* a version's own address: straight to the page */ } else if(!S.wel) welcome(); else if(!S.name) nameModal();
   try{ window.claude?.hot?.snapshot?.(() => ({S})); }catch(e){}

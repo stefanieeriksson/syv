@@ -19,25 +19,35 @@
   // A letter after the number (/jobb/v2g, the styles we tried) is ignored.
   // Vägen dit (/vagen): 0 University only, 1 University and YH in two tabs, 2 one combined list, 3 combined with entry requirements, 4 3 with a sort per score and YH by what it asks for, 5 4 with the YH filter folded
   const DEF = { jobb: 4, vagen: 5 }; // the version on the plain address and on the live site, when it is not 1
-  const AT = PREVIEW && /^\/([a-z]+)(?:\/v(\d+)[a-z]?)?\/?$/.exec(location.pathname);
-  // On a version's address the # never shows (/jobb/v2, not /jobb/v2#job-lakare), so the number is quick to change. Links still use #:
-  // take() moves it into the history entry, where back, forward and reload find it. The last job opened is kept too (nh.at),
-  // so /jobb/v3 typed over /jobb/v2 shows the same job. Everywhere else the # stays in the address as usual.
+  // The address always names the page you are on and its version: /overview/v1, /familjer/v2, /jobb/v4, /vagen/v5, never a #. So a version is one digit to
+  // change. Links still use #: take() swaps it for the page's address and keeps the # in the history entry (h), where back, forward and reload find it.
+  // Each page remembers its own version in the tab (nh.ver) while you click around; the address without a number goes back to the default.
+  // The last job opened is kept too (nh.at), so /jobb/v2 typed over /jobb/v4 shows the same job. Pages without versions (Kompass, Svep, a day) keep their #.
+  const at = () => PREVIEW && /^\/([a-z]+)(?:\/v(\d+)[a-z]?)?\/?$/.exec(location.pathname);
+  const AT = at(); // the address the site was opened with
+  const VER = (() => { try { return JSON.parse(sessionStorage.getItem('nh.ver')) || {}; } catch (e) { return {}; } })();
+  if (AT) { if (AT[2]) VER[AT[1]] = +AT[2]; else delete VER[AT[1]]; try { sessionStorage.setItem('nh.ver', JSON.stringify(VER)); } catch (e) {} }
+  const pageOf = h => /^#job(b$|-)/.test(h) ? 'jobb' : (/^#(familjer|overview|vagen)(-|$)/.exec(h) || [])[1];
+  const url = h => { const p = PREVIEW && pageOf(h); return p ? '/' + p + '/v' + L.version(p) : PREVIEW ? '/' + h : h; };
   let cur = '';
-  const hash = () => location.hash || (AT && ((history.state && history.state.h) || (AT[1] === 'jobb' && get('nh.at', '')) || '#' + AT[1])) || '';
+  const hash = () => { if (location.hash) return location.hash; const a = at(); return a ? (history.state && history.state.h) || (a[1] === 'jobb' && get('nh.at', '')) || '#' + a[1] : ''; };
   const L = {
     hash,
-    take() { // called first in route(): hides the # and returns the one before
-      const was = cur; cur = hash();
-      if (AT && (location.hash || !history.state || !history.state.h)) history.replaceState({ h: cur }, '', location.pathname);
+    take() { // called first in route(): puts the page's address in place and returns the # of the page before
+      const was = cur; cur = hash() || '#nu';
+      if (PREVIEW && hash()) history.replaceState(Object.assign({}, history.state, { h: cur }), '', url(cur));
       if (PREVIEW && /^#job-/.test(cur)) put('nh.at', cur);
       return was;
     },
-    setHash(push, state, h) { cur = h; history[push ? 'pushState' : 'replaceState'](AT ? Object.assign({}, state, { h }) : state, '', AT ? location.pathname : h); }, // a new place without drawing the page again
-    onBack(fn) { if (AT) window.addEventListener('popstate', () => { if (!location.hash) fn(); }); }, // back and forward give no hashchange when the # is hidden
+    setHash(push, state, h) { cur = h; history[push ? 'pushState' : 'replaceState'](PREVIEW ? Object.assign({}, state, { h }) : state, '', url(h)); }, // a new place without drawing the page again
+    onMove(fn) { // a link, back or forward. On the preview both events can come for one move, or only popstate (no # in the address): the page is drawn once
+      if (!PREVIEW) { window.addEventListener('hashchange', fn); return; }
+      const go = () => { if ((hash() || '#nu') !== cur) fn(); else if (location.hash) history.replaceState({ h: cur }, '', url(cur)); };
+      window.addEventListener('hashchange', go); window.addEventListener('popstate', go);
+    },
     preview: PREVIEW,
     page: AT ? AT[1] : '', // the page the address names; opened when there is no #
-    version(page) { return AT && AT[1] === page && AT[2] ? +AT[2] : DEF[page] || 1; },
+    version(page) { return page in VER ? VER[page] : DEF[page] || 1; },
     nuvs: NUVS,
     nuv: (v => NUVS.includes(v) ? v : NUOLD[v] || '0')(get('nh.nuv', '')),
     setNuv(id) { if (!NUVS.includes(id)) return; L.nuv = id; put('nh.nuv', id); },

@@ -91,9 +91,9 @@ alternatives and starting over. Test mode is gone (`nh.test` is retired: nothing
 
 **New versions of a page get their own address, no picker** (her new way of working, 29 Dec 2026): `/<page>/v<number>`, for example
 `/familjer/v2`. `LOOK.version(page)` in `js/look.js` reads it (on the plain address and always on the live site: 1, or what `DEF` says), and
-`netlify.toml` sends the address to `index.html` (add a `[[redirects]]` for a new page, and the page in `tools/serve.sh`). The # never shows on such an address (her wish, `LOOK.hash()` / `take()`: read the place with
-`LOOK.hash()`, never `location.hash`), and `/jobb/v3` typed over `/jobb/v2` shows the same job (`nh.at`). The whole app works under
-the address, so a version stays on while you click around. Asset paths start with `/` because of this. The pickers below are the
+`netlify.toml` sends the address to `index.html` (add a `[[redirects]]` for a new page, and the page in `tools/serve.sh`). **The address in the browser always names the page you are on and
+its version** (`/overview/v1`, `/familjer/v2`, `/jobb/v4`, `/vagen/v5`), never a #, also after clicking a link, so she only changes the digit (her wish; preview only, the live site keeps #). Read the place
+with `LOOK.hash()`, never `location.hash`. Each page remembers its version in the tab (`nh.ver`), and `/jobb/v2` typed over `/jobb/v4` shows the same job (`nh.at`). A new page with versions also goes in `pageOf` in look.js. Asset paths start with `/` because of this. The pickers below are the
 old way: they stay until she drops them, don't add new ones.
 
 **Display alternatives** are what we are trying out, each switched by small round pickers with no label but a hover name:
