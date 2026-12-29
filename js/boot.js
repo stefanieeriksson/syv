@@ -14,6 +14,7 @@
     'yh.js', // window.yhView: the YH programmes, a tab in Vägen dit (version 1)
     'way.js', // window.wayView: Vägen dit versions 1 to 3 (tabs, one list, entry requirements); app.js draws it
     'nu.js', // window.nuView: the Kompass page's display alternatives 1–4 (Wrapped, chat, wall, character); app.js draws 0
+    'nextdoor.js', // window.nextVer: the job page's neighbours, versions on their own address (/jobb/v2 to v4); app.js draws it
     'families.js', // window.famVer: Yrkesfamiljer for phones, versions on their own address (/familjer/v2, v4, v5, v6); app.js draws it
     'app.js' // the app itself; starts as soon as it runs
   ];

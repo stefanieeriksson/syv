@@ -268,7 +268,7 @@ function vJob(id){
     if(j.grow) extra += growHTML(j.grow);
     routes = routesHTML(j);
     if(j.piv) piv = pivHTML(j);
-    nbs = '<section class="sec"><h2 class="h2">' + t('j.nb', esc(tx(j.t))) + '</h2><p class="muted">' + t('j.nbL') + '</p><div class="grid">' + j.nb.map(jcard).join('') + '</div><p class="note">' + t('j.fcN', outWhen()) + '</p></section>';
+    nbs = nextHTML(id);
   }
   const getin = window.gapJob ? window.gapJob(id, {S, save, t, tx, esc, ic, thumb, ALL, N, LANG, fit}) : '';
   return back + hero + likes(j) + facts + extra + getin + routes + piv + nbs + note;
@@ -286,6 +286,14 @@ function routesHTML(j){
   return h + '</div><p class="rpleg">' + ['study', 'work'].filter(k => used.has(k)).map(k => '<span><i class="' + k + '"></i>' + t('rp.ty_' + k) + '</span>').join('') + '<span>' + t('rp.from') + '</span></p></section>';
 }
 
+/* ---------- next door to: similar jobs. A neighbour counts whichever of the two it is written on (its own first, at most 8);
+   a job that is already under "same training, other doors" is left out, and so is the section when nothing is left ---------- */
+function nextHTML(id){
+  const j = ALL[id], doors = new Set(j.piv ? j.piv.p.map(p => p.to) : []), v = LK.version ? LK.version('jobb') : 1;
+  const ids = [...new Set((j.nb || []).concat(Object.keys(ALL).filter(k => (ALL[k].nb || []).includes(id))))].filter(k => ALL[k] && !doors.has(k)).slice(0, 8);
+  if(!ids.length) return '';
+  return '<section class="sec next"><h2 class="h2">' + t('j.nb', esc(tx(j.t))) + '</h2><p class="muted">' + t('j.nbL') + '</p>' + (window.nextVer && window.nextVer.has(v) ? window.nextVer.view(v, id, ids, {N, ALL, LANG, tx, esc, ic, thumb}) : '<div class="grid">' + ids.map(jcard).join('') + '</div><p class="note">' + t('j.fcN', outWhen()) + '</p>') + '</section>';
+}
 /* ---------- same training, other doors: a row per level, least extra first; levels without a job are left out ---------- */
 const PVL = [0, 1, 3, 2]; // 0 nothing extra, 1 a little extra, 3 work first, 2 further study
 function pivHTML(j){

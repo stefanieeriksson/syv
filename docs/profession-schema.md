@@ -62,7 +62,7 @@ uses the engine to see its settings.
 | `gear` | What the gull wears on this job's day, from `content/world/gear.json` (`hardhat`, `stetho`, `gavel` …). |
 | `pay`, `hours`, `req` | Pay (placeholder), working hours, entry requirements. Texts. |
 | `routes` | Ways in: university and / or vocational. See below. |
-| `nb` | Neighbour jobs shown on the page: profession ids. In the maps in Utforska a neighbour counts both ways, so write it on one of the two jobs, or on both if both pages should show it. |
+| `nb` | Neighbour jobs shown on the page: profession ids. A neighbour counts both ways, in the maps and on the page, so write it on one of the two jobs. |
 | `cut` | An example admission cut-off for the grade calculator (placeholder): `{"n": {"sv": "Ämneslärare (exempel)", "en": "…"}, "v": 15.5}`, or `null` if there isn't one. |
 | `nocalc` | `1` hides the grade calculator (for jobs you don't get into with grades). Optional. |
 | `piv` | "Same training, other doors". See below. |

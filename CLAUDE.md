@@ -105,8 +105,9 @@ old way: they stay until she drops them, don't add new ones.
   who it suits (`likes`: interests and work style as pills, green when it is a strong side of the player). Ways in: only university and / or
   vocational, kept simple (her wish): no komvux, foundation year, abroad or work-first routes.
   "Samma utbildning, andra dörrar" (`pivHTML`) is a row per level (`e` in `piv`): 0 nothing extra, 1 a little extra, 3 work first, 2 further study; empty
-  levels are left out. The address for new versions of the job page is `/jobb/v<number>#job-<id>` (v2 to v4 were tried for this section: the rows won,
-  rings and doors were dropped, so the next one is v5).
+  levels are left out. Rings and doors were tried and dropped.
+  "Grannar till" (`nextHTML`): neighbours from either side, at most 8, without the jobs already in the section above. **Being tried**
+  (`js/nextdoor.js`, `css/nextdoor.css`): `/jobb/v2#job-<id>` small tiles, `v3` what is the same and what there is more of, `v4` a street of houses.
 - The **Kompass page** (route `#nu`, was "Om mig"): 0 3d 3e 3f by the page title (`nh.nuv`: 0 the step-by-step
   original in `app.js`; "your wall" in `js/nu.js` + `css/nu.css`: 3d polished; 3e step by step: the next step and its tab
   only show when ready, picked options stay lit, the answer notes keep the colour clicked; 3f: 3e with the board as a
