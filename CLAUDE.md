@@ -169,7 +169,9 @@ old way: they stay until she drops them, don't add new ones.
 ## The brand board (29 Dec 2026)
 
 `/brand` (`brand/`, not in the header; preview and local only, English) is where Stefanie decides one look per kind of interactive element
-(sub-tabs, step navigation, primary button ... close: 22 types, `TYPES` in `js/unify.js`). Each type folds out to show how every page draws it
+(sub-tabs, step navigation, primary button ... close: 22 types, `TYPES` in `js/unify.js`), grouped in six categories (`CATS` in `brand/brand.js`: Buttons,
+Pills and filters, Choices, Navigation, Fields, Lists and links). Filters at the top are toggles, several at a time: category, and styling (several designs,
+unified); each row says how many different designs the type has. Each type folds out to show how every page draws it
 (the game's own markup and CSS, `V` in `brand/brand.js`), and can be unified on one page's look, on **Design me** (corners, border, a colour per part,
 presets) or on none. Only how it looks: sizes and text stay per page; picked colours count as parts, other states are not in yet. One-page features
 (swipe yes/no, rating, mini-games, sticky notes, graph circles, swipe card) are left out. Choices are saved per browser (`nh.brand`) and

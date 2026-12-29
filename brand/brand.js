@@ -109,6 +109,19 @@
     ]
   };
 
+  // Categories, for the filter at the top and the headings in the list. Every type is in exactly one.
+  const CATS = [
+    { id: 'buttons', name: 'Buttons', types: ['primary', 'secondary', 'back', 'close'] },
+    { id: 'pills', name: 'Pills and filters', types: ['status', 'area', 'one', 'several'] },
+    { id: 'choices', name: 'Choices', types: ['answer', 'seg', 'star'] },
+    { id: 'nav', name: 'Navigation', types: ['tabs', 'steps', 'progress'] },
+    { id: 'fields', name: 'Fields', types: ['dropdown', 'search', 'text', 'range', 'switch'] },
+    { id: 'lists', name: 'Lists and links', types: ['rows', 'fold', 'links'] }
+  ];
+  // Filters: categories (several at a time), and the state of a type (several designs, unified). Nothing on = everything.
+  const F = { cat: new Set(), state: new Set() };
+  const DESIGNS = {};
+
   // Design me starts from one of these. Values for every part; a few kinds adjust them (see preset()).
   const PRESETS = {
     'Sharp black': { r: 6, bw: 0, bg: '#f4f4f5', fg: '#000000', bd: 'transparent', pbg: '#000000', pfg: '#ffffff', pbd: '#000000', tr: '#e4e4e7', mk: '#000000', cu: '#f5c842', kn: '#ffffff' },
@@ -205,14 +218,13 @@
   const numRow = (t, k) => '<div class="b-nrow" data-k="' + k + '"><span>' + esc(lab(t, k)) + '</span><input class="bx" type="range" min="0" max="' + (k === 'r' ? 24 : 6) + '" step="' + (k === 'r' ? 1 : 0.5) + '" aria-label="' + esc(lab(t, k)) + '"><output></output>' + (k === 'r' ? '<button type="button" class="b-t" data-round aria-pressed="false">Round</button>' : '') + '</div>';
 
   const fold = t => {
-    const vs = V[t.id] || [], pages = vs.length;
-    return '<details class="b-f" data-t="' + t.id + '" id="t-' + t.id + '"><summary class="bx"><b>' + esc(t.name) + '</b><span class="b-st"></span><span class="b-pg">' + pages + (pages === 1 ? ' look' : ' looks') + '</span></summary><div class="b-body">' +
+    const vs = V[t.id] || [];
+    return '<details class="b-f" data-t="' + t.id + '" id="t-' + t.id + '"><summary class="bx"><b>' + esc(t.name) + '</b><span class="b-st"></span><span class="b-pg"></span></summary><div class="b-body">' +
       '<div class="b-on" role="group" aria-label="Unify ' + esc(t.name) + ' on"><span class="b-lab">Unify on</span><button type="button" data-on="">None, each page as it is</button>' + vs.map(x => '<button type="button" data-on="' + x.id + '">' + esc(x.page) + '</button>').join('') + '<button type="button" data-on="me">Design me</button></div>' +
       '<h3 class="b-h">How each page draws it</h3><div class="b-vars">' + vs.map(x => '<figure class="b-v" data-v="' + x.id + '"><figcaption><b>' + esc(x.page) + '</b><small>' + esc(x.what) + '</small></figcaption><div class="b-s bv" style="background:' + (x.bg || APP) + '">' + sample(x) + '</div><div class="b-vf"><span class="b-sws"></span><button type="button" class="b-l" data-edit="' + x.id + '">Start Design me from this</button></div></figure>').join('') + '</div>' +
       '<section class="b-me"><h3 class="b-h">Design me</h3><div class="b-mg"><div class="b-ctl"><div class="b-pre"><span class="b-lab">Presets</span>' + Object.keys(PRESETS).map(n => '<button type="button" class="b-t" data-pre="' + esc(n) + '">' + esc(n) + '</button>').join('') + '</div>' +
       U.PARTS[t.kind].map(k => NUM[k] ? numRow(t, k) : colourRow(t, k)).join('') + '<button type="button" class="b-go" data-on="me">Unify on Design me</button></div>' +
       '<div class="b-mes bv bme" data-t="' + t.id + '">' + vs.map(x => '<div class="b-ms" style="background:' + (x.bg || APP) + '"><small>' + esc(x.page) + '</small>' + sample(x) + '</div>').join('') + '</div></div></section>' +
-      '<section class="b-now"><h3 class="b-h">In the app now</h3><div class="b-nows">' + vs.map(x => '<div class="b-ms" style="background:' + (x.bg || APP) + '"><small>' + esc(x.page) + '</small>' + sample(x) + '</div>').join('') + '</div></section>' +
       '</div></details>';
   };
 
@@ -233,6 +245,9 @@
   const paintFold = id => {
     const t = T(id), f = $('#t-' + id), e = ent(id); if (!f) return;
     $('.b-st', f).textContent = status(id);
+    const n = DESIGNS[id] || 0, pg = (V[id] || []).length;
+    $('.b-pg', f).textContent = n + (n === 1 ? ' design' : ' different designs') + (pg > n ? ' in ' + pg + ' places' : '');
+    f.classList.toggle('many', n > 1);
     f.classList.toggle('uni', !!e.on);
     $$('.b-on [data-on]', f).forEach(b => b.setAttribute('aria-pressed', String((b.dataset.on || null) === (e.on || null))));
     $$('.b-v', f).forEach(card => { card.classList.toggle('on', e.on === card.dataset.v); $('.b-sws', card).innerHTML = swatches(t, valsOf(id, card.dataset.v) || {}); });
@@ -258,7 +273,31 @@
     $('#bme').textContent = css;
     $('#count').textContent = Object.values(st.types).filter(e => e && e.on).length + ' of ' + U.TYPES.length + ' unified';
   };
-  const paintAll = () => { U.TYPES.forEach(t => paintFold(t.id)); paintMe(); };
+  const paintAll = () => { U.TYPES.forEach(t => paintFold(t.id)); paintMe(); filter(); };
+  // Show the folds that pass the filters; a category heading only when something in it shows.
+  const filter = () => {
+    $$('.b-cat').forEach(sec => {
+      let shown = 0;
+      $$('.b-f', sec).forEach(f => {
+        const e = st.types[f.dataset.t], states = [];
+        if ((DESIGNS[f.dataset.t] || 0) > 1) states.push('many');
+        if (e && e.on) states.push('uni');
+        const ok = (!F.cat.size || F.cat.has(sec.dataset.c)) && (!F.state.size || states.some(x => F.state.has(x)));
+        f.hidden = !ok; if (ok) shown++;
+      });
+      sec.hidden = !shown;
+      $('.b-cn', sec).textContent = shown + (shown === 1 ? ' type' : ' types');
+    });
+    $$('#filt [data-fc]').forEach(b => b.setAttribute('aria-pressed', String(F.cat.has(b.dataset.fc))));
+    $$('#filt [data-fs]').forEach(b => b.setAttribute('aria-pressed', String(F.state.has(b.dataset.fs))));
+    $('#fnone').hidden = !F.cat.size && !F.state.size;
+    const vis = $$('.b-f').filter(f => !f.hidden);
+    $('#fcount').textContent = 'Showing ' + vis.length + ' of ' + U.TYPES.length;
+    $('#empty').hidden = !!vis.length;
+  };
+  const filterBar = () => '<div class="b-fg"><span class="b-lab">Category</span>' + CATS.map(c => '<button type="button" class="b-t" data-fc="' + c.id + '" aria-pressed="false">' + esc(c.name) + ' <small>' + c.types.length + '</small></button>').join('') + '</div>' +
+    '<div class="b-fg"><span class="b-lab">Styling</span><button type="button" class="b-t" data-fs="many" aria-pressed="false">Several designs</button><button type="button" class="b-t" data-fs="uni" aria-pressed="false">Unified</button>' +
+    '<button type="button" class="b-l" id="fnone" hidden>Clear filters</button><span class="b-fcount" id="fcount"></span></div>';
 
   const readAll = () => U.TYPES.forEach(t => { READ[t.id] = {}; $$('#t-' + t.id + ' .b-v').forEach(card => { READ[t.id][card.dataset.v] = read(t, $('.b-s', card)); }); });
 
@@ -300,7 +339,10 @@
     else if (ev.target.closest('#reset')) { if (confirm('Put every element back to each page as it is, and clear Design me?')) { st = U.empty(); persist(); paintAll(); } }
     else if (ev.target.closest('#iclose')) $('#dlg').close();
     else if (ev.target.closest('#igo')) importJSON($('#ijson').value);
-    else if (ev.target.closest('#all')) { const open = !$$('.b-f').every(d => d.open); $$('.b-f').forEach(d => { d.open = open; }); ev.target.textContent = open ? 'Fold all' : 'Unfold all'; }
+    else if (ev.target.closest('[data-fc]')) { const c = ev.target.closest('[data-fc]').dataset.fc; F.cat.has(c) ? F.cat.delete(c) : F.cat.add(c); filter(); }
+    else if (ev.target.closest('[data-fs]')) { const c = ev.target.closest('[data-fs]').dataset.fs; F.state.has(c) ? F.state.delete(c) : F.state.add(c); filter(); }
+    else if (ev.target.closest('#fnone')) { F.cat.clear(); F.state.clear(); filter(); }
+    else if (ev.target.closest('#all')) { const vis = $$('.b-f').filter(d => !d.hidden), open = !vis.every(d => d.open); vis.forEach(d => { d.open = open; }); ev.target.textContent = open ? 'Fold all' : 'Unfold all'; }
   });
   document.addEventListener('input', ev => {
     const row = ev.target.closest('.b-crow, .b-nrow'), f = ev.target.closest('.b-f');
@@ -372,9 +414,12 @@
 
   // Start
   $('#fmt').innerHTML = fmtNote();
-  $('#list').innerHTML = U.TYPES.map(fold).join('');
+  $('#filt').innerHTML = filterBar();
+  $('#list').innerHTML = CATS.map(c => '<section class="b-cat" data-c="' + c.id + '"><h2 class="b-ch">' + esc(c.name) + ' <span class="b-cn"></span></h2><div class="b-cl">' + c.types.map(id => fold(T(id))).join('') + '</div></section>').join('');
   if (!U.PREVIEW) $('#live').hidden = false;
   readAll();
+  // How many different designs a type has: pages whose looks read the same count once.
+  U.TYPES.forEach(t => { DESIGNS[t.id] = new Set((V[t.id] || []).map(x => JSON.stringify(valsOf(t.id, x.id)))).size; });
   document.querySelectorAll('.b-p input[type=range]').forEach(el => el.dispatchEvent(new Event('input', { bubbles: true })));
   U.TYPES.forEach(t => { const e = st.types[t.id]; if (!e || !e.me) ent(t.id).me = valsOf(t.id, V[t.id][0].id); });
   paintAll();

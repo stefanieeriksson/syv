@@ -40,7 +40,7 @@ css/                    Loaded in this order; later files win when two rules are
 brand/                  The brand board (/brand): for us, on the preview and locally, never in the live build (netlify.toml). English only.
   index.html            Its shell. Links the game's style files in the game's order (the samples are the game's own markup) and js/unify.js.
   brand.css             Its own look: neutral grey, white panels, black text, yellow for what is unified.
-  brand.js              Every element type with each page's version as a sample (V), Design me (presets, corners, border, colours),
+  brand.js              Every element type with each page's version as a sample (V), in categories (CATS) with toggle filters, Design me (presets, corners, border, colours),
                         unify on a page's look / Design me / none, Export and Import JSON (format shown on the page). Reads the looks from the samples.
 review/                 The review page (/review): for us, laptop only, on the preview and locally, never in the live build (netlify.toml).
   index.html            Its shell. Loads js/content.js and none of the game's other scripts or styles.
